@@ -6,7 +6,8 @@ code from the pull request. Exit status 1 if the plan changes.
 
 The plan is:
   whole files   CONTRIBUTING.md, LICENSE, CITATION.cff, tools/check_claims.py,
-                tools/fold_proposals.py, everything under .github/
+                tools/fold_proposals.py, tools/verify_setup.py, tools/score_verification.py,
+                everything under .github/
   sections      docs/charter.md: "Scope decisions", "Method that works"
                 claims/README.md: "Questions", "Claims", "Dependencies between claims",
                 "Rule R1 for choosing texts", "Decisions"
@@ -21,7 +22,8 @@ the plan and change freely.
 """
 import json, re, subprocess, sys
 
-WHOLE = ["CONTRIBUTING.md", "LICENSE", "CITATION.cff", "tools/check_claims.py", "tools/fold_proposals.py"]
+WHOLE = ["CONTRIBUTING.md", "LICENSE", "CITATION.cff", "tools/check_claims.py", "tools/fold_proposals.py",
+         "tools/verify_setup.py", "tools/score_verification.py"]
 WHOLE_DIRS = [".github/"]
 SECTIONS = {
     "docs/charter.md": ["Scope decisions", "Method that works"],

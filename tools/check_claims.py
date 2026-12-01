@@ -80,6 +80,7 @@ def main(d, check_urls):
     uncoded = []
     for fn, C in files.items():
         ent = C["entry"]
+        if "verification_work" in ent: E(f"{fn}: is a verification work copy (planted errors); restore the claims file from main")
         if fn != ent["id"] + ".json": E(f"{fn}: entry id {ent['id']} does not match file name")
         ro = ent.get("rests_on")
         if ro is None: uncoded.append(fn)

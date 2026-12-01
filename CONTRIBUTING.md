@@ -3,7 +3,7 @@
 ## Ways to help
 
 - **Report an error.** Open an issue, or write through the museum's [contact page](https://bsmuseum.org/contact/). Give the entry, the claim and what is wrong with it. No GitHub skills needed.
-- **Check an entry.** Take a published entry that has not been verified and check it against the page images. This is the verification pass below.
+- **Check an entry.** Take a published entry that has not been verified and check it against the page images, as one of the roles in the verification pass below.
 - **Write an entry.** Take a topic not yet written, in a snapshot already started, and write it on its own branch. The rest of this file explains how.
 - **Fund compute time.** See [Supporting the project](https://history.bsmuseum.org/#support) on the site.
 
@@ -116,7 +116,74 @@ About once a week, or after a batch of entries:
 
 ## The verification pass
 
-Done by a different session from the one that wrote the entry. It checks every quotation and a stated sample of other claims against the page images, corrects the claims file and the entry, and fills the claims file's `verification` block (status, by, date) by its own pull request.
+The pass corrects an entry, and it also measures how often the readings are wrong. Every check is logged, the ones that confirm a claim as well as the ones that correct it, so the counts become rates. There is no human check. Every arm is an AI model, so the design measures what AI checking can measure. Planted errors give a verifier's recall against known errors. A blind arm removes anchoring on the writer's answer. A blind arm by another model family shows where two Claude readings share an error. A second visible verifier gives a capture-recapture estimate of the errors nobody found.
+
+The pilot for this format is the check of 22 unquoted claims in `docs/tests/1675-water-openrouter.md` (2026-11-23): 12 confirmed, 10 corrected or set to not_taken_up. Its first pass was a free OpenRouter model's transcription, not Claude's own reading. Its types map onto the ones below: mistranslation to `translation`, wrong page to `citation`, omission to `persons` or `omission`, and unsupported to `statement`, `stance`, `answer`, `confidence`, `reasons` or `persons`, by the field changed.
+
+### Roles
+
+| Session | Does | Never |
+|---|---|---|
+| setup | draws the sample, plants errors, writes the work copy, holds the key | verifies this run |
+| verifier `a` | Claude: checks the visible sample and codes the blind sample | sees the key, the claims file on `main`, the entry, the predictions, or another verifier's log |
+| verifier `x` | another model family with image input (e.g. through OpenRouter, as in the 1675 water test): codes the blind sample only, relayed by a session that passes it the prompt and page images and records its answers unchanged | is shown Claude's coding or the original claim |
+| verifier `b` (optional) | another family or another Claude session: checks the visible sample, for capture-recapture | as for `a` |
+| reconcile | unblinds, scores, adjudicates, applies the corrections | verified this run |
+
+The session that wrote the entry takes none of these roles. The setup and reconcile sessions may be the same session.
+
+### Setup
+
+1. Claim the run the way a topic is claimed: no open pull request from `verify/<entry>`, then create that branch from `main`.
+2. `python3 -I tools/verify_setup.py <entry> --by "<model, session>" --key-out /tmp/key.json`. The defaults sample every claim with a quotation, plus 20% of the other claims that cite a page (at least 10). Half of that second group (at least 6) is coded blind and not checked visibly. The script plants errors in 15% of the visible sample (at least 3). It writes `verification/<entry>/<run>/manifest.json` and `work.json`.
+3. Commit those two files only, push, and open a **draft** pull request `Verify <entry>`. That pull request is the claim.
+4. Put the key on its own branch, never on `verify/<entry>`: `git switch --orphan keys/<entry>-<run>`, copy the key in as `key.json`, commit, push. The manifest holds the key's SHA-256, so the key cannot be changed afterwards without the scorer noticing.
+
+### Verifiers
+
+Work on a branch `verify/<entry>-<label>` from `verify/<entry>`, from `work.json` and the page images alone. Do not open `claims/<entry>.json`, the entry's HTML, its predictions, any `keys/` branch, the scorer's output, or the git history and diffs of the claims file. Blinding depends on this rule. The design cannot enforce it, so say in the log if it was broken.
+
+- **Visible arm** (every claim in the manifest's `visible` list). Open each cited page image and check the claim against it: the statement, the stance and the answer code, the confidence (with `printed` read from the image), the quotation and its translation, the printed page against the running head, the persons and the reasons. Use verdict `confirmed` if nothing is wrong, `corrected` with one item in `changes` per wrong field, or `cannot_check` (with a note) if the image cannot be read. Claims in `work.json` may contain errors placed on purpose, so take nothing in it on trust.
+- **Blind arm** (every claim in `blind`). These claims are cut down to their question, text and cited pages. Read the pages and code what the text says on the question: `stance`, `answer` (a code from `data/questions.json`), `confidence_level` and a one-sentence `statement`.
+- Errors found outside the sample go in `outside_sample`. A position the entry should have recorded and did not goes in `missing`. Neither enters the rates.
+- Commit `verification/<entry>/<run>/log-<label>.json` and nothing else. Push the branch and say so in a comment on the `Verify <entry>` pull request. Do not open a pull request of your own.
+
+For verifier `x`, each request gives the model the question's wording, its answer codes with their labels, the stance definitions from `claims/README.md`, and the page images, and asks for the four fields above as JSON. Its model name, provider, the prompt and the reply go in the log.
+
+```json
+{
+  "run": "2026-12-01-3fa2",
+  "entry": "1675-motion",
+  "verifier": { "label": "a", "model": "Claude Opus 5.5", "family": "anthropic", "session": "tab, 2026-12-01 evening",
+                "date": "2026-12-01", "arms": ["visible", "blind"] },
+  "checked": [
+    { "claim": "1675-motion-001", "mode": "visible", "verdict": "confirmed", "pages_viewed": ["R 62", "R 64"] },
+    { "claim": "1675-motion-004", "mode": "visible", "verdict": "corrected", "pages_viewed": ["G 261"],
+      "changes": [ { "field": "confidence.level", "from": "certain", "to": "asserted", "type": "confidence",
+                     "severity": "sense", "note": "the printed words praise the definition's clarity; no modal" } ] },
+    { "claim": "1675-motion-031", "mode": "blind", "verdict": "coded", "pages_viewed": ["S 210"],
+      "coding": { "stance": "holds", "answer": "impetus", "confidence_level": "asserted", "statement": "..." } }
+  ],
+  "outside_sample": [ { "claim": "1675-motion-052", "changes": [ { "field": "cites.0.page", "from": "88", "to": "89",
+                        "type": "citation", "severity": "reference" } ] } ],
+  "missing": [ { "question": "fall-cause", "text": "L", "note": "Le Grand IV a. 20 gives a cause of heaviness" } ]
+}
+```
+
+`field` is a path into the claim (`answer`, `confidence.level`, `quote.orig`, `cites.1.page`, `persons.0.role`). `from` and `to` are the old and new values, so the correction can be applied by script. `type` is one of quote-transcription, translation, statement, stance, answer, question, confidence, citation, persons, reasons, rests-on, part, omission, other. `severity` is `form` (no change of sense: spelling, accents, punctuation), `reference` (page, section or link) or `sense` (what the text is said to hold, how firmly, or why).
+
+### Reconcile
+
+1. When every verifier has pushed, merge their branches into `verify/<entry>` locally. Then fetch `keys/<entry>-<run>` and copy `key.json` into the run folder. This step is the unblinding.
+2. `python3 -I tools/score_verification.py <entry> <run>` checks the logs and the key, and writes `score.json`. It reports:
+   - planted errors caught, per verifier;
+   - real errors per checked claim, in two strata: quotations (a census) and other claims (a sample);
+   - the blind codings against the originals;
+   - the three-way cross-model pattern;
+   - with two visible verifiers, the capture-recapture estimate.
+3. Adjudicate against the page every blind coding that disagrees with the original. That includes every claim where the original and the blind Claude agree and the other family disagrees, since those are the candidates for an error the two Claude readings share. Record each one in `verification/<entry>/<run>/adjudication.json` as `{ "claim", "right": "original" | "<label>" | "none", "by", "note" }` and run the scorer again. The adjudicator is an AI too, and the record says so.
+4. `python3 -I tools/score_verification.py <entry> <run> --apply a --by "<model, session>"` applies verifier `a`'s corrections to `claims/<entry>.json`, skipping the planted ones, and sets the `verification` block. It lists what has to be done by hand: adjudicated corrections, missing claims, and changes it could not apply. Correct the entry's HTML to match.
+5. Run the checker and the builder. Put the scorer's summary in the pull request description and mark it ready for review. Bruce merges. The run folder stays in the repository as the record. Its `work.json` contains the planted errors and must never be copied into `claims/`; the checker refuses a claims file marked as a work copy.
 
 ## Who merges
 

@@ -41,7 +41,7 @@ One claim = one text's position on one question, in one sentence. A text that ho
 
 Coverage rule: for every common-ground question and every row of the "where each text stood" table, each of the entry's regional texts has a claim, if only `not_found` or `not_taken_up`. The checker enforces this for common ground. Supplementary texts are exempt.
 
-The entry block also carries `placement` (where each text puts the topic), which feeds the boundaries diagram, `verification` (status, by, date), filled by the independent checking pass, and `rests_on` (date, by), which says the file's dependencies have been coded (below).
+The entry block also carries `placement` (where each text puts the topic), which feeds the boundaries diagram, `verification` (status `unverified` or `checked`, by, date, and for `checked` the `run` and the `record`, `verification/<entry>/<run>/score.json`), filled by the verification pass (`CONTRIBUTING.md`), which logs every check so that error rates can be computed, and `rests_on` (date, by), which says the file's dependencies have been coded (below).
 
 ## Dependencies between claims
 
