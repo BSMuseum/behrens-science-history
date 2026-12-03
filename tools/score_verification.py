@@ -21,6 +21,9 @@ What it reports, with Wilson 95% intervals:
   a census; other claims, a random sample), corrections by type, and the number expected
   in the whole file.
 - Blind arm: each blind coding (stance and answer) against the original claim, per verifier.
+  On a question with exactly two answer codes, rejecting one code is the same position as
+  holding the other ("rejects yes" = "holds no"), so the two codings agree; the claims that
+  agree only by this rule are listed.
   Where a verifier of the writer's family (Claude) and one of another family both coded a
   claim, the three-way pattern: all agree; same family agrees and the other family disagrees
   (where Claude's errors may be shared, or the other model is wrong: to adjudicate); the
@@ -79,13 +82,34 @@ def set_path(obj, path, value):
         obj[last] = value
 
 
-def same_coding(a, b):
-    """Stance and, where the stance needs one, answer; leans counts as holds."""
-    norm = lambda s: "holds" if s == "leans" else s
-    if norm(a.get("stance")) != norm(b.get("stance")):
+def question_codes():
+    """Answer codes per question, from data/questions.json and any proposals not yet folded."""
+    codes = {q["id"]: [a["code"] for a in q.get("answers", [])]
+             for q in json.load(open(os.path.join(ROOT, "data", "questions.json")))["questions"]}
+    for fn in sorted(glob.glob(os.path.join(ROOT, "proposals", "*.json"))):
+        P = json.load(open(fn))
+        for q in P.get("questions", []):
+            codes.setdefault(q["id"], [a["code"] for a in q.get("answers", [])])
+        for qid, ans in P.get("answers", {}).items():
+            codes.setdefault(qid, []).extend(a["code"] for a in ans if a["code"] not in codes.get(qid, []))
+    return codes
+
+
+def same_coding(a, b, codes=None):
+    """Stance and, where the stance needs one, answer; leans counts as holds. With codes (the
+    question's answer codes): on a two-code question, rejects X counts as holds the other code."""
+    def norm(c):
+        st, ans = c.get("stance"), c.get("answer")
+        if st == "leans":
+            st = "holds"
+        if st == "rejects" and codes and len(codes) == 2 and ans in codes:
+            st, ans = "holds", codes[1 - codes.index(ans)]
+        return st, ans
+    (sa, aa), (sb, ab) = norm(a), norm(b)
+    if sa != sb:
         return False
-    if a.get("stance") in NEEDS_ANSWER or b.get("stance") in NEEDS_ANSWER:
-        return a.get("answer") == b.get("answer")
+    if sa in NEEDS_ANSWER:
+        return aa == ab
     return True
 
 
@@ -176,6 +200,8 @@ def score(entry, run, key_path, writer_family):
     if hashlib.sha256(open(cpath, "rb").read()).hexdigest() != M["claims_sha256"]:
         print("NOTICE claims file has changed since setup; blind codings are compared with the current file")
     orig = {c["id"]: c for c in C["claims"]}
+    qcodes = question_codes()
+    sc = lambda x, y, cid: same_coding(x, y, qcodes.get(orig[cid]["question"]))
     quoted = {cid for cid in M["sample"]["visible"] if orig.get(cid, {}).get("quote")}
     plants = {p["claim"]: p for p in K["plants"]}
     out = {"run": run, "entry": entry, "scored": datetime.date.today().isoformat(),
@@ -244,9 +270,11 @@ def score(entry, run, key_path, writer_family):
         if "blind" not in L["verifier"]["arms"]:
             continue
         mine = [(cid, cs[lab]) for cid, cs in coded.items() if lab in cs]
-        agree = sum(same_coding(cd, orig[cid]) for cid, cd in mine)
+        agree = sum(sc(cd, orig[cid], cid) for cid, cd in mine)
         out["blind"][lab] = {"family": L["verifier"]["family"], "agree_with_original": rate(agree, len(mine)),
-                             "disagreements": [cid for cid, cd in mine if not same_coding(cd, orig[cid])]}
+                             "disagreements": [cid for cid, cd in mine if not sc(cd, orig[cid], cid)],
+                             "agree_by_two_code_rule": [cid for cid, cd in mine
+                                                        if sc(cd, orig[cid], cid) and not same_coding(cd, orig[cid])]}
     same = [l for l, L in logs.items() if "blind" in L["verifier"]["arms"] and L["verifier"]["family"] == writer_family]
     other = [l for l, L in logs.items() if "blind" in L["verifier"]["arms"] and L["verifier"]["family"] != writer_family]
     if same and other:
@@ -257,7 +285,7 @@ def score(entry, run, key_path, writer_family):
             o = next((cs[l] for l in other if l in cs), None)
             if s is None or o is None:
                 continue
-            so, oo, sx = same_coding(s, orig[cid]), same_coding(o, orig[cid]), same_coding(s, o)
+            so, oo, sx = sc(s, orig[cid], cid), sc(o, orig[cid], cid), sc(s, o, cid)
             key = ("all_agree" if so and oo else "same_family_agree_other_disagrees" if so else
                    "blind_same_family_alone" if oo else "original_alone" if sx else "all_differ")
             pats[key].append(cid)

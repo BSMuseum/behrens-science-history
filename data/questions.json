@@ -1,6 +1,6 @@
 {
  "schema": "hos-questions/1",
- "updated": "2026-11-22 (1675 water entry: six new questions; new codes for sea-salt, tides-cause and sea-light; water-purity now persistent)",
+ "updated": "2026-12-03 (coding field; coding note on explanation-standard)",
  "status": "approved by Bruce 2026-11-16; extended as entries are encoded",
  "conventions": {
   "id": "Lowercase kebab slug. Never renamed or reused once a claims file cites it; a retired question gets replaced_by.",
@@ -8,7 +8,8 @@
   "status": "persistent = can be asked of any snapshot in the MVP; local = belongs to one snapshot's debates (kept so every claim has a question); anticipated = expected in 1575, 1675 or the three 1775 topics still to come, not yet drawn from a published entry.",
   "names": "Terms the texts read so far use, as 'lang: term'. expected_names are terms the period is known to use but not yet seen in our texts.",
   "answers": "Positions as codes. Add codes as texts are read; never change a code's meaning. A text that weighs answers without choosing gets stance 'undecided' with the codes in 'between'.",
-  "drawn_from": "entry:part, where part is common, dispute, open, why, or place (a claim made where the text places the topic)."
+  "drawn_from": "entry:part, where part is common, dispute, open, why, or place (a claim made where the text places the topic).",
+  "coding": "Optional. How the question is coded where the wording alone does not say, for writers, verifiers and the prompt sent to another model family (CONTRIBUTING.md, 'The verification pass'). Added when a verification run finds a coding difference that is one of convention, not of reading."
  },
  "questions": [
   {
@@ -3206,6 +3207,7 @@
    "theme": "method",
    "status": "persistent",
    "wording": "What must an explanation in natural philosophy supply?",
+   "coding": "Code what the text uses as causes in its explanations, not only a standard it states. A text that explains by the size, figure and motion of parts holds mechanism; one that gives a rule drawn from the phenomena and leaves the cause unknown holds law-from-phenomena; one that explains by forms, qualities (real or intentional) or sympathies holds forms-and-qualities. not_taken_up only where the pages read give no explanation at all. (Added 2026-12-03 after run 1675-light 2026-12-02-fbf5, claim 034.)",
    "answers": [
     {
      "code": "mechanism",

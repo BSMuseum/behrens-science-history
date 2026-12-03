@@ -2,7 +2,8 @@
 """Set up a verification run on one entry: draw the sample, plant errors, write the work copy.
 
     python3 -I tools/verify_setup.py <entry> --by "<model and session>" [--fraction 0.2]
-            [--blind-share 0.3] [--plants N] [--key-out <path>]
+            [--min-other 20] [--blind-share 0.5] [--min-blind 12] [--min-visible-other 3]
+            [--plants N] [--key-out <path>]
 
 Run by a setup session that will not verify this run (CONTRIBUTING.md, "The verification
 pass"). Writes, under verification/<entry>/<run>/:
@@ -19,7 +20,10 @@ session fetches it only after every verifier has pushed its log.
 
 The sample: every claim with a quotation (a census), and a seeded random fraction (at least
 --min-other) of the other claims that cite a page. A seeded share of that sample (at least
---min-blind) is checked blind; those claims are not checked visibly. Planted
+--min-blind, while leaving at least --min-visible-other of them for the visible arm) is
+checked blind; those claims are not checked visibly. Defaults since 2026-12-03: at least 20
+sampled and 12 blind (was 10 and 6), since six blind claims could not bound the rate of
+errors two Claude readings share (run 1675-light 2026-12-02-fbf5). Planted
 errors go only into visible sampled claims, at most one per claim, and only of kinds a
 script can make (answer code, stance, confidence, printed page, a word of a quotation, a
 person's role). They are easier to see than most real errors; score_verification.py says so.
@@ -111,9 +115,11 @@ def main():
     ap.add_argument("entry")
     ap.add_argument("--by", required=True, help="model and session of the setup session")
     ap.add_argument("--fraction", type=float, default=0.2, help="share of the non-quotation claims sampled")
-    ap.add_argument("--min-other", type=int, default=10, help="at least this many non-quotation claims sampled")
+    ap.add_argument("--min-other", type=int, default=20, help="at least this many non-quotation claims sampled")
     ap.add_argument("--blind-share", type=float, default=0.5, help="share of the non-quotation sample checked blind")
-    ap.add_argument("--min-blind", type=int, default=6, help="at least this many claims checked blind")
+    ap.add_argument("--min-blind", type=int, default=12, help="at least this many claims checked blind")
+    ap.add_argument("--min-visible-other", type=int, default=3,
+                    help="at least this many sampled non-quotation claims left for the visible arm")
     ap.add_argument("--plants", type=int, default=None, help="planted errors (default: 15%% of the visible sample, at least 3)")
     ap.add_argument("--key-out", default=None)
     a = ap.parse_args()
@@ -134,7 +140,8 @@ def main():
     others = sorted(c["id"] for c in claims if not c.get("quote") and c.get("stance") not in NO_CITE and c.get("cites"))
     n_other = min(len(others), max(a.min_other, round(a.fraction * len(others))))
     other_sample = sorted(rs.sample(others, n_other))
-    n_blind = min(len(other_sample), max(a.min_blind, round(a.blind_share * len(other_sample))))
+    n_blind = min(max(0, len(other_sample) - a.min_visible_other),
+                  max(a.min_blind, round(a.blind_share * len(other_sample))))
     blind = sorted(rs.sample(other_sample, n_blind))
     visible = sorted(set(quoted) | (set(other_sample) - set(blind)))
 
@@ -179,6 +186,7 @@ def main():
             "min_other": a.min_other,
             "blind_share": a.blind_share,
             "min_blind": a.min_blind,
+            "min_visible_other": a.min_visible_other,
             "population": {"claims": len(claims), "quoted": len(quoted), "other_citing": len(others)},
             "visible": visible,
             "blind": blind,
