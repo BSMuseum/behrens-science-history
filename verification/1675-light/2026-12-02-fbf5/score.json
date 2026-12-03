@@ -1,0 +1,214 @@
+{
+ "run": "2026-12-02-fbf5",
+ "entry": "1675-light",
+ "scored": "2026-12-02",
+ "caveat": "Planted errors are mechanical (codes, pages, word order, roles); recall on them is an upper bound for real errors of the same kinds and says nothing about errors of sense in statements. All checks here are by AI models; no human check is part of the design.",
+ "verifiers": {
+  "a": {
+   "model": "Claude Opus 5.5",
+   "family": "anthropic",
+   "arms": [
+    "visible",
+    "blind"
+   ],
+   "planted": {
+    "caught": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci95": [
+      0.51,
+      1
+     ]
+    },
+    "touched": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci95": [
+      0.51,
+      1
+     ]
+    },
+    "restored": {
+     "k": 4,
+     "n": 4,
+     "rate": 1.0,
+     "ci95": [
+      0.51,
+      1
+     ]
+    },
+    "by_kind": {
+     "answer": {
+      "planted": 1,
+      "caught": 1
+     },
+     "citation": {
+      "planted": 1,
+      "caught": 1
+     },
+     "confidence": {
+      "planted": 1,
+      "caught": 1
+     },
+     "stance": {
+      "planted": 1,
+      "caught": 1
+     }
+    }
+   },
+   "real": {
+    "strata": {
+     "quoted": {
+      "any": {
+       "k": 2,
+       "n": 21,
+       "rate": 0.095,
+       "ci95": [
+        0.027,
+        0.289
+       ]
+      },
+      "sense": {
+       "k": 0,
+       "n": 21,
+       "rate": 0.0,
+       "ci95": [
+        0,
+        0.155
+       ]
+      }
+     },
+     "other": {
+      "any": {
+       "k": 1,
+       "n": 3,
+       "rate": 0.333,
+       "ci95": [
+        0.061,
+        0.792
+       ]
+      },
+      "sense": {
+       "k": 1,
+       "n": 3,
+       "rate": 0.333,
+       "ci95": [
+        0.061,
+        0.792
+       ]
+      }
+     }
+    },
+    "by_type": {
+     "quote-transcription": 2,
+     "statement": 1
+    },
+    "claims_with_error_expected_in_file": 7.3,
+    "cannot_check": 0,
+    "outside_sample": 0,
+    "missing_claims": 1,
+    "errors_found": 3,
+    "errors_estimated_from_recall": 3.0
+   }
+  },
+  "x": {
+   "model": "google/gemini-4-argon (Google: Gemini 4 Argon)",
+   "family": "google",
+   "arms": [
+    "blind"
+   ]
+  }
+ },
+ "blind": {
+  "a": {
+   "family": "anthropic",
+   "agree_with_original": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.833,
+    "ci95": [
+     0.436,
+     0.97
+    ]
+   },
+   "disagreements": [
+    "1675-light-047"
+   ]
+  },
+  "x": {
+   "family": "google",
+   "agree_with_original": {
+    "k": 4,
+    "n": 6,
+    "rate": 0.667,
+    "ci95": [
+     0.3,
+     0.903
+    ]
+   },
+   "disagreements": [
+    "1675-light-034",
+    "1675-light-047"
+   ]
+  }
+ },
+ "cross_model": {
+  "writer_family": "anthropic",
+  "same_family": [
+   "a"
+  ],
+  "other_family": [
+   "x"
+  ],
+  "claims": 6,
+  "patterns": {
+   "all_agree": {
+    "count": 4,
+    "claims": [
+     "1675-light-004",
+     "1675-light-008",
+     "1675-light-043",
+     "1675-light-046"
+    ]
+   },
+   "same_family_agree_other_disagrees": {
+    "count": 1,
+    "claims": [
+     "1675-light-034"
+    ]
+   },
+   "blind_same_family_alone": {
+    "count": 0,
+    "claims": []
+   },
+   "original_alone": {
+    "count": 1,
+    "claims": [
+     "1675-light-047"
+    ]
+   },
+   "all_differ": {
+    "count": 0,
+    "claims": []
+   }
+  },
+  "correlated_errors": {
+   "candidates": 1,
+   "adjudicated": 1,
+   "original_wrong": 0,
+   "rate_among_three_way_claims": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "ci95": [
+     0,
+     0.39
+    ]
+   },
+   "note": "Candidates are claims where the writer and a blind Claude agree and another family disagrees. Each is adjudicated against the page; an original found wrong there is an error two Claude readings shared."
+  }
+ },
+ "capture_recapture": null
+}
