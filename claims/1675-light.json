@@ -1204,15 +1204,17 @@
    "answer": "forms-and-qualities",
    "stance": "leans",
    "part": "why",
-   "statement": "The questions are put in the categories of the schools: whether light is substance or accident, quality, real or intentional; answers are drawn from the senses, from reason and from authorities, Aristotle, Zabarella, Scaliger and Toletus among them.",
+   "statement": "The questions are put in the categories of the schools: whether light is substance or accident, quality, real or intentional; answers are drawn from the senses, from reason and from authorities, Aristotle, Zabarella, Scaliger and Toletus among them. Lux is a quality and lumen its effect, an intentional accident, nothing but an image of lux; but the fire seen at burning mirrors is put down to the union of fiery atoms, not to light.",
    "confidence": {
-    "level": "possible"
+    "level": "asserted",
+    "note": "No modal on the pages cited; the answers are stated flatly ('Ergò accidens sit, necessum est', p. 506). Corrected from 'possible' after the verification run 2026-12-02-fbf5."
    },
    "persons": [
     {
      "name": "Jacopo Zabarella",
      "dates": "1533-1589",
-     "role": "reported"
+     "role": "followed",
+     "note": "introduced with approval, 'Rectè hic Zabarella ait' (p. 515), on what 'intention' means"
     },
     {
      "name": "Julius Caesar Scaliger",
@@ -1222,18 +1224,24 @@
     {
      "name": "Francisco de Toledo SJ (Toletus)",
      "dates": "1532-1596",
-     "role": "followed"
+     "role": "followed",
+     "note": "on light-time, p. 521: his arguments against motion in an instant 'fortissimè concludunt' for light"
     }
    ],
    "cites": [
     {
      "page": "506",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=524",
-     "read_from": "ocr"
+     "read_from": "image"
     },
     {
      "page": "512-515",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=530",
+     "read_from": "image"
+    },
+    {
+     "page": "521",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=539",
      "read_from": "image"
     }
    ]
@@ -1622,6 +1630,48 @@
      "basis": "entry"
     }
    ]
+  },
+  {
+   "id": "1675-light-049",
+   "question": "star-light",
+   "text": "R",
+   "answer": "stars-own",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The sun and the stars are the most luminous bodies known; they are too far off for any experiment to show that all their parts are in motion, but nothing is seen against it, and since they produce in us the same effects as flame, their light must be put, like flame's, in the motion of their own parts. Nothing is said of the planets.",
+   "confidence": {
+    "level": "probable",
+    "printed": "nous devons aussi penser",
+    "translation": "we must also think",
+    "note": "after conceding that no immediate experiment can show it: 'Tout ce que l'on en peut dire, c'est que nous n'y remarquons rien qui y soit contraire' (p. 302)"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the sun and stars produce the same effects as flame"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-light-009",
+     "kind": "instance",
+     "detail": "primitive light is a motion of the parts of the luminous body; the sun and stars are the chief case",
+     "basis": "page"
+    }
+   ],
+   "cites": [
+    {
+     "page": "301-302",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=341",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "nous devons aussi penser qu'ils luy ressemblent en ce par quoy elle les produit ; à sçavoir, dans le mouvement de leurs parties.",
+    "from_image": true,
+    "tr": "we must also think that they resemble it in that by which it produces them, namely in the motion of their parts."
+   }
   }
  ]
 }
