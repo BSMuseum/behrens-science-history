@@ -7,6 +7,9 @@ A flat folder holding all of them together also works, as in the old project lay
 Proposals in proposals/*.json (new questions, answers and texts from entry branches,
 see CONTRIBUTING.md) are added to the registries for the check.
 Exit status 1 if any error is found.
+Warnings (printed, not counted as errors): an entry page linking a page of a cited text
+that no claim in its claims file cites, outside the front matter and more than two leaves
+from any cited page (see entry_link_warnings).
 
 A siglum whose entry in a claims file's "texts" has "role": "supplementary" (a text read
 alongside the regional texts but filling no slot, R1 clause 2) may have claims, but is not
@@ -27,6 +30,36 @@ DEP_KINDS = {"premise", "same-agent", "instance"}
 DEP_BASIS = {"page", "entry"}
 # Set to True once the rests_on backfill of the existing files is finished (claims/README.md).
 REQUIRE_RESTS_ON = False
+
+PAGE_URL = re.compile(r"^(.*?(?:/page/n|[?&]page=))(\d+)")
+FRONT_MATTER_LEAVES = 25   # links to the first leaves of a scan (title page, preface) need no claim
+NEAR_PAGES = 2             # a link within this many leaves of a cited page counts as backed
+
+def entry_link_warnings(d, files):
+    """Page links (scan URLs with a page number) in entries/<snapshot>/<topic>.html where no
+    claim in the topic's claims file cites that page or one within NEAR_PAGES leaves of it. Such prose
+    either rests on a page never coded as a claim, or links the wrong page."""
+    out = []
+    for fn, C in files.items():
+        snap, topic = C["entry"]["id"].split("-", 1)
+        ef = os.path.join(d, "entries", snap, topic + ".html")
+        if not os.path.exists(ef):
+            out.append(f"{fn}: no entry page {os.path.relpath(ef, d)}")
+            continue
+        cited = set()
+        for c in C["claims"]:
+            for ci in c.get("cites", []):
+                m = PAGE_URL.match(ci.get("url", ""))
+                if m: cited.add((m.group(1), int(m.group(2))))
+        html = open(ef, encoding="utf-8").read()
+        for u in sorted({h.replace("&amp;", "&") for h in re.findall(r'href="([^"]+)"', html)}):
+            m = PAGE_URL.match(u)
+            if not m: continue
+            b, p = m.group(1), int(m.group(2))
+            if p <= FRONT_MATTER_LEAVES: continue
+            if any((b, p + i) in cited for i in range(-NEAR_PAGES, NEAR_PAGES + 1)): continue
+            out.append(f"{os.path.relpath(ef, d)}: links {u}, which no claim in {fn} cites")
+    return out
 
 def main(d, check_urls):
     errs = []
@@ -139,6 +172,9 @@ def main(d, check_urls):
         for (q, part), have in cover.items():
             if part in ("common",) and not required <= have:
                 E(f"{fn}: common-ground question {q} lacks a claim (or not_found) for {sorted(required - have)}")
+    # entry prose should link only pages that claims cite (warning, not error)
+    warns = entry_link_warnings(d, files)
+    for w in warns: print("WARNING", w)
     if uncoded:
         msg = f"{len(uncoded)} claims files without the entry block's rests_on (dependencies not yet coded): " + ", ".join(uncoded)
         if REQUIRE_RESTS_ON: E(msg)
@@ -149,7 +185,7 @@ def main(d, check_urls):
                                   capture_output=True, text=True).stdout
             if code != "200": E(f"url {code}: {u}")
     for e in errs: print("ERROR", e)
-    print(f"{len(errs)} errors; {len(qs)} questions, {len(ts)} texts, {len(urls)} distinct citation urls")
+    print(f"{len(errs)} errors, {len(warns)} warnings; {len(qs)} questions, {len(ts)} texts, {len(urls)} distinct citation urls")
     return 1 if errs else 0
 
 if __name__ == "__main__":
