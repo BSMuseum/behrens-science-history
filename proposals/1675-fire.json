@@ -6,12 +6,23 @@
    "status": "persistent",
    "parent": "fire-nature",
    "wording": "Is fire (flame) the hottest of bodies?",
-   "names": ["la: ignis calidissimus", "fr: la chose du monde la plus chaude"],
-   "answers": [
-    {"code": "yes", "label": "Yes, other things being equal"},
-    {"code": "no", "label": "No"}
+   "names": [
+    "la: ignis calidissimus",
+    "fr: la chose du monde la plus chaude"
    ],
-   "drawn_from": ["1675-fire:common"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, other things being equal"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:common"
+   ]
   },
   {
    "id": "heat-congregates",
@@ -19,26 +30,55 @@
    "status": "persistent",
    "parent": "heat-nature",
    "wording": "Is it the proper work of heat to gather things of one kind together and to separate things of different kinds (and of cold to gather all things alike)?",
-   "names": ["la: congregare homogenea, segregare heterogenea", "fr: assembler les choses homogenes"],
-   "answers": [
-    {"code": "yes", "label": "Yes, as in Aristotle's definition"},
-    {"code": "no", "label": "No: heat does this neither always nor alone, and the definition says what heat does, not what it is"}
+   "names": [
+    "la: congregare homogenea, segregare heterogenea",
+    "fr: assembler les choses homogenes"
    ],
-   "drawn_from": ["1675-fire:common"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, as in Aristotle's definition"
+    },
+    {
+     "code": "no",
+     "label": "No: heat does this neither always nor alone, and the definition says what heat does, not what it is"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:common"
+   ]
   },
   {
    "id": "cold-nature",
    "theme": "light-and-fire",
    "status": "persistent",
    "wording": "What is cold?",
-   "names": ["la: frigus", "la: frigiditas", "fr: froideur", "fr: froid"],
-   "expected_names": ["de: Kälte"],
-   "answers": [
-    {"code": "quality", "label": "A first quality, the contrary of heat"},
-    {"code": "rest-of-parts", "label": "The rest, or lesser motion, of a body's small parts"},
-    {"code": "privation-of-heat", "label": "Only the absence or lessening of heat"}
+   "names": [
+    "la: frigus",
+    "la: frigiditas",
+    "fr: froideur",
+    "fr: froid"
    ],
-   "drawn_from": ["1675-fire:dispute"]
+   "expected_names": [
+    "de: Kälte"
+   ],
+   "answers": [
+    {
+     "code": "quality",
+     "label": "A first quality, the contrary of heat"
+    },
+    {
+     "code": "rest-of-parts",
+     "label": "The rest, or lesser motion, of a body's small parts"
+    },
+    {
+     "code": "privation-of-heat",
+     "label": "Only the absence or lessening of heat"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute"
+   ]
   },
   {
    "id": "potential-heat",
@@ -46,25 +86,52 @@
    "status": "persistent",
    "parent": "heat-nature",
    "wording": "What is meant when pepper, wine and the like are called hot in power though they feel cold?",
-   "names": ["la: calidum potentia", "la: calor virtualis", "la: potestate calida"],
-   "answers": [
-    {"code": "disposition-of-parts", "label": "Their parts are disposed to be set moving, or to set the parts of other bodies moving"},
-    {"code": "bound-heat", "label": "They hold actual heat, bound and overcome by cold"},
-    {"code": "virtual-heat", "label": "They are actually cold and hot only in power (the common teaching)"}
+   "names": [
+    "la: calidum potentia",
+    "la: calor virtualis",
+    "la: potestate calida"
    ],
-   "drawn_from": ["1675-fire:dispute"]
+   "answers": [
+    {
+     "code": "disposition-of-parts",
+     "label": "Their parts are disposed to be set moving, or to set the parts of other bodies moving"
+    },
+    {
+     "code": "bound-heat",
+     "label": "They hold actual heat, bound and overcome by cold"
+    },
+    {
+     "code": "virtual-heat",
+     "label": "They are actually cold and hot only in power (the common teaching)"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute"
+   ]
   },
   {
    "id": "antiperistasis",
    "theme": "light-and-fire",
    "status": "persistent",
    "wording": "Does a quality grow stronger when it is hemmed in by its contrary, as heat in the stomach and in cellars in winter (antiperistasis)?",
-   "names": ["gr: ἀντιπερίστασις", "la: antiperistasis", "la: circumobsistentia"],
-   "answers": [
-    {"code": "yes", "label": "Yes: the hemmed-in quality is gathered, roused or strengthened"},
-    {"code": "no", "label": "No: no quality is strengthened by its contrary; the facts have other causes"}
+   "names": [
+    "gr: ἀντιπερίστασις",
+    "la: antiperistasis",
+    "la: circumobsistentia"
    ],
-   "drawn_from": ["1675-fire:dispute"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the hemmed-in quality is gathered, roused or strengthened"
+    },
+    {
+     "code": "no",
+     "label": "No: no quality is strengthened by its contrary; the facts have other causes"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute"
+   ]
   },
   {
    "id": "fire-sphere",
@@ -72,13 +139,26 @@
    "status": "persistent",
    "parent": "fire-nature",
    "wording": "Is there a region of pure fire below the heaven of the moon?",
-   "names": ["la: ignis elementaris", "la: ignis sub cœli concavo"],
-   "expected_names": ["la: sphaera ignis"],
-   "answers": [
-    {"code": "yes", "label": "Yes"},
-    {"code": "no", "label": "No"}
+   "names": [
+    "la: ignis elementaris",
+    "la: ignis sub cœli concavo"
    ],
-   "drawn_from": ["1675-fire:dispute"]
+   "expected_names": [
+    "la: sphaera ignis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute"
+   ]
   },
   {
    "id": "fire-in-bodies",
@@ -86,12 +166,24 @@
    "status": "persistent",
    "parent": "fire-nature",
    "wording": "Is fire already present in bodies before they burn, so that kindling sets it free?",
-   "names": ["la: igneae atomi", "la: igniculi", "la: ignis actu inest in corporibus"],
-   "answers": [
-    {"code": "yes", "label": "Yes: fire or fiery particles lie hidden in bodies and are set free; when a fire goes out it is hidden, not destroyed"},
-    {"code": "no", "label": "No: fire is made anew when a body burns"}
+   "names": [
+    "la: igneae atomi",
+    "la: igniculi",
+    "la: ignis actu inest in corporibus"
    ],
-   "drawn_from": ["1675-fire:why"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: fire or fiery particles lie hidden in bodies and are set free; when a fire goes out it is hidden, not destroyed"
+    },
+    {
+     "code": "no",
+     "label": "No: fire is made anew when a body burns"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:why"
+   ]
   },
   {
    "id": "cellars-warm",
@@ -99,55 +191,112 @@
    "status": "persistent",
    "parent": "antiperistasis",
    "wording": "Why are cellars and deep wells warm in winter and cool in summer?",
-   "names": ["la: fornices subterranei", "la: cellae vinariae", "la: aquae puteales"],
-   "answers": [
-    {"code": "antiperistasis", "label": "The heat shut in strengthens itself against the cold outside"},
-    {"code": "enclosed-exhalations", "label": "Warm exhalations are shut in by the cold of winter and escape in summer"},
-    {"code": "only-seems", "label": "They only seem so, by comparison with the hand that touches them"}
+   "names": [
+    "la: fornices subterranei",
+    "la: cellae vinariae",
+    "la: aquae puteales"
    ],
-   "drawn_from": ["1675-fire:why"]
+   "answers": [
+    {
+     "code": "antiperistasis",
+     "label": "The heat shut in strengthens itself against the cold outside"
+    },
+    {
+     "code": "enclosed-exhalations",
+     "label": "Warm exhalations are shut in by the cold of winter and escape in summer"
+    },
+    {
+     "code": "only-seems",
+     "label": "They only seem so, by comparison with the hand that touches them"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:why"
+   ]
   },
   {
    "id": "heat-measure",
    "theme": "light-and-fire",
    "status": "persistent",
    "wording": "Can degrees of heat be measured by an instrument?",
-   "names": ["fr: Thermometre"],
-   "expected_names": ["la: thermoscopium", "la: thermometrum"],
+   "names": [
+    "fr: Thermometre"
+   ],
+   "expected_names": [
+    "la: thermoscopium",
+    "la: thermometrum"
+   ],
    "note": "Can arise only after the thermoscope (c. 1600).",
    "answers": [
-    {"code": "thermometer", "label": "Yes, by the expansion of air or spirit of wine in a thermometer"},
-    {"code": "no", "label": "No"}
+    {
+     "code": "thermometer",
+     "label": "Yes, by the expansion of air or spirit of wine in a thermometer"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
    ],
-   "drawn_from": ["1675-fire:open"]
+   "drawn_from": [
+    "1675-fire:open"
+   ]
   }
  ],
  "answers": {
   "flame-nature": [
-   {"code": "fire-freed", "label": "Subtle fire set free from the coarser matter that held it"}
+   {
+    "code": "fire-freed",
+    "label": "Subtle fire set free from the coarser matter that held it"
+   }
   ],
   "fire-food": [
-   {"code": "fine-earthy-parts", "label": "Fine earthy parts able, once set moving, to drive off the air and take the place of the departing smoke"}
+   {
+    "code": "fine-earthy-parts",
+    "label": "Fine earthy parts able, once set moving, to drive off the air and take the place of the departing smoke"
+   }
   ],
   "flame-air": [
-   {"code": "air-chokes", "label": "It does not need air: the air would put it out, and the burning parts must drive it off"}
+   {
+    "code": "air-chokes",
+    "label": "It does not need air: the air would put it out, and the burning parts must drive it off"
+   }
   ]
  },
  "drawn_from": {
-  "heat-nature": ["1675-fire:dispute"],
-  "fire-nature": ["1675-fire:dispute"],
-  "heat-sources": ["1675-fire:common"],
-  "fire-light-same": ["1675-fire:common"],
-  "heat-expands": ["1675-fire:dispute"],
-  "flame-nature": ["1675-fire:dispute"],
-  "fire-food": ["1675-fire:dispute"],
-  "flame-air": ["1675-fire:dispute"],
-  "fire-nature-known": ["1675-fire:why"],
-  "real-accidents": ["1675-fire:why"]
+  "heat-nature": [
+   "1675-fire:dispute"
+  ],
+  "fire-nature": [
+   "1675-fire:dispute"
+  ],
+  "heat-sources": [
+   "1675-fire:common"
+  ],
+  "fire-light-same": [
+   "1675-fire:common"
+  ],
+  "heat-expands": [
+   "1675-fire:dispute"
+  ],
+  "flame-nature": [
+   "1675-fire:dispute"
+  ],
+  "fire-food": [
+   "1675-fire:dispute"
+  ],
+  "flame-air": [
+   "1675-fire:dispute"
+  ],
+  "fire-nature-known": [
+   "1675-fire:why"
+  ],
+  "real-accidents": [
+   "1675-fire:why"
+  ]
  },
  "snapshot": "1675: status line, 'n of 25 topics published' with fire, heat and cold (2026-12-04) added; topic 'fire' status 'published <merge date> (site c. 1675, #fire)'; its sections as read: France 'I.23, pp. 217-248 (heat and cold; flame in art. XXVII-XXXII; no chapter on fire)', Protestant German lands 'IV.5, pp. 619-635; IV.6 precepts VII-VIII and q. II-IX, pp. 636, 649-690', Catholic German lands 'no section of its own: III q. II a. I, p. 188; q. II a. IV, pp. 216-217; q. III a. I, pp. 225-230 (headed passages, R1 v4 reading of clause 5)', British Isles 'VI a. 17-19, pp. 376-384'. Add a boundary note: 'Fire, heat and cold: among the tactile qualities in Rohault's general physics (I.23), with no chapter on fire, flame being the hottest case of heat; the last of the four elements in Sperling (IV.5), with heat and cold among the qualities of the elements (IV.6); in Le Grand's Part VI on the four great bodies, after the air and its meteors; no section of its own in Goudin, whose fire, heat and cold sit in his articles on the elements, alteration and reaction.'",
  "home": "entries/1675/home.html: switch the 'Fire, heat and cold' row to a 'Read the entry' pill linking #fire, and update the count in the status line.",
  "page_title": "Fire, Heat and Cold c. 1675",
  "cites": "Goudin t. 3 (Cologne 1681, MDZ bsb11110404): canvas = page + 24 holds for pp. 186-230 (read on the images at pp. 216, 217, 225, 226; running heads at 188, 227, 229, 230). tools/cites.py's GO2 gives + 26 for every page above 134, which is wrong for this range; the builder used its own helper GF(page) = canvas page + 24 for pp. 186-230. Suggest replacing GO2's last branch with + 24 for pp. 135-230 and + 26 for pp. 270-290 only. Le Grand Part VI: /page/n = page + 60 also holds for pp. 376-385 (images at 376-378, 380, 382, 385); LG2's comment can be widened to 'pp. 340-385'.",
- "notes": "fire-sphere is also proposed, with the same definition, on entry/1675-elements (open PR #33); keep one copy in the merge pass and join the drawn_from lists ('1675-elements:dispute', '1675-fire:dispute'). heat-expands is 'local' (a 1775 question); with the 1675 dispute (Rohault and Le Grand: no, snow and clouds shrink by heat; Sperling and Goudin: yes, stated without exception) it could be made persistent. Bruce's decision, since it changes data/questions.json. The generation entry (open PR #34) proposes 'combustion' (when a body burns, is it turned into fire?); fire-in-bodies is a different question (whether fire was already in the body), and the two should be cross-referenced when both are merged."
+ "notes": "fire-sphere is also proposed, with the same definition, on entry/1675-elements (open PR #33); keep one copy in the merge pass and join the drawn_from lists ('1675-elements:dispute', '1675-fire:dispute'). heat-expands: change status from 'local' to 'persistent' (Bruce, 2026-12-04, in the session that wrote this entry), since the 1675 texts dispute it (Rohault and Le Grand: no, snow and clouds shrink by heat; Sperling and Goudin: yes, stated without exception). The status is not folded by script; apply it by hand in data/questions.json. The generation entry (open PR #34) proposes 'combustion' (when a body burns, is it turned into fire?); fire-in-bodies is a different question (whether fire was already in the body), and the two should be cross-referenced when both are merged."
 }
