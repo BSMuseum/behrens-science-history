@@ -22,6 +22,8 @@ A question is worded so it can be put, in the same words, to a text of any snaps
 
 `status`: persistent (askable of every MVP snapshot), local (a 1775 debate with no earlier form, kept so every claim has a question), anticipated (not yet drawn from a published entry). `parent` links a narrower question to a broader one (water-into-earth under element-change). Three persistent questions carry a note that they cannot arise before a date (force-measure after 1686; air-spring and capillary-rise after c. 1660); for 1575 they are "not taken up" by construction.
 
+`coding` (since 2026-12-03, optional): how the question is coded where its wording alone does not say, as for `explanation-standard`, which is coded from what a text uses as causes. Writers and verifiers follow it, and the prompt to another model family carries it. A note is added when a verification run finds that two readings agree on the page but code the question differently.
+
 Themes: matter, motion, heaviness, heavens, light and fire, air and water, electricity and the magnet, method, earth, meteors, life. Themes are for display only; they are not topics.
 
 ## Claims
