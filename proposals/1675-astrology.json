@@ -1,0 +1,156 @@
+{
+  "questions": [
+    {
+      "id": "influence-mode",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-sublunar",
+      "wording": "Do the heavenly bodies act on things below by anything besides their light and the heat and motion it brings?",
+      "names": ["la: influxus", "la: influentia occulta", "la: qualitates occultae", "fr: influences des Astres"],
+      "answers": [
+        { "code": "light-only", "label": "No: only by their light, with the heat and the motion of matter it causes" },
+        { "code": "occult-qualities", "label": "Yes: also by hidden powers (occult qualities) that the senses do not perceive" }
+      ],
+      "drawn_from": ["1675-astrology:dispute"]
+    },
+    {
+      "id": "stars-effects",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-sublunar",
+      "wording": "Do the stars other than the sun produce effects on earth?",
+      "names": ["la: vis propria siderum", "fr: influences des autres Astres"],
+      "answers": [
+        { "code": "marked", "label": "Yes: each has a force of its own, seen in rain, hail, frost, heat, winds or the humours" },
+        { "code": "slight", "label": "Only through their light, and so far less than the sun" },
+        { "code": "none", "label": "No: they do nothing below" }
+      ],
+      "drawn_from": ["1675-astrology:dispute"]
+    },
+    {
+      "id": "moon-effects",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-sublunar",
+      "wording": "Does the waxing and waning of the moon change things on earth, such as the marrow in bones, shellfish, the humours or timber?",
+      "names": ["la: Luna crescente, decrescente", "fr: le Croissant, le decours de la Lune"],
+      "answers": [
+        { "code": "yes", "label": "Yes" },
+        { "code": "no", "label": "No: the supposed effects come from other causes or by chance" }
+      ],
+      "drawn_from": ["1675-astrology:dispute"]
+    },
+    {
+      "id": "dog-star-heat",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-effects",
+      "wording": "Does the Dog Star bring the heat of the dog days?",
+      "names": ["la: Canicula", "la: dies caniculares", "fr: la Canicule", "fr: les Jours Caniculaires"],
+      "answers": [
+        { "code": "yes", "label": "Yes" },
+        { "code": "no", "label": "No: the heat comes from the sun" }
+      ],
+      "drawn_from": ["1675-astrology:dispute"]
+    },
+    {
+      "id": "planet-virtues",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-sublunar",
+      "wording": "Has each planet a nature of its own, hot, cold, moist or dry, by which it governs temperaments, metals or the seasons?",
+      "names": ["la: virtus propria cujuslibet Planetae", "fr: vertus des Planetes"],
+      "answers": [
+        { "code": "yes", "label": "Yes" },
+        { "code": "no", "label": "No" }
+      ],
+      "drawn_from": ["1675-astrology:dispute"]
+    },
+    {
+      "id": "judicial-astrology",
+      "theme": "heavens",
+      "status": "persistent",
+      "wording": "Can the stars be read to foretell the particular fortunes and acts of men?",
+      "names": ["la: Astrologia judiciaria", "fr: l'Astrologie Judiciaire", "la: nativitas", "la: thema"],
+      "answers": [
+        { "code": "no", "label": "No" },
+        { "code": "yes", "label": "Yes" }
+      ],
+      "drawn_from": ["1675-astrology:common"]
+    },
+    {
+      "id": "weather-prediction",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "judicial-astrology",
+      "wording": "Can changes of the weather be foretold from the stars?",
+      "answers": [
+        { "code": "yes", "label": "Yes, at least more surely than free events, since they do not depend on the will" },
+        { "code": "no", "label": "No" }
+      ],
+      "drawn_from": ["1675-astrology:dispute"]
+    },
+    {
+      "id": "astrology-experience",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "judicial-astrology",
+      "wording": "Can the astrologers have learned by experience what a given arrangement of the heavens brings about?",
+      "answers": [
+        { "code": "yes", "label": "Yes" },
+        { "code": "no", "label": "No: the same arrangement does not come twice in the world's time" }
+      ],
+      "drawn_from": ["1675-astrology:common"]
+    },
+    {
+      "id": "astrology-successes",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "judicial-astrology",
+      "wording": "Why do the astrologers' predictions sometimes come true?",
+      "answers": [
+        { "code": "chance", "label": "By chance, the hits remembered and the misses forgotten" },
+        { "code": "devil", "label": "The devil, by God's leave, brings some about" },
+        { "code": "true-art", "label": "Because the art is true" }
+      ],
+      "drawn_from": ["1675-astrology:common"]
+    },
+    {
+      "id": "stars-incline",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-will",
+      "wording": "Can the stars incline the will indirectly, through the body, the passions or the things they change?",
+      "answers": [
+        { "code": "yes", "label": "Yes: they incline but do not compel" },
+        { "code": "no", "label": "No" }
+      ],
+      "drawn_from": ["1675-astrology:common"]
+    },
+    {
+      "id": "influence-needs-motion",
+      "theme": "heavens",
+      "status": "persistent",
+      "parent": "stars-sublunar",
+      "wording": "Does the heavens' action on things below depend on their motion?",
+      "answers": [
+        { "code": "yes", "label": "Yes: if the heavens stopped, generation below would cease" },
+        { "code": "no", "label": "No" }
+      ],
+      "drawn_from": ["1675-astrology:open"]
+    }
+  ],
+  "answers": {},
+  "drawn_from": {
+    "stars-sublunar": ["1675-astrology:common"],
+    "stars-will": ["1675-astrology:common"],
+    "explanation-standard": ["1675-astrology:why"]
+  },
+  "texts": [],
+  "texts_notes": "Le Grand (legrand-institutio-1675): /page/n = page + 60 for pp. 309-317 (read from the images; p. 312 = n372), not + 59 as the LG helper gives for pages below 500. Rohault vol. 2: canvas = page + 4 holds for pp. 120-128. Goudin t. 3: canvas = page + 20 at p. 104 and + 24 at pp. 105-114 (four plates between pp. 104 and 105, canvases 125-128). Sperling: canvas = page + 18 holds at pp. 425, 443, 447 and 487-494.",
+  "snapshot": "1675 topic 'astrology': status 'published <date> (site c. 1675, #astrology)'; sections as confirmed on the images: France 'II.27, pp. 120-128 (vol. 2)'; Protestant German lands 'III.3 p. 425; III.4 precepts p. 443, explanation p. 447, q. XV pp. 487-494'; Catholic German lands 'II q. 2 a. 5, pp. 104-114 (t. 3)'; British Isles 'V a. 22, pp. 312-317'. Status line: add the influence of the stars and judicial astrology to the published topics. Boundary note to add: 'Astrology: with the heavens in all four, as the last thing said of the heavenly bodies before the texts turn to the bodies below: Rohault's last chapter on the heavens, after the comets; Sperling's last question on the stars, before light, with the influence also the last property of the heaven; Goudin's article after the light of the heavenly bodies and before the sphere; Le Grand's last article of Part V. None puts it among the arts or in a separate treatise.'",
+  "home": "In entries/1675/home.html: the row for 'The influence of the stars and judicial astrology' switches to a 'Read the entry' pill linking #astrology; the published count in the status line goes up by one.",
+  "page_title": "The Influence of the Stars c. 1675",
+  "cites": "LG in tools/cites.py gives /page/n = page + 59 for pp. 165-499; the images show + 60 for pp. 309-317 (and the heavens branch found + 60 at p. 303). Suggest an LG range table: + 59 to p. 287, + 60 from p. 303 to p. 317 at least, the switch between pp. 287 and 303 still to be located.",
+  "notes": "Le Grand's article runs parallel to Rohault's chapter in order and examples (the sun's real influx and cold and moisture by accident; the stars' light shaking subtle matter; stones calcined by the sun, not the moon; shellfish and fish caught in nets or traps; marrow in sheep driven to the capital, London for Paris; the astrologers without principles or experience, the King's walk in St James's Park for Socrates's; the Dog Star and the antipodes), but goes further: Rohault allows the other stars an effect 'in a certain sense' in proportion to their light, Le Grand none at all. The entry states the parallel as something seen on the pages and draws no conclusion about borrowing. Rohault's chapter answers the question of comets as portents that his comet chapter (II.26, p. 120) sends to it; the heavens entry codes that as 'declines' on comets-portend."
+}
