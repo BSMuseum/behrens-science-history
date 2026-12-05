@@ -1,0 +1,157 @@
+{
+  "questions": [
+    {
+      "id": "air-place",
+      "theme": "air-and-water",
+      "status": "persistent",
+      "wording": "Where does the air lie?",
+      "names": ["la: aer supra aquam terramque", "fr: répanduë de tous costez alentour du globe"],
+      "answers": [
+        { "code": "over-water-and-earth", "label": "Over the water and the earth, all round the globe" }
+      ],
+      "drawn_from": ["1675-air:common"]
+    },
+    {
+      "id": "air-qualities",
+      "theme": "air-and-water",
+      "status": "persistent",
+      "wording": "What are the qualities of air?",
+      "names": ["la: aer elementum humidissimum & calidum", "la: aer citra summum calidus & humidus"],
+      "answers": [
+        { "code": "hot-and-moist", "label": "Hot and moist, the qualities of the element" },
+        { "code": "none-of-its-own", "label": "None of its own: it is hot, cold, moist or dry by the bodies mixed in it" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "air-height",
+      "theme": "air-and-water",
+      "status": "persistent",
+      "wording": "How far does the air reach above the earth?",
+      "names": ["la: suprema regio aeris", "fr: jusques à quelle hauteur s'éleve toute la masse de l'air"],
+      "answers": [
+        { "code": "to-heaven", "label": "Up to the heaven itself" },
+        { "code": "to-fire", "label": "Up to the region of elemental fire under the heaven of the moon" },
+        { "code": "measured", "label": "To a limited height of some miles, found by measurement or reckoning" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "tube-top",
+      "theme": "air-and-water",
+      "status": "persistent",
+      "note": "Can arise only after 1644 (the tube of mercury).",
+      "wording": "What fills the top of a tube closed above when the mercury or water in it falls?",
+      "names": ["fr: le haut du tuyau", "la: tubulus mercurio plenus"],
+      "expected_names": ["la: vacuum Torricellianum"],
+      "answers": [
+        { "code": "subtle-matter", "label": "A subtle matter that passes through the pores of the glass or the mercury, not common air" },
+        { "code": "vapour", "label": "Vapour or fine particles rarefied out of the bodies near it" },
+        { "code": "common-air", "label": "Common air" },
+        { "code": "nothing", "label": "Nothing: an empty space" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "tube-pores",
+      "theme": "air-and-water",
+      "status": "local",
+      "parent": "tube-top",
+      "wording": "Through what does the matter that fills the top of the tube get in?",
+      "answers": [
+        { "code": "glass", "label": "Through the pores of the glass" },
+        { "code": "mercury", "label": "Through the pores of the mercury" }
+      ],
+      "drawn_from": ["1675-air:open"]
+    },
+    {
+      "id": "mercury-height",
+      "theme": "air-and-water",
+      "status": "persistent",
+      "note": "Can arise only after 1648 (the Puy de Dôme).",
+      "wording": "Does the mercury in the tube stand at the same height in every place and at every time?",
+      "names": ["fr: la station du Mercure", "la: subsidentia Hydrargiri"],
+      "answers": [
+        { "code": "varies-with-air", "label": "No: it stands lower on heights and changes with the weather and the region, as more or less air weighs on it" },
+        { "code": "constant", "label": "Yes" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "air-into-fire",
+      "theme": "air-and-water",
+      "status": "persistent",
+      "parent": "element-change",
+      "wording": "Does air that is rarefied far enough turn into fire?",
+      "names": ["fr: prend la forme de feu"],
+      "answers": [
+        { "code": "yes", "label": "Yes" },
+        { "code": "no", "label": "No: air rarefied a hundredfold keeps its form" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "breathing-mechanism",
+      "theme": "life",
+      "status": "persistent",
+      "wording": "How does the air get into the lungs in breathing?",
+      "names": ["la: respiratio aeris circumfusi attractio", "fr: comment nous attirons l'air par la respiration"],
+      "answers": [
+        { "code": "pushed-by-chest", "label": "The chest swells and drives the outer air, which has nowhere else to go, in by the mouth and nostrils" },
+        { "code": "drawn-in", "label": "The lungs or chest draw the surrounding air in" },
+        { "code": "against-void", "label": "It enters to prevent a void, by nature's horror of it" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "air-pestilence",
+      "theme": "life",
+      "status": "persistent",
+      "wording": "How does the air carry pestilence?",
+      "names": ["la: aer infectus", "la: effluvia venenata"],
+      "expected_names": ["la: miasma", "en: bad air"],
+      "answers": [
+        { "code": "poisoned-effluvia", "label": "Poisonous effluvia mixed in the air are drawn in by breathing" },
+        { "code": "air-corrupted", "label": "The substance of the air itself is corrupted, or takes a hidden quality hostile to us" }
+      ],
+      "drawn_from": ["1675-air:dispute"]
+    },
+    {
+      "id": "breath-cold-warm",
+      "theme": "life",
+      "status": "local",
+      "wording": "Why is breath blown through narrowed lips cold and through open lips warm?",
+      "answers": [
+        { "code": "mixed-parts", "label": "Breath is air mixed with hot and cold parts; narrowed lips hold the hot parts still, so only the cold are felt" }
+      ],
+      "drawn_from": ["1675-air:open"]
+    }
+  ],
+  "answers": {
+    "air-nature": [
+      { "code": "branched-particles", "label": "A heap of small, thin, branched particles of the third element, kept apart and agitated by the subtle matter" },
+      { "code": "light-subtle-element", "label": "An element, subtle and light, between water and fire" },
+      { "code": "illuminated-water", "label": "The water of the heavens lit by the heavenly light" }
+    ],
+    "suction-cause": [
+      { "code": "air-spring", "label": "The spring of the air, pressed together by the air above it" }
+    ],
+    "air-pressure-volume": [
+      { "code": "stronger-when-pressed", "label": "The more it is pressed, the harder it springs back (no proportion given)" }
+    ]
+  },
+  "drawn_from": {
+    "air-nature": ["1675-air:dispute"],
+    "air-weight": ["1675-air:dispute"],
+    "suction-cause": ["1675-air:dispute"],
+    "air-spring": ["1675-air:dispute"],
+    "air-pressure-volume": ["1675-air:dispute"],
+    "air-heat": ["1675-air:dispute"],
+    "air-breathing": ["1675-air:dispute"]
+  },
+  "snapshot": "1675: status line, 'n of 25 topics published' with air and its spring (2026-12-04) added; topic 'air' status 'published <merge date> (site c. 1675, #air)'; its sections as read: France 'I.12, pp. 77-110 (motions ascribed to the fear of the void); III.2 \"De l'Air\", pp. 161-168', Protestant German lands 'IV.2, pp. 543-567 (q. VIII, sound, left to the senses)', Catholic German lands 'no section of its own: t. 3 physics part 2 q. III a. I-II, pp. 122-129, part 3 q. III a. I, pp. 224-228; t. 2 physics part 1 disp. III q. IV a. III, pp. 346-347 (headed passages, R1 v4 reading of clause 5)', British Isles 'VI a. 13, 15, pp. 365-371; IV a. 19, pp. 209-212; VIII a. 8, p. 482'. Add a boundary note: 'Air and its spring: divided in the two Cartesian courses, the weight and spring of the air as applications in the general physics (Rohault I.12, Le Grand IV a. 19, on the motions put down to the fear of the void) and the nature of air with the terrestrial bodies (Rohault III.2, Le Grand VI a. 13 and 15); breathing with man in Le Grand (VIII a. 8). An element in Sperling (IV.2), whose chapter also holds respiration, infection and sound; no section of its own in Goudin, whose air sits in his articles on the elements and whose suction and tube are objections in his question on the void.'",
+  "home": "entries/1675/home.html: switch the 'Air and its spring' row to a 'Read the entry' pill linking #air; its France cell to 'I.12; III.2', its Catholic German cell to 'As an element; the void' (or keep 'As an element'); and update the count in the status line.",
+  "page_title": "Air and Its Spring c. 1675",
+  "cites": "No new helper file; the builder computed links inline. Offsets read from the page images: Rohault vol. 1 canvas = page + 40 holds for pp. 77-110 (images at 83, 85, 91, 92, 95, 97, 100, 107), so RO's comment can be widened to 'pp. 77-342'; vol. 2 canvas = page + 4 holds for pp. 161-168 (RO2). Sperling canvas = page + 18 for pp. 543-567 (images at 543, 545, 552, 555, 557, 558). Goudin t. 3 canvas = page + 24 for pp. 122-129 and p. 226 (images at 123, 127, 128, 226): GO gives + 24 for pp. 105-134 correctly; GO2 gives + 26 above p. 134, which is wrong at p. 226 (as the fire and generation entries found; GO3 in tools/cites-generation.py is right). Goudin t. 2 n = page + 25 at pp. 346-347 (GT). Le Grand: /page/n = page + 59 for pp. 209-212 (LG right), + 60 for pp. 365-371 (LG2) and pp. 481-483 (LG gives + 59 for every page below 500, which is wrong at p. 482; LG2's + 60 is right there too). Le Grand p. 211 is missing from the IA scan: leaf n270 repeats p. 203.",
+  "notes": "1. elements-pure and fire-sphere are used by this entry but are themselves proposed by proposals/1675-elements.json and proposals/1675-fire.json, which fold after this file (sorted order), so their drawn_from is not in this file's scripted part: add '1675-air:common' to elements-pure and '1675-air:dispute' to fire-sphere by hand after folding. 2. New finding for fire-sphere: Rohault, coded not_taken_up on it in the elements and fire entries, rejects a fire above the air in III.2 art. X (vol. 2 p. 168): 'je n'estime pas qu'on luy doive donner le nom de Feu' (claim 1675-air-061). The merge pass may wish to point the earlier entries' cells to it. 3. Le Grand IV a. XIX (pp. 209-210), not read for the place entry (claim 1675-place-void-time-040, L not_found on suction-cause), is read here: claims 1675-air-024 to -026. The place entry's claim can be changed to point to them. 4. Names to add by hand: air-spring 'la: vis Aeris Elastica', 'la: Elaterium' (Le Grand VI a. XV); suction-cause 'la: fuga Vacui', 'la: metus Vacui', 'fr: crainte du vuide'. 5. Le Grand's articles XIII and XV follow Rohault's chapter III.2 closely in matter and order (the parts that could move only folded springing back together, the fountain, the wind-gun, the air heavier toward the poles and the mercury higher in the north), without naming him; the entry says so. A clause 3 test was not run, since Le Grand is not offered as an edition of Rohault. 6. Life dates not re-checked online this session: Daneau (c. 1530-1595), Wendelin (1580-1667), Magirus (d. 1596), Zabarella (1533-1589), della Porta (c. 1535-1615), Solinus (3rd century), Caspar Bartholin the Elder (1585-1629; Sperling's 'Bartholinus' presumed to be him), Scaliger (1484-1558), Albertus Magnus (c. 1200-1280), Marci (1595-1667), Acosta (1540-1600), Sennert (1572-1637), Cardano (1501-1576), Hero of Alexandria (fl. c. 60), Pliny the Elder (23/24-79)."
+}
