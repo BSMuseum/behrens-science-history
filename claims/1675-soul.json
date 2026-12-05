@@ -1,0 +1,1582 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1675-soul",
+  "snapshot": "1675",
+  "topic": "soul",
+  "title": "Life and the soul in general",
+  "site": {
+   "page": "c-1675",
+   "view": "#soul"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-05",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "rests_on": {
+   "date": "2026-12-05",
+   "by": "Claude Opus 5.5"
+  },
+  "coverage": "Three regional texts. France is blank under R1 clause 13: Rohault's Part IV, 'Du corps animé', opens (ch. I, vol. 2 p. 345, read in the machine-read text) by narrowing the animate body to animals and then to the human body alone, and goes on to the brain, heart, blood, natural heat (ch. XV, p. 381) and the other functions; he has no section on life or the soul in general, and the next French courses in the count do not qualify (snapshots.json, blank_cells, which already lists plants, animals and the rational soul). Read: Sperling's Book VII ch. I-II whole, in the OCR, with the precepts and the cited questions on the images; Goudin's question I whole in the OCR (a fresh machine reading of the Munich images is good), with every conclusion cited read on the image unless read_from says ocr; Le Grand's prolegomenon and articles I-III on the images, articles IV-VII in the IA machine-read text only. Not covered: Sperling's questions on the six ages and on the causes of death (pp. 998-1002); Goudin's objections in a. II-IV beyond the conclusions, a. IV on hair, teeth, nails, seed and milk beyond the conclusions, and a. V beyond its two conclusions; Le Grand's a. IV-VII (the kinds of heat by sex and age, the force of foods remaining in the bodies they feed, alteration by place). read_from: 'image' where Claude read the page image, 'ocr' where only machine-read text was used. Every quotation is from an image.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-05",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image in the first reading; none rests on OCR."
+  }
+ },
+ "texts": {
+  "S": {
+   "text": "sperling-institutiones-1664",
+   "parts": "Book VII ('De Plantis'), ch. I, 'De Animato in genere', pp. 983-990, and ch. II, 'De Vita & Morte', pp. 990-1002 (MDZ canvas = page + 18; read from the images at pp. 983, 985-986, 989-996)"
+  },
+  "G": {
+   "text": "goudin-philosophia-1681",
+   "parts": "t. 3 (Cologne 1681), physics part 4, 'De Ente mobili motu vitali', the single disputation on the soul, q. I, 'De Anima in communi', pp. 304-362: a. I what the soul is, 305; a. II how many souls and modes of living, 310 (§1 the division, §2 one soul and one substantial form in each living thing, 314); a. III whether the soul is indivisible, 330; a. IV which parts the soul of the whole informs, 336; a. V the powers, 352 (MDZ bsb11110404, canvas = page + 26 throughout, read from the images at pp. 304, 306-307, 310-311, 315, 322, 331-332, 336, 338 and 352)"
+  },
+  "L": {
+   "text": "legrand-institutio-1675",
+   "parts": "Part VII, 'De Viventibus in genere, atque etiam in specie, de Plantis, & Animalibus': prolegomenon, pp. 387-390, and a. I-VII on living things in general, pp. 390-c. 410 (a. I how living bodies differ from the lifeless, 390; II bodily life in moisture and heat, 393; III death from cold and dryness, 396; V the diversity of heat, about 401; VI the force of foods, about 404; VII alteration by place and time, about 407) (IA /page/n = page + 60, read from the images at pp. 387-388, 390-394 and 396-397)"
+  }
+ },
+ "placement": [
+  {
+   "text": "S",
+   "where": "The animate body in general and life and death open Book VII, on plants (ch. I-II), after Book VI on the mixed bodies without life, metals, salts and sulphurs, and before the plants themselves (ch. III); the brutes are Book VIII and man Book IX",
+   "cites": [
+    {
+     "page": "983",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1001",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "text": "G",
+   "where": "The fourth and last part of the physics, 'on mobile being by vital motion', after motion in general (part 1), local motion (part 2) and generation and corruption (part 3); vital motion is the most perfect and the least widespread. One disputation on the soul, in four questions: the soul in general, then the vegetative soul (with an appendix on plants), the sensitive (with one on animals) and the rational",
+   "cites": [
+    {
+     "page": "304",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=330",
+     "read_from": "image"
+    },
+    {
+     "page": "305",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=331",
+     "read_from": "ocr"
+    }
+   ]
+  },
+  {
+   "text": "L",
+   "where": "Part VII, on living things in general and then on plants and animals, after the parts on the lifeless bodies the earth holds and the heavens show; man, 'the complement of all animals', is kept for Part VIII",
+   "cites": [
+    {
+     "page": "387",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n447/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "page": "390",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n450/mode/1up",
+     "read_from": "image"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1675-soul-001",
+   "question": "automata-alive",
+   "text": "S",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Artificial bodies, clocks and the other automata with all the craftsmen's apparatus, lack a soul: let clocks and automata be moved, let flying flies and doves be built, they will not have life and cannot have it, for an artificial body does not enjoy life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "986",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1004",
+     "read_from": "image",
+     "section": "VII.1 precept I"
+    },
+    {
+     "page": "992",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1010",
+     "read_from": "image",
+     "section": "VII.2 precept I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Moveantur horologia & automata, construantur muscæ & columbæ volatiles, vitam nec habebunt, nec habere poterunt.",
+    "from_image": true,
+    "tr": "Let clocks and automata be moved, let flying flies and doves be built: they will not have life, nor can they have it."
+   }
+  },
+  {
+   "id": "1675-soul-002",
+   "question": "automata-alive",
+   "text": "G",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Not every body can receive a soul, only one divided into members and instruments that serve the soul's operations; and its organization must be ordered to life, not dead, as a corpse's is, nor unfit for the works of life, as a wooden statue's is, but such as the infant's body formed in the womb.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=333",
+     "read_from": "image",
+     "section": "IV q. I a. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-003",
+   "question": "automata-alive",
+   "text": "L",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "An artificial machine may have organs like a living thing's, as the wooden eagle Regiomontanus is said to have built, which flew before the emperor on his way to Nuremberg, or Daedalus's wooden Venus, which walked with quicksilver poured into it as if with blood; yet living things differ from such artefacts, and from dead bodies, in that they are nourished by the juice let into their passages and grow, while the artefacts, filled with quicksilver or another liquor, take neither growth nor nourishment.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "artefacts are not nourished and do not grow"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Johannes Regiomontanus",
+     "dates": "1436-1476",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n452/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §8"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-004",
+   "question": "organic-body",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The animate body consists of a soul and an organic body, matter divided elegantly and with art into various organs fit for certain operations: the soul's tasks differ, so the organs differ, one in the dog, another in the mouse, the oak and the willow. The organs are needed for operating, not simply for being: a plant draws no nourishment without a root, a dog sees nothing without eyes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Daniel Sennert",
+     "dates": "1572-1637",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "983",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1001",
+     "read_from": "image",
+     "section": "VII.1 precepts I, III, VI"
+    },
+    {
+     "page": "985",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1003",
+     "read_from": "image",
+     "section": "VII.1"
+    },
+    {
+     "page": "989",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1007",
+     "read_from": "image",
+     "section": "VII.1 q. II"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-005",
+   "question": "organic-body",
+   "text": "G",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The soul is the act of a physical organic body, that is, of one fitted into various instruments; not every body can receive a soul, but only one distributed into members and instruments that can serve the soul's operations.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=333",
+     "read_from": "image",
+     "section": "IV q. I a. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-006",
+   "question": "organic-body",
+   "text": "L",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Lifeless bodies, stones, metals and other fossils, are bound to no figure, but plants and animals need a determinate conformation fit for drawing in, cooking and preparing their food; hence an organic body, made of instruments for the various tasks of life, root, stalk and branch in plants, feet, belly, head and mouth in animals, belongs to living things alone.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n452/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §7"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-007",
+   "question": "life-heat-moisture",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Natural death arises from the natural resolution of the moisture: the innate heat, the soul's chief instrument, spread through every part, consumes the radical moisture as a flame its oil, and what the inflowing heat restores is worse than what was lost, so the heat at last fails and death follows; plants, brutes and men all die so, put out like a flame whose food is eaten.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "990",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1008",
+     "read_from": "image",
+     "section": "VII.2 precept IV"
+    },
+    {
+     "page": "993",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1011",
+     "read_from": "image",
+     "section": "VII.2"
+    },
+    {
+     "page": "994",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1012",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    },
+    {
+     "page": "995",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1013",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-008",
+   "question": "life-heat-moisture",
+   "text": "L",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The life of plants and animals rests on heat and moisture, each needing the other: moisture is the food that keeps the heat, and the physicians commonly say life consists in moisture as the passive and heat as the active quality. Death comes from the contrary principles, cold and dryness, when the native heat, the principle of life, is weakened or destroyed, or when the moisture that feeds the heat fails, as flesh slowly roasted dries.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "393",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n453/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 2 §1"
+    },
+    {
+     "page": "396",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 3 §1"
+    },
+    {
+     "page": "397",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n457/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 3 §5"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-soul-020",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "'bodily life is placed in motion', and cold is rest"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-009",
+   "question": "life-heat-moisture",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Goudin's question on the soul in general does not say what life rests on besides the soul; native heat enters only as the instrument of digestion."
+  },
+  {
+   "id": "1675-soul-010",
+   "question": "living-nobler",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Everything animate is more excellent than anything inanimate: a thing whose operations are more excellent is itself more excellent, and to live, to sense and to understand are far more excellent operations than to shine, heat or cool; so Aristotle, that the soul is better than the body and the animate better than the inanimate. Against Pedro Hurtado de Mendoza, who makes the sun, being incorruptible and the most universal cause, more perfect than a lettuce, incorruptibility adds no nobility, else a stone would be nobler than a man; nobility lies in intensity, not extension.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "operations testify to a thing's nobility"
+    },
+    {
+     "kind": "authority",
+     "detail": "Aristotle"
+    },
+    {
+     "kind": "refutation",
+     "detail": "Mendoza's sun and lettuce"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pedro Hurtado de Mendoza",
+     "dates": "1578-1641",
+     "role": "opposed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484-1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "986",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1004",
+     "read_from": "image",
+     "section": "VII.1 q. I"
+    },
+    {
+     "page": "987",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1005",
+     "read_from": "ocr",
+     "section": "VII.1 q. I"
+    },
+    {
+     "page": "988",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1006",
+     "read_from": "ocr",
+     "section": "VII.1 q. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-011",
+   "question": "living-nobler",
+   "text": "S",
+   "answer": "no",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "Mendoza's view, that a non-living thing such as the sun may simply exceed a living plant though the living is nobler by genus, is rejected: every living thing is simply more perfect than a non-living one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pedro Hurtado de Mendoza",
+     "dates": "1578-1641",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "987",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1005",
+     "read_from": "ocr",
+     "section": "VII.1 q. I"
+    },
+    {
+     "page": "988",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1006",
+     "read_from": "ocr",
+     "section": "VII.1 q. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-012",
+   "question": "living-nobler",
+   "text": "G",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Vital motion is the most perfect of all motions, and the order of living beings is the noblest and chief of all; the beauty and wholeness of the universe required every order of beings in it, so living things had to be given to adorn it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "the beauty and integrity of the universe require every order of beings"
+    }
+   ],
+   "cites": [
+    {
+     "page": "304",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=330",
+     "read_from": "image",
+     "section": "IV, preface"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-013",
+   "question": "living-nobler",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Le Grand does not rank the living above the lifeless; he finds more beauty in living bodies than in artificial ones, from the variety of their parts."
+  },
+  {
+   "id": "1675-soul-014",
+   "question": "soul-needed",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The animate body is a natural mixed body consisting of a soul and an organic body and endowed with life; the soul is the form of the natural organic body, giving it life and the vital operations, and when the soul is taken away these go with it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "983",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1001",
+     "read_from": "image",
+     "section": "VII.1 precepts I, III, IV"
+    },
+    {
+     "page": "986",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1004",
+     "read_from": "image",
+     "section": "VII.1"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Anima est forma corporis naturalis organici, vitam & operationes vitales isti communicans.",
+    "from_image": true,
+    "tr": "The soul is the form of a natural organic body, giving it life and the vital operations."
+   },
+   "rests_on": [
+    {
+     "claim": "1675-matter-form-030",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the soul's genus is form; 'actus' means nothing but form"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-015",
+   "question": "soul-needed",
+   "text": "G",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "There are in nature vital motion and beings moved vitally, as experience shows; and since everyone understands by the soul the principle of life and of that vital motion, the soul is the first principle of life in the things that live among us, that by which we live, move, sense and understand: the first act, that is, the substantial form giving being to the body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "we see many things in the world endowed with life and vital motion"
+    },
+    {
+     "kind": "authority",
+     "detail": "Aristotle and Thomas"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "304",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=330",
+     "read_from": "image",
+     "section": "IV, preface"
+    },
+    {
+     "page": "306",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=332",
+     "read_from": "image",
+     "section": "IV q. I a. I"
+    },
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=333",
+     "read_from": "image",
+     "section": "IV q. I a. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Anima est actus primus corporis physici organici habentis vitam in potentia.",
+    "from_image": true,
+    "tr": "The soul is the first act of a physical organic body having life in potency."
+   },
+   "rests_on": [
+    {
+     "claim": "1675-matter-form-031",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "'as we said above, the substantial form is the first act'"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-016",
+   "question": "soul-needed",
+   "text": "L",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "One must not think, with some, that certain souls are in living things to perform these motions and the tasks of life, nutrition and growth; it is enough that their parts be so tempered and disposed that the prepared juice enters them freely and repairs the wasted substance, all of which can be done by motion alone, provided the parts are rightly disposed and the heat distributes the juice evenly. Animals are machines built with wonderful art, whose parts so fit together that they bring forth the motions they need.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "motion alone, with the parts rightly disposed, suffices"
+    }
+   ],
+   "cites": [
+    {
+     "page": "391",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n451/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §5"
+    },
+    {
+     "page": "388",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n448/mode/1up",
+     "read_from": "image",
+     "section": "VII prol. §3"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Non tamen cum quibusdam existimandum est, quasdam Viventibus Animas inesse, quæ hos motus peragant",
+    "from_image": true,
+    "tr": "Yet one must not think, with some, that there are certain souls in living things that perform these motions"
+   },
+   "rests_on": [
+    {
+     "claim": "1675-soul-020",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "life lies in motion, which the disposed parts can perform alone"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-017",
+   "question": "life-definition",
+   "text": "G",
+   "answer": "self-motion",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Life consists in a thing's moving itself, as Thomas says: what cannot move itself is counted inanimate, and an animal is said to live as long as it moves itself. Plants move themselves in execution only, the form of their motion given by nature; animals also as to the form, taking in the forms of things by the senses; man as to the end as well, setting himself the end for which he acts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=336",
+     "read_from": "image",
+     "section": "IV q. I a. II §1"
+    },
+    {
+     "page": "311",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=337",
+     "read_from": "image",
+     "section": "IV q. I a. II §1"
+    },
+    {
+     "page": "360",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=386",
+     "read_from": "ocr",
+     "section": "IV q. I a. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "vita consistit in eo, quòd aliquid seipsum moveat",
+    "from_image": true,
+    "tr": "life consists in a thing's moving itself"
+   }
+  },
+  {
+   "id": "1675-soul-018",
+   "question": "life-definition",
+   "text": "S",
+   "answer": "first-act",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Life is the act of a natural living body, communicating to it being and the vital operations; not the second act, which is an accident, but the first, from which the vital operations come, nutrition, growth, procreation and the rest. Properly and univocally life means the soul itself, by which the living thing is set in the category of substance, so that 'living' is an essential, not an accidental, predicate of plant, brute and man. Even the clearest minds can scarcely stammer out what life is.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "990",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1008",
+     "read_from": "image",
+     "section": "VII.2 precept I"
+    },
+    {
+     "page": "991",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1009",
+     "read_from": "image",
+     "section": "VII.2"
+    },
+    {
+     "page": "992",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1010",
+     "read_from": "image",
+     "section": "VII.2"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Propriè & univocè vita animam ipsam notat",
+    "from_image": true,
+    "tr": "Properly and univocally, life means the soul itself"
+   }
+  },
+  {
+   "id": "1675-soul-019",
+   "question": "life-definition",
+   "text": "S",
+   "answer": "self-motion",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Life is taken elsewhere for the action by which an animate thing moves itself, but this is life improperly and equivocally so called.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "991",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1009",
+     "read_from": "image",
+     "section": "VII.2"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "impropria est hæc vita & æquivocè sic dicta",
+    "from_image": true,
+    "tr": "this is life improperly and equivocally so called"
+   }
+  },
+  {
+   "id": "1675-soul-020",
+   "question": "life-definition",
+   "text": "L",
+   "answer": "motion-of-parts",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The word life is equivocal and is taken three ways: for simple existence, for existence accompanied by action, as a candle is said to live while it flames and water while it springs, and for coexistence with another, as a man's life lies in the bond of soul and body. Living things are distinguished from the lifeless chiefly by the middle kind, active existence: their life lies properly in the motion that the purer part of the blood, in animals, or of the nourishing juice, in plants, gives to the grosser parts, so that they die soon after the blood stops vivifying the members by its circuit; as bodily life lies in motion, so its privation, death, lies in rest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Boethius",
+     "dates": "c. 477-524",
+     "role": "reported"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "390",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n450/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §1-3"
+    },
+    {
+     "page": "391",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n451/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §4-5"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Nam uti Vita corporea in Motu, ita in Quiete, illius privatio sive mors consistit.",
+    "from_image": true,
+    "tr": "For as bodily life consists in motion, so its privation, death, consists in rest."
+   }
+  },
+  {
+   "id": "1675-soul-021",
+   "question": "soul-kinds",
+   "text": "S",
+   "answer": "three",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The soul is vegetative, sensitive or rational, and the organic body is that of plants, of brutes or of man: the species of the animate are three, plant, brute and man.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "983",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1001",
+     "read_from": "image",
+     "section": "VII.1 precepts V, VII-VIII"
+    },
+    {
+     "page": "984",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1002",
+     "read_from": "ocr",
+     "section": "VII.1 precepts VII-VIII"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-022",
+   "question": "soul-kinds",
+   "text": "G",
+   "answer": "three",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The soul is rightly divided into vegetative, sensitive and rational, by the three ways in which a thing can move itself, and by the degrees in which the soul's operation surpasses that of bodily nature; there are four modes of living, since the sensitive soul makes two, the animals fixed in place, as shellfish and oysters, and those that move from place to place. The rational soul contains the others, not as constituting it but as presupposed, as four contains two.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=336",
+     "read_from": "image",
+     "section": "IV q. I a. II §1"
+    },
+    {
+     "page": "311",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=337",
+     "read_from": "image",
+     "section": "IV q. I a. II §1"
+    },
+    {
+     "page": "312",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=338",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §1"
+    },
+    {
+     "page": "313",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=339",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-soul-017",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the division is declared from life as self-motion in three ways"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-023",
+   "question": "soul-kinds",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Le Grand gives no division of souls; his plants and animals live without one, and man is kept for Part VIII."
+  },
+  {
+   "id": "1675-soul-024",
+   "question": "vital-heat",
+   "text": "S",
+   "answer": "distinct-substance",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The bond of soul and body is the innate heat with the inflowing heat, or the implanted and inflowing spirit. The innate heat is a substance, not an accident, corporeal, proper to living bodies, the soul's chief instrument, spread through every part; it differs in species from fire and the other elements, having far more excellent operations, to purge, strengthen and cure epilepsy, and it stays whole in hellebore and rue amid the winter's snow and ice.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "hellebore and rue keep their heat in winter"
+    },
+    {
+     "kind": "explanatory-scope",
+     "detail": "it purges, strengthens and cures, which no element can"
+    }
+   ],
+   "cites": [
+    {
+     "page": "994",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1012",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    },
+    {
+     "page": "995",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1013",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Calidum Innatum ab igne, & cæteris elementis specie differt.",
+    "from_image": true,
+    "tr": "The innate heat differs in species from fire and the other elements."
+   }
+  },
+  {
+   "id": "1675-soul-025",
+   "question": "vital-heat",
+   "text": "S",
+   "answer": "fire-by-degree",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "To the objection that innate heat differs from the elemental only in degree, one more remiss, the other more intense: it begs the question, and it is false and against experience that the native heat is more intense than the elemental, for how then would it be in serpents, the poppy, the mandrake and all cold plants, even in plants stiff with frost and ice?",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the native heat is found in cold animals and plants"
+    }
+   ],
+   "cites": [
+    {
+     "page": "996",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1014",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-026",
+   "question": "vital-heat",
+   "text": "L",
+   "answer": "fire-by-degree",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The heat of living things is not a perfect fire, hot and shining together, but one that only burns, as in rotting dung or hay; it is a native heat, or rather a merely hot fire, produced at their first origin, which spreads the nourishing juice through the body. It differs from the celestial fire of the sun and from the elemental fire of our hearths in that it arises from a mixture of heterogeneous corpuscles by a kind of fermentation; yet, judged by its operations, it differs from them not so much in nature and essence as in degree.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n452/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §6"
+    },
+    {
+     "page": "393",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n453/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 2 §2"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "non tam natura & essentia, quam gradibus, ab illis discrepare censendum sit",
+    "from_image": true,
+    "tr": "it should be judged to differ from them not so much in nature and essence as in degrees"
+   }
+  },
+  {
+   "id": "1675-soul-027",
+   "question": "vital-heat",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Goudin's question on the soul in general says only that digestion is done instrumentally by heat; the nature of that heat is not taken up."
+  },
+  {
+   "id": "1675-soul-028",
+   "question": "soul-number-man",
+   "text": "G",
+   "answer": "one",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "In a living thing, however many kinds of life it gathers, as in man, there is only one soul, which performs every task of life, vegetative, sensitive and rational: so the eighth general council, the Book of Church Dogmas and Thomas; a living thing is one living thing, and its unity comes from its soul; one operation, when intense, hinders another; the higher soul contains the lower, as the king the lower dignities. When the rational soul comes into the infant's body it expels the sensitive soul that was there before.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the eighth general council, canon 2; the Book of Church Dogmas, ch. 15"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "a thing has unity from that from which it has being"
+    },
+    {
+     "kind": "analogy",
+     "detail": "the king contains the lower dignities; four contains two"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=341",
+     "read_from": "image",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "316",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=342",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "317",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=343",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=347",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "In vivente, quantumvis omnia vitæ genera in se colligat, ut in homine, non est nisi unica anima",
+    "from_image": true,
+    "tr": "In a living thing, however many kinds of life it gathers in itself, as in man, there is only one soul"
+   }
+  },
+  {
+   "id": "1675-soul-029",
+   "question": "soul-number-man",
+   "text": "G",
+   "answer": "several",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "The first of four opinions, held by William of Ockham and some ancients, puts as many souls in a living thing as it has kinds of life: one in the plant, two in the brute, three in man. Ockham's reply, that the council condemned only two rational souls, fails, since the council condemns absolutely those who say man has two souls.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "William of Ockham",
+     "dates": "c. 1287-1347",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=340",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=341",
+     "read_from": "image",
+     "section": "IV q. I a. II §2"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-030",
+   "question": "soul-number-man",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Sperling's chapters on the animate in general and on life and death do not ask how many souls a man has."
+  },
+  {
+   "id": "1675-soul-031",
+   "question": "soul-number-man",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Le Grand's articles on living things in general do not take up the souls of man, kept for Part VIII."
+  },
+  {
+   "id": "1675-soul-032",
+   "question": "forms-plurality",
+   "text": "G",
+   "answer": "one",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "In a living thing, and indeed in every composite, there is only one substantial form, against Duns Scotus, who admits besides the soul a form of corporeity: every form coming to matter after the first is accidental, and a substantial form is the first act of matter, of which there can be only one. This one-form doctrine is what grounds the theses that the elements' forms do not remain in a mixed body and that corruption resolves matter down to bare first matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "John Duns Scotus",
+     "dates": "c. 1266-1308",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=340",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "322",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=348",
+     "read_from": "image",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=349",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "325",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=351",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "In vivente, imò in omni composito, non est nisi unica forma substantialis.",
+    "from_image": true,
+    "tr": "In a living thing, indeed in every composite, there is only one substantial form."
+   }
+  },
+  {
+   "id": "1675-soul-033",
+   "question": "forms-plurality",
+   "text": "G",
+   "answer": "several",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "There are not several partial substantial forms in a living thing, one for the eye, the brain, the heart; all the members are informed by the one form of the whole and differ only in their dispositions, as one breath sounds every pipe of an organ according to its make.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "one breath sounds all the organ's pipes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "329",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=355",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    },
+    {
+     "page": "330",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=356",
+     "read_from": "ocr",
+     "section": "IV q. I a. II §2"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-034",
+   "question": "forms-plurality",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Sperling's chapters on the animate in general do not ask whether a living body has one form or several (his Book I allows several, coded in the matter and form entry)."
+  },
+  {
+   "id": "1675-soul-035",
+   "question": "forms-plurality",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Le Grand's articles on living things do not take up forms."
+  },
+  {
+   "id": "1675-soul-036",
+   "question": "form-divisible",
+   "text": "G",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The souls of plants above all, and of some imperfect animals, as worms and serpents, are divisible: a form is divided by accident when its subject is divided, and such souls need few organs and find them whole in any part, as a plant's soul in every twig, so each part of a cut tree, or of a cut serpent or worm, lives, moves and senses. The rational soul and the souls of perfect animals, as the lion and horse, are formally indivisible, since a lion's body cannot be divided into two bodies each with heart, brain and liver; a cut-off eye does not see.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "slips of trees grow into new trees; both halves of a cut worm move and sense"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "a form is divided only by its subject's quantity"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "331",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=357",
+     "read_from": "image",
+     "section": "IV q. I a. III"
+    },
+    {
+     "page": "332",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=358",
+     "read_from": "image",
+     "section": "IV q. I a. III"
+    },
+    {
+     "page": "333",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=359",
+     "read_from": "ocr",
+     "section": "IV q. I a. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Anima plantarum præcipuè, etiam quorundam animalium imperfectorum, ut sunt lumbrici & serpentes, sunt divisibiles.",
+    "from_image": true,
+    "tr": "The souls of plants above all, and also of some imperfect animals, as worms and serpents, are divisible."
+   }
+  },
+  {
+   "id": "1675-soul-037",
+   "question": "form-divisible",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Sperling's chapters on the animate in general do not ask whether a soul is divided with its body."
+  },
+  {
+   "id": "1675-soul-038",
+   "question": "form-divisible",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Le Grand, who gives plants and animals no soul, does not take up its division."
+  },
+  {
+   "id": "1675-soul-039",
+   "question": "blood-alive",
+   "text": "G",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Blood, at least when perfected in the liver or the heart and spread through the veins and arteries, is animated by the soul of the whole as a true part of the animal; chyle only reddening is not yet animated. So Scripture (Leviticus 17, 'the soul of the flesh is in the blood'), the Council of Trent, Aristotle and Thomas; and blood is nourished, grows, moves vitally and circulates through the whole body, and is the treasury of the vital and animal spirits. The same holds of the other humours and of the spirits, and of hair, teeth and nails, but not of the seed or the milk.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Leviticus 17"
+    },
+    {
+     "kind": "authority",
+     "detail": "the Council of Trent; Aristotle; Thomas"
+    },
+    {
+     "kind": "observation",
+     "detail": "the blood is nourished, grows and circulates; it flees to the heart in fear and rises to the face in shame"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "338",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=364",
+     "read_from": "image",
+     "section": "IV q. I a. IV"
+    },
+    {
+     "page": "339",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=365",
+     "read_from": "ocr",
+     "section": "IV q. I a. IV"
+    },
+    {
+     "page": "340",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=366",
+     "read_from": "ocr",
+     "section": "IV q. I a. IV"
+    },
+    {
+     "page": "341",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=367",
+     "read_from": "ocr",
+     "section": "IV q. I a. IV"
+    },
+    {
+     "page": "344",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=370",
+     "read_from": "ocr",
+     "section": "IV q. I a. IV"
+    },
+    {
+     "page": "345",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=371",
+     "read_from": "ocr",
+     "section": "IV q. I a. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Sanguis, saltem perfectus, animatur animâ totius.",
+    "from_image": true,
+    "tr": "Blood, at least when perfected, is animated by the soul of the whole."
+   }
+  },
+  {
+   "id": "1675-soul-040",
+   "question": "blood-alive",
+   "text": "G",
+   "answer": "no",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Weighty authors deny that the blood is animated, as Bonaventure, Peter of Palude, Richard of Middleton and Scotus; but more, of the first rank, affirm it with Goudin.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Bonaventure",
+     "dates": "1221-1274",
+     "role": "opposed"
+    },
+    {
+     "name": "Peter of Palude",
+     "dates": "c. 1275-1342",
+     "role": "opposed"
+    },
+    {
+     "name": "Richard of Middleton",
+     "dates": "c. 1249-c. 1302",
+     "role": "opposed"
+    },
+    {
+     "name": "John Duns Scotus",
+     "dates": "c. 1266-1308",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "338",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=364",
+     "read_from": "image",
+     "section": "IV q. I a. IV"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-041",
+   "question": "blood-alive",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Sperling's chapters on the animate in general do not ask whether the blood is alive."
+  },
+  {
+   "id": "1675-soul-042",
+   "question": "blood-alive",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Le Grand makes the motion of the purer blood the life of animals but does not ask whether the blood itself lives."
+  },
+  {
+   "id": "1675-soul-043",
+   "question": "spontaneous-generation",
+   "text": "L",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Since heat and moisture are needed for the growth of living things, where one abounds more living things arise: in summer worms come in great numbers from rotting flesh, bees from a bullock's carcass, drones from an ass, hornets from a mule and wasps chiefly from a dead horse; dead flies come alive again, or rather recover their former life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "394",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 2 §5"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Vermes ingenti multitudine, è carne corrupta, procedunt",
+    "from_image": true,
+    "tr": "worms come forth in great numbers from rotting flesh"
+   },
+   "rests_on": [
+    {
+     "claim": "1675-soul-008",
+     "kind": "instance",
+     "basis": "page",
+     "detail": "more heat, more living things"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-044",
+   "question": "explanation-standard",
+   "text": "S",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Life and its operations are explained by the soul, the form of the organic body, working through the innate heat as its chief instrument; the innate heat's purging and strengthening powers, which no element has, show that it is a substance of another species.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "983",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1001",
+     "read_from": "image",
+     "section": "VII.1"
+    },
+    {
+     "page": "994",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1012",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    },
+    {
+     "page": "995",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1013",
+     "read_from": "image",
+     "section": "VII.2 q. I"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-045",
+   "question": "explanation-standard",
+   "text": "G",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Life is explained by the soul as substantial form and by its powers, really distinct from it, since no substantial form operates immediately: the powers are specified by their acts and objects and are of five kinds, vegetative, sensitive, intellective, appetitive and locomotive.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "306",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=332",
+     "read_from": "image",
+     "section": "IV q. I a. I"
+    },
+    {
+     "page": "352",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=378",
+     "read_from": "image",
+     "section": "IV q. I a. V"
+    },
+    {
+     "page": "357",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=383",
+     "read_from": "ocr",
+     "section": "IV q. I a. V"
+    },
+    {
+     "page": "358",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=384",
+     "read_from": "ocr",
+     "section": "IV q. I a. V"
+    }
+   ]
+  },
+  {
+   "id": "1675-soul-046",
+   "question": "explanation-standard",
+   "text": "L",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The juice that nourishes living things is spread through their passages by heat, from the sun or another fire: the celestial matter of the first and second elements, passing through the less firmly joined particles of the third, shakes them and makes heat, so that, rarefied, they are carried up through the pores of the roots to the trunk and the other parts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "391",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n451/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §6"
+    },
+    {
+     "page": "392",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n452/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1 §6"
+    }
+   ]
+  }
+ ]
+}
