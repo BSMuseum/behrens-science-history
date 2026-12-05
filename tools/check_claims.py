@@ -7,9 +7,9 @@ A flat folder holding all of them together also works, as in the old project lay
 Proposals in proposals/*.json (new questions, answers and texts from entry branches,
 see CONTRIBUTING.md) are added to the registries for the check.
 Exit status 1 if any error is found.
-Warnings (printed, not counted as errors): an entry page linking a page of a cited text
-that no claim in its claims file cites, outside the front matter and more than two leaves
-from any cited page (see entry_link_warnings).
+Warnings (printed, not counted as errors): an entry page linking a page of one of its texts
+that no claim or placement of the snapshot cites, outside the front matter and more than two
+leaves from any cited page (see entry_link_warnings).
 
 A siglum whose entry in a claims file's "texts" has "role": "supplementary" (a text read
 alongside the regional texts but filling no slot, R1 clause 2) may have claims, but is not
@@ -36,9 +36,23 @@ FRONT_MATTER_LEAVES = 25   # links to the first leaves of a scan (title page, pr
 NEAR_PAGES = 2             # a link within this many leaves of a cited page counts as backed
 
 def entry_link_warnings(d, files):
-    """Page links (scan URLs with a page number) in entries/<snapshot>/<topic>.html where no
-    claim in the topic's claims file cites that page or one within NEAR_PAGES leaves of it. Such prose
-    either rests on a page never coded as a claim, or links the wrong page."""
+    """Page links (scan URLs with a page number) in entries/<snapshot>/<topic>.html into a text
+    the topic's claims file cites, where no claim or placement in any claims file of the same
+    snapshot cites that page or one within NEAR_PAGES leaves of it (an entry may point to a
+    passage coded under another topic). Such prose either rests on a page never coded as a
+    claim, or links the wrong page. Links into other books (a text passed over, an edition
+    compared) are context and are not checked."""
+    def pages(C):
+        out = set()
+        placement = C.get("placement", C["entry"].get("placement", []))
+        for c in list(C["claims"]) + list(placement or []):
+            for ci in c.get("cites", []):
+                m = PAGE_URL.match(ci.get("url", ""))
+                if m: out.add((m.group(1), int(m.group(2))))
+        return out
+    by_snap = {}
+    for C in files.values():
+        by_snap.setdefault(C["entry"].get("snapshot"), set()).update(pages(C))
     out = []
     for fn, C in files.items():
         snap, topic = C["entry"]["id"].split("-", 1)
@@ -46,19 +60,16 @@ def entry_link_warnings(d, files):
         if not os.path.exists(ef):
             out.append(f"{fn}: no entry page {os.path.relpath(ef, d)}")
             continue
-        cited = set()
-        for c in C["claims"]:
-            for ci in c.get("cites", []):
-                m = PAGE_URL.match(ci.get("url", ""))
-                if m: cited.add((m.group(1), int(m.group(2))))
+        bases = {b for b, _ in pages(C)}
+        cited = by_snap.get(C["entry"].get("snapshot"), set())
         html = open(ef, encoding="utf-8").read()
         for u in sorted({h.replace("&amp;", "&") for h in re.findall(r'href="([^"]+)"', html)}):
             m = PAGE_URL.match(u)
-            if not m: continue
+            if not m or m.group(1) not in bases: continue
             b, p = m.group(1), int(m.group(2))
             if p <= FRONT_MATTER_LEAVES: continue
             if any((b, p + i) in cited for i in range(-NEAR_PAGES, NEAR_PAGES + 1)): continue
-            out.append(f"{os.path.relpath(ef, d)}: links {u}, which no claim in {fn} cites")
+            out.append(f"{os.path.relpath(ef, d)}: links {u}, which no claim or placement in the {snap} claims files cites")
     return out
 
 def main(d, check_urls):
