@@ -1,0 +1,280 @@
+{
+ "questions": [
+  {
+   "id": "earth-support",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What holds the earth up in its place?",
+   "names": [
+    "la: in medio mundi pendulum",
+    "la: super nihilum fundatum",
+    "la: propria inclinatione suspenditur"
+   ],
+   "answers": [
+    {
+     "code": "own-weight",
+     "label": "Nothing but its own heaviness, by which it tends to the centre; it hangs founded on nothing"
+    },
+    {
+     "code": "fluid-heaven",
+     "label": "The fluid heaven around it, which carries it"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "earth-immovable",
+   "theme": "earth",
+   "status": "local",
+   "parent": "earth-support",
+   "wording": "Does any force on a part of the earth, even a flea's leap, move the whole globe a little from its place?",
+   "names": [
+    "la: ad saltum pulicis terram trepidare"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: the whole globe stays fixed at the centre"
+    },
+    {
+     "code": "yes",
+     "label": "Yes, by however little"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "coldest-element",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Which is the coldest of the elements, earth or water?",
+   "names": [
+    "la: An terra sit frigidior aqua?"
+   ],
+   "answers": [
+    {
+     "code": "water",
+     "label": "Water"
+    },
+    {
+     "code": "earth",
+     "label": "Earth"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "earthquake-providence",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Are earthquakes also sent by God, or worked by the devil, besides their natural causes?",
+   "names": [
+    "la: causa moralis",
+    "la: Satanae molimina"
+   ],
+   "answers": [
+    {
+     "code": "natural-only",
+     "label": "They have natural causes only"
+    },
+    {
+     "code": "god-also",
+     "label": "God also sends them, to strike men with fear of his wrath"
+    },
+    {
+     "code": "demons-also",
+     "label": "The devil also has a hand in them"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:why"
+   ]
+  },
+  {
+   "id": "underground-fire-kindling",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "volcano-cause",
+   "wording": "How are fires under the earth set alight?",
+   "names": [
+    "fr: feux soûterrains",
+    "la: subterranea incendia"
+   ],
+   "answers": [
+    {
+     "code": "falling-stones",
+     "label": "Stones or crusts falling in the caverns, by their crushing or by the sparks they strike"
+    },
+    {
+     "code": "spirits",
+     "label": "Hot or sharp spirits moving among the exhalations"
+    },
+    {
+     "code": "several",
+     "label": "Any of several causes: lightning, an earthquake, antiperistasis, slight heat, or flame passed from other underground fires"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "water-more-than-earth",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Is there more water in the world than earth?",
+   "names": [
+    "la: aquam esse majorem terra"
+   ],
+   "answers": [
+    {
+     "code": "water-more",
+     "label": "More water, counting what is hidden in the earth, mixed in bodies and held in the air"
+    },
+    {
+     "code": "earth-more",
+     "label": "More earth"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:open"
+   ]
+  },
+  {
+   "id": "torrid-zone-habitable",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Can people live in the torrid zone, between the tropics?",
+   "names": [
+    "la: zona torrida inhabitabilis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: it is temperate and inhabited"
+    },
+    {
+     "code": "no",
+     "label": "No: it is too hot to live in"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "antipodes",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Are there people living on the opposite side of the earth (antipodes)?",
+   "names": [
+    "la: antipodes",
+    "la: perioeci, antoeci"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "seasons-cause",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What causes the seasons of the year?",
+   "names": [
+    "la: motus inclinationis",
+    "la: tempestatum vicissitudines"
+   ],
+   "answers": [
+    {
+     "code": "axis-tilt",
+     "label": "The earth's axis, tilted to its path round the sun and kept parallel to itself"
+    },
+    {
+     "code": "sun-path",
+     "label": "The sun's yearly course along the oblique ecliptic"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  }
+ ],
+ "answers": {
+  "earthquakes-cause": [
+   {
+    "code": "enclosed-exhalation",
+    "label": "Windy exhalations or spirits shut in the earth's caverns, seeking a way out"
+   }
+  ],
+  "volcano-cause": [
+   {
+    "code": "kindled-sulphur",
+    "label": "Sulphurous and bituminous matter in the earth's caverns, set alight"
+   }
+  ],
+  "mountains-origin": [
+   {
+    "code": "irregular-parts",
+    "label": "The irregular shapes of the earth's parts, which could settle only unevenly"
+   }
+  ]
+ },
+ "drawn_from": {
+  "earth-figure": [
+   "1675-earth:common"
+  ],
+  "matter-principles": [
+   "1675-earth:dispute"
+  ],
+  "four-elements": [
+   "1675-earth:dispute"
+  ],
+  "elements-distinguished": [
+   "1675-earth:dispute"
+  ],
+  "fall-cause": [
+   "1675-earth:dispute"
+  ],
+  "mountains-origin": [
+   "1675-earth:dispute"
+  ],
+  "earthquakes-cause": [
+   "1675-earth:dispute"
+  ],
+  "volcano-cause": [
+   "1675-earth:dispute"
+  ],
+  "scripture-nature": [
+   "1675-earth:why"
+  ],
+  "world-ageing": [
+   "1675-earth:why"
+  ],
+  "earthquake-signs": [
+   "1675-earth:open"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "rohault-traite-1675 vol. 2 (bsb10131889): canvas = page + 4 also read on the images at pp. 155-157 and 272-274. sperling-institutiones-1664: canvas = page + 18 also holds for pp. 599-606 and 844-849 (images at 602, 605, 606, 844-846). goudin-philosophia-1681 t. 3: + 24 at pp. 123-127 (image at 125), + 26 at pp. 279-285 (images at 279, 281, 282, 284). legrand-institutio-1675: /page/n = page + 60 holds for pp. 318-340 and 384 (images at 319, 335, 384); the index gives p. 313 for VI a. 1, a misprint for 318.",
+ "snapshot": "1675: status line, 'n of 25 topics published' with the earth and earthquakes (2026-12-04) added; topic 'earth' status 'published <merge date> (site c. 1675, #earth)'; its sections as read: France 'III.1, pp. 153-160; III.9, pp. 260-274 (III.2 is the air)', Protestant German lands 'IV.4, pp. 599-606 (q. III in the system entry); IV.5 on underground fire, pp. 620-625; V.9, pp. 844-849 (earthquakes)', Catholic German lands 'no section of its own: II q. III a. I, pp. 123-127; III q. III a. III § IV, pp. 279-285 (headed passages, R1 v4 reading of clause 5)', British Isles 'VI a. 1, pp. 318-319; a. 5-6, pp. 330-340; a. 19 § 9, p. 384 (earthquakes)'. Add a boundary note: 'The earth and earthquakes: the earth heads the terrestrial physics in Rohault (Part III) and Le Grand (Part VI), and is the last of four elements before fire in Sperling (IV.4); Goudin has no section, treating its place under the elementary world. Earthquakes are a chapter with underground fires in Rohault (III.9), a spirituous meteor beside the winds in Sperling (V.9), one of \"the two meteors about the earth\" in Goudin, and an effect of fire in Le Grand (VI a. 19). Le Grand alone puts the seasons, zones and climates with the earth.'",
+ "home": "entries/1675/home.html: switch the 'The earth and earthquakes' row to a 'Read the entry' pill linking #earth, and update the count in the status line.",
+ "page_title": "The Earth and Earthquakes c. 1675",
+ "cites": "No new helpers. The builder used RO2, SP, GO2 and LG2 from tools/cites.py. LG2's comment can be widened to 'pp. 318-385'. GO2's + 24 branch is right for pp. 123-127 (already in range).",
+ "notes": "New answer codes: earthquakes-cause enclosed-exhalation (Sperling and Goudin; Sperling explicitly rejects enclosed-air, fire and water, so the existing enclosed-air code does not fit), volcano-cause kindled-sulphur (Rohault and Goudin set the matter alight by falling stones, lightning and the like, not by fermentation, which the existing code names), mountains-origin irregular-parts (Rohault). earth-support's fluid-heaven code is for the Cartesian earth carried by its heaven (Le Grand VI a. 2), not yet used by a claim; the system entry could use it. earth-immovable is local, under earth-support. seasons-cause's sun-path code is for the geocentric texts of other snapshots; no 1675 text here uses it. The meteor-matter dependencies of Sperling's and Goudin's earthquake claims are given as question and answer (earth-exhalations); the meteors tab replaces them with claim ids."
+}

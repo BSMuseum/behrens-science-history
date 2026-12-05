@@ -1,0 +1,384 @@
+{
+ "entry": "1675-earth",
+ "made": {
+  "date": "2026-12-04",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (via CONTRIBUTING)",
+  "claims/README.md (stance definitions)",
+  "data/snapshots.json (1675 snapshot; earth sections)",
+  "data/questions.json (earth, heaviness, heavens and matter questions)",
+  "claims/1675-world.json, 1675-system.json, 1675-elements.json, 1675-water.json (claim list: question, text, stance, answer)",
+  "proposals/*.json on main (question ids only)"
+ ],
+ "predictions": [
+  {
+   "question": "earth-figure",
+   "text": "R",
+   "stance": "holds",
+   "answer": "sphere",
+   "p": 0.85,
+   "why": "Cartesian physics treats the earth as a globe; argues from the round shadow in eclipses and the voyages"
+  },
+  {
+   "question": "earth-figure",
+   "text": "L",
+   "stance": "holds",
+   "answer": "sphere",
+   "p": 0.8,
+   "why": "Le Grand follows Rohault and the usual proofs; flattening is a later question (Richer 1672 not yet worked into courses)"
+  },
+  {
+   "question": "earth-figure",
+   "text": "S",
+   "stance": "holds",
+   "answer": "sphere",
+   "p": 0.8,
+   "why": "Every Aristotelian course proves the earth round, from eclipses and the ship's mast"
+  },
+  {
+   "question": "earth-figure",
+   "text": "G",
+   "stance": "holds",
+   "answer": "sphere",
+   "p": 0.5,
+   "why": "Element only; may say round in passing or leave it to the sphere"
+  },
+  {
+   "question": "earth-motion",
+   "text": "S",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.7,
+   "why": "Lutheran Aristotelian; the element earth rests at the centre, repeated in the section on earth"
+  },
+  {
+   "question": "earth-motion",
+   "text": "G",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.6,
+   "why": "Thomist; earth's natural place is the centre and it rests there"
+  },
+  {
+   "question": "earth-motion",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Rohault leaves the earth's motion to his cosmology, Part II"
+  },
+  {
+   "question": "earth-motion",
+   "text": "L",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Le Grand treats it with the world system, not under the earth"
+  },
+  {
+   "question": "fall-cause",
+   "text": "S",
+   "stance": "holds",
+   "answer": "natural-place",
+   "p": 0.7,
+   "why": "Earth heaviest element, tends to the centre by its form"
+  },
+  {
+   "question": "fall-cause",
+   "text": "G",
+   "stance": "holds",
+   "answer": "natural-place",
+   "p": 0.7,
+   "why": "Same, from the Thomist account of gravity and levity"
+  },
+  {
+   "question": "fall-cause",
+   "text": "L",
+   "stance": "holds",
+   "answer": "subtle-matter",
+   "p": 0.45,
+   "why": "May restate the Cartesian heaviness from the vortex in describing the earth"
+  },
+  {
+   "question": "earthquakes-cause",
+   "text": "R",
+   "stance": "holds",
+   "answer": "underground-fires",
+   "p": 0.75,
+   "why": "Descartes, Principia IV: exhalations and spirits in caverns take fire, like gunpowder in a mine"
+  },
+  {
+   "question": "earthquakes-cause",
+   "text": "L",
+   "stance": "holds",
+   "answer": "underground-fires",
+   "p": 0.7,
+   "why": "Follows Descartes and Rohault"
+  },
+  {
+   "question": "earthquakes-cause",
+   "text": "S",
+   "stance": "holds",
+   "answer": "enclosed-air",
+   "p": 0.6,
+   "why": "Aristotle's Meteorologica II: wind or exhalation shut in the earth seeking to escape; if not in Book IV, perhaps in the meteors"
+  },
+  {
+   "question": "earthquakes-cause",
+   "text": "G",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Goudin's earth is the element only; earthquakes belong to his meteors if anywhere"
+  },
+  {
+   "question": "volcano-cause",
+   "text": "R",
+   "stance": "holds",
+   "answer": "underground-fermentation",
+   "p": 0.55,
+   "why": "Burning mountains from the same kindled sulphurous exhalations as earthquakes"
+  },
+  {
+   "question": "volcano-cause",
+   "text": "L",
+   "stance": "holds",
+   "answer": "underground-fermentation",
+   "p": 0.5,
+   "why": "As Rohault"
+  },
+  {
+   "question": "volcano-cause",
+   "text": "S",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Probably not raised in the element chapter"
+  },
+  {
+   "question": "volcano-cause",
+   "text": "G",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Element only"
+  },
+  {
+   "question": "mountains-origin",
+   "text": "L",
+   "stance": "holds",
+   "answer": "crust-collapse",
+   "p": 0.4,
+   "why": "Descartes' account of the outer crust breaking and falling; the existing code is worded for Burnet and may need a Cartesian code"
+  },
+  {
+   "question": "mountains-origin",
+   "text": "R",
+   "stance": "holds",
+   "answer": "crust-collapse",
+   "p": 0.35,
+   "why": "Rohault may give Descartes' account, or stay with what is observed"
+  },
+  {
+   "question": "mountains-origin",
+   "text": "S",
+   "stance": "holds",
+   "answer": "created",
+   "p": 0.45,
+   "why": "Mountains made at the creation (third day), argued from their uses"
+  },
+  {
+   "question": "mountains-origin",
+   "text": "G",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Element only"
+  },
+  {
+   "question": "central-fire",
+   "text": "L",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.4,
+   "why": "Cartesian earth has sun-like matter of the first element at its centre; may be coded otherwise"
+  },
+  {
+   "question": "central-fire",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Rohault may keep to the observable crust and caverns"
+  },
+  {
+   "question": "central-fire",
+   "text": "S",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "Not an Aristotelian question about the element"
+  },
+  {
+   "question": "central-fire",
+   "text": "G",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Element only"
+  },
+  {
+   "question": "four-elements",
+   "text": "S",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "Earth taught as one of the four elements"
+  },
+  {
+   "question": "four-elements",
+   "text": "G",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "Earth as element of the four"
+  },
+  {
+   "question": "four-elements",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Rohault denies the four elements in his general physics; in Part III he may just describe the earth"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "S",
+   "stance": "holds",
+   "answer": "one",
+   "p": 0.55,
+   "why": "The element is one; the earths we see are mixed"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "G",
+   "stance": "holds",
+   "answer": "one",
+   "p": 0.6,
+   "why": "Pure elemental earth is one; visible earth mixed"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Kinds of earth would come with the minerals, Rohault's later chapters"
+  },
+  {
+   "question": "explanation-standard",
+   "text": "R",
+   "stance": "holds",
+   "answer": "mechanism",
+   "p": 0.9,
+   "why": "Cartesian"
+  },
+  {
+   "question": "explanation-standard",
+   "text": "L",
+   "stance": "holds",
+   "answer": "mechanism",
+   "p": 0.9,
+   "why": "Cartesian"
+  },
+  {
+   "question": "explanation-standard",
+   "text": "S",
+   "stance": "holds",
+   "answer": "forms-and-qualities",
+   "p": 0.8,
+   "why": "Earth defined by cold and dry and its substantial form"
+  },
+  {
+   "question": "explanation-standard",
+   "text": "G",
+   "stance": "holds",
+   "answer": "forms-and-qualities",
+   "p": 0.85,
+   "why": "Thomist"
+  },
+  {
+   "question": "figured-stones",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "Not a question in 1675 courses' earth chapters; would go with minerals"
+  },
+  {
+   "question": "figured-stones",
+   "text": "L",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "Same"
+  },
+  {
+   "question": "shells-on-mountains",
+   "text": "L",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "Steno's Prodromus (1669) not yet in the courses"
+  },
+  {
+   "question": "strata-order",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Strata not a course question before Woodward"
+  },
+  {
+   "question": "earth-age",
+   "text": "L",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "Already given in the world article, not repeated under the earth"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "S",
+   "stance": "holds",
+   "answer": "authority",
+   "p": 0.45,
+   "why": "Sperling cites Genesis and the Psalms for the earth's foundation and rest"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Rohault and Le Grand give some of Descartes' account of how the earth was formed (a star crusted over, with inner regions or layers), Le Grand more fully than Rohault",
+   "p": 0.55
+  },
+  {
+   "text": "Both Cartesians compare earthquakes to a mine of gunpowder or to thunder underground",
+   "p": 0.6
+  },
+  {
+   "text": "Sperling's chapter treats earth as the cold and dry element, the heaviest, resting at the centre of the world, and gives its uses",
+   "p": 0.75
+  },
+  {
+   "text": "Goudin's earth is only the element (qualities, place, heaviness), with no earthquakes, mountains or figure",
+   "p": 0.7
+  },
+  {
+   "text": "A new question on the earth's size or the length of a degree will be needed, and at least one text gives a figure",
+   "p": 0.5
+  },
+  {
+   "text": "A new question on what makes the earth cold and dry (its qualities as element vs. the figure of its parts) will be needed",
+   "p": 0.5
+  },
+  {
+   "text": "At least one text says the earth is a mere point compared with the heavens or the fixed stars",
+   "p": 0.55
+  },
+  {
+   "text": "No text mentions Steno or the Accademia del Cimento on the earth",
+   "p": 0.85
+  },
+  {
+   "text": "Le Grand cites Descartes by name in these articles; Rohault does not",
+   "p": 0.5
+  }
+ ]
+}
