@@ -38,6 +38,40 @@ Refresh the counts with `python3 -I tools/reception_counts.py --write`; without 
 
 Of the fifteen continental texts, ten have no English translation found, and five of the 1775 texts (both Biwald volumes, Erxleben's natural history, Para, Sigaud) each draw three English-language works or fewer. Translation tracks attention: the two 1675 courses with full English translations, both Cartesian, have the most English scholarship and Le Grand the highest English share. Goudin's Thomist course is the starkest gap, with most of what OpenAlex indexes on it in other languages.
 
+## The authorities the textbooks cite (added 2026-12-08)
+
+`data/authorities.json` applies the same two checks to the authors the 1775 textbooks cite, not just to the textbooks themselves. Rule for the first list: continental authors writing in French, German or Latin, alive after 1720, cited in the 1775 claims by at least two texts or in at least five claims, with an identifiable published work. `tools/authorities.py 1775 --write` regenerates the citation counts from the claims files; `tools/reception_counts.py` prints both tables.
+
+| Work | Cited by (claims) | English translation | English works | English share |
+|---|---|---|---:|---:|
+| Bilfinger, De causa gravitatis (1728) | B E N (3) | none found | 1 | 12% |
+| Bertier, Physique des corps animés (1755) | B (6) | none found | 1 | 20% |
+| Justi, prize essay on monads (1748) | B E (3) | none found | 8 | 22% |
+| Musschenbroek, Introductio ad philosophiam naturalem (1762) | B N S (28) | none found (French 1769) | 17 | 47% |
+| Euler, Nova theoria lucis et colorum (1746) | B E (12) | none found | 19 | 50% |
+| Mairan, Traité de l'aurore boréale (1733) | B E N (6) | none found | 23 | 42% |
+| Bouguer, La figure de la terre (1749) | B E (4) | none found | 55 | 21% |
+| Du Fay, memoirs on electricity (1733-37) | E N (2) | one letter (Phil. Trans. 1734) | 9 | 23% |
+| Linnaeus, Oratio de telluris habitabilis incremento (1744) | B E (5) | full (1781) | 41 | 67% |
+| Musschenbroek, Elementa physicae (1734) | N, inferred (28) | full (Colson 1744) | 55 | 46% |
+| Maupertuis, La figure de la terre (1738) | B E P (3) | full (1738) | 168 | 20% |
+| Boscovich, Theoria philosophiae naturalis (1758) | B (18) | full (Child 1922) | 174 | 55% |
+| Euler, Lettres à une princesse d'Allemagne (1768) | B E (12) | full (Hunter 1795) | 189 | 49% |
+| Boerhaave, Elementa chemiae (1732) | B M N (12) | full (Shaw 1741) | 208 | 60% |
+| Buffon, Théorie de la terre (1749) | E P (7) | full (Smellie 1780) | 425 | 16% |
+
+Sigla: B Biwald (Graz), E Erxleben (Göttingen), N Nollet and P Para (Paris), S Sigaud (Paris, electricity), M Martin (London). The claim count is per person, so Musschenbroek's and Euler's two works carry the same number.
+
+What it shows:
+
+- **The most-cited continental authority in the 1775 claims is a book never put into English.** Musschenbroek is named in 28 claims across nine topics and three regions. Biwald cites him by section of the *Introductio* (1762) throughout the Physica particularis (OCR, not yet read from the images); I found no English translation, only Sigaud's French one of 1769. His earlier *Elementa*, which Colson translated in 1744, is the one English readers know.
+- **The anti-Newtonian side is the blindest.** Bilfinger's vortex prize essay is answered by three of the four regional texts and draws one English-language work in OpenAlex; Bertier, whom Biwald answers in six claims, draws one. Justi's attack on monads, answered by Biwald at length, has no English translation.
+- **Euler splits by genre.** His popular *Lettres* were translated in 1795 and are well known; the *Nova theoria* (1746), the full technical statement of the aether optics Erxleben follows, has no English translation, though Hakfoort's 1995 book discusses it at length.
+- **Measurement of the earth splits by nation.** Maupertuis's Lapland book was translated the year it appeared; Bouguer's Peru book, cited for the same result, was not.
+- Low English shares for well-studied French works (Buffon 16%, Maupertuis 20%) mostly reflect a large French literature, not English neglect. The share means most where English counts are also small.
+
+Not yet in the list: Gersten (dew; work not identified), Richmann (memoirs), Cunaeus (no published work), and the Italian authors Maffei and Beccaria, both cited by three texts (Beccaria's Elettricismo was translated in 1776).
+
 ## Limits
 
 - The counts measure mentions, not serious discussion; a footnote counts as much as a monograph.
@@ -49,4 +83,5 @@ Of the fifteen continental texts, ten have no English translation found, and fiv
 
 1. Confirm the `none_found` cases by hand in the ESTC and WorldCat.
 2. Add the same block for each new text as it is chosen (an entry branch proposes it in `proposals/`).
-3. Build the cited-authorities list from the claims files' `persons` and run the same two checks on it, which reaches the research works the textbooks relied on.
+3. Read the Musschenbroek references from the Biwald page images, and check which Musschenbroek work Sigaud cites.
+4. Extend the authorities list to 1675 and to the Italian authors.

@@ -1,0 +1,847 @@
+{
+ "schema": "hos-authorities/1",
+ "updated": "2026-12-08 (first list, proposed)",
+ "conventions": {
+  "scope": "Authors the textbooks of a snapshot cite, for the reception question (docs/reception.md). First list (2026-12-08): continental authors writing in French, German or Latin, alive after 1720, cited in the 1775 claims by at least two texts or in at least five claims, with an identifiable published work. Persons with no published work (Cunaeus), works not identified (Gersten on dew, Richmann's memoirs) and Italian authors (Maffei, Beccaria) are listed in docs/reception.md, not here.",
+  "cited": "Generated from the claims files by python3 -I tools/authorities.py <snapshot> --write: distinct citing texts (sigla), claims, roles and topics. A person cited once per claim; two works by one person carry the same counts.",
+  "work.basis": "How the work was identified. 'inferred' means chosen from what the claims say, not from the textbook's own reference.",
+  "reception": "As in data/texts.json."
+ },
+ "authorities": [
+  {
+   "id": "musschenbroek-introductio-1762",
+   "person": {
+    "name": "Pieter van Musschenbroek",
+    "dates": "1692-1761"
+   },
+   "language": "la",
+   "work": {
+    "title": "Introductio ad philosophiam naturalem",
+    "year": 1762,
+    "place": "Leiden",
+    "basis": "named: Biwald's Physica particularis cites it by section ('introd. §.'), e.g. p. 4 (§1475), p. 6 (§1484), p. 69 (§2045, 'introd. ad Philos. nat.'), p. 127 (§1524), p. 219 (§1679), p. 241 (§1632), p. 257 (§1720), and as 'Ph. §. 2053' and '§. 2158' at pp. 82 and 79; found in the MDZ OCR of bsb10130796 (canvas = page + 10), 2026-12-08, not yet read from the images. Sigaud's citations not checked."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked. A French translation by Sigaud de la Fond appeared in 1769 (Cours de physique)."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Musschenbroek\" AND \"Introductio ad philosophiam naturalem\"",
+      "en": 17,
+      "all": 36
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "N",
+     "S"
+    ],
+    "claims": 28,
+    "roles": {
+     "credited": 5,
+     "followed": 15,
+     "reported": 8
+    },
+    "topics": [
+     "air",
+     "body",
+     "electricity",
+     "fire",
+     "gravity",
+     "light",
+     "magnet",
+     "meteors",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "musschenbroek-elementa-1734",
+   "person": {
+    "name": "Pieter van Musschenbroek",
+    "dates": "1692-1761"
+   },
+   "language": "la",
+   "work": {
+    "title": "Elementa physicae (from the Epitome elementorum physico-mathematicorum, 1726)",
+    "year": 1734,
+    "place": "Leiden",
+    "basis": "inferred for Nollet only: his volumes (1759 and earlier) predate the Introductio, so his citations are to the earlier works (Elementa, its French version Essai de physique 1739, or the Tentamina 1731); not checked. No Biwald reference to the Elementa found in the OCR."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "The Elements of Natural Philosophy",
+       "translator": "John Colson",
+       "year": 1744,
+       "place": "London",
+       "scope": "whole work, 2 vols.",
+       "source": "ESTC T153928"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Musschenbroek\" AND (\"Elementa physicae\" OR \"Epitome elementorum\")",
+      "en": 34,
+      "all": 74
+     },
+     "translation_title": {
+      "query": "\"Musschenbroek\" AND \"Elements of natural philosophy\"",
+      "en": 21,
+      "all": 30
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "N",
+     "S"
+    ],
+    "claims": 28,
+    "roles": {
+     "credited": 5,
+     "followed": 15,
+     "reported": 8
+    },
+    "topics": [
+     "air",
+     "body",
+     "electricity",
+     "fire",
+     "gravity",
+     "light",
+     "magnet",
+     "meteors",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "boerhaave-elementa-1732",
+   "person": {
+    "name": "Herman Boerhaave",
+    "dates": "1668-1738"
+   },
+   "language": "la",
+   "work": {
+    "title": "Elementa chemiae",
+    "year": 1732,
+    "place": "Leiden",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "A New Method of Chemistry",
+       "translator": "Peter Shaw",
+       "year": 1741,
+       "place": "London",
+       "scope": "whole work, from the authorized edition",
+       "source": "ESTC T117633"
+      }
+     ],
+     "note": "An earlier New Method of Chemistry (Shaw and Chambers, 1727) translated the unauthorized lecture notes."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Boerhaave\" AND \"Elementa chemiae\"",
+      "en": 101,
+      "all": 167
+     },
+     "translation_title": {
+      "query": "\"Boerhaave\" AND (\"New Method of Chemistry\" OR \"Elements of Chemistry\")",
+      "en": 107,
+      "all": 133
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "M",
+     "N"
+    ],
+    "claims": 12,
+    "roles": {
+     "followed": 3,
+     "opposed": 1,
+     "reported": 8
+    },
+    "topics": [
+     "air",
+     "earth",
+     "fire",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "mairan-aurore-1733",
+   "person": {
+    "name": "Jean-Jacques Dortous de Mairan",
+    "dates": "1678-1771"
+   },
+   "language": "fr",
+   "work": {
+    "title": "Traité physique et historique de l'aurore boréale",
+    "year": 1733,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked (aurora); the central fire and the natural state of water rest on his Académie memoirs and Dissertation sur la glace (1749), not counted."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Mairan\" AND \"aurore boréale\"",
+      "en": 23,
+      "all": 55
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E",
+     "N"
+    ],
+    "claims": 6,
+    "roles": {
+     "followed": 4,
+     "opposed": 1,
+     "reported": 1
+    },
+    "topics": [
+     "globe",
+     "meteors",
+     "motion",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "maupertuis-figure-1738",
+   "person": {
+    "name": "Pierre-Louis Moreau de Maupertuis",
+    "dates": "1698-1759"
+   },
+   "language": "fr",
+   "work": {
+    "title": "La figure de la terre",
+    "year": 1738,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "The Figure of the Earth, determined from observations made by order of the French King, at the Polar Circle",
+       "translator": "anonymous",
+       "year": 1738,
+       "place": "London",
+       "scope": "whole work",
+       "source": "ESTC T97821"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Maupertuis\" AND \"figure de la terre\"",
+      "en": 80,
+      "all": 409
+     },
+     "translation_title": {
+      "query": "\"Maupertuis\" AND \"figure of the earth\"",
+      "en": 88,
+      "all": 141
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E",
+     "P"
+    ],
+    "claims": 3,
+    "roles": {
+     "credited": 1,
+     "reported": 2
+    },
+    "topics": [
+     "globe"
+    ]
+   }
+  },
+  {
+   "id": "bouguer-figure-1749",
+   "person": {
+    "name": "Pierre Bouguer",
+    "dates": "1698-1758"
+   },
+   "language": "fr",
+   "work": {
+    "title": "La figure de la terre",
+    "year": 1749,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Bouguer\" AND \"figure de la terre\"",
+      "en": 55,
+      "all": 262
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E"
+    ],
+    "claims": 4,
+    "roles": {
+     "credited": 2,
+     "reported": 2
+    },
+    "topics": [
+     "globe",
+     "gravity"
+    ]
+   }
+  },
+  {
+   "id": "bilfinger-gravitatis-1728",
+   "person": {
+    "name": "Georg Bernhard Bilfinger",
+    "dates": "1693-1750"
+   },
+   "language": "la",
+   "work": {
+    "title": "De causa gravitatis physica generali disquisitio experimentalis (Paris Académie prize piece)",
+    "year": 1728,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Bilfinger\" AND \"causa gravitatis\"",
+      "en": 1,
+      "all": 8
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E",
+     "N"
+    ],
+    "claims": 3,
+    "roles": {
+     "credited": 1,
+     "opposed": 2
+    },
+    "topics": [
+     "gravity",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "euler-nova-theoria-1746",
+   "person": {
+    "name": "Leonhard Euler",
+    "dates": "1707-1783"
+   },
+   "language": "la",
+   "work": {
+    "title": "Nova theoria lucis et colorum",
+    "year": 1746,
+    "place": "Berlin",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked (light and the aether)."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked. The Euler Archive lists an English title only; Hakfoort, Optics in the Age of Euler (1995), discusses it at length."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Euler\" AND \"Nova theoria lucis\"",
+      "en": 19,
+      "all": 38
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E"
+    ],
+    "claims": 12,
+    "roles": {
+     "followed": 2,
+     "opposed": 5,
+     "reported": 5
+    },
+    "topics": [
+     "light",
+     "magnet",
+     "motion"
+    ]
+   }
+  },
+  {
+   "id": "euler-lettres-1768",
+   "person": {
+    "name": "Leonhard Euler",
+    "dates": "1707-1783"
+   },
+   "language": "fr",
+   "work": {
+    "title": "Lettres à une princesse d'Allemagne",
+    "year": 1768,
+    "place": "St Petersburg",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked (magnetism, inertia, the aether as treated for a lay reader)."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "Letters of Euler to a German Princess",
+       "translator": "Henry Hunter",
+       "year": 1795,
+       "place": "London",
+       "scope": "whole work, from the Paris edition of 1787-89, with omissions",
+       "source": "ESTC T100446"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Euler\" AND \"Lettres à une princesse\"",
+      "en": 91,
+      "all": 187
+     },
+     "translation_title": {
+      "query": "\"Euler\" AND \"Letters to a German Princess\"",
+      "en": 98,
+      "all": 107
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E"
+    ],
+    "claims": 12,
+    "roles": {
+     "followed": 2,
+     "opposed": 5,
+     "reported": 5
+    },
+    "topics": [
+     "light",
+     "magnet",
+     "motion"
+    ]
+   }
+  },
+  {
+   "id": "buffon-theorie-terre-1749",
+   "person": {
+    "name": "Georges-Louis Leclerc, comte de Buffon",
+    "dates": "1707-1788"
+   },
+   "language": "fr",
+   "work": {
+    "title": "Histoire et théorie de la terre (Histoire naturelle, t. 1)",
+    "year": 1749,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "Natural History, General and Particular",
+       "translator": "William Smellie",
+       "year": 1780,
+       "place": "Edinburgh",
+       "scope": "whole of the Histoire naturelle as then published",
+       "source": "from standard bibliographies; not re-checked this session"
+      }
+     ],
+     "note": "English attention counts on 'Theory of the Earth' also catch Hutton and others; read with care."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Buffon\" AND \"Théorie de la terre\"",
+      "en": 85,
+      "all": 517
+     },
+     "translation_title": {
+      "query": "\"Buffon\" AND \"Theory of the Earth\"",
+      "en": 340,
+      "all": 502
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "E",
+     "P"
+    ],
+    "claims": 7,
+    "roles": {
+     "credited": 2,
+     "followed": 2,
+     "opposed": 1,
+     "reported": 2
+    },
+    "topics": [
+     "earth",
+     "globe"
+    ]
+   }
+  },
+  {
+   "id": "justi-monaden-1748",
+   "person": {
+    "name": "Johann Heinrich Gottlob von Justi",
+    "dates": "1717-1771"
+   },
+   "language": "de",
+   "work": {
+    "title": "Untersuchung der Lehre von den Monaden und einfachen Dingen (Berlin Academy prize essay for 1747)",
+    "year": 1748,
+    "place": "Berlin",
+    "basis": "the claims name the prize dissertation (Biwald); Erxleben's mineralogy claim rests on Justi's mineralogical writings, not counted."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked. Discussed in Broman, Isis 103 (2012)."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Justi\" AND \"Monaden\"",
+      "en": 8,
+      "all": 36
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E"
+    ],
+    "claims": 3,
+    "roles": {
+     "opposed": 3
+    },
+    "topics": [
+     "body",
+     "earth"
+    ]
+   }
+  },
+  {
+   "id": "bertier-physique-1755",
+   "person": {
+    "name": "Joseph-Étienne Bertier",
+    "dates": "1702-1783"
+   },
+   "language": "fr",
+   "work": {
+    "title": "Physique des corps animés; Principes physiques pour servir de suite aux Principes mathématiques de Newton",
+    "year": 1755,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked Biwald's references are to his vortices and his hanging-strips experiment."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked. His experiments are the subject of Evans, Isis 87 (1996). The count uses 'corps animés' only: 'comètes' matched unrelated work."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Bertier\" AND \"corps animés\"",
+      "en": 1,
+      "all": 5
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B"
+    ],
+    "claims": 6,
+    "roles": {
+     "credited": 2,
+     "opposed": 3,
+     "reported": 1
+    },
+    "topics": [
+     "body",
+     "gravity",
+     "world"
+    ]
+   }
+  },
+  {
+   "id": "boscovich-theoria-1758",
+   "person": {
+    "name": "Roger Joseph Boscovich SJ",
+    "dates": "1711-1787"
+   },
+   "language": "la",
+   "work": {
+    "title": "Theoria philosophiae naturalis",
+    "year": 1758,
+    "place": "Vienna",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "A Theory of Natural Philosophy",
+       "translator": "J. M. Child",
+       "year": 1922,
+       "place": "Chicago and London",
+       "scope": "Latin-English edition of the Venice 1763 text",
+       "source": "Open Court, 1922"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Boscovich\" AND \"Theoria philosophiae naturalis\"",
+      "en": 77,
+      "all": 141
+     },
+     "translation_title": {
+      "query": "\"Boscovich\" AND \"Theory of natural philosophy\"",
+      "en": 97,
+      "all": 142
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B"
+    ],
+    "claims": 18,
+    "roles": {
+     "followed": 13,
+     "opposed": 4,
+     "reported": 1
+    },
+    "topics": [
+     "body",
+     "electricity",
+     "gravity",
+     "magnet",
+     "motion",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "linnaeus-oratio-1744",
+   "person": {
+    "name": "Carl Linnaeus",
+    "dates": "1707-1778"
+   },
+   "language": "la",
+   "work": {
+    "title": "Oratio de telluris habitabilis incremento",
+    "year": 1744,
+    "place": "Leiden",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked (the diminution of the waters)."
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "On the Increase of the Habitable Earth",
+       "translator": "F. J. Brand",
+       "year": 1781,
+       "place": "London",
+       "scope": "Dissertation II in Select Dissertations from the Amoenitates Academicae",
+       "source": "from standard bibliographies; not re-checked this session"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Linnaeus\" AND \"telluris habitabilis\"",
+      "en": 22,
+      "all": 33
+     },
+     "translation_title": {
+      "query": "\"Linnaeus\" AND \"increase of the habitable earth\"",
+      "en": 19,
+      "all": 19
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "B",
+     "E"
+    ],
+    "claims": 5,
+    "roles": {
+     "credited": 1,
+     "reported": 4
+    },
+    "topics": [
+     "globe",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "dufay-memoires-1733",
+   "person": {
+    "name": "Charles François de Cisternay du Fay",
+    "dates": "1698-1739"
+   },
+   "language": "fr",
+   "work": {
+    "title": "Mémoires sur l'électricité (Mémoires de l'Académie royale des sciences, 1733-1737)",
+    "year": 1733,
+    "place": "Paris",
+    "basis": "inferred: the person's main work on the topics where the claims cite them; the textbooks' own references not yet checked"
+   },
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "excerpts",
+     "items": [
+      {
+       "title": "A Letter from Mons. Du Fay ... to His Grace Charles Duke of Richmond and Lenox, concerning Electricity",
+       "translator": "T. S., M.D.",
+       "year": 1734,
+       "place": "London",
+       "scope": "a summary letter in the Philosophical Transactions 38",
+       "source": "https://www.jstor.org/stable/103851"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Du Fay\" AND \"électricité\"",
+      "en": 9,
+      "all": 39
+     }
+    }
+   },
+   "cited": {
+    "snapshot": "1775",
+    "texts": [
+     "E",
+     "N"
+    ],
+    "claims": 2,
+    "roles": {
+     "reported": 2
+    },
+    "topics": [
+     "magnet",
+     "meteors"
+    ]
+   }
+  }
+ ]
+}
