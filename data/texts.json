@@ -1,11 +1,12 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-11-22 (1675 texts read for the light entry; scans, offsets and clause 12 dates from the 1675 plan)",
+ "updated": "2026-12-08 (reception: English translations and OpenAlex attention counts, proposed)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
   "selection.rule": "R1 = the selection rule in claude/claims/README.md; pilot = chosen before R1 existed.",
-  "counts": "Distinct editions (year and place of printing) within the window, from the source named, on the date given. Counts from keyword searches are lower bounds."
+  "counts": "Distinct editions (year and place of printing) within the window, from the source named, on the date given. Counts from keyword searches are lower bounds.",
+  "reception": "Proposed 2026-12-08, for the question of which works English-language scholarship has not seen. english_translation.status: full = the whole work in English; partial = some volumes or books; excerpts = passages printed in scholarship or an anthology; none_found = none found by the check named in the note (a lower bound, not proof of absence); english_text = the registered edition is itself in English. english_attention: counts of OpenAlex works whose indexed title, abstract or full text matches the query (author name AND the work's title), with language:en ('en') and in any language ('all'), on the date given. Counts measure mentions, not serious discussion; OpenAlex covers books and full text unevenly and its language tags have errors (some Spanish and Latin titles carry 'en'), so read them as a relative index within the registry. Refresh with python3 -I tools/reception_counts.py --write."
  },
  "texts": [
   {
@@ -52,7 +53,23 @@
      "link": "https://www.digitale-sammlungen.de/en/view/bsb10130800?page={canvas}",
      "offset": "canvas = page + 22 (pp. 84-392); preface canvases 14-16"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Biwald\" AND \"Physica generalis\"",
+      "en": 3,
+      "all": 17
+     }
+    }
+   }
   },
   {
    "id": "biwald-particularis-1768",
@@ -84,7 +101,23 @@
      "link": "https://www.digitale-sammlungen.de/en/view/bsb10130796?page={canvas}",
      "offset": "canvas = page + 10 (checked again at pp. 341-353, 2026-11-17, and at pp. 390-403 for the globe)"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Biwald\" AND \"Physica particularis\"",
+      "en": 3,
+      "all": 14
+     }
+    }
+   }
   },
   {
    "id": "erxleben-anfangsgruende-1772",
@@ -124,7 +157,23 @@
      "link": "https://archive.org/details/anfangsgrndeder00lautgoog/page/n{leaf}/mode/1up",
      "offset": "drifts; see charter (leaf = page + 26 for pp. 29-69; /page/n = page + 20 for pp. 476-647, checked from the images 2026-11-17); preface page on natural history at leaf 15"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Erxleben\" AND \"Naturlehre\"",
+      "en": 26,
+      "all": 92
+     }
+    }
+   }
   },
   {
    "id": "erxleben-naturgeschichte-1773",
@@ -159,7 +208,23 @@
      "link": "https://www.digitale-sammlungen.de/en/view/bsb10075646?page={canvas}",
      "offset": "canvas = page + 44 (checked at pp. 541-572); condensed preface of the first edition, canvases 7-18 (dated December 1767)"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Erxleben\" AND \"Anfangsgründe der Naturgeschichte\"",
+      "en": 3,
+      "all": 8
+     }
+    }
+   }
   },
   {
    "id": "nollet-lecons-1759",
@@ -207,7 +272,37 @@
      "vol": "2-6",
      "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "partial",
+     "items": [
+      {
+       "title": "Lectures in experimental philosophy",
+       "translator": "John Colson",
+       "year": 1748,
+       "place": "London",
+       "scope": "t. 1 only; the imprint promises the remaining volumes 'if this meets with proper Encouragement'. Reissued London: J. Wren, 1752.",
+       "source": "ESTC N11829; ESTC T136113 (1752)"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Nollet\" AND \"Leçons de physique\"",
+      "en": 61,
+      "all": 194
+     },
+     "translation_title": {
+      "query": "\"Nollet\" AND \"Lectures in experimental philosophy\"",
+      "en": 12,
+      "all": 14
+     }
+    }
+   }
   },
   {
    "id": "para-theorie-1772",
@@ -253,7 +348,23 @@
      "link": "https://archive.org/details/b30539584_0002/page/n{leaf}/mode/1up",
      "offset": "/page/n = page + 9 (checked at pp. 190, 192, 196, 221, 229-232; for the globe at pp. 3-75, 255-256 and 348-369, 2026-11-17)"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Para du Phanjas\" AND \"êtres sensibles\"",
+      "en": 3,
+      "all": 9
+     }
+    }
+   }
   },
   {
    "id": "ferguson-lectures-1776",
@@ -291,7 +402,22 @@
      "link": "https://archive.org/details/bim_eighteenth-century_lectures-on-select-subje_ferguson-james_1776/page/n{leaf}/mode/1up",
      "offset": "plates interleaved: preface p. ix = leaf 8; leaf = page + 13 for pp. 1-4; page + 15 for pp. 5-18; page + 17 for pp. 19-24; page + 19 for pp. 25-26; page + 21 for pp. 27-48; leaf 1 = the advertisement 'Published by the same Author'; leaf 34 is a blank plate verso; page + 33 for pp. 101-111; page + 35 for pp. 116-117; page + 39 for pp. 159-178; page + 41 for pp. 179-200 (p. 189 = leaf 230, p. 199 = leaf 240); page + 43 for pp. 201-202; page + 55 for pp. 242-254 and p. 285 (p. 246 = leaf 301); page + 63 for pp. 377 and 393; Supplement p. 20 = leaf 491 (read from the images, 2026-11-18, 2026-11-20 and 2026-11-21). Index at leaves 459-465. The page_numbers.json is unreliable from about leaf 250 (it gives leaf 302 as p. 257; the image reads 247)."
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "english_text"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Ferguson\" AND \"Lectures on select subjects\"",
+      "en": 17,
+      "all": 20
+     }
+    }
+   }
   },
   {
    "id": "britannica-1771",
@@ -331,7 +457,13 @@
      "link": "https://archive.org/download/1771EncyclopediaBritannicaNLS/{file}_jp2.zip/{file}_jp2%2F{file}_{leaf4}.jp2&ext=jpg&reduce=1",
      "offset": "multi-file item; see charter"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "english_text"
+    }
+   }
   },
   {
    "id": "martin-grammar-1778",
@@ -370,7 +502,22 @@
      "link": "https://archive.org/details/bim_eighteenth-century_the-philosophical-gramma_martin-benjamin_1778/page/n{leaf}/mode/1up",
      "offset": "plates interleaved: title page = leaf 0, preface = leaves 2-3; leaf = page + 11 for pp. 35-58; page + 21 for p. 94; page + 25 for pp. 103-116; page + 47 for pp. 197-202; page + 57 for pp. 238-257; page + 65 for p. 291 (read from the images, 2026-11-21). The page_numbers.json agrees at these points. Index at leaves 436-439. Earlier printings in the window: 1762 bim_eighteenth-century_the-philosophical-gramma_martin-benjamin_1762, 1769 bim_eighteenth-century_the-philosophical-gramma_martin-benjamin_1769."
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "english_text"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Benjamin Martin\" AND \"Philosophical Grammar\"",
+      "en": 21,
+      "all": 31
+     }
+    }
+   }
   },
   {
    "id": "sigaud-electricite-1776",
@@ -402,7 +549,23 @@
      "url": "https://archive.org/details/b33001674",
      "offset": "leaf = page + 35"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Sigaud\" AND \"Traité de l'électricité\"",
+      "en": 1,
+      "all": 4
+     }
+    }
+   }
   },
   {
    "id": "titelmans-compendium-1574",
@@ -446,7 +609,23 @@
      "url": "https://archive.org/details/bub_gb_xANNK0YDhNkC",
      "note": "Venice 1572, backup"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Titelmans\" AND \"Compendium\"",
+      "en": 41,
+      "all": 111
+     }
+    }
+   }
   },
   {
    "id": "melanchthon-initia-1575",
@@ -483,7 +662,32 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497",
      "note": "424 canvases"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "excerpts",
+     "items": [
+      {
+       "title": "Is There Certitude in the Doctrines of Physics?",
+       "translator": "Witherspoon Institute",
+       "year": 2015,
+       "scope": "one chapter (Corpus Reformatorum 13: 186-189), online at nlnrac.org",
+       "source": "https://nlnrac.org/node/258"
+      }
+     ],
+     "note": "A full German translation exists: Walther Ludwig, Die Anfänge der physikalischen Lehre (Rahden: Leidorf, 2008)."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Melanchthon\" AND \"Initia doctrinae physicae\"",
+      "en": 33,
+      "all": 66
+     }
+    }
+   }
   },
   {
    "id": "toledo-physica-1579",
@@ -527,7 +731,23 @@
      "url": "https://archive.org/details/bub_gb_G_jbZ5sGxMIC",
      "note": "Venice 1573, first edition"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "(\"Toletus\" OR \"Toledo\") AND \"physica auscultatione\"",
+      "en": 15,
+      "all": 49
+     }
+    }
+   }
   },
   {
    "id": "daneau-woorkmanship-1578",
@@ -564,7 +784,28 @@
      "url": "https://archive.org/details/bim_early-english-books-1475-1640_wonderfull-woorkmanship-_daneus-l_1578",
      "note": "185 images"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "english_text",
+     "note": "The registered text is Thomas Twyne's English translation (1578) of Daneau's Physica christiana."
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Daneau\" AND \"Physica christiana\"",
+      "en": 16,
+      "all": 28
+     },
+     "translation_title": {
+      "query": "\"Daneau\" AND \"woorkmanship\"",
+      "en": 4,
+      "all": 4
+     }
+    }
+   }
   },
   {
    "id": "soto-physicorum-1582",
@@ -608,7 +849,31 @@
      "url": "https://archive.org/details/ARes312112",
      "note": "quaestiones"
     }
-   ]
+   ],
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "excerpts",
+     "items": [
+      {
+       "title": "passages on uniformly accelerated fall, in translation",
+       "translator": "William A. Wallace",
+       "year": 1968,
+       "scope": "excerpts in Isis 59 (1968), pp. 384-401 (p. 400); more in Wallace, Domingo de Soto and the Early Galileo (2004)",
+       "source": "https://doi.org/10.1086/350424"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Soto\" AND \"Physicorum\"",
+      "en": 37,
+      "all": 183
+     }
+    }
+   }
   },
   {
    "id": "rohault-traite-1675",
@@ -658,7 +923,37 @@
    ],
    "siglum": "R",
    "edition": "Troisième Édition (title page, vol. 1 canvas 7)",
-   "first_edition": 1671
+   "first_edition": 1671,
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "Rohault's System of Natural Philosophy, illustrated with Dr. Samuel Clarke's notes",
+       "translator": "John Clarke",
+       "year": 1723,
+       "place": "London",
+       "scope": "whole work, from Samuel Clarke's Latin version, with his Newtonian notes",
+       "source": "ESTC T115947"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Rohault\" AND \"Traité de physique\"",
+      "en": 74,
+      "all": 192
+     },
+     "translation_title": {
+      "query": "\"Rohault\" AND \"System of Natural Philosophy\"",
+      "en": 44,
+      "all": 52
+     }
+    }
+   }
   },
   {
    "id": "sperling-institutiones-1664",
@@ -700,7 +995,23 @@
     }
    ],
    "siglum": "S",
-   "first_edition": "c. 1638 (his 1649 dedication speaks of an offering made 'eleven years ago')"
+   "first_edition": "c. 1638 (his 1649 dedication speaks of an offering made 'eleven years ago')",
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Sperling\" AND \"Institutiones physicae\"",
+      "en": 6,
+      "all": 13
+     }
+    }
+   }
   },
   {
    "id": "goudin-philosophia-1681",
@@ -758,7 +1069,23 @@
    ],
    "open": "Cologne 1681 t. 2 (physics part 1) not found; Bologna 1686 t. 2 is read in its place (clause 6).",
    "siglum": "G",
-   "first_edition": "by 1674 (Paris and Milan printings of that year)"
+   "first_edition": "by 1674 (Paris and Milan printings of that year)",
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "none_found",
+     "note": "web search of library catalogue records, 2026-12-08; ESTC, WorldCat and the NUC not checked"
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Goudin\" AND \"Philosophia\"",
+      "en": 14,
+      "all": 125
+     }
+    }
+   }
   },
   {
    "id": "legrand-institutio-1675",
@@ -800,7 +1127,37 @@
     }
    ],
    "siglum": "L",
-   "first_edition": "London 1672 (standard bibliographies; not checked in the USTC)"
+   "first_edition": "London 1672 (standard bibliographies; not checked in the USTC)",
+   "reception": {
+    "checked": "2026-12-08",
+    "english_translation": {
+     "status": "full",
+     "items": [
+      {
+       "title": "An Entire Body of Philosophy, according to the principles of the famous Renate Des Cartes",
+       "translator": "Richard Blome",
+       "year": 1694,
+       "place": "London",
+       "scope": "the Institutio 'from the last corrections, alterations, and large additions of the author', with two further works",
+       "source": "Wing L950"
+      }
+     ]
+    },
+    "english_attention": {
+     "method": "openalex-author-title-v1",
+     "date": "2026-12-08",
+     "original_title": {
+      "query": "\"Le Grand\" AND \"Institutio philosophiae\"",
+      "en": 17,
+      "all": 27
+     },
+     "translation_title": {
+      "query": "\"Le Grand\" AND \"Entire Body of Philosophy\"",
+      "en": 29,
+      "all": 33
+     }
+    }
+   }
   }
  ]
 }
