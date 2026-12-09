@@ -1,152 +1,363 @@
 {
  "questions": [
   {
-   "id": "animal-above-plant", "theme": "life", "status": "persistent", "parent": "living-nobler",
+   "id": "animal-above-plant",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "living-nobler",
    "wording": "Is every animal nobler than every plant?",
-   "names": ["la: an animal omne praestantius planta sit", "la: a vilioribus ad nobiliora"],
-   "answers": [
-    {"code": "yes", "label": "Yes: sense and motion make even the least insect nobler than the greatest tree"},
-    {"code": "no", "label": "No"}
+   "names": [
+    "la: an animal omne praestantius planta sit",
+    "la: a vilioribus ad nobiliora"
    ],
-   "drawn_from": ["1675-animals:common"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: sense and motion make even the least insect nobler than the greatest tree"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
   },
   {
-   "id": "brute-reason", "theme": "life", "status": "persistent",
+   "id": "brute-reason",
+   "theme": "life",
+   "status": "persistent",
    "wording": "Do beasts reason?",
-   "names": ["la: an animalia ratione utantur", "la: brutum animal irrationale", "la: discursus"],
-   "expected_names": ["en: the fox on the ice", "en: the hound at the crossroads"],
-   "answers": [
-    {"code": "no", "label": "No: what looks like reasoning is the observer's, or instinct, or smell"},
-    {"code": "imperfectly", "label": "Yes, in a lesser and less perfect way than men"}
+   "names": [
+    "la: an animalia ratione utantur",
+    "la: brutum animal irrationale",
+    "la: discursus"
    ],
-   "drawn_from": ["1675-animals:common"]
+   "expected_names": [
+    "en: the fox on the ice",
+    "en: the hound at the crossroads"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: what looks like reasoning is the observer's, or instinct, or smell"
+    },
+    {
+     "code": "imperfectly",
+     "label": "Yes, in a lesser and less perfect way than men"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
   },
   {
-   "id": "brute-knowledge", "theme": "life", "status": "persistent",
+   "id": "brute-knowledge",
+   "theme": "life",
+   "status": "persistent",
    "wording": "Do beasts perceive and know anything, or are all their motions done without knowledge or thought?",
-   "names": ["la: cognitio sensitiva", "la: aestimativa", "la: instinctus", "la: incogitantia"],
-   "expected_names": ["en: beast-machine", "fr: bête-machine"],
-   "answers": [
-    {"code": "by-sense", "label": "They know sensible things by their senses, imagination and memory, and judge what helps or harms them"},
-    {"code": "no-thought", "label": "They act without any thought, by the disposition of their organs and the flow of the spirits, like clocks"}
+   "names": [
+    "la: cognitio sensitiva",
+    "la: aestimativa",
+    "la: instinctus",
+    "la: incogitantia"
    ],
-   "drawn_from": ["1675-animals:dispute"]
+   "expected_names": [
+    "en: beast-machine",
+    "fr: bête-machine"
+   ],
+   "answers": [
+    {
+     "code": "by-sense",
+     "label": "They know sensible things by their senses, imagination and memory, and judge what helps or harms them"
+    },
+    {
+     "code": "no-thought",
+     "label": "They act without any thought, by the disposition of their organs and the flow of the spirits, like clocks"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ]
   },
   {
-   "id": "animal-division", "theme": "life", "status": "persistent",
+   "id": "animal-division",
+   "theme": "life",
+   "status": "persistent",
    "wording": "How are animals best divided into their kinds?",
-   "names": ["la: volatilia, natatilia, gressilia, reptilia", "la: terrestria, volatilia, aquatilia", "la: sanguinea et exsanguia"],
-   "answers": [
-    {"code": "by-motion-and-place", "label": "By where they live and how they move: flying, swimming, walking and creeping, or land, air and water"}
+   "names": [
+    "la: volatilia, natatilia, gressilia, reptilia",
+    "la: terrestria, volatilia, aquatilia",
+    "la: sanguinea et exsanguia"
    ],
-   "drawn_from": ["1675-animals:common"]
+   "answers": [
+    {
+     "code": "by-motion-and-place",
+     "label": "By where they live and how they move: flying, swimming, walking and creeping, or land, air and water"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
   },
   {
-   "id": "animal-division-rational", "theme": "life", "status": "persistent", "parent": "animal-division",
+   "id": "animal-division-rational",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "animal-division",
    "wording": "Is animal properly divided into rational and irrational?",
-   "names": ["la: animal rationale et irrationale", "la: terminus negativus"],
-   "answers": [
-    {"code": "yes", "label": "Yes: 'irrational' is negative in name but posits a form opposed to the rational soul"},
-    {"code": "no", "label": "No: a division by a term and its privation gives no positive idea"}
+   "names": [
+    "la: animal rationale et irrationale",
+    "la: terminus negativus"
    ],
-   "drawn_from": ["1675-animals:dispute"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: 'irrational' is negative in name but posits a form opposed to the rational soul"
+    },
+    {
+     "code": "no",
+     "label": "No: a division by a term and its privation gives no positive idea"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ]
   },
   {
-   "id": "sleep-cause", "theme": "life", "status": "persistent",
+   "id": "sleep-cause",
+   "theme": "life",
+   "status": "persistent",
    "wording": "What brings on sleep?",
-   "names": ["la: somnus", "la: negatio influxus spirituum animalium", "la: alimenti evaporatio", "la: vinculum primi sensorii"],
-   "answers": [
-    {"code": "spirits-stopped", "label": "The passage of the animal spirits between the brain and the senses is stopped or withheld"},
-    {"code": "food-vapours", "label": "Vapours of the food rising to the head"},
-    {"code": "spirits-recalled", "label": "The spirits gathered and called back into the brain"}
+   "names": [
+    "la: somnus",
+    "la: negatio influxus spirituum animalium",
+    "la: alimenti evaporatio",
+    "la: vinculum primi sensorii"
    ],
-   "drawn_from": ["1675-animals:common"]
+   "answers": [
+    {
+     "code": "spirits-stopped",
+     "label": "The passage of the animal spirits between the brain and the senses is stopped or withheld"
+    },
+    {
+     "code": "food-vapours",
+     "label": "Vapours of the food rising to the head"
+    },
+    {
+     "code": "spirits-recalled",
+     "label": "The spirits gathered and called back into the brain"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
   },
   {
-   "id": "sleep-seat", "theme": "life", "status": "persistent", "parent": "sleep-cause",
+   "id": "sleep-seat",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "sleep-cause",
    "wording": "Is sleep first an affection of the heart or of the brain?",
-   "names": ["la: propria somni sedes", "la: primum sensorium"],
-   "answers": [
-    {"code": "brain", "label": "Of the brain, where the nerves and animal spirits rise"},
-    {"code": "heart", "label": "Of the heart, the first organ of sense"}
+   "names": [
+    "la: propria somni sedes",
+    "la: primum sensorium"
    ],
-   "drawn_from": ["1675-animals:common"]
+   "answers": [
+    {
+     "code": "brain",
+     "label": "Of the brain, where the nerves and animal spirits rise"
+    },
+    {
+     "code": "heart",
+     "label": "Of the heart, the first organ of sense"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
   },
   {
-   "id": "fish-breathe", "theme": "life", "status": "persistent", "parent": "air-breathing",
+   "id": "fish-breathe",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "air-breathing",
    "wording": "Do fishes breathe?",
-   "names": ["la: an pisces respirent", "la: branchiae"],
-   "answers": [
-    {"code": "water", "label": "Yes: they breathe water, drawing it in and giving it back through the gills"},
-    {"code": "air", "label": "Yes: they draw the air mixed in the water"},
-    {"code": "no", "label": "No: they have gills in place of breathing and lungs, and are cooled by water"}
+   "names": [
+    "la: an pisces respirent",
+    "la: branchiae"
    ],
-   "drawn_from": ["1675-animals:dispute"]
+   "answers": [
+    {
+     "code": "water",
+     "label": "Yes: they breathe water, drawing it in and giving it back through the gills"
+    },
+    {
+     "code": "air",
+     "label": "Yes: they draw the air mixed in the water"
+    },
+    {
+     "code": "no",
+     "label": "No: they have gills in place of breathing and lungs, and are cooled by water"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ],
+   "coding": "Code by what the text calls breathing, since texts that agree on the gills drawing in and giving back water differ on whether that is breathing: water where the text calls the drawing of water through the gills breathing; no where it says fishes do not breathe, or have gills in place of breathing; air where it has fishes take in air from the water. Cetaceans, which have lungs, are not the question. (Added 2026-12-08 with the 1675 animals entry, Sperling against Goudin; approved by Bruce.)"
   },
   {
-   "id": "animal-motion-cause", "theme": "life", "status": "persistent",
+   "id": "animal-motion-cause",
+   "theme": "life",
+   "status": "persistent",
    "wording": "How do the spirits sent from the brain move an animal's muscles?",
-   "names": ["la: spiritus animales", "la: musculus", "la: irradiatio", "la: explosio spirituum"],
-   "answers": [
-    {"code": "inflation", "label": "The spirits flow into the muscle and swell it, so that it shortens and pulls the part"},
-    {"code": "irradiation", "label": "An intentional change passed through the spirits, like lighting, gives the muscle what it lacks to contract of itself"},
-    {"code": "explosion", "label": "The spirits burst from the brain into the muscle like flame in a cannon"}
+   "names": [
+    "la: spiritus animales",
+    "la: musculus",
+    "la: irradiatio",
+    "la: explosio spirituum"
    ],
-   "drawn_from": ["1675-animals:dispute"]
+   "answers": [
+    {
+     "code": "inflation",
+     "label": "The spirits flow into the muscle and swell it, so that it shortens and pulls the part"
+    },
+    {
+     "code": "irradiation",
+     "label": "An intentional change passed through the spirits, like lighting, gives the muscle what it lacks to contract of itself"
+    },
+    {
+     "code": "explosion",
+     "label": "The spirits burst from the brain into the muscle like flame in a cannon"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ]
   },
   {
-   "id": "fish-coition", "theme": "life", "status": "persistent",
+   "id": "fish-coition",
+   "theme": "life",
+   "status": "persistent",
    "wording": "Do fishes couple, or does the male shed his milt on eggs already laid?",
-   "names": ["la: quomodo pisces generent", "la: lac", "la: coitus"],
-   "answers": [
-    {"code": "couple", "label": "They couple, as other egg-laying animals do"},
-    {"code": "milt-on-eggs", "label": "The female lays and the male pours his milt on the eggs"}
+   "names": [
+    "la: quomodo pisces generent",
+    "la: lac",
+    "la: coitus"
    ],
-   "drawn_from": ["1675-animals:open"]
+   "answers": [
+    {
+     "code": "couple",
+     "label": "They couple, as other egg-laying animals do"
+    },
+    {
+     "code": "milt-on-eggs",
+     "label": "The female lays and the male pours his milt on the eggs"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
   },
   {
-   "id": "imagination-offspring", "theme": "life", "status": "persistent",
+   "id": "imagination-offspring",
+   "theme": "life",
+   "status": "persistent",
    "wording": "Can a parent's imagination mark or change the offspring, as Jacob's sheep marked their young after the rods?",
-   "names": ["la: vires phantasiae", "la: signaturae foetuum"],
-   "expected_names": ["en: maternal impression"],
-   "answers": [
-    {"code": "yes", "label": "Yes"},
-    {"code": "no", "label": "No"}
+   "names": [
+    "la: vires phantasiae",
+    "la: signaturae foetuum"
    ],
-   "drawn_from": ["1675-animals:open"]
+   "expected_names": [
+    "en: maternal impression"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
   },
   {
-   "id": "nature-no-leap", "theme": "life", "status": "persistent",
+   "id": "nature-no-leap",
+   "theme": "life",
+   "status": "persistent",
    "wording": "Does nature pass from one kind of thing to another through middle kinds, without leaps?",
-   "names": ["la: ne ab uno extremo fieret saltus ad aliud", "la: amphibia"],
-   "expected_names": ["la: natura non facit saltus", "en: chain of being"],
-   "answers": [
-    {"code": "yes", "label": "Yes: extremes are joined by middle kinds, as the bat and the ostrich between birds and beasts"},
-    {"code": "no", "label": "No"}
+   "names": [
+    "la: ne ab uno extremo fieret saltus ad aliud",
+    "la: amphibia"
    ],
-   "drawn_from": ["1675-animals:open"]
+   "expected_names": [
+    "la: natura non facit saltus",
+    "en: chain of being"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: extremes are joined by middle kinds, as the bat and the ostrich between birds and beasts"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
   },
   {
-   "id": "sea-men", "theme": "life", "status": "persistent",
+   "id": "sea-men",
+   "theme": "life",
+   "status": "persistent",
    "wording": "Are there men of the sea, fishes in human form?",
-   "names": ["la: homines marini", "la: sirenes", "la: tritones"],
-   "answers": [
-    {"code": "yes", "label": "Yes: trustworthy reports have them seen in the Ocean"},
-    {"code": "no", "label": "No: they belong to fable"}
+   "names": [
+    "la: homines marini",
+    "la: sirenes",
+    "la: tritones"
    ],
-   "drawn_from": ["1675-animals:open"]
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: trustworthy reports have them seen in the Ocean"
+    },
+    {
+     "code": "no",
+     "label": "No: they belong to fable"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
   }
  ],
  "answers": {},
  "drawn_from": {
-  "air-breathing": ["1675-animals:common"],
-  "spontaneous-generation": ["1675-animals:dispute"],
-  "explanation-standard": ["1675-animals:why"],
-  "final-causes": ["1675-animals:why"],
-  "scripture-nature": ["1675-animals:why"]
+  "air-breathing": [
+   "1675-animals:common"
+  ],
+  "spontaneous-generation": [
+   "1675-animals:dispute"
+  ],
+  "explanation-standard": [
+   "1675-animals:why"
+  ],
+  "final-causes": [
+   "1675-animals:why"
+  ],
+  "scripture-nature": [
+   "1675-animals:why"
+  ]
  },
  "texts": [],
- "snapshot": "In data/snapshots.json, 1675 topic 'animals': status 'published <date> (site c. 1675, #animals)', and the sections confirmed on the images: Protestant German lands 'VIII.1-8 (pp. 1054-1127)'; Catholic German lands 'IV q. III (pp. 468-499, for the brutes) and its appendix a. II-IV (pp. 535-570; a. I and V and a. III on nutrition left to the human body)'; British Isles 'VII a. 17-22 (pp. 441-460)'. France stays blank (already in blank_cells). Add to boundary_notes: 'Animals: after plants and before man in all three. Sperling gives the brutes a book of their own and argues that they belong to physics, not to the physicians; Goudin puts them in an appendix to the sensitive soul, which treats the senses, and leaves man to the rational soul; Le Grand puts them after plants in his part on living things and leaves man's body and soul to Parts VIII and IX. Sperling's chapter on the sensitive soul and Goudin's q. III carry the senses (see the senses topic), and Goudin's appendix also carries the anatomy of the human body (see the human body).' Update the snapshot status line's count.",
+ "snapshot": "In data/snapshots.json, 1675 topic 'animals': status 'published <date> (site c. 1675, #animals)', and the sections confirmed on the images: Protestant German lands 'VIII.1-8 (pp. 1054-1127)'; Catholic German lands 'IV q. III (pp. 468-499, for the brutes) and its appendix a. II-IV (pp. 535-570; a. I and V and a. III on nutrition left to the human body)'; British Isles 'VII a. 17-22 (pp. 441-460)'. France stays blank (already in blank_cells). Add to boundary_notes: 'Animals: after plants and before man in all three. Sperling gives the brutes a book of their own and argues that they belong to physics, not to the physicians; Goudin puts them in an appendix to the sensitive soul, which treats the senses, and leaves man to the rational soul; Le Grand puts them after plants in his part on living things and leaves man's body and soul to Parts VIII and IX. Sperling's chapter on the sensitive soul and Goudin's q. III carry the senses (see the senses topic), and Goudin's appendix also carries the anatomy of the human body (see the human body).' Also change the 'body' topic's Catholic German section from 'IV q. 3 appendix, a. 3-5' to 'IV q. 3 appendix a. I (anatomy), a. III on nutrition and the making of blood, a. IV-V for man (generation, breathing, motion and sleep of animals as such are coded in the animals entry)' (split approved by Bruce 2026-12-08). Update the snapshot status line's count.",
  "home": "In entries/1675/home.html: switch the 'Animals and the souls of brutes' row to a 'Read the entry' link to #animals, and update the count in the status line.",
  "page_title": "Animals and the Souls of Brutes c. 1675",
  "cites": "",
