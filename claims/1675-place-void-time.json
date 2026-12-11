@@ -1638,9 +1638,35 @@
    "id": "1675-place-void-time-040",
    "question": "suction-cause",
    "text": "L",
-   "stance": "not_found",
+   "answer": "air-weight",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Le Grand's article on the motions referred to the flight of the void (Part IV, a. XIX, p. 209) was not read."
+   "statement": "No body moves of itself, but only when pushed by one that touches it; in these phenomena only the air touches the moved bodies, the air is heavy, and since there is no void every motion is in some way circular, so all the motions ascribed to the fear of the void come from some body driven from its place with force, which drives another, and so on.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "210",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n269/mode/1up",
+     "read_from": "image",
+     "section": "IV a. XIX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-air-020",
+     "kind": "premise",
+     "detail": "the air is heavy and presses the bodies it lies on",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-place-void-time-005",
+     "kind": "premise",
+     "detail": "there is no void, so every motion is circular",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-place-void-time-041",
@@ -2960,6 +2986,55 @@
    "stance": "not_found",
    "part": "why",
    "statement": "Not found in the pages read; Goudin's proofs on the continuum are from the nature of the indivisible, not from geometry."
+  },
+  {
+   "id": "1675-place-void-time-081",
+   "question": "suction-cause",
+   "text": "L",
+   "answer": "prevent-void",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "To say that water rises in Hero's fountain from the fear of a void that nature abhors is like answering that coals are brought to London from the north of England for fear of the cold, or that bakers bake for fear of hunger: such answers give a final cause where the efficient is asked. Nor can the flight of the void be even a final cause, since it is perpetual and water would then always rise, while in pumps and sucking siphons it stops at thirty-one and a half feet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "a final cause given for an efficient"
+    },
+    {
+     "kind": "experiment",
+     "detail": "pumps stop at 31 1/2 feet"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Hero of Alexandria",
+     "dates": "fl. c. 60",
+     "role": "reported",
+     "note": "Hero's fountain"
+    }
+   ],
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n268/mode/1up",
+     "read_from": "image",
+     "section": "IV a. XIX"
+    },
+    {
+     "page": "210",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n269/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "ob frigoris metum",
+    "from_image": true,
+    "tr": "for fear of the cold"
+   }
   }
  ]
 }
