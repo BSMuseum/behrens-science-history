@@ -1,0 +1,50 @@
+{
+  "entry": "1675-magic",
+  "made": { "date": "2026-12-10", "by": "Claude Opus 5.5" },
+  "read_before": [
+    "CONTRIBUTING.md",
+    "docs/charter.md (lines 1-80)",
+    "claims/README.md (lines 1-96)",
+    "data/snapshots.json (1675: texts, sigla, blank_cells, topic magic)",
+    "data/texts.json (sperling-institutiones-1664, sennert-epitome-1664)",
+    "data/questions.json (search for related questions)",
+    "proposals/1675-*.json on main and on the open branches entry/1675-senses, -body, -animals, -rational-soul (questions only)",
+    "claims/1675-*.json (claims on related questions: explanation-standard, action-at-distance, magnet-cause, magnet-uses, astrology-successes, storm-spirits, god-against-nature and others)",
+    "proposals/1675-generation.json (Sennert taken under clause 13)"
+  ],
+  "note": "Magic is a one-text topic: Sperling II.4. France and the Catholic German lands are clause 13 blanks; Le Grand has no section and Sennert's Epitome is next in line for Britain, not yet checked for a section on the topic. N is predicted in case it qualifies.",
+  "predictions": [
+    { "question": "explanation-standard", "text": "S", "stance": "holds", "answer": "forms-and-qualities", "p": 0.9, "why": "holds it in every 1675 topic so far; magic for him works through hidden powers of forms" },
+    { "question": "magnet-cause", "text": "S", "stance": "holds", "answer": "sympathy", "p": 0.6, "why": "holds it in the magnet entry; the magnet is the standard example of a natural wonder" },
+    { "question": "action-at-distance", "text": "S", "stance": "holds", "answer": "yes", "p": 0.55, "why": "granted it through a receptive medium in the magnet entry; sympathy at a distance is the core of natural magic" },
+    { "question": "magnet-uses", "text": "S", "stance": "rejects", "answer": "weapon-salve", "p": 0.55, "why": "the magnet entry expected the weapon-salve in II.4; a Lutheran professor more likely calls it vain or diabolical than defends it" },
+    { "question": "divining-rod", "text": "S", "stance": "not_taken_up", "p": 0.6, "why": "a mining question; more likely in the minerals book, which did not raise it" },
+    { "question": "god-against-nature", "text": "S", "stance": "holds", "answer": "above-not-against", "p": 0.6, "why": "already holds it; a magic chapter separates true miracles from the devil's wonders" },
+    { "question": "storm-spirits", "text": "S", "stance": "holds", "answer": "yes", "p": 0.6, "why": "holds it in meteors; storm-raising by witches is a standard case" },
+    { "question": "astrology-successes", "text": "S", "stance": "holds", "answer": "devil", "p": 0.6, "why": "already holds it for astrology; divination by demons belongs to diabolical magic" },
+    { "question": "judicial-astrology", "text": "S", "stance": "holds", "answer": "no", "p": 0.55, "why": "already holds it; may be repeated among the forbidden arts" },
+    { "question": "imagination-body", "text": "S", "stance": "holds", "answer": "through-spirits", "p": 0.5, "why": "fascination is usually explained by spirits or vapours from the eyes, not by the imagination acting directly" },
+    { "question": "imagination-offspring", "text": "S", "stance": "not_taken_up", "p": 0.55, "why": "belongs to generation rather than magic" },
+    { "question": "plant-sympathy", "text": "S", "stance": "holds", "answer": "sympathy", "p": 0.5, "why": "the vine and the cabbage are the stock example of sympathy and antipathy" },
+    { "question": "electric-cause", "text": "S", "stance": "not_taken_up", "p": 0.6, "why": "did not mention amber's drawing in the magnet entry" },
+    { "question": "influence-mode", "text": "S", "stance": "holds", "answer": "occult-qualities", "p": 0.5, "why": "holds it in astrology; may recur as a source of natural magic" },
+    { "question": "explanation-standard", "text": "N", "stance": "holds", "answer": "forms-and-qualities", "p": 0.85, "why": "holds it in generation; Sennert defended occult qualities flowing from forms" },
+    { "question": "magnet-cause", "text": "N", "stance": "holds", "answer": "sympathy", "p": 0.7, "why": "the magnet as the chief example of an occult quality" },
+    { "question": "action-at-distance", "text": "N", "stance": "holds", "answer": "yes", "p": 0.5, "why": "occult qualities act at a distance through a medium" },
+    { "question": "magnet-uses", "text": "N", "stance": "not_taken_up", "p": 0.5, "why": "the weapon-salve was argued in medical works more than in the Epitome" },
+    { "question": "imagination-body", "text": "N", "stance": "holds", "answer": "through-spirits", "p": 0.5, "why": "the physician's usual account of fascination" },
+    { "question": "god-against-nature", "text": "N", "stance": "not_taken_up", "p": 0.6, "why": "an epitome of physics; theology kept out" },
+    { "question": "storm-spirits", "text": "N", "stance": "not_taken_up", "p": 0.6, "why": "not expected in a section on occult qualities" }
+  ],
+  "expected": [
+    { "text": "Sperling divides magic into natural magic, which is lawful, and diabolical magic, which is forbidden; he may add artificial magic (machines and tricks)", "p": 0.85 },
+    { "text": "Sperling holds that sympathy and antipathy are real hidden qualities that flow from forms, and that natural magic is the knowledge of them", "p": 0.8 },
+    { "text": "Sperling holds that witches exist and work by a pact with the devil", "p": 0.75 },
+    { "text": "Sperling holds that the devil cannot work true miracles, only wonders by natural causes, speed or deception of the senses", "p": 0.75 },
+    { "text": "Sperling treats the changing of men into wolves or beasts as an illusion of the devil, not a real change", "p": 0.65 },
+    { "text": "Sperling cites Scripture (Pharaoh's magicians, the witch of Endor) as evidence that demonic magic is real", "p": 0.7 },
+    { "text": "Sperling treats the weapon-salve as superstitious or diabolical", "p": 0.5 },
+    { "text": "Sennert's Epitome has a section on occult qualities or sympathy that qualifies under clause 13 as the British text for magic", "p": 0.5 },
+    { "text": "The entry needs new questions on whether natural magic is lawful, whether witches and their pacts are real, what the devil can do in nature, and whether transformations are real", "p": 0.85 }
+  ]
+}
