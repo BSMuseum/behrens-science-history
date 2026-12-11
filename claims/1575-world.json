@@ -24,7 +24,7 @@
    "date": "2026-12-11",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "Two regional texts. The Catholic German and Iberian cells are blank under R1 clauses 11 and 13: neither Toledo nor Soto printed a commentary on De caelo (Toledo's companion commentaries are on the logic, De generatione and De anima; Soto's on the logic), and no other course in either count qualifies. Read: Titelmans, Compendium Book VII, preface and chs. I-VIII, pp. 165-180 (Lyon 1574), the world taken as a whole up to the chapter on how the heavenly region differs from the elementary (ch. IX, p. 180, left to the heavens topic); pp. 165 and 168-179 read from the images, pp. 166-167 and 180 in the machine-read text. Melanchthon, Initia doctrinae physicae Book I, 'Quid est mundus?' to the end of 'An sit aeternus mundus', pp. 58-73 (Wittenberg 1575), wholly from the images; 'Divisio corporum simplicium' (pp. 73-74, whether the heaven is of elementary matter) is left to the heavens topic. read_from: 'image' where Claude read the page image, 'ocr' where only machine-read text was used. Every quotation is from an image.",
+  "coverage": "Three regional texts. The Catholic German cell is blank under R1 clauses 11 and 13: Toledo printed no commentary on De caelo (his companion commentaries are on the logic, De generatione and De anima) and no other course in the count qualifies. Soto, who fills Britain's slot under clause 8, has no section and no companion volume on the world, so under clause 13 as amended for fallback slots (R1 v9, plan PR #61) the cell passes to the runner-up of the clause 8 tie, Valerius. Read: Titelmans, Compendium Book VII, preface and chs. I-VIII, pp. 165-180 (Lyon 1574), the world taken as a whole up to the chapter on how the heavenly region differs from the elementary (ch. IX, p. 180, left to the heavens topic); pp. 165 and 168-179 read from the images, pp. 166-167 and 180 in the machine-read text. Valerius, Physicae, chs. VII-VIII, pp. 15-18 (Antwerp 1575), wholly from the images, with the end of ch. VI on time (p. 15); ch. IX, the parts of the world and the heaven, is left to the heavens. Melanchthon, Initia doctrinae physicae Book I, 'Quid est mundus?' to the end of 'An sit aeternus mundus', pp. 58-73 (Wittenberg 1575), wholly from the images; 'Divisio corporum simplicium' (pp. 73-74, whether the heaven is of elementary matter) is left to the heavens topic. read_from: 'image' where Claude read the page image, 'ocr' where only machine-read text was used. Every quotation is from an image.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-11",
@@ -37,12 +37,33 @@
    "text": "titelmans-compendium-1574",
    "parts": "Book VII, 'De coelo et mundo', preface and chs. I-VIII, pp. 165-180 (Lyon 1574, IA bub_gb_zXe9TG_l4iIC, /page/n = page - 1)"
   },
+  "V": {
+   "text": "valerius-physicae-1575",
+   "parts": "Chs. VII, 'De mundi ortu', and VIII, 'De mundi natura & motu', pp. 15-18 (Antwerp: Plantin, 1575; MDZ bsb11104792, canvas = page), read from the images. Fills the slot of the clause 8 fallback (Britain, given to Iberia) for this topic under clause 13 as amended (R1 v9), Soto having no section on it"
+  },
   "M": {
    "text": "melanchthon-initia-1575",
    "parts": "Book I, 'Quid est mundus?' to 'An sit aeternus mundus, an vero coeperit, & an sit corruptibilis', pp. 58-73 (MDZ bsb11273497, canvas = page + 16), read from the images"
   }
  },
  "placement": [
+  {
+   "text": "V",
+   "where": "Chapters VII-VIII of a single book of 63 chapters, after the principles, causes, motion, the infinite, place, void and time (chs. I-VI). Having treated the principles, Valerius turns to the things that arise from them, simple and compound, and since he will treat the whole world, he first asks the old question whether it is eternal or arose at some time; the parts of the world and the heaven follow in ch. IX, the elementary region in ch. XI",
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=15",
+     "read_from": "image",
+     "section": "ch. VII"
+    }
+   ],
+   "quote": {
+    "orig": "& quoniam de vniuerso mundo tractabimus; primùm illud videamus, quod olim solet quæri, Sit ne mundus æternus, an aliquo tempore ortus",
+    "translation": "and since we shall treat the whole world, let us first see what used to be asked of old: whether the world is eternal, or arose at some time",
+    "from_image": true
+   }
+  },
   {
    "text": "T",
    "where": "Book VII of twelve, 'De coelo et mundo', after meteors in Book VI. Its preface says that, the principles, causes, motion, the infinite, place, void and time, generation and corruption and the meteors being settled, it remains to treat the disposition of the whole universe and the situation of its parts, then the heavenly orbs, the sun and the moon. Chapters I-VIII take the world as a whole, the order of the elements and the earth's rest, roundness and smallness; the heavens follow from ch. IX",
@@ -2002,6 +2023,813 @@
     "translation": "we judge it honourable to compare philosophy with the heavenly sayings",
     "from_image": true
    }
+  },
+  {
+   "id": "1575-world-052",
+   "question": "world-origin",
+   "text": "V",
+   "answer": "created",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The Christians learned from Genesis that Plato and Aristotle erred: Moses writes that heaven and earth and all they contain were made by God, and St John that all things were made through him.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis; John 1"
+    }
+   ],
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=15",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    },
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    }
+   ],
+   "quote": {
+    "orig": "in quibus Moses scribit cælum & terram atque omnia his comprehensa à Deo condita esse",
+    "translation": "in which Moses writes that heaven and earth and everything contained in them were made by God",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-053",
+   "question": "world-origin",
+   "text": "V",
+   "answer": "eternal",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "Plato thinks the world was made by God but from eternity and will be eternal; Aristotle denies it was made and tries to confirm with arguments that it is eternal; both erred.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=15",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    },
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-054",
+   "question": "world-beginning",
+   "text": "V",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The Christian religion, 'which alone is the teacher of truth', teaches that God made the world together with time, when there was neither world nor time but eternity, and that time began with the world; Aristotle wrongly thought time eternal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "the Christian religion"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=15",
+     "read_from": "image",
+     "section": "ch. VI, on time"
+    }
+   ],
+   "quote": {
+    "orig": "doceat Deum mundum simul cum tempore condidisse tum, cùm nec mundus erat nec tempus, sed æternitas",
+    "translation": "teaches that God made the world together with time, at a time when there was neither world nor time, but eternity",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-055",
+   "question": "beginning-provable",
+   "text": "V",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "That the world is not eternal can be proved by reason too: if the world is bodily it is made of matter and form and so composite; it could not make itself, since nothing makes itself, so it was made by another; and not from eternity, since whatever is made must be made in some change of time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a composite cannot make itself; whatever is made is made in a change of time"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    }
+   ],
+   "quote": {
+    "orig": "Quod ipsum ratione quoque probari potest",
+    "translation": "Which can also be proved by reason",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-056",
+   "question": "world-end",
+   "text": "V",
+   "answer": "renewed",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "As Scripture proves the world was made, so there is no doubt that it will perish, or rather be changed, as Christ says in Luke: 'Heaven and earth shall pass away, but my words shall not pass away.'",
+   "confidence": {
+    "level": "certain",
+    "printed": "dubium non est",
+    "translation": "there is no doubt"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Luke 21:33"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    }
+   ],
+   "quote": {
+    "orig": "ita & interiturum, seu potiùs mutandum esse, dubium non est",
+    "translation": "so there is no doubt that it will perish, or rather be changed",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-057",
+   "question": "plurality-of-worlds",
+   "text": "V",
+   "answer": "one",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The philosophers rightly proved that the world is one, finite, globe-shaped and moving in a circle that begins from itself and returns into itself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the philosophers' proofs"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    },
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Philosophi quoque mundum vnum esse rectè probauerunt",
+    "translation": "The philosophers also rightly proved that the world is one",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-058",
+   "question": "world-bounds",
+   "text": "V",
+   "answer": "finite",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The world is finite, as the philosophers rightly proved.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the philosophers"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    },
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-059",
+   "question": "world-figure",
+   "text": "V",
+   "answer": "sphere",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The world is round: the very form of the heaven declares it, and voyages, the motions of the stars and the eclipses of the sun and moon have found it so.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "navigation, the stars' motions, eclipses"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Rotundum esse forma ipsa cæli declarat",
+    "translation": "The very form of the heaven declares that it is round",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-060",
+   "question": "world-soul",
+   "text": "V",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Plato and Aristotle say the world is animate, Plato because a soul spread round the whole world moves, warms and guards everything, Aristotle because the heavenly orbs move of themselves and rule the things below; Democritus and Epicurus deny it. Scripture teaches that the whole world lacks a soul and needs none, since God's providence rules even the smallest things, even the sparrows (Matthew 10).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Matthew 10, the sparrows"
+    },
+    {
+     "kind": "refutation",
+     "detail": "Plato's and Aristotle's reasons reported and rejected"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460-c. 370 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Epicurus",
+     "dates": "341-270 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Sed falsam esse eorum sententiam sacræ litteræ docent",
+    "translation": "But Holy Scripture teaches that their opinion is false",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-061",
+   "question": "world-soul",
+   "text": "T",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the world chapters.",
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC/page/n167/mode/1up",
+     "read_from": "image",
+     "section": "VII, ch. II"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-062",
+   "question": "world-soul",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the world chapters.",
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497?page=75",
+     "read_from": "image",
+     "section": "I, De mundo"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-063",
+   "question": "heavens-matter",
+   "text": "V",
+   "answer": "same",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The philosophers said the heaven is a fifth nature different from the elementary, made of a most excellent and eternal form; but Moses makes it easy to see that all parts of the whole world have the same nature, since he says heaven and earth were made by God at the very beginning, without the elements separated: what was then confused was set in order, each part in its place, so that the farther a thing is from the earth the purer its nature, and above the elementary region all is purest and subject to no change.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis: heaven and earth made together at the beginning"
+    }
+   ],
+   "persons": [],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Sed ex Mose facilè intelligi potest, eandem esse omnium totius mundi partium naturam",
+    "translation": "But from Moses it can easily be understood that all the parts of the whole world have the same nature",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-064",
+   "question": "heavens-matter",
+   "text": "T",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Treated in Book VII, ch. IX, on how the heavenly region differs from the elementary, which is left to the heavens entry.",
+   "cites": [
+    {
+     "page": "180",
+     "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC/page/n179/mode/1up",
+     "read_from": "ocr",
+     "section": "VII, ch. IX"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-065",
+   "question": "heavens-matter",
+   "text": "M",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Treated in 'Divisio corporum simplicium', pp. 73-74, which is left to the heavens entry.",
+   "cites": [
+    {
+     "page": "74",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497?page=90",
+     "read_from": "image",
+     "section": "I, Divisio corporum simplicium"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-066",
+   "question": "earth-centre",
+   "text": "V",
+   "answer": "centre",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The earth stands in the middle of the universe, which is called the centre, where all heavy things tend, since it is the heaviest.",
+   "confidence": {
+    "level": "certain",
+    "printed": "dubium non est",
+    "translation": "there is no doubt"
+   },
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Terram autem immotam consistere in vniuersi medio, quod centrum dicitur, quò grauia omnia tendunt, cùm sit ea grauissima, dubium non est",
+    "translation": "But there is no doubt that the earth stands unmoved in the middle of the universe, which is called the centre, where all heavy things tend, since it is the heaviest",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-067",
+   "question": "earth-motion",
+   "text": "V",
+   "answer": "at-rest",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The heaven turns perpetually with an untiring and even course, carrying all the elements with it except the earth alone, which does not move; this is confirmed by sure arguments and, being proved by Scripture ('the earth standeth', Ecclesiastes 1), must be undoubted by all.",
+   "confidence": {
+    "level": "certain",
+    "printed": "indubitata omnibus esse debet",
+    "translation": "must be undoubted by all"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Ecclesiastes 1"
+    },
+    {
+     "kind": "observation",
+     "detail": "the turning of the fixed stars"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Hæc sententia quoniam sacris litteris comprobatur, indubitata omnibus esse debet",
+    "translation": "This opinion, since it is proved by Holy Scripture, must be undoubted by all",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1575-world-066",
+     "kind": "premise",
+     "detail": "the centre, where heavy things tend, is the earth's proper place",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-068",
+   "question": "earth-motion",
+   "text": "V",
+   "answer": "turns-daily",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "Some have thought that the heaven stands still and the earth moves; their opinion is false and it is not especially necessary to refute it. If the heaven stood still, the fixed stars would stand still too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the turning of the fixed stars"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "quorum sententiam falsam præsertim refutare non est necesse",
+    "translation": "whose false opinion it is not especially necessary to refute",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-069",
+   "question": "earth-support",
+   "text": "V",
+   "answer": "own-weight",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The earth rests in the middle because it is the heaviest and the centre is where heavy things tend: this is its proper place, and if it moved from it, it would have to go into a place not its own.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "natural place of the heaviest body"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "Hic enim proprius est eius locus; è quo si moueatur, in alienum cedat necesse est",
+    "translation": "For this is its own place; if it were moved from it, it would have to give way into another's",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1575-world-066",
+     "kind": "premise",
+     "detail": "the centre is where all heavy things tend",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-070",
+   "question": "scripture-nature",
+   "text": "V",
+   "answer": "authority",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The Christian religion 'alone is the teacher of truth'; Genesis shows the philosophers erred on the world's making and on the heaven's nature, Scripture refutes the world soul, and the earth's rest, being proved by Scripture, must be undoubted.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=15",
+     "read_from": "image",
+     "section": "ch. VI, on time"
+    },
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=16",
+     "read_from": "image",
+     "section": "ch. VII, De mundi ortu"
+    },
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ],
+   "quote": {
+    "orig": "religio Christiana, quæ sola veritatis magistra est",
+    "translation": "the Christian religion, which alone is the teacher of truth",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1575-world-071",
+   "question": "world-for-man",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-072",
+   "question": "earth-point",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-073",
+   "question": "earth-figure",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-074",
+   "question": "four-elements",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII; the elementary region is ch. XI, not read for this entry.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-075",
+   "question": "fire-sphere",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII; the elementary region is ch. XI, not read for this entry.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-076",
+   "question": "elemental-fire-unseen",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-077",
+   "question": "mountains-origin",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-078",
+   "question": "elements-order-cause",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not taken up in chs. VII-VIII; the elementary region is ch. XI, not read for this entry.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-079",
+   "question": "dry-land-cause",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-080",
+   "question": "earth-water-globe",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-081",
+   "question": "earth-age",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
+  },
+  {
+   "id": "1575-world-082",
+   "question": "world-ageing",
+   "text": "V",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in chs. VII-VIII.",
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=17",
+     "read_from": "image",
+     "section": "ch. VIII, De mundi natura & motu"
+    }
+   ]
   }
  ]
 }
