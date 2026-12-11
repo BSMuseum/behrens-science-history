@@ -1,0 +1,250 @@
+{
+ "questions": [
+  {
+   "id": "chance-exists",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Does anything in nature or in human affairs happen by chance or fortune?",
+   "names": [
+    "la: casus",
+    "la: fortuna",
+    "la: a casu fieri"
+   ],
+   "answers": [
+    {
+     "code": "some",
+     "label": "Some things do, rarely and beside the intention of a cause acting for an end; not all things"
+    },
+    {
+     "code": "all",
+     "label": "Everything, the world itself included, arises by chance (Democritus, Epicurus)"
+    },
+    {
+     "code": "none",
+     "label": "Nothing: every effect has a cause by itself, and fortune is a mere name"
+    }
+   ],
+   "drawn_from": [
+    "1575-causes:common"
+   ]
+  },
+  {
+   "id": "contingency",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Do some things in nature or in human action happen contingently, so that they could have turned out otherwise?",
+   "names": [
+    "la: contingentia",
+    "la: necessitas physica",
+    "la: libertas voluntatis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: some causes can fail or be hindered, and the will is free"
+    },
+    {
+     "code": "no",
+     "label": "No: all things, the will's acts included, happen of necessity by the linking of causes"
+    }
+   ],
+   "drawn_from": [
+    "1575-causes:common"
+   ]
+  },
+  {
+   "id": "divine-concurrence",
+   "theme": "method",
+   "status": "persistent",
+   "parent": "second-causes",
+   "wording": "When a created thing acts, does God act together with it immediately in that action, or does he only give and keep its powers?",
+   "names": [
+    "la: concursus Dei",
+    "la: Deus concurrit immediate",
+    "la: causa prima"
+   ],
+   "answers": [
+    {
+     "code": "immediate",
+     "label": "God concurs immediately with every second cause in every action"
+    },
+    {
+     "code": "conserves-only",
+     "label": "God gives and keeps the powers; the creature then acts by itself (Durandus)"
+    }
+   ],
+   "drawn_from": [
+    "1575-causes:common"
+   ]
+  },
+  {
+   "id": "necessity-source",
+   "theme": "method",
+   "status": "persistent",
+   "parent": "nature-ends",
+   "wording": "Where does the necessity in natural things come from: from their matter or from their end?",
+   "names": [
+    "la: necessarium ex suppositione",
+    "la: necessitas ex fine"
+   ],
+   "answers": [
+    {
+     "code": "end",
+     "label": "The matter is necessary, but the reason of the necessity is taken from the end"
+    },
+    {
+     "code": "matter",
+     "label": "From the matter alone: things are as they are because their matter makes them so"
+    }
+   ],
+   "drawn_from": [
+    "1575-causes:common"
+   ]
+  },
+  {
+   "id": "brute-ends",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "nature-ends",
+   "wording": "How do brute animals, such as the swallow building its nest, reach their ends?",
+   "names": [
+    "la: instinctus naturae",
+    "la: aestimativa",
+    "la: phantasia"
+   ],
+   "answers": [
+    {
+     "code": "estimative",
+     "label": "By a power (phantasy, estimative) by which they perceive without reasoning what suits or harms them"
+    },
+    {
+     "code": "instinct",
+     "label": "By a natural inclination that is no knowledge, as a heavy body tends to the centre, directed by God who knows the end"
+    },
+    {
+     "code": "foreknowledge",
+     "label": "By an inborn foreknowledge of their ends"
+    },
+    {
+     "code": "understanding",
+     "label": "By understanding and art"
+    },
+    {
+     "code": "memory",
+     "label": "By memory of what they did before"
+    }
+   ],
+   "drawn_from": [
+    "1575-causes:dispute"
+   ]
+  },
+  {
+   "id": "monster-intended",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "monster-nature",
+   "wording": "Are monsters intended, by nature or by any cause?",
+   "names": [
+    "la: an natura intendat monstra",
+    "la: monstrum",
+    "la: prodigium"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: they are beside nature's intention, by accident only"
+    },
+    {
+     "code": "by-universal-causes",
+     "label": "By accident in respect of the particular begetter, but intended by the universal causes (the heavens), given the matter"
+    },
+    {
+     "code": "for-signification",
+     "label": "Some are born by an order of nature, or sent, to signify coming events"
+    },
+    {
+     "code": "for-beauty",
+     "label": "Intended by themselves, for the variety and beauty of the universe"
+    }
+   ],
+   "drawn_from": [
+    "1575-causes:dispute"
+   ]
+  }
+ ],
+ "answers": {
+  "nature-definition": [
+   {
+    "code": "substance",
+    "label": "The substance itself, made of matter and form, acting by its own force; in the physicians' words, the whole substance and its temperament"
+   }
+  ],
+  "monster-nature": [
+   {
+    "code": "against-kind",
+    "label": "A thing born with a form departing from the figure of its kind, without calling it a failure of nature's aim (many by chance from the flow of matter, some as signs)"
+   }
+  ]
+ },
+ "drawn_from": {
+  "art-nature": [
+   "1575-causes:place"
+  ],
+  "cause-definition": [
+   "1575-causes:common"
+  ],
+  "causes-number": [
+   "1575-causes:common"
+  ],
+  "explanation-standard": [
+   "1575-causes:common"
+  ],
+  "fate-exists": [
+   "1575-causes:common"
+  ],
+  "fate-necessity": [
+   "1575-causes:common"
+  ],
+  "final-causes": [
+   "1575-causes:common"
+  ],
+  "fortune-chance": [
+   "1575-causes:common"
+  ],
+  "fortune-god": [
+   "1575-causes:common"
+  ],
+  "monster-nature": [
+   "1575-causes:common"
+  ],
+  "monster-usual": [
+   "1575-causes:common"
+  ],
+  "nature-definition": [
+   "1575-causes:dispute"
+  ],
+  "nature-ends": [
+   "1575-causes:common"
+  ],
+  "physics-and-metaphysics": [
+   "1575-causes:place"
+  ],
+  "second-causes": [
+   "1575-causes:common"
+  ],
+  "stars-sublunar": [
+   "1575-causes:common"
+  ],
+  "stars-will": [
+   "1575-causes:common"
+  ],
+  "world-for-man": [
+   "1575-causes:common"
+  ]
+ },
+ "snapshot": "1575 topic causes: status 'published <merge date>'; sections confirmed on the images: France 'II, De causis rerum naturalium, chs. I-XXVII (pp. 41-68)', with I, chs. II-III (pp. 12-13) for the definition of nature; Protestant German lands 'I, De contingentia (pp. 46-57); II, De re naturali to De caussis (pp. 208-243), De fato (pp. 253-281), De caussa finali (pp. 282-288), De monstris (pp. 289-296)' (the planned pp. 45-57 kept: the chapter text begins on p. 46, the heading not checked on the image; De stellis, pp. 244-252, left to influence-stars); Catholic German lands 'Phys. II, q. I-XIV (fol. 46r-77r)'; Iberia 'Quaest. Phys. II, q. I-VI (fol. 29v-46v)'. Snapshot status line: one more topic published.",
+ "texts_notes": "toledo-physica-1579: MDZ bsb00014718, Physics II: canvases 112-121 repeat one opening (the same two pages photographed five times), and the printed folio numbers skip 47 (canvas 95 = fol. 46r, 97 = 48r); read from the images: canvas 110 = 54v, 126 = 58v, 132 = 60v, 133 = 61r, 141 = 66r, 143 = 67r, 147 = 69r, 149 = 70r, 155 = 73r, 158 = 74v, 159 = 75r, 160 = 75v; Physics II ends on canvas 163 (fol. 77r) with the imprimatur of 16 July 1572. soto-physicorum-1582: IA ARes312112, the questions on Physics II run fol. 29v-46v at fol. = n/2 + 1 (even n rectos; checked on the images at n58 = 30r, n70 = 36r, n78 = 40r, n84 = 43r, n86 = 44r, n88 = 45r, n90 = 46r); the running head of fol. 42v misprints 'Super tertium Physicorum'. melanchthon-initia-1575: MDZ bsb11273497, canvas = page + 16 also for pp. 46-57 and 208-296 (checked on the images at pp. 47, 50, 54, 210, 215, 230, 237, 238, 241, 255, 279, 285, 287, 292, 294); p. 211 is misprinted 210. titelmans-compendium-1574: IA bub_gb_zXe9TG_l4iIC, /page/n = page - 1 also for pp. 41-67 (checked at pp. 41, 59-61, 64, 66, 67).",
+ "home": "In entries/1575/home.html, the causes row: link the entry ('Read the entry'); status line: one more topic published.",
+ "page_title": "Nature, Causes, Chance and Fate c. 1575",
+ "notes": "Sigla as in PRs #55 and #56: T Titelmans, M Melanchthon, To Toledo, S Soto. Folio citations are written as page '61r' etc. One Titelmans claim (nature-definition) cites Book I, outside the assigned section, as Bruce allowed for the 1675 human body entry (PR #47). PR #55 proposes 'prodigies' (do prodigies foretell coming changes?); this entry codes Melanchthon's signifying monsters under the narrower new question monster-intended instead, so the two do not clash. Melanchthon's 'De temperamentis et stellis' (pp. 244-252) lies between his causes and his fate and is left to the influence-stars entry; his 'De fato' (pp. 253-281) turns largely into astrology and is coded here only for fate, the stars and the will."
+}
