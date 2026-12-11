@@ -19,11 +19,14 @@ def main(dry):
     ts = {t["id"] for t in Td["texts"]}
     files = sorted(f for f in os.listdir(PD) if f.endswith(".json")) if os.path.isdir(PD) else []
     errs, done = [], []
-    for fn in files:
-        P = json.load(open(os.path.join(PD, fn)))
+    props = [(fn, json.load(open(os.path.join(PD, fn)))) for fn in files]
+    # New questions first, from every file, so a proposal may point (answers, drawn_from)
+    # at a question that another proposal in the same merge pass adds.
+    for fn, P in props:
         for q in P.get("questions", []):
             if q["id"] in qs: errs.append(f"{fn}: question {q['id']} already exists")
             else: qs[q["id"]] = q; Qd["questions"].append(q)
+    for fn, P in props:
         for qid, ans in P.get("answers", {}).items():
             if qid not in qs: errs.append(f"{fn}: answers for unknown question {qid}"); continue
             have = {a["code"] for a in qs[qid].setdefault("answers", [])}
