@@ -95,48 +95,70 @@ def M(page, leaf, rf="unknown", section=None):  # Martin, The Philosophical Gram
     if section: c["section"] = section
     return c
 
-# c. 1675 texts (offsets read from the page images, 2026-11-22)
-def RO(page, rf="unknown", section=None):  # Rohault, Traite de physique, Paris 1675, vol. 1 (MDZ bsb10131888); canvas = page + 40 (pp. 291-342)
-    c = {"page": str(page), "url": f"{MDZ}bsb10131888?page={_first(page) + 40}", "read_from": rf}
+# c. 1675 texts. Offsets read from the page images by the 1675 entries (2026-11-22 to 2026-12-10; the merge pass of
+# 2026-12-10 gathered the ranges the entries reported). Each helper raises outside its checked ranges rather than guess:
+# for a page outside them, read the page image and add the range here. Details are in data/texts.json, scans[].offset.
+
+def _ranged(name, p, ranges):
+    off = next((o for lo, hi, o in ranges if lo <= p <= hi), None)
+    if off is None:
+        raise ValueError(f"{name}: no offset recorded for p. {p}; read the image and add the range to tools/cites.py")
+    return p + off
+
+def _cite(page, url, rf, section, vol=None):
+    c = {"page": str(page), "url": url, "read_from": rf}
+    if vol: c = {"vol": vol, **c}
     if section: c["section"] = section
     return c
 
-def SP(page, rf="unknown", section=None):  # Sperling, Institutiones physicae, Wittenberg 1664 (MDZ bsb11273836); canvas = page + 18 (pp. 495-526; p. 518 is misprinted 418; pp. 568-598 checked for the water entry)
-    c = {"page": str(page), "url": f"{MDZ}bsb11273836?page={_first(page) + 18}", "read_from": rf}
-    if section: c["section"] = section
-    return c
+# Rohault, Traite de physique, Paris 1675, vol. 1 (MDZ bsb10131888): canvas = page + 40 (pp. 29-397); two plates at
+# canvases 438-439, then + 42 (pp. 398-418).
+ROHAULT1 = [(29, 397, 40), (398, 418, 42)]
+def RO(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10131888?page={_ranged('RO', _first(page), ROHAULT1)}", rf, section)
 
-def GO(page, rf="unknown", section=None):  # Goudin, Philosophia, Cologne 1681, t. 3 (MDZ bsb11110404); canvas = page + 20 (pp. 91-104), + 24 after the plates (pp. 105-110)
-    p = _first(page)
-    c = {"page": str(page), "url": f"{MDZ}bsb11110404?page={p + (20 if p <= 104 else 24)}", "read_from": rf}
-    if section: c["section"] = section
-    return c
+# Rohault vol. 2 (MDZ bsb10131889): canvas = page + 4 (pp. 3-295); canvases 300-301 inserted (a plate and a fragment
+# of p. 297), so + 6 (pp. 296-343); Part IV, on the animate body, + 8 (pp. 345-422).
+ROHAULT2 = [(3, 295, 4), (296, 343, 6), (345, 422, 8)]
+def RO2(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10131889?page={_ranged('RO2', _first(page), ROHAULT2)}", rf, section, vol="2")
+RO4 = RO2  # added with the human body entry (tools/cites-body.py, folded in 2026-12-10)
 
-def LG(page, rf="unknown", section=None):  # Le Grand, Institutio philosophiae, London 1675 (IA bub_gb_hXF3IYaUJc4C); /page/n = page + 55 (Part II, pp. 90-92), + 59 (pp. 165-285), + 60 (pp. 510-512)
-    p = _first(page)
-    off = 55 if 90 <= p <= 92 else 59 if p < 500 else 60
-    c = {"page": str(page), "url": f"{IA}bub_gb_hXF3IYaUJc4C/page/n{p + off}/mode/1up", "read_from": rf}
-    if section: c["section"] = section
-    return c
+# Sperling, Institutiones physicae, Wittenberg 1664 (MDZ bsb11273836): canvas = page + 18 (pp. 27-1162). The scan
+# repeats the last leaves: pp. 1155-1162 appear again 24 canvases on (e.g. p. 1158 at canvases 1176 and 1200, p. 1162
+# at 1180 and 1204), so links at + 42 there (the world entry's) are also right.
+SPERLING = [(27, 1162, 18)]
+def SP(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb11273836?page={_ranged('SP', _first(page), SPERLING)}", rf, section)
 
-# Added with the 1675 water entry (2026-11-22; offsets read from the page images: strips of pp. 140-282, 568-598, 122-132, 273-285, 340-365)
-def RO2(page, rf="unknown", section=None):  # Rohault, Traite de physique, Paris 1675, vol. 2 (MDZ bsb10131889); canvas = page + 4 (pp. 140-282)
-    c = {"vol": "2", "page": str(page), "url": f"{MDZ}bsb10131889?page={_first(page) + 4}", "read_from": rf}
-    if section: c["section"] = section
-    return c
+# Goudin, Philosophia, Cologne 1681, t. 3 (MDZ bsb11110404): canvas = page + 12 (pp. 1-45); pp. 46-92 drift (running
+# heads repeat and plates intervene: see texts.json), so give the canvas by hand there; + 20 (pp. 93-104); four plates
+# at canvases 125-128, then + 24 (pp. 105-256); a folding plate of the winds at canvases 281-282, then + 26
+# (pp. 257-602). GO2 and GO3 (tools/cites-generation.py, folded in 2026-12-10) are the same helper; GO2's old
+# + 26 above p. 134 was wrong for pp. 135-256.
+GOUDIN3 = [(1, 45, 12), (93, 104, 20), (105, 256, 24), (257, 602, 26)]
+def GO(page, rf="unknown", section=None, canvas=None):
+    n = canvas if canvas else _ranged("GO", _first(page), GOUDIN3)
+    return _cite(page, f"{MDZ}bsb11110404?page={n}", rf, section)
+GO2 = GO3 = GO
 
-def GO2(page, rf="unknown", section=None):  # Goudin t. 3, later pages: canvas = page + 24 (pp. 105-134), + 26 (pp. 270-290)
-    p = _first(page)
-    off = 20 if p <= 104 else 24 if p <= 134 else 26
-    c = {"page": str(page), "url": f"{MDZ}bsb11110404?page={p + off}", "read_from": rf}
-    if section: c["section"] = section
-    return c
+# Le Grand, Institutio philosophiae, London 1675 (IA bub_gb_hXF3IYaUJc4C): /page/n = page + 55 (Part II, pp. 90-92),
+# + 59 (pp. 138-288), + 60 (pp. 289-586). The step lies between pp. 287 and 292 (taken at 289, as the system entry
+# did); the IA page_numbers.json and the hOCR index give + 59 throughout, which is wrong from there on. p. 211 is
+# missing from the scan (n270 repeats p. 203). LG2 is the same helper.
+LEGRAND = [(90, 92, 55), (138, 288, 59), (289, 586, 60)]
+def LG(page, rf="unknown", section=None):
+    n = _ranged("LG", _first(page), LEGRAND)
+    return _cite(page, f"{IA}bub_gb_hXF3IYaUJc4C/page/n{n}/mode/1up", rf, section)
+LG2 = LG
 
-def LG2(page, rf="unknown", section=None):  # Le Grand, Part VI: /page/n = page + 60 (pp. 340-365, read from the images)
-    p = _first(page)
-    c = {"page": str(page), "url": f"{IA}bub_gb_hXF3IYaUJc4C/page/n{p + 60}/mode/1up", "read_from": rf}
-    if section: c["section"] = section
-    return c
+# Sennert, Epitome naturalis scientiae, Oxford 1664 (IA, Early English Books scan): /page/n = page + 11 (to p. 200),
+# + 12 (pp. 201-236; a folding plate of the winds bound in at n212). British text for generation c. 1675.
+SENNERT_IA = "bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664"
+SENNERT = [(198, 200, 11), (201, 236, 12)]
+def SE(page, rf="unknown", section=None):
+    n = _ranged("SE", _first(page), SENNERT)
+    return _cite(page, f"{IA}{SENNERT_IA}/page/n{n}/mode/1up", rf, section)
 
 # Goudin t. 2 (physics part 1), Bologna 1686 (Longi), IA bub_gb_D2e2JGtx1rwC, read under R1 clause 6 in place of
 # the Cologne 1681 t. 2 (not found). Added with the 1675 matter-form, causes, place-void-time and motion entries
