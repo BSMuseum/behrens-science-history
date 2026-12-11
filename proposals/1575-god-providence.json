@@ -1,0 +1,323 @@
+{
+ "questions": [
+  {
+   "id": "god-provable",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can natural reason show that there is a God?",
+   "names": [
+    "la: demonstrationes de Deo",
+    "la: noticia naturalis quod sit Deus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: there are demonstrations from nature, or from motion, that there is a God"
+    },
+    {
+     "code": "faith-only",
+     "label": "No: it is known by faith alone"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:common"
+   ]
+  },
+  {
+   "id": "god-body",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Is God a body?",
+   "names": [
+    "la: Deum non esse corpus",
+    "la: incorporeus, impartibilis"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: God is without body, parts or magnitude"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:common"
+   ]
+  },
+  {
+   "id": "god-power-infinite",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Is the power of the first cause without limit?",
+   "names": [
+    "la: infinitae potentiae",
+    "la: virtutis infinitae"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: of infinite power"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "coding": "Code yes where the text makes the first cause's power infinite in vigour or intensity, not only in lasting.",
+   "drawn_from": [
+    "1575-god-providence:common"
+   ]
+  },
+  {
+   "id": "god-free",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Does God act freely, or by a necessity of his nature?",
+   "names": [
+    "la: agens liberrimum",
+    "la: causa libera",
+    "la: ex necessitate naturae"
+   ],
+   "answers": [
+    {
+     "code": "free",
+     "label": "Freely: he could have done otherwise, or not acted"
+    },
+    {
+     "code": "necessity",
+     "label": "By a necessity of his nature"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:common"
+   ]
+  },
+  {
+   "id": "god-one",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Is there more than one God?",
+   "answers": [
+    {
+     "code": "one",
+     "label": "One God, the one first cause"
+    },
+    {
+     "code": "many",
+     "label": "Many gods"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:dispute"
+   ]
+  },
+  {
+   "id": "providence",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Does God govern the world and care for human affairs?",
+   "names": [
+    "la: prouidentia",
+    "la: gubernatio"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: he sees, keeps and governs all things and cares for mankind"
+    },
+    {
+     "code": "no",
+     "label": "No: all comes about by chance, or God takes no care of it"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:dispute"
+   ]
+  },
+  {
+   "id": "god-beyond-second-causes",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can God act apart from the second causes, or hinder them?",
+   "names": [
+    "la: caussae secundae"
+   ],
+   "parent": "second-causes",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: God is not bound to the second causes"
+    },
+    {
+     "code": "no",
+     "label": "No: he can act only as the second causes act"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:dispute"
+   ]
+  },
+  {
+   "id": "providence-unequal",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "If God governs the world, why do the good often suffer and the wicked go unpunished?",
+   "parent": "providence",
+   "answers": [
+    {
+     "code": "rule-not-overturned",
+     "label": "The rule stands: as a rule, crimes are followed by punishment in this life, and a few exceptions do not overturn it"
+    },
+    {
+     "code": "afterlife",
+     "label": "The unevenness points to another life, where the just distinction is kept"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:why"
+   ]
+  },
+  {
+   "id": "prodigies",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Do prodigies and prophecies foretell coming changes in human affairs?",
+   "names": [
+    "la: prodigia",
+    "la: uaticinia"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they announce coming changes, as signs from God"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:why"
+   ]
+  },
+  {
+   "id": "eternity-arguments",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do the philosophers' arguments for an eternal world and eternal motion prove it?",
+   "names": [
+    "la: rationes Aristotelis pro mundi aeternitate"
+   ],
+   "parent": "world-eternal-possible",
+   "answers": [
+    {
+     "code": "only-against-generation",
+     "label": "No: rightly read they prove only that the world did not begin by a motion out of a pre-existing subject"
+    },
+    {
+     "code": "no",
+     "label": "No: they prove nothing true"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:dispute"
+   ]
+  },
+  {
+   "id": "creation-change",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Is the making of the world out of nothing a change or motion?",
+   "names": [
+    "la: creatio non est mutatio"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: creation needs no subject and is a simple, momentary production"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:dispute"
+   ]
+  },
+  {
+   "id": "men-shrinking",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Have men become shorter-lived and smaller since the first ages?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-god-providence:why"
+   ]
+  }
+ ],
+ "drawn_from": {
+  "world-origin": [
+   "1575-god-providence:common"
+  ],
+  "world-beginning": [
+   "1575-god-providence:dispute"
+  ],
+  "beginning-provable": [
+   "1575-god-providence:dispute"
+  ],
+  "world-eternal-possible": [
+   "1575-god-providence:dispute"
+  ],
+  "first-mover": [
+   "1575-god-providence:dispute"
+  ],
+  "final-causes": [
+   "1575-god-providence:dispute"
+  ],
+  "scripture-nature": [
+   "1575-god-providence:dispute"
+  ],
+  "world-for-man": [
+   "1575-god-providence:why"
+  ],
+  "stars-sublunar": [
+   "1575-god-providence:why"
+  ],
+  "cruentation": [
+   "1575-god-providence:why"
+  ],
+  "creature-supernatural": [
+   "1575-god-providence:why"
+  ],
+  "fate-exists": [
+   "1575-god-providence:why"
+  ],
+  "world-end": [
+   "1575-god-providence:why"
+  ],
+  "earth-age": [
+   "1575-god-providence:why"
+  ]
+ },
+ "texts_notes": "melanchthon-initia-1575: MDZ bsb11273497, canvas = page + 16 for pp. 25-45 (Book I opens at p. 31 with 'De Deo'), read from the images. toledo-physica-1579: MDZ bsb00014718 is foliated, one number per leaf; canvas 433 = fol. 209r, odd canvases are rectos (fol. 210r = 435 ... 218r = 451); the printed numbers skip 239 (canvas 489 = fol. 238, 491 = fol. 240, 501 = fol. 245); the printed folio numbers are swapped at canvases 449 (printed 219, should be 217) and 453 (printed 217, should be 219). The volume holds the Physics to canvas 502 ('FINIS OCTAVI LIBRI') and Toledo's commentary on De generatione et corruptione after it (title at canvas 5), which matters for the companion-volume cells under clause 11. MDZ serves per-canvas OCR at api.digitale-sammlungen.de/ocr/bsb00014718/<canvas> and full-text search at api.digitale-sammlungen.de/iiif/services/search/v1/bsb00014718?q=. soto-physicorum-1582: IA ARes312112 (Quaestiones) is foliated; /page/n188 = fol. 96r, even n are rectos (n192 = 98r, n203 = 103v, n204 = 104r). The IA machine-read text is poor; the per-leaf text from ARes312112_djvu.xml (one OBJECT per image) locates the questions.",
+ "snapshot": "1575 topic god-providence: status 'published <merge date>'; sections confirmed on the images: Protestant German lands 'I, De Deo, pp. 31-40; De providentia, pp. 40-45' (the planned 31-44 ran a page short); Catholic German lands 'Phys. VIII, q. I-III (fol. 209r-221), ch. VI, q. V, ch. IX, q. VII-VIII (fol. 229-245)'; Iberia 'Quaestiones VIII, q. I-II (fol. 96r-99v), q. IV-V (fol. 102v-104r)'; France blank. Snapshot status line: 1 of 17 topics published.",
+ "home": "The c. 1575 home view does not exist yet; the merge pass that publishes the first 1575 entry creates entries/1575/home.html and the c-1575 page in site/pages.json.",
+ "page_title": "God and Providence c. 1575",
+ "notes": "Sigla for 1575: T Titelmans, M Melanchthon, To Toledo, S Soto (T is kept for Titelmans, who is blank here). Folio citations are written as page '209r' etc. Two claims carry a 'printed' confidence from the images (To world-eternal-possible and beginning-provable, M god-provable)."
+}
