@@ -131,7 +131,8 @@
     }
    ],
    "drawn_from": [
-    "1775-body:common"
+    "1775-body:common",
+    "1675-generation:dispute"
    ]
   },
   {
@@ -238,7 +239,9 @@
    "drawn_from": [
     "1775-body:dispute",
     "1675-water:dispute",
-    "1675-matter-form:why"
+    "1675-matter-form:why",
+    "1675-earth:dispute",
+    "1675-elements:dispute"
    ]
   },
   {
@@ -301,7 +304,9 @@
     "1775-fire:place",
     "1775-air:place",
     "1775-earth:why",
-    "1675-water:dispute"
+    "1675-water:dispute",
+    "1675-earth:dispute",
+    "1675-elements:dispute"
    ]
   },
   {
@@ -326,7 +331,9 @@
    "drawn_from": [
     "1775-water:dispute",
     "1775-body:open",
-    "1675-water:open"
+    "1675-water:open",
+    "1675-elements:dispute",
+    "1675-generation:dispute"
    ]
   },
   {
@@ -371,7 +378,8 @@
    ],
    "drawn_from": [
     "1775-air:open",
-    "1675-water:common"
+    "1675-water:common",
+    "1675-elements:dispute"
    ]
   },
   {
@@ -881,7 +889,8 @@
    "drawn_from": [
     "1775-gravity:dispute",
     "1775-gravity:why",
-    "1675-motion:dispute"
+    "1675-motion:dispute",
+    "1675-earth:dispute"
    ]
   },
   {
@@ -946,7 +955,8 @@
     }
    ],
    "drawn_from": [
-    "1775-gravity:common"
+    "1775-gravity:common",
+    "1675-elements:common"
    ]
   },
   {
@@ -1111,7 +1121,8 @@
     "1775-world:dispute",
     "1775-world:common",
     "1775-gravity:dispute",
-    "1675-water:why"
+    "1675-water:why",
+    "1675-system:dispute"
    ]
   },
   {
@@ -1136,10 +1147,16 @@
     {
      "code": "copernican",
      "label": "Sun at the centre; the earth is one of the planets"
+    },
+    {
+     "code": "capellan",
+     "label": "Earth at rest at the centre; Mercury and Venus circle the sun, which with the other planets circles the earth (Goudin's corrected Ptolemaic system)"
     }
    ],
    "drawn_from": [
-    "1775-world:common"
+    "1775-world:common",
+    "1675-system:dispute",
+    "1675-system:open"
    ]
   },
   {
@@ -1169,7 +1186,12 @@
     "1775-globe:why",
     "1675-light:why",
     "1675-water:why",
-    "1675-matter-form:why"
+    "1675-matter-form:why",
+    "1675-animals:why",
+    "1675-earth:why",
+    "1675-heavens:why",
+    "1675-system:dispute",
+    "1675-world:why"
    ]
   },
   {
@@ -1201,11 +1223,17 @@
     {
      "code": "unknown",
      "label": "Unknown"
+    },
+    {
+     "code": "own-principle",
+     "label": "The stars move themselves, by an inner principle of their own nature"
     }
    ],
    "drawn_from": [
     "1775-world:dispute",
-    "1775-world:why"
+    "1775-world:why",
+    "1675-heavens:dispute",
+    "1675-system:why"
    ]
   },
   {
@@ -1246,7 +1274,8 @@
     "1775-light:why",
     "1775-gravity:dispute",
     "1775-light:open",
-    "1675-water:why"
+    "1675-water:why",
+    "1675-heavens:dispute"
    ]
   },
   {
@@ -1265,7 +1294,8 @@
     }
    ],
    "drawn_from": [
-    "1775-world:common"
+    "1775-world:common",
+    "1675-heavens:dispute"
    ]
   },
   {
@@ -1281,10 +1311,15 @@
     {
      "code": "circles-and-epicycles",
      "label": "Circles, with epicycles and eccentrics"
+    },
+    {
+     "code": "near-circles",
+     "label": "Circles, or nearly, round the sun, a little off-centre or not quite round, without epicycles"
     }
    ],
    "drawn_from": [
-    "1775-world:common"
+    "1775-world:common",
+    "1675-system:common"
    ]
   },
   {
@@ -1303,7 +1338,8 @@
     }
    ],
    "drawn_from": [
-    "1775-world:common"
+    "1775-world:common",
+    "1675-system:common"
    ]
   },
   {
@@ -1324,7 +1360,8 @@
    ],
    "drawn_from": [
     "1775-world:dispute",
-    "1775-world:why"
+    "1775-world:why",
+    "1675-heavens:open"
    ]
   },
   {
@@ -1347,7 +1384,8 @@
    ],
    "drawn_from": [
     "1775-world:open",
-    "1775-world:why"
+    "1775-world:why",
+    "1675-system:why"
    ]
   },
   {
@@ -1428,7 +1466,8 @@
     }
    ],
    "drawn_from": [
-    "1775-world:open"
+    "1775-world:open",
+    "1675-system:open"
    ]
   },
   {
@@ -1467,6 +1506,9 @@
      "code": "many",
      "label": "Many worlds"
     }
+   ],
+   "drawn_from": [
+    "1675-world:common"
    ]
   },
   {
@@ -1489,7 +1531,9 @@
     }
    ],
    "drawn_from": [
-    "1675-light:why"
+    "1675-light:why",
+    "1675-heavens:dispute",
+    "1675-world:dispute"
    ]
   },
   {
@@ -1509,7 +1553,15 @@
     {
      "code": "yes",
      "label": "Yes"
+    },
+    {
+     "code": "only-by-god",
+     "label": "Not by nature; new stars and comets are made there by God alone"
     }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute",
+    "1675-world:dispute"
    ]
   },
   {
@@ -1527,6 +1579,9 @@
      "code": "above-moon",
      "label": "Above the moon, among the planets"
     }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
    ]
   },
   {
@@ -1598,7 +1653,8 @@
    "drawn_from": [
     "1775-world:open",
     "1775-globe:common",
-    "1775-globe:open"
+    "1775-globe:open",
+    "1675-earth:common"
    ],
    "names": [
     "la: figura telluris",
@@ -1720,7 +1776,8 @@
    "drawn_from": [
     "1775-light:common",
     "1775-light:open",
-    "1675-light:dispute"
+    "1675-light:dispute",
+    "1675-senses:dispute"
    ]
   },
   {
@@ -1770,7 +1827,8 @@
    ],
    "drawn_from": [
     "1775-fire:dispute",
-    "1775-fire:why"
+    "1775-fire:why",
+    "1675-fire:dispute"
    ]
   },
   {
@@ -1790,7 +1848,8 @@
     }
    ],
    "drawn_from": [
-    "1775-fire:dispute"
+    "1775-fire:dispute",
+    "1675-fire:why"
    ]
   },
   {
@@ -1827,7 +1886,8 @@
    ],
    "drawn_from": [
     "1775-fire:dispute",
-    "1775-fire:place"
+    "1775-fire:place",
+    "1675-fire:dispute"
    ]
   },
   {
@@ -1842,7 +1902,8 @@
     }
    ],
    "drawn_from": [
-    "1775-fire:common"
+    "1775-fire:common",
+    "1675-fire:common"
    ]
   },
   {
@@ -1858,10 +1919,15 @@
     {
      "code": "moving-fluid",
      "label": "A fluid whose parts are always in very rapid motion, the parts not said"
+    },
+    {
+     "code": "fire-freed",
+     "label": "Subtle fire set free from the coarser matter that held it"
     }
    ],
    "drawn_from": [
-    "1775-fire:common"
+    "1775-fire:common",
+    "1675-fire:dispute"
    ]
   },
   {
@@ -1883,7 +1949,8 @@
     "1775-fire:dispute",
     "1775-fire:why",
     "1775-light:open",
-    "1675-light:open"
+    "1675-light:open",
+    "1675-fire:common"
    ]
   },
   {
@@ -1920,12 +1987,17 @@
     {
      "code": "inflammable-earth",
      "label": "An inflammable earth"
+    },
+    {
+     "code": "fine-earthy-parts",
+     "label": "Fine earthy parts able, once set moving, to drive off the air and take the place of the departing smoke"
     }
    ],
    "drawn_from": [
     "1775-fire:dispute",
     "1775-fire:why",
-    "1775-fire:open"
+    "1775-fire:open",
+    "1675-fire:dispute"
    ]
   },
   {
@@ -1947,11 +2019,16 @@
     {
      "code": "air-carries-off",
      "label": "The air presses on it or carries off what would choke it"
+    },
+    {
+     "code": "air-chokes",
+     "label": "It does not need air: the air would put it out, and the burning parts must drive it off"
     }
    ],
    "drawn_from": [
     "1775-fire:dispute",
-    "1775-air:dispute"
+    "1775-air:dispute",
+    "1675-fire:dispute"
    ]
   },
   {
@@ -2014,7 +2091,8 @@
     }
    ],
    "drawn_from": [
-    "1775-fire:common"
+    "1775-fire:common",
+    "1675-fire:dispute"
    ]
   },
   {
@@ -2031,10 +2109,23 @@
     {
      "code": "heavy-elastic-fluid",
      "label": "A heavy, elastic fluid surrounding the globe"
+    },
+    {
+     "code": "branched-particles",
+     "label": "A heap of small, thin, branched particles of the third element, kept apart and agitated by the subtle matter"
+    },
+    {
+     "code": "light-subtle-element",
+     "label": "An element, subtle and light, between water and fire"
+    },
+    {
+     "code": "illuminated-water",
+     "label": "The water of the heavens lit by the heavenly light"
     }
    ],
    "drawn_from": [
-    "1775-air:common"
+    "1775-air:common",
+    "1675-air:dispute"
    ]
   },
   {
@@ -2062,7 +2153,8 @@
    ],
    "drawn_from": [
     "1775-air:common",
-    "1775-air:open"
+    "1775-air:open",
+    "1675-air:dispute"
    ]
   },
   {
@@ -2092,7 +2184,8 @@
    ],
    "drawn_from": [
     "1775-air:dispute",
-    "1775-air:why"
+    "1775-air:why",
+    "1675-air:dispute"
    ]
   },
   {
@@ -2112,7 +2205,8 @@
     }
    ],
    "drawn_from": [
-    "1775-air:common"
+    "1775-air:common",
+    "1675-air:dispute"
    ]
   },
   {
@@ -2124,10 +2218,15 @@
     {
      "code": "inversely",
      "label": "Inversely as the weight"
+    },
+    {
+     "code": "stronger-when-pressed",
+     "label": "The more it is pressed, the harder it springs back (no proportion given)"
     }
    ],
    "drawn_from": [
-    "1775-air:common"
+    "1775-air:common",
+    "1675-air:dispute"
    ]
   },
   {
@@ -2213,7 +2312,10 @@
    "drawn_from": [
     "1775-air:common",
     "1775-air:dispute",
-    "1775-air:why"
+    "1775-air:why",
+    "1675-air:dispute",
+    "1675-animals:common",
+    "1675-body:common"
    ]
   },
   {
@@ -2448,7 +2550,8 @@
    ],
    "drawn_from": [
     "1775-water:common",
-    "1675-water:dispute"
+    "1675-water:dispute",
+    "1675-elements:dispute"
    ]
   },
   {
@@ -2592,7 +2695,8 @@
     "1775-electricity:common",
     "1775-electricity:dispute",
     "1775-electricity:why",
-    "1775-electricity:open"
+    "1775-electricity:open",
+    "1675-magnet:open"
    ]
   },
   {
@@ -2690,7 +2794,8 @@
    "drawn_from": [
     "1775-electricity:dispute",
     "1775-meteors:dispute",
-    "1775-meteors:why"
+    "1775-meteors:why",
+    "1675-meteors:common"
    ]
   },
   {
@@ -2750,7 +2855,8 @@
    ],
    "drawn_from": [
     "1775-magnet:dispute",
-    "1775-magnet:why"
+    "1775-magnet:why",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -2790,7 +2896,8 @@
    ],
    "drawn_from": [
     "1775-magnet:dispute",
-    "1775-magnet:why"
+    "1775-magnet:why",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -2813,7 +2920,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:dispute"
+    "1775-magnet:dispute",
+    "1675-magnet:open"
    ]
   },
   {
@@ -2836,7 +2944,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:dispute"
+    "1775-magnet:dispute",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -2854,7 +2963,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:common"
+    "1775-magnet:common",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -3031,7 +3141,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:common"
+    "1775-magnet:common",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -3054,7 +3165,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:common"
+    "1775-magnet:common",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -3073,7 +3185,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:common"
+    "1775-magnet:common",
+    "1675-magnet:common"
    ]
   },
   {
@@ -3095,7 +3208,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:common"
+    "1775-magnet:common",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -3122,7 +3236,8 @@
     }
    ],
    "drawn_from": [
-    "1775-magnet:common"
+    "1775-magnet:common",
+    "1675-magnet:common"
    ]
   },
   {
@@ -3199,7 +3314,8 @@
     "1775-motion:dispute",
     "1775-electricity:why",
     "1675-motion:common",
-    "1675-motion:open"
+    "1675-motion:open",
+    "1675-magnet:dispute"
    ]
   },
   {
@@ -3230,7 +3346,18 @@
     "1675-light:why",
     "1675-water:why",
     "1675-causes:why",
-    "1675-matter-form:why"
+    "1675-matter-form:why",
+    "1675-animals:why",
+    "1675-astrology:why",
+    "1675-body:why",
+    "1675-elements:why",
+    "1675-generation:why",
+    "1675-magic:why",
+    "1675-magnet:dispute",
+    "1675-minerals:why",
+    "1675-plants:why",
+    "1675-senses:why",
+    "1675-soul:why"
    ]
   },
   {
@@ -3275,7 +3402,9 @@
     "1775-world:why",
     "1775-globe:why",
     "1675-water:why",
-    "1675-causes:dispute"
+    "1675-causes:dispute",
+    "1675-animals:why",
+    "1675-plants:common"
    ]
   },
   {
@@ -3373,11 +3502,16 @@
     {
      "code": "gravity-shift",
      "label": "A sudden change in the direction of gravity in a region"
+    },
+    {
+     "code": "enclosed-exhalation",
+     "label": "Windy exhalations or spirits shut in the earth's caverns, seeking a way out"
     }
    ],
    "drawn_from": [
     "1775-globe:common",
-    "1775-globe:dispute"
+    "1775-globe:dispute",
+    "1675-earth:dispute"
    ],
    "names": [
     "la: terrae motus",
@@ -3412,11 +3546,24 @@
     {
      "code": "exhalations",
      "label": "Things dug up and things that melt, born of the dry and the moist exhalation"
+    },
+    {
+     "code": "metals-and-minerals",
+     "label": "Metals, which melt and can be hammered, and minerals, which have at most one of these properties"
+    },
+    {
+     "code": "stones-gems-metals-middle",
+     "label": "Stones, gems, metals, and middle minerals (earths, salts, sulphurs, bitumens)"
+    },
+    {
+     "code": "stones-fossils-metals",
+     "label": "Stones, fossils and metals"
     }
    ],
    "drawn_from": [
     "1775-earth:common",
-    "1775-earth:why"
+    "1775-earth:why",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3518,7 +3665,8 @@
     }
    ],
    "drawn_from": [
-    "1775-earth:common"
+    "1775-earth:common",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3566,7 +3714,8 @@
     }
    ],
    "drawn_from": [
-    "1775-earth:dispute"
+    "1775-earth:dispute",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3582,10 +3731,15 @@
     {
      "code": "no",
      "label": "No"
+    },
+    {
+     "code": "lead-fume",
+     "label": "Yes, by the fume of molten lead and in other ways"
     }
    ],
    "drawn_from": [
-    "1775-earth:dispute"
+    "1775-earth:dispute",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3646,11 +3800,20 @@
     {
      "code": "earth-phlogiston-mercurial",
      "label": "An earth, phlogiston, and a third, mercurial earth or principle"
+    },
+    {
+     "code": "moist-and-earthy",
+     "label": "More of a moist vapour, coagulated as if frozen, than of the dry, earthy exhalation"
+    },
+    {
+     "code": "particles",
+     "label": "Particles differing in size, solidity and figure"
     }
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1775-earth:why"
+    "1775-earth:why",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3674,7 +3837,8 @@
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1775-earth:why"
+    "1775-earth:why",
+    "1675-minerals:common"
    ]
   },
   {
@@ -3718,11 +3882,16 @@
     {
      "code": "seeds",
      "label": "From seeds of the metals put in the earth by the Creator, generated and matured in mountains as in matrices"
+    },
+    {
+     "code": "inner-earth-raised",
+     "label": "Their first parts are formed deep in the inner earth and carried up by vapours and exhalations into the outer earth, where they make the veins"
     }
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1775-earth:why"
+    "1775-earth:why",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3749,7 +3918,8 @@
     }
    ],
    "drawn_from": [
-    "1775-earth:dispute"
+    "1775-earth:dispute",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3778,7 +3948,8 @@
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1675-causes:dispute"
+    "1675-causes:dispute",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3829,7 +4000,8 @@
     }
    ],
    "drawn_from": [
-    "1775-earth:open"
+    "1775-earth:open",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -3886,7 +4058,8 @@
     }
    ],
    "drawn_from": [
-    "1775-globe:common"
+    "1775-globe:common",
+    "1675-minerals:dispute"
    ],
    "names": [
     "la: conchilia",
@@ -3928,7 +4101,8 @@
    ],
    "drawn_from": [
     "1775-meteors:common",
-    "1775-meteors:place"
+    "1775-meteors:place",
+    "1675-meteors:common"
    ]
   },
   {
@@ -3956,7 +4130,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:place"
    ]
   },
   {
@@ -3977,7 +4152,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:common"
    ]
   },
   {
@@ -3999,10 +4175,19 @@
     {
      "code": "air-too-light",
      "label": "The air grows too thin and light to bear up the vapours, and they fall"
+    },
+    {
+     "code": "melted-cloud-ice",
+     "label": "The snow or ice of which the cloud is made melts in warmer air and falls in drops"
+    },
+    {
+     "code": "condensed-to-water",
+     "label": "The vapour thickens back into water, as in a still, and falls by its weight"
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:dispute"
    ]
   },
   {
@@ -4022,7 +4207,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:common"
    ]
   },
   {
@@ -4046,7 +4232,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:dispute"
    ]
   },
   {
@@ -4079,10 +4266,19 @@
     {
      "code": "specific-gravity",
      "label": "They rise to the height their specific gravity allows, and the weight of the air bears them up"
+    },
+    {
+     "code": "heavens-draw",
+     "label": "They are drawn up by the power of the stars and the heat of the heavens"
+    },
+    {
+     "code": "subtle-matter",
+     "label": "The subtle matter in the pores of bodies drives their particles out into the air"
     }
    ],
    "drawn_from": [
-    "1775-meteors:dispute"
+    "1775-meteors:dispute",
+    "1675-meteors:dispute"
    ]
   },
   {
@@ -4112,7 +4308,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:dispute"
+    "1775-meteors:dispute",
+    "1675-meteors:dispute"
    ]
   },
   {
@@ -4145,7 +4342,9 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:dispute"
+    "1775-meteors:dispute",
+    "1675-meteors:common",
+    "1675-meteors:why"
    ]
   },
   {
@@ -4227,7 +4426,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:dispute"
+    "1775-meteors:dispute",
+    "1675-meteors:dispute"
    ]
   },
   {
@@ -4281,7 +4481,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:common"
    ]
   },
   {
@@ -4327,10 +4528,23 @@
     {
      "code": "two-refractions",
      "label": "Light passing through drops with two refractions and no reflection (Newton)"
+    },
+    {
+     "code": "cloud-under-star",
+     "label": "A bright circle formed by the star's rays in a dense, even cloud lying directly under it"
+    },
+    {
+     "code": "pushed-ring",
+     "label": "The star pushes the vapours beneath it outward into a ring, as a stone thrown into water"
+    },
+    {
+     "code": "reflection-as-rainbow",
+     "label": "Light reflected at fixed angles from the vapour under the star, as in the rainbow"
     }
    ],
    "drawn_from": [
-    "1775-meteors:open"
+    "1775-meteors:open",
+    "1675-meteors:open"
    ]
   },
   {
@@ -4348,10 +4562,19 @@
     {
      "code": "ice",
      "label": "Light refracted and reflected in particles or needles of ice"
+    },
+    {
+     "code": "cloud-mirror",
+     "label": "The sun's image in a smooth, even cloud, as in a mirror"
+    },
+    {
+     "code": "crossing-rings",
+     "label": "Bright rings about the sun crossing one another, brightest where they cross"
     }
    ],
    "drawn_from": [
-    "1775-meteors:open"
+    "1775-meteors:open",
+    "1675-meteors:dispute"
    ]
   },
   {
@@ -4387,11 +4610,28 @@
     {
      "code": "fermenting-exhalations",
      "label": "Exhalations fermenting in the air"
+    },
+    {
+     "code": "dry-exhalation",
+     "label": "A dry, thin exhalation from the earth, held down in its rise and driven sideways through the air"
+    },
+    {
+     "code": "vapours-dilated",
+     "label": "Vapours or exhalations expanding from a narrow space into one where they spread more easily, as from an aeolipile"
+    },
+    {
+     "code": "vortex-lag",
+     "label": "The earth lags behind the heavenly matter that carries it round, so an east wind blows in the torrid zone"
+    },
+    {
+     "code": "air-flow-alone",
+     "label": "The air set flowing, as by a fan or bellows, with nothing else moving it"
     }
    ],
    "drawn_from": [
     "1775-meteors:common",
-    "1775-meteors:open"
+    "1775-meteors:open",
+    "1675-meteors:dispute"
    ],
    "names": [
     "la: ventus",
@@ -4409,10 +4649,15 @@
     {
      "code": "refraction-reflection-drops",
      "label": "Sunlight refracted and reflected in falling drops; one reflection for the primary bow, two for the secondary"
+    },
+    {
+     "code": "cloud-figure",
+     "label": "Light reflected or refracted by a cloud of a particular figure, hollow or lens-shaped"
     }
    ],
    "drawn_from": [
-    "1775-meteors:common"
+    "1775-meteors:common",
+    "1675-meteors:common"
    ],
    "names": [
     "la: iris",
@@ -4437,7 +4682,11 @@
     }
    ],
    "drawn_from": [
-    "1675-causes:open"
+    "1675-causes:open",
+    "1675-animals:dispute",
+    "1675-generation:open",
+    "1675-plants:dispute",
+    "1675-soul:open"
    ]
   },
   {
@@ -4487,10 +4736,15 @@
     {
      "code": "central-fire",
      "label": "A fire at the centre of the earth"
+    },
+    {
+     "code": "kindled-sulphur",
+     "label": "Sulphurous and bituminous matter in the earth's caverns, set alight"
     }
    ],
    "drawn_from": [
-    "1775-globe:common"
+    "1775-globe:common",
+    "1675-earth:dispute"
    ]
   },
   {
@@ -4525,10 +4779,15 @@
     {
      "code": "accumulated",
      "label": "Heaped up later by the Flood, earthquakes, eruptions, hurricanes and floods together"
+    },
+    {
+     "code": "irregular-parts",
+     "label": "The irregular shapes of the earth's parts, which could settle only unevenly"
     }
    ],
    "drawn_from": [
-    "1775-globe:dispute"
+    "1775-globe:dispute",
+    "1675-earth:dispute"
    ]
   },
   {
@@ -4728,7 +4987,8 @@
     }
    ],
    "drawn_from": [
-    "1775-globe:dispute"
+    "1775-globe:dispute",
+    "1675-world:common"
    ]
   },
   {
@@ -4751,7 +5011,8 @@
     }
    ],
    "drawn_from": [
-    "1775-globe:why"
+    "1775-globe:why",
+    "1675-world:why"
    ]
   },
   {
@@ -4771,7 +5032,8 @@
     }
    ],
    "drawn_from": [
-    "1775-globe:open"
+    "1775-globe:open",
+    "1675-earth:open"
    ]
   },
   {
@@ -4885,7 +5147,8 @@
     }
    ],
    "drawn_from": [
-    "1675-light:dispute"
+    "1675-light:dispute",
+    "1675-meteors:why"
    ]
   },
   {
@@ -4932,7 +5195,8 @@
     }
    ],
    "drawn_from": [
-    "1675-light:open"
+    "1675-light:open",
+    "1675-heavens:why"
    ]
   },
   {
@@ -4948,10 +5212,15 @@
     {
      "code": "all-borrowed",
      "label": "All borrow from the sun"
+    },
+    {
+     "code": "stars-own",
+     "label": "The sun and fixed stars by their own light; nothing said of the planets"
     }
    ],
    "drawn_from": [
-    "1675-light:open"
+    "1675-light:open",
+    "1675-heavens:common"
    ]
   },
   {
@@ -5242,7 +5511,10 @@
     }
    ],
    "drawn_from": [
-    "1675-causes:dispute"
+    "1675-causes:dispute",
+    "1675-rational-soul:place",
+    "1675-system:why",
+    "1675-world:why"
    ]
   },
   {
@@ -5441,7 +5713,10 @@
     }
    ],
    "drawn_from": [
-    "1675-causes:common"
+    "1675-causes:common",
+    "1675-astrology:common",
+    "1675-generation:common",
+    "1675-minerals:dispute"
    ]
   },
   {
@@ -5465,7 +5740,8 @@
     }
    ],
    "drawn_from": [
-    "1675-causes:common"
+    "1675-causes:common",
+    "1675-astrology:common"
    ]
   },
   {
@@ -5696,7 +5972,10 @@
     }
    ],
    "drawn_from": [
-    "1675-matter-form:dispute"
+    "1675-matter-form:dispute",
+    "1675-generation:dispute",
+    "1675-plants:dispute",
+    "1675-rational-soul:common"
    ]
   },
   {
@@ -5744,7 +6023,8 @@
     }
    ],
    "drawn_from": [
-    "1675-matter-form:open"
+    "1675-matter-form:open",
+    "1675-soul:dispute"
    ]
   },
   {
@@ -5767,7 +6047,9 @@
     }
    ],
    "drawn_from": [
-    "1675-matter-form:open"
+    "1675-matter-form:open",
+    "1675-rational-soul:why",
+    "1675-soul:dispute"
    ]
   },
   {
@@ -5814,7 +6096,8 @@
     }
    ],
    "drawn_from": [
-    "1675-matter-form:dispute"
+    "1675-matter-form:dispute",
+    "1675-fire:why"
    ]
   },
   {
@@ -5884,7 +6167,8 @@
     }
    ],
    "drawn_from": [
-    "1675-matter-form:common"
+    "1675-matter-form:common",
+    "1675-rational-soul:common"
    ]
   },
   {
@@ -6013,10 +6297,15 @@
     {
      "code": "air-weight",
      "label": "The weight of the outside air presses the water up"
+    },
+    {
+     "code": "air-spring",
+     "label": "The spring of the air, pressed together by the air above it"
     }
    ],
    "drawn_from": [
-    "1675-place-void-time:dispute"
+    "1675-place-void-time:dispute",
+    "1675-air:dispute"
    ],
    "note": "Askable of every snapshot; the pump that stops near 32 feet is reported from c. 1640."
   },
@@ -6564,6 +6853,5734 @@
    "drawn_from": [
     "1675-motion:common"
    ]
+  },
+  {
+   "id": "air-place",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Where does the air lie?",
+   "names": [
+    "la: aer supra aquam terramque",
+    "fr: répanduë de tous costez alentour du globe"
+   ],
+   "answers": [
+    {
+     "code": "over-water-and-earth",
+     "label": "Over the water and the earth, all round the globe"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:common"
+   ]
+  },
+  {
+   "id": "air-qualities",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "What are the qualities of air?",
+   "names": [
+    "la: aer elementum humidissimum & calidum",
+    "la: aer citra summum calidus & humidus"
+   ],
+   "answers": [
+    {
+     "code": "hot-and-moist",
+     "label": "Hot and moist, the qualities of the element"
+    },
+    {
+     "code": "none-of-its-own",
+     "label": "None of its own: it is hot, cold, moist or dry by the bodies mixed in it"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "air-height",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "How far does the air reach above the earth?",
+   "names": [
+    "la: suprema regio aeris",
+    "fr: jusques à quelle hauteur s'éleve toute la masse de l'air"
+   ],
+   "answers": [
+    {
+     "code": "to-heaven",
+     "label": "Up to the heaven itself"
+    },
+    {
+     "code": "to-fire",
+     "label": "Up to the region of elemental fire under the heaven of the moon"
+    },
+    {
+     "code": "measured",
+     "label": "To a limited height of some miles, found by measurement or reckoning"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "tube-top",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "note": "Can arise only after 1644 (the tube of mercury).",
+   "wording": "What fills the top of a tube closed above when the mercury or water in it falls?",
+   "names": [
+    "fr: le haut du tuyau",
+    "la: tubulus mercurio plenus"
+   ],
+   "expected_names": [
+    "la: vacuum Torricellianum"
+   ],
+   "answers": [
+    {
+     "code": "subtle-matter",
+     "label": "A subtle matter that passes through the pores of the glass or the mercury, not common air"
+    },
+    {
+     "code": "vapour",
+     "label": "Vapour or fine particles rarefied out of the bodies near it"
+    },
+    {
+     "code": "common-air",
+     "label": "Common air"
+    },
+    {
+     "code": "nothing",
+     "label": "Nothing: an empty space"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "tube-pores",
+   "theme": "air-and-water",
+   "status": "local",
+   "parent": "tube-top",
+   "wording": "Through what does the matter that fills the top of the tube get in?",
+   "answers": [
+    {
+     "code": "glass",
+     "label": "Through the pores of the glass"
+    },
+    {
+     "code": "mercury",
+     "label": "Through the pores of the mercury"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:open"
+   ]
+  },
+  {
+   "id": "mercury-height",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "note": "Can arise only after 1648 (the Puy de Dôme).",
+   "wording": "Does the mercury in the tube stand at the same height in every place and at every time?",
+   "names": [
+    "fr: la station du Mercure",
+    "la: subsidentia Hydrargiri"
+   ],
+   "answers": [
+    {
+     "code": "varies-with-air",
+     "label": "No: it stands lower on heights and changes with the weather and the region, as more or less air weighs on it"
+    },
+    {
+     "code": "constant",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "air-into-fire",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "parent": "element-change",
+   "wording": "Does air that is rarefied far enough turn into fire?",
+   "names": [
+    "fr: prend la forme de feu"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: air rarefied a hundredfold keeps its form"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "breathing-mechanism",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How does the air get into the lungs in breathing?",
+   "names": [
+    "la: respiratio aeris circumfusi attractio",
+    "fr: comment nous attirons l'air par la respiration"
+   ],
+   "answers": [
+    {
+     "code": "pushed-by-chest",
+     "label": "The chest swells and drives the outer air, which has nowhere else to go, in by the mouth and nostrils"
+    },
+    {
+     "code": "drawn-in",
+     "label": "The lungs or chest draw the surrounding air in"
+    },
+    {
+     "code": "against-void",
+     "label": "It enters to prevent a void, by nature's horror of it"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "air-pestilence",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How does the air carry pestilence?",
+   "names": [
+    "la: aer infectus",
+    "la: effluvia venenata"
+   ],
+   "expected_names": [
+    "la: miasma",
+    "en: bad air"
+   ],
+   "answers": [
+    {
+     "code": "poisoned-effluvia",
+     "label": "Poisonous effluvia mixed in the air are drawn in by breathing"
+    },
+    {
+     "code": "air-corrupted",
+     "label": "The substance of the air itself is corrupted, or takes a hidden quality hostile to us"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:dispute"
+   ]
+  },
+  {
+   "id": "breath-cold-warm",
+   "theme": "life",
+   "status": "local",
+   "wording": "Why is breath blown through narrowed lips cold and through open lips warm?",
+   "answers": [
+    {
+     "code": "mixed-parts",
+     "label": "Breath is air mixed with hot and cold parts; narrowed lips hold the hot parts still, so only the cold are felt"
+    }
+   ],
+   "drawn_from": [
+    "1675-air:open"
+   ]
+  },
+  {
+   "id": "animal-above-plant",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "living-nobler",
+   "wording": "Is every animal nobler than every plant?",
+   "names": [
+    "la: an animal omne praestantius planta sit",
+    "la: a vilioribus ad nobiliora"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: sense and motion make even the least insect nobler than the greatest tree"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
+  },
+  {
+   "id": "brute-reason",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Do beasts reason?",
+   "names": [
+    "la: an animalia ratione utantur",
+    "la: brutum animal irrationale",
+    "la: discursus"
+   ],
+   "expected_names": [
+    "en: the fox on the ice",
+    "en: the hound at the crossroads"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: what looks like reasoning is the observer's, or instinct, or smell"
+    },
+    {
+     "code": "imperfectly",
+     "label": "Yes, in a lesser and less perfect way than men"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
+  },
+  {
+   "id": "brute-knowledge",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Do beasts perceive and know anything, or are all their motions done without knowledge or thought?",
+   "names": [
+    "la: cognitio sensitiva",
+    "la: aestimativa",
+    "la: instinctus",
+    "la: incogitantia"
+   ],
+   "expected_names": [
+    "en: beast-machine",
+    "fr: bête-machine"
+   ],
+   "answers": [
+    {
+     "code": "by-sense",
+     "label": "They know sensible things by their senses, imagination and memory, and judge what helps or harms them"
+    },
+    {
+     "code": "no-thought",
+     "label": "They act without any thought, by the disposition of their organs and the flow of the spirits, like clocks"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ]
+  },
+  {
+   "id": "animal-division",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How are animals best divided into their kinds?",
+   "names": [
+    "la: volatilia, natatilia, gressilia, reptilia",
+    "la: terrestria, volatilia, aquatilia",
+    "la: sanguinea et exsanguia"
+   ],
+   "answers": [
+    {
+     "code": "by-motion-and-place",
+     "label": "By where they live and how they move: flying, swimming, walking and creeping, or land, air and water"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
+  },
+  {
+   "id": "animal-division-rational",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "animal-division",
+   "wording": "Is animal properly divided into rational and irrational?",
+   "names": [
+    "la: animal rationale et irrationale",
+    "la: terminus negativus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: 'irrational' is negative in name but posits a form opposed to the rational soul"
+    },
+    {
+     "code": "no",
+     "label": "No: a division by a term and its privation gives no positive idea"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ]
+  },
+  {
+   "id": "sleep-cause",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What brings on sleep?",
+   "names": [
+    "la: somnus",
+    "la: negatio influxus spirituum animalium",
+    "la: alimenti evaporatio",
+    "la: vinculum primi sensorii"
+   ],
+   "answers": [
+    {
+     "code": "spirits-stopped",
+     "label": "The passage of the animal spirits between the brain and the senses is stopped or withheld"
+    },
+    {
+     "code": "food-vapours",
+     "label": "Vapours of the food rising to the head"
+    },
+    {
+     "code": "spirits-recalled",
+     "label": "The spirits gathered and called back into the brain"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
+  },
+  {
+   "id": "sleep-seat",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "sleep-cause",
+   "wording": "Is sleep first an affection of the heart or of the brain?",
+   "names": [
+    "la: propria somni sedes",
+    "la: primum sensorium"
+   ],
+   "answers": [
+    {
+     "code": "brain",
+     "label": "Of the brain, where the nerves and animal spirits rise"
+    },
+    {
+     "code": "heart",
+     "label": "Of the heart, the first organ of sense"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:common"
+   ]
+  },
+  {
+   "id": "fish-breathe",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "air-breathing",
+   "wording": "Do fishes breathe?",
+   "names": [
+    "la: an pisces respirent",
+    "la: branchiae"
+   ],
+   "answers": [
+    {
+     "code": "water",
+     "label": "Yes: they breathe water, drawing it in and giving it back through the gills"
+    },
+    {
+     "code": "air",
+     "label": "Yes: they draw the air mixed in the water"
+    },
+    {
+     "code": "no",
+     "label": "No: they have gills in place of breathing and lungs, and are cooled by water"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ],
+   "coding": "Code by what the text calls breathing, since texts that agree on the gills drawing in and giving back water differ on whether that is breathing: water where the text calls the drawing of water through the gills breathing; no where it says fishes do not breathe, or have gills in place of breathing; air where it has fishes take in air from the water. Cetaceans, which have lungs, are not the question. (Added 2026-12-08 with the 1675 animals entry, Sperling against Goudin; approved by Bruce.)"
+  },
+  {
+   "id": "animal-motion-cause",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How do the spirits sent from the brain move an animal's muscles?",
+   "names": [
+    "la: spiritus animales",
+    "la: musculus",
+    "la: irradiatio",
+    "la: explosio spirituum"
+   ],
+   "answers": [
+    {
+     "code": "inflation",
+     "label": "The spirits flow into the muscle and swell it, so that it shortens and pulls the part"
+    },
+    {
+     "code": "irradiation",
+     "label": "An intentional change passed through the spirits, like lighting, gives the muscle what it lacks to contract of itself"
+    },
+    {
+     "code": "explosion",
+     "label": "The spirits burst from the brain into the muscle like flame in a cannon"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:dispute"
+   ]
+  },
+  {
+   "id": "fish-coition",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Do fishes couple, or does the male shed his milt on eggs already laid?",
+   "names": [
+    "la: quomodo pisces generent",
+    "la: lac",
+    "la: coitus"
+   ],
+   "answers": [
+    {
+     "code": "couple",
+     "label": "They couple, as other egg-laying animals do"
+    },
+    {
+     "code": "milt-on-eggs",
+     "label": "The female lays and the male pours his milt on the eggs"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
+  },
+  {
+   "id": "imagination-offspring",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a parent's imagination mark or change the offspring, as Jacob's sheep marked their young after the rods?",
+   "names": [
+    "la: vires phantasiae",
+    "la: signaturae foetuum"
+   ],
+   "expected_names": [
+    "en: maternal impression"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
+  },
+  {
+   "id": "nature-no-leap",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does nature pass from one kind of thing to another through middle kinds, without leaps?",
+   "names": [
+    "la: ne ab uno extremo fieret saltus ad aliud",
+    "la: amphibia"
+   ],
+   "expected_names": [
+    "la: natura non facit saltus",
+    "en: chain of being"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: extremes are joined by middle kinds, as the bat and the ostrich between birds and beasts"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
+  },
+  {
+   "id": "sea-men",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are there men of the sea, fishes in human form?",
+   "names": [
+    "la: homines marini",
+    "la: sirenes",
+    "la: tritones"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: trustworthy reports have them seen in the Ocean"
+    },
+    {
+     "code": "no",
+     "label": "No: they belong to fable"
+    }
+   ],
+   "drawn_from": [
+    "1675-animals:open"
+   ]
+  },
+  {
+   "id": "influence-mode",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-sublunar",
+   "wording": "Do the heavenly bodies act on things below by anything besides their light and the heat and motion it brings?",
+   "names": [
+    "la: influxus",
+    "la: influentia occulta",
+    "la: qualitates occultae",
+    "fr: influences des Astres"
+   ],
+   "answers": [
+    {
+     "code": "light-only",
+     "label": "No: only by their light, with the heat and the motion of matter it causes"
+    },
+    {
+     "code": "occult-qualities",
+     "label": "Yes: also by hidden powers (occult qualities) that the senses do not perceive"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:dispute"
+   ]
+  },
+  {
+   "id": "stars-effects",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-sublunar",
+   "wording": "Do the stars other than the sun produce effects on earth?",
+   "names": [
+    "la: vis propria siderum",
+    "fr: influences des autres Astres"
+   ],
+   "answers": [
+    {
+     "code": "marked",
+     "label": "Yes: each has a force of its own, seen in rain, hail, frost, heat, winds or the humours"
+    },
+    {
+     "code": "slight",
+     "label": "Only through their light, and so far less than the sun"
+    },
+    {
+     "code": "none",
+     "label": "No: they do nothing below"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:dispute"
+   ]
+  },
+  {
+   "id": "moon-effects",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-sublunar",
+   "wording": "Does the waxing and waning of the moon change things on earth, such as the marrow in bones, shellfish, the humours or timber?",
+   "names": [
+    "la: Luna crescente, decrescente",
+    "fr: le Croissant, le decours de la Lune"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: the supposed effects come from other causes or by chance"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:dispute"
+   ]
+  },
+  {
+   "id": "dog-star-heat",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-effects",
+   "wording": "Does the Dog Star bring the heat of the dog days?",
+   "names": [
+    "la: Canicula",
+    "la: dies caniculares",
+    "fr: la Canicule",
+    "fr: les Jours Caniculaires"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: the heat comes from the sun"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:dispute"
+   ]
+  },
+  {
+   "id": "planet-virtues",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-sublunar",
+   "wording": "Has each planet a nature of its own, hot, cold, moist or dry, by which it governs temperaments, metals or the seasons?",
+   "names": [
+    "la: virtus propria cujuslibet Planetae",
+    "fr: vertus des Planetes"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:dispute",
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "judicial-astrology",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Can the stars be read to foretell the particular fortunes and acts of men?",
+   "names": [
+    "la: Astrologia judiciaria",
+    "fr: l'Astrologie Judiciaire",
+    "la: nativitas",
+    "la: thema"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:common"
+   ]
+  },
+  {
+   "id": "weather-prediction",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "judicial-astrology",
+   "wording": "Can changes of the weather be foretold from the stars?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, at least more surely than free events, since they do not depend on the will"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:dispute"
+   ]
+  },
+  {
+   "id": "astrology-experience",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "judicial-astrology",
+   "wording": "Can the astrologers have learned by experience what a given arrangement of the heavens brings about?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: the same arrangement does not come twice in the world's time"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:common"
+   ]
+  },
+  {
+   "id": "astrology-successes",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "judicial-astrology",
+   "wording": "Why do the astrologers' predictions sometimes come true?",
+   "answers": [
+    {
+     "code": "chance",
+     "label": "By chance, the hits remembered and the misses forgotten"
+    },
+    {
+     "code": "devil",
+     "label": "The devil, by God's leave, brings some about"
+    },
+    {
+     "code": "true-art",
+     "label": "Because the art is true"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:common"
+   ]
+  },
+  {
+   "id": "stars-incline",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-will",
+   "wording": "Can the stars incline the will indirectly, through the body, the passions or the things they change?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they incline but do not compel"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:common"
+   ]
+  },
+  {
+   "id": "influence-needs-motion",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "stars-sublunar",
+   "wording": "Does the heavens' action on things below depend on their motion?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: if the heavens stopped, generation below would cease"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-astrology:open"
+   ]
+  },
+  {
+   "id": "blood-circulation",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does the blood go round, out from the heart by the arteries and back to it by the veins?",
+   "names": [
+    "la: circulatio sanguinis",
+    "fr: circulation du sang",
+    "la: anastomoses"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: it goes round continually, out by the arteries and back by the veins"
+    },
+    {
+     "code": "no",
+     "label": "No: it moves out from the liver or the heart to the parts, which use it up"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:common"
+   ]
+  },
+  {
+   "id": "septum-passage",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does blood pass from the right side of the heart to the left through the wall between them?",
+   "names": [
+    "la: septum medium",
+    "fr: cloison metoyenne"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, by hidden passages in the wall"
+    },
+    {
+     "code": "no",
+     "label": "No; the wall has no passage, and the blood goes round through the lungs"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "heart-motion-cause",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What makes the heart beat?",
+   "names": [
+    "la: motus cordis",
+    "la: systole, diastole",
+    "fr: battement du cœur"
+   ],
+   "answers": [
+    {
+     "code": "blood-rarefied",
+     "label": "The blood, rarefied or boiling in the heart, swells it"
+    },
+    {
+     "code": "heart-itself",
+     "label": "A motion proper to the heart itself, following its form or nature"
+    },
+    {
+     "code": "blood-impetus",
+     "label": "The force of the blood rushing in from the veins distends it"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "blood-maker",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "In which part of the body is blood made from the food?",
+   "names": [
+    "la: sanguificatio",
+    "fr: sanguification",
+    "la: officina sanguinis"
+   ],
+   "answers": [
+    {
+     "code": "liver",
+     "label": "The liver"
+    },
+    {
+     "code": "heart",
+     "label": "The heart"
+    },
+    {
+     "code": "heart-and-liver",
+     "label": "Both: the heart the blood of the arteries and the vena cava, the liver that of the portal vein"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "chyle-path",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "By what way does the juice of the digested food (chyle) pass from the intestines to be made into blood?",
+   "names": [
+    "la: chylus",
+    "la: venae lacteae",
+    "fr: venes lactées",
+    "la: venae mesaraicae"
+   ],
+   "answers": [
+    {
+     "code": "veins-to-liver",
+     "label": "By the mesenteric veins to the liver"
+    },
+    {
+     "code": "lacteals-to-liver",
+     "label": "By the milky veins to the liver"
+    },
+    {
+     "code": "lacteals-to-heart",
+     "label": "By the milky veins, a receptacle and a duct into the veins under the collarbone, and so to the heart"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "digestion-cause",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What breaks down food in the stomach?",
+   "names": [
+    "la: chylosis, prima coctio",
+    "fr: digestion des alimens"
+   ],
+   "answers": [
+    {
+     "code": "concoction",
+     "label": "The stomach's own power and heat, helped by the heat of the parts around it"
+    },
+    {
+     "code": "dissolving-liquor",
+     "label": "Dissolving liquors, saliva and a juice poured into the stomach, acting like strong waters"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "spirits-origin",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are the animal spirits made in the brain, or are they the finest parts of the blood that the brain only sorts out?",
+   "names": [
+    "la: spiritus animales",
+    "fr: esprits animaux"
+   ],
+   "answers": [
+    {
+     "code": "brain-made",
+     "label": "Made in the brain, from the vital spirits or the arterial blood"
+    },
+    {
+     "code": "blood-parts",
+     "label": "The finest parts of the blood, subtilized in the heart; the brain only separates them"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "spirit-kinds",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "spirits-origin",
+   "wording": "How many kinds of spirits serve the body?",
+   "names": [
+    "la: spiritus naturales, vitales, animales",
+    "la: spiritus innati, influentes"
+   ],
+   "answers": [
+    {
+     "code": "three",
+     "label": "Three: natural, vital and animal, from the liver, the heart and the brain"
+    },
+    {
+     "code": "two",
+     "label": "Two: vital and animal"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:open"
+   ]
+  },
+  {
+   "id": "heart-primacy",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Which is the chief part of the body?",
+   "names": [
+    "la: viscera prima",
+    "la: primatus cordis"
+   ],
+   "answers": [
+    {
+     "code": "heart",
+     "label": "The heart, the first origin of life and of all vital operations"
+    },
+    {
+     "code": "brain",
+     "label": "The brain, the organ of sense"
+    },
+    {
+     "code": "three",
+     "label": "Three chief parts, the heart, the liver and the brain, each the seat of its own faculty"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:open"
+   ]
+  },
+  {
+   "id": "heart-first",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the heart the first part of an animal to live and the last to die?",
+   "names": [
+    "la: cor primum vivens et ultimum moriens"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the first to live and the last to die"
+    },
+    {
+     "code": "no",
+     "label": "No: all the parts are formed at once, and the heart does not outlive the other chief parts"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "mother-seed",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What does the mother contribute to the conception?",
+   "names": [
+    "la: semen muliebre",
+    "la: sanguis menstruus"
+   ],
+   "answers": [
+    {
+     "code": "seed",
+     "label": "Seed of her own, which concurs actively with the father's"
+    },
+    {
+     "code": "matter-only",
+     "label": "The matter only; the forming power comes from the father"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "fetal-bypass",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How does an unborn animal live without breathing?",
+   "names": [
+    "la: foramen ovale",
+    "la: canalis arteriosus"
+   ],
+   "answers": [
+    {
+     "code": "bypass",
+     "label": "Its blood passes from the right side of the heart to the left by passages that close after birth, without going through the lungs"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:common"
+   ]
+  },
+  {
+   "id": "fever-cause",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What causes a fever, and why do some fevers return on fixed days?",
+   "names": [
+    "la: febris intermittens, tertiana, quartana",
+    "fr: fiévre, frisson, redoublement"
+   ],
+   "answers": [
+    {
+     "code": "retained-matter",
+     "label": "A portion of blood or humour held somewhere in the body, which ripens or corrupts and then mixes with the blood; the days depend on how long it takes to ripen"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:common"
+   ]
+  },
+  {
+   "id": "four-humours",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the body's temperament a blend of four humours: blood, phlegm, yellow bile and black bile?",
+   "names": [
+    "la: sanguis, pituita, bilis flava, bilis atra",
+    "la: temperamentum, complexio"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:common"
+   ]
+  },
+  {
+   "id": "disease-nature",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is a disease?",
+   "names": [
+    "fr: maladie, intemperie",
+    "la: humores maligni"
+   ],
+   "answers": [
+    {
+     "code": "disordered-parts",
+     "label": "A state of the parts that makes them unfit for their functions, by a wrong conformation or a wrong blend of qualities"
+    },
+    {
+     "code": "corrupt-humours",
+     "label": "Corrupt or excess humours that the body's heat cannot master"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:open"
+   ]
+  },
+  {
+   "id": "flesh-natural-food",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is flesh a natural food for man?",
+   "names": [
+    "la: carnium esus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: his teeth and his tastes fit him for fruits and herbs"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:open"
+   ]
+  },
+  {
+   "id": "chiromancy",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can the lines of the hand show a man's temperament or foretell his fortunes?",
+   "names": [
+    "la: chiromantia",
+    "la: physiognomia"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "in-part",
+     "label": "Something is to be granted, as signs of what is likely, not of what must be"
+    }
+   ],
+   "drawn_from": [
+    "1675-body:open"
+   ]
+  },
+  {
+   "id": "earth-support",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What holds the earth up in its place?",
+   "names": [
+    "la: in medio mundi pendulum",
+    "la: super nihilum fundatum",
+    "la: propria inclinatione suspenditur"
+   ],
+   "answers": [
+    {
+     "code": "own-weight",
+     "label": "Nothing but its own heaviness, by which it tends to the centre; it hangs founded on nothing"
+    },
+    {
+     "code": "fluid-heaven",
+     "label": "The fluid heaven around it, which carries it"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "earth-immovable",
+   "theme": "earth",
+   "status": "local",
+   "parent": "earth-support",
+   "wording": "Does any force on a part of the earth, even a flea's leap, move the whole globe a little from its place?",
+   "names": [
+    "la: ad saltum pulicis terram trepidare"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: the whole globe stays fixed at the centre"
+    },
+    {
+     "code": "yes",
+     "label": "Yes, by however little"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "coldest-element",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Which is the coldest of the elements, earth or water?",
+   "names": [
+    "la: An terra sit frigidior aqua?"
+   ],
+   "answers": [
+    {
+     "code": "water",
+     "label": "Water"
+    },
+    {
+     "code": "earth",
+     "label": "Earth"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "earthquake-providence",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Are earthquakes also sent by God, or worked by the devil, besides their natural causes?",
+   "names": [
+    "la: causa moralis",
+    "la: Satanae molimina"
+   ],
+   "answers": [
+    {
+     "code": "natural-only",
+     "label": "They have natural causes only"
+    },
+    {
+     "code": "god-also",
+     "label": "God also sends them, to strike men with fear of his wrath"
+    },
+    {
+     "code": "demons-also",
+     "label": "The devil also has a hand in them"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:why"
+   ]
+  },
+  {
+   "id": "underground-fire-kindling",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "volcano-cause",
+   "wording": "How are fires under the earth set alight?",
+   "names": [
+    "fr: feux soûterrains",
+    "la: subterranea incendia"
+   ],
+   "answers": [
+    {
+     "code": "falling-stones",
+     "label": "Stones or crusts falling in the caverns, by their crushing or by the sparks they strike"
+    },
+    {
+     "code": "spirits",
+     "label": "Hot or sharp spirits moving among the exhalations"
+    },
+    {
+     "code": "several",
+     "label": "Any of several causes: lightning, an earthquake, antiperistasis, slight heat, or flame passed from other underground fires"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "water-more-than-earth",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Is there more water in the world than earth?",
+   "names": [
+    "la: aquam esse majorem terra"
+   ],
+   "answers": [
+    {
+     "code": "water-more",
+     "label": "More water, counting what is hidden in the earth, mixed in bodies and held in the air"
+    },
+    {
+     "code": "earth-more",
+     "label": "More earth"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:open"
+   ]
+  },
+  {
+   "id": "torrid-zone-habitable",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Can people live in the torrid zone, between the tropics?",
+   "names": [
+    "la: zona torrida inhabitabilis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: it is temperate and inhabited"
+    },
+    {
+     "code": "no",
+     "label": "No: it is too hot to live in"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "antipodes",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Are there people living on the opposite side of the earth (antipodes)?",
+   "names": [
+    "la: antipodes",
+    "la: perioeci, antoeci"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "seasons-cause",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What causes the seasons of the year?",
+   "names": [
+    "la: motus inclinationis",
+    "la: tempestatum vicissitudines"
+   ],
+   "answers": [
+    {
+     "code": "axis-tilt",
+     "label": "The earth's axis, tilted to its path round the sun and kept parallel to itself"
+    },
+    {
+     "code": "sun-path",
+     "label": "The sun's yearly course along the oblique ecliptic"
+    }
+   ],
+   "drawn_from": [
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "element-definition",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "What is an element?",
+   "names": [
+    "la: elementum",
+    "fr: élément",
+    "en: element"
+   ],
+   "expected_names": [
+    "la: corpus simplex",
+    "fr: corps simple"
+   ],
+   "answers": [
+    {
+     "code": "simple-first-body",
+     "label": "A simple body of which mixed bodies are first made and into which they are resolved"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:common"
+   ]
+  },
+  {
+   "id": "elements-pure",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "four-elements",
+   "wording": "Are the earth, water, air and fire we meet simple, unmixed bodies?",
+   "names": [
+    "la: elementa pura",
+    "la: corpora magna"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No; they are mixed or impure"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:common"
+   ]
+  },
+  {
+   "id": "chemistry-use",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Do the chemists' operations teach natural philosophy anything about the make-up of bodies?",
+   "names": [
+    "la: Chymici",
+    "fr: Chymistes"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:common",
+    "1675-minerals:why"
+   ]
+  },
+  {
+   "id": "chemical-principles",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "matter-principles",
+   "wording": "Are salt, sulphur and mercury, the chemists' principles, principles of bodies?",
+   "names": [
+    "la: principia Chymica",
+    "la: sal, sulphur, mercurius",
+    "fr: Elemens des Chymistes",
+    "fr: le mercure, le flegme, le souffre, le sel, la teste morte"
+   ],
+   "expected_names": [
+    "la: tria prima"
+   ],
+   "answers": [
+    {
+     "code": "only-elements",
+     "label": "They are the true and only elements of mixed bodies (with phlegm and earth, five)"
+    },
+    {
+     "code": "special-principles",
+     "label": "Yes, as nearer principles of mixed bodies, themselves mixed, below the elements"
+    },
+    {
+     "code": "no",
+     "label": "No; what fire draws out of a body is not simple and was not in it as drawn"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:dispute"
+   ]
+  },
+  {
+   "id": "mixt-qualities",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Where do the tastes, smells, colours and other powers of mixed bodies come from?",
+   "names": [
+    "la: qualitates mistorum",
+    "la: qualitates occultae"
+   ],
+   "answers": [
+    {
+     "code": "first-qualities",
+     "label": "From the elements' heat, cold, moisture and dryness, tempered in the mixture"
+    },
+    {
+     "code": "form-of-mixt",
+     "label": "From the form of the mixed body, beyond what the elements give"
+    },
+    {
+     "code": "chemical-principles",
+     "label": "From the chemists' principles: taste from salt; smell, colour and inflammability from sulphur"
+    },
+    {
+     "code": "particles",
+     "label": "From the size, figure and motion of the insensible parts"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:dispute",
+    "1675-magic:why",
+    "1675-plants:dispute",
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "elements-distinguished",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "element-definition",
+   "wording": "What makes one element differ from another?",
+   "names": [
+    "la: primae qualitates",
+    "fr: qualitez de l'attouchement"
+   ],
+   "answers": [
+    {
+     "code": "first-qualities",
+     "label": "Their pair of first qualities, hot or cold with moist or dry"
+    },
+    {
+     "code": "substantial-forms",
+     "label": "Their substantial forms, from which their qualities flow"
+    },
+    {
+     "code": "size-figure-motion",
+     "label": "The size, figure and motion of their parts"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:dispute",
+    "1675-earth:dispute"
+   ]
+  },
+  {
+   "id": "fire-sphere",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "fire-nature",
+   "wording": "Is there a region of pure fire below the heaven of the moon?",
+   "names": [
+    "la: ignis elementaris",
+    "la: ignis sub cœli concavo"
+   ],
+   "expected_names": [
+    "la: sphaera ignis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:dispute",
+    "1675-fire:dispute"
+   ]
+  },
+  {
+   "id": "elements-heat-source",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Where do the elements get their heat and cold?",
+   "names": [
+    "la: causa caloris"
+   ],
+   "answers": [
+    {
+     "code": "own-nature",
+     "label": "From their own nature or form, which they have had since they were made"
+    },
+    {
+     "code": "from-heavens",
+     "label": "From the heavens; an element is the hotter the nearer it is to them"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:dispute"
+   ]
+  },
+  {
+   "id": "elements-origin",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "How did the elements come to be?",
+   "names": [
+    "fr: la premiere division de la matiere",
+    "la: creatio elementorum"
+   ],
+   "answers": [
+    {
+     "code": "created",
+     "label": "Created by God at the beginning, as they now are"
+    },
+    {
+     "code": "supposed-division",
+     "label": "Natural philosophy supposes a division of matter from which they could have arisen, without claiming that is how God made them"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:dispute"
+   ]
+  },
+  {
+   "id": "elemental-fire-unseen",
+   "theme": "light-and-fire",
+   "status": "local",
+   "parent": "fire-sphere",
+   "wording": "Why is the elemental fire not seen?",
+   "answers": [
+    {
+     "code": "too-rare",
+     "label": "It is too rare to shine"
+    }
+   ],
+   "drawn_from": [
+    "1675-elements:open"
+   ]
+  },
+  {
+   "id": "fire-hottest",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "fire-nature",
+   "wording": "Is fire (flame) the hottest of bodies?",
+   "names": [
+    "la: ignis calidissimus",
+    "fr: la chose du monde la plus chaude"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, other things being equal"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:common"
+   ]
+  },
+  {
+   "id": "heat-congregates",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "heat-nature",
+   "wording": "Is it the proper work of heat to gather things of one kind together and to separate things of different kinds (and of cold to gather all things alike)?",
+   "names": [
+    "la: congregare homogenea, segregare heterogenea",
+    "fr: assembler les choses homogenes"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, as in Aristotle's definition"
+    },
+    {
+     "code": "no",
+     "label": "No: heat does this neither always nor alone, and the definition says what heat does, not what it is"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:common"
+   ]
+  },
+  {
+   "id": "cold-nature",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "What is cold?",
+   "names": [
+    "la: frigus",
+    "la: frigiditas",
+    "fr: froideur",
+    "fr: froid"
+   ],
+   "expected_names": [
+    "de: Kälte"
+   ],
+   "answers": [
+    {
+     "code": "quality",
+     "label": "A first quality, the contrary of heat"
+    },
+    {
+     "code": "rest-of-parts",
+     "label": "The rest, or lesser motion, of a body's small parts"
+    },
+    {
+     "code": "privation-of-heat",
+     "label": "Only the absence or lessening of heat"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute"
+   ]
+  },
+  {
+   "id": "potential-heat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "heat-nature",
+   "wording": "What is meant when pepper, wine and the like are called hot in power though they feel cold?",
+   "names": [
+    "la: calidum potentia",
+    "la: calor virtualis",
+    "la: potestate calida"
+   ],
+   "answers": [
+    {
+     "code": "disposition-of-parts",
+     "label": "Their parts are disposed to be set moving, or to set the parts of other bodies moving"
+    },
+    {
+     "code": "bound-heat",
+     "label": "They hold actual heat, bound and overcome by cold"
+    },
+    {
+     "code": "virtual-heat",
+     "label": "They are actually cold and hot only in power (the common teaching)"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute",
+    "1675-plants:open"
+   ]
+  },
+  {
+   "id": "antiperistasis",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Does a quality grow stronger when it is hemmed in by its contrary, as heat in the stomach and in cellars in winter (antiperistasis)?",
+   "names": [
+    "gr: ἀντιπερίστασις",
+    "la: antiperistasis",
+    "la: circumobsistentia"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the hemmed-in quality is gathered, roused or strengthened"
+    },
+    {
+     "code": "no",
+     "label": "No: no quality is strengthened by its contrary; the facts have other causes"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:dispute",
+    "1675-meteors:why"
+   ]
+  },
+  {
+   "id": "fire-in-bodies",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "fire-nature",
+   "wording": "Is fire already present in bodies before they burn, so that kindling sets it free?",
+   "names": [
+    "la: igneae atomi",
+    "la: igniculi",
+    "la: ignis actu inest in corporibus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: fire or fiery particles lie hidden in bodies and are set free; when a fire goes out it is hidden, not destroyed"
+    },
+    {
+     "code": "no",
+     "label": "No: fire is made anew when a body burns"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:why"
+   ]
+  },
+  {
+   "id": "cellars-warm",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "antiperistasis",
+   "wording": "Why are cellars and deep wells warm in winter and cool in summer?",
+   "names": [
+    "la: fornices subterranei",
+    "la: cellae vinariae",
+    "la: aquae puteales"
+   ],
+   "answers": [
+    {
+     "code": "antiperistasis",
+     "label": "The heat shut in strengthens itself against the cold outside"
+    },
+    {
+     "code": "enclosed-exhalations",
+     "label": "Warm exhalations are shut in by the cold of winter and escape in summer"
+    },
+    {
+     "code": "only-seems",
+     "label": "They only seem so, by comparison with the hand that touches them"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:why"
+   ]
+  },
+  {
+   "id": "heat-measure",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Can degrees of heat be measured by an instrument?",
+   "names": [
+    "fr: Thermometre"
+   ],
+   "expected_names": [
+    "la: thermoscopium",
+    "la: thermometrum"
+   ],
+   "note": "Can arise only after the thermoscope (c. 1600).",
+   "answers": [
+    {
+     "code": "thermometer",
+     "label": "Yes, by the expansion of air or spirit of wine in a thermometer"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-fire:open"
+   ]
+  },
+  {
+   "id": "generation-corruption",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Is the coming to be of one thing always the passing away of another?",
+   "names": [
+    "la: generatio unius est corruptio alterius"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; the same action brings in the new and drives out the old"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:common"
+   ]
+  },
+  {
+   "id": "reaction",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Does a body that acts on another suffer something from it in turn?",
+   "names": [
+    "la: reactio",
+    "la: repassio"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, where the two are near and each can take on the other's qualities"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:common"
+   ]
+  },
+  {
+   "id": "putrefaction-cause",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "What makes a body rot?",
+   "names": [
+    "la: putrefactio",
+    "la: putredo"
+   ],
+   "answers": [
+    {
+     "code": "outside-heat",
+     "label": "The heat around it draws out or overpowers its own heat and spirit, so its moist and dry parts come apart"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:common"
+   ]
+  },
+  {
+   "id": "elements-in-mixt",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Do the elements remain in a mixed body, and how?",
+   "names": [
+    "la: an elementa maneant in misto",
+    "la: mistio",
+    "la: mixtio"
+   ],
+   "answers": [
+    {
+     "code": "forms-entire",
+     "label": "Yes, with their own forms whole and unbroken (Avicenna)"
+    },
+    {
+     "code": "forms-broken",
+     "label": "Yes, but with their forms broken and weakened (Averroes)"
+    },
+    {
+     "code": "virtually",
+     "label": "Not in their forms; only virtually, in their qualities, tempered to a mean (Thomas Aquinas)"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ],
+   "parent": "four-elements"
+  },
+  {
+   "id": "mixture-nature",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "What is it for bodies to be mixed?",
+   "names": [
+    "la: mistio",
+    "la: mixtio",
+    "la: miscibilia"
+   ],
+   "answers": [
+    {
+     "code": "altered-union",
+     "label": "A union of bodies that alter one another until their qualities are tempered (Aristotle)"
+    },
+    {
+     "code": "least-parts",
+     "label": "A joining of their least parts, which keep their own nature, side by side"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "temperament-origin",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "How does a mixed body come to have its temperament, its own blend of hot, cold, moist and dry?",
+   "names": [
+    "la: temperamentum",
+    "la: crasis"
+   ],
+   "answers": [
+    {
+     "code": "remitted-qualities",
+     "label": "The first qualities break and weaken one another into one tempered quality"
+    },
+    {
+     "code": "atom-gathering",
+     "label": "From how many hot, cold, moist and dry atoms are gathered, each keeping its quality at full strength"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "like-on-like",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Can a thing act on another that is like it?",
+   "names": [
+    "la: simile non agit in simile",
+    "la: actio",
+    "la: passio"
+   ],
+   "answers": [
+    {
+     "code": "contraries-only",
+     "label": "No; action is between contraries, or between degrees of one quality; like does not act on like as like"
+    },
+    {
+     "code": "like-draws-like",
+     "label": "Yes; like acts on and draws like, as heat draws heat"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "alteration-nature",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "When a body is altered, made hot from cold for instance, what changes in it?",
+   "names": [
+    "la: alteratio",
+    "fr: altération"
+   ],
+   "answers": [
+    {
+     "code": "new-quality",
+     "label": "A real quality comes to be in it, or grows in it"
+    },
+    {
+     "code": "parts-moved",
+     "label": "Only its parts change place, figure or arrangement, or some parts come and others go"
+    },
+    {
+     "code": "substance-enters",
+     "label": "A substance having the quality passes into it or out of it"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "resolution-first-matter",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "When a body perishes and another comes to be from it, is its matter stripped down to bare first matter?",
+   "names": [
+    "la: resolutio usque ad materiam primam",
+    "la: corruptio"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; no form or accident of the old body remains in the new"
+    },
+    {
+     "code": "no",
+     "label": "No; it is resolved into lesser bodies, least parts or bodies already mixed"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "combustion",
+   "theme": "light and fire",
+   "status": "persistent",
+   "wording": "When a body burns, is it turned into fire?",
+   "names": [
+    "la: combustio",
+    "la: generatio ignis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; the burning body is changed into fire, or wholly into one element"
+    },
+    {
+     "code": "no",
+     "label": "No; earth and salt stay in the ash, and the flame and smoke carry the body's own substances"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "quality-intension",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "How does a quality, such as heat, grow stronger in its subject?",
+   "names": [
+    "la: intensio qualitatum",
+    "la: remissio"
+   ],
+   "answers": [
+    {
+     "code": "new-mode",
+     "label": "The same quality passes to a more perfect state, rooting deeper in its subject (Thomas Aquinas)"
+    },
+    {
+     "code": "added-parts",
+     "label": "A new part or degree of the quality is added to the old (Scotus)"
+    },
+    {
+     "code": "purified",
+     "label": "It is purified of its contrary"
+    },
+    {
+     "code": "replaced",
+     "label": "The weaker quality is destroyed and a stronger one replaces it (Durand)"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ]
+  },
+  {
+   "id": "temperament-weight",
+   "theme": "matter",
+   "status": "local",
+   "wording": "Is there a mixed body whose hot, cold, moist and dry are exactly equal (a temperament by weight)?",
+   "names": [
+    "la: temperamentum ad pondus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No; only the rule by which others are judged"
+    }
+   ],
+   "drawn_from": [
+    "1675-generation:dispute"
+   ],
+   "parent": "temperament-origin"
+  },
+  {
+   "id": "heavens-animate",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Are the heavens or the stars alive?",
+   "names": [
+    "la: caelum animatum",
+    "la: forma assistens"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; they have souls"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:common"
+   ]
+  },
+  {
+   "id": "heavens-number",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "How many heavens are there, and how are they divided?",
+   "names": [
+    "la: caelum empyreum",
+    "la: primum mobile",
+    "la: orbes",
+    "fr: tourbillons"
+   ],
+   "answers": [
+    {
+     "code": "spheres-and-empyrean",
+     "label": "Several moving spheres, with a first mover and an immovable empyrean heaven above them"
+    },
+    {
+     "code": "one-heaven",
+     "label": "One heaven, holding all the stars, without separate spheres"
+    },
+    {
+     "code": "vortices",
+     "label": "As many heavens as vortices, one about each star"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
+   ]
+  },
+  {
+   "id": "stars-matter",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What are the sun and the fixed stars made of?",
+   "names": [
+    "la: lux primigenia",
+    "la: materia primi elementi",
+    "fr: matiere du premier Element"
+   ],
+   "answers": [
+    {
+     "code": "first-day-light",
+     "label": "The light made on the first day, gathered into the stars"
+    },
+    {
+     "code": "denser-heaven",
+     "label": "The heavenly substance itself, denser and not transparent"
+    },
+    {
+     "code": "first-element",
+     "label": "The finest matter, gathered at the middle of a vortex"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
+   ]
+  },
+  {
+   "id": "comets-matter",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "comets-place",
+   "wording": "What are comets?",
+   "names": [
+    "la: cometa",
+    "la: nova stella",
+    "fr: Cometes"
+   ],
+   "answers": [
+    {
+     "code": "exhalations",
+     "label": "Earthly exhalations gathered and kindled"
+    },
+    {
+     "code": "new-star",
+     "label": "Extraordinary stars, made by God"
+    },
+    {
+     "code": "dead-star",
+     "label": "A star crusted over with spots, carried out of its place"
+    },
+    {
+     "code": "coarse-matter",
+     "label": "Great masses of coarse matter, lit by the sun"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
+   ]
+  },
+  {
+   "id": "comet-tail",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What makes the tail of a comet?",
+   "names": [
+    "la: cauda",
+    "la: barba",
+    "la: coma",
+    "fr: queuë",
+    "fr: barbe",
+    "fr: chevelure"
+   ],
+   "answers": [
+    {
+     "code": "sunlight",
+     "label": "The sun's light, reflected by or lighting up the comet and refracted on its way"
+    },
+    {
+     "code": "burning-matter",
+     "label": "Burning matter streaming from the head"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:common"
+   ]
+  },
+  {
+   "id": "comets-portend",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do comets foretell or bring misfortunes on earth?",
+   "names": [
+    "la: significatio cometarum"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:open"
+   ]
+  },
+  {
+   "id": "waters-above",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What are the waters above the firmament spoken of in Genesis?",
+   "names": [
+    "la: aquae supracaelestes",
+    "la: aquae super firmamentum"
+   ],
+   "answers": [
+    {
+     "code": "elementary-water",
+     "label": "True water, of the same nature as ours, above the starry heaven"
+    },
+    {
+     "code": "rain-water",
+     "label": "The rain waters of the clouds, the firmament being the air"
+    },
+    {
+     "code": "celestial-substance",
+     "label": "A transparent heaven, called water by a figure"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
+   ]
+  },
+  {
+   "id": "sunspots",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What are the dark spots seen on the sun?",
+   "names": [
+    "la: maculae solis",
+    "fr: taches du Soleil"
+   ],
+   "answers": [
+    {
+     "code": "scum",
+     "label": "Coarser matter gathering on the sun's surface, like scum on a boiling liquid"
+    },
+    {
+     "code": "optical",
+     "label": "Bodies near the sun passing before it; no change in the sun"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
+   ]
+  },
+  {
+   "id": "moon-spots",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What makes the dark marks on the moon?",
+   "names": [
+    "la: maculae lunae"
+   ],
+   "answers": [
+    {
+     "code": "mountains-shadows",
+     "label": "A rough surface: heights casting shadows into hollows"
+    },
+    {
+     "code": "dense-and-rare",
+     "label": "Denser and rarer parts returning more or less light"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:dispute"
+   ]
+  },
+  {
+   "id": "galaxy-nature",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What is the Milky Way?",
+   "names": [
+    "la: galaxia",
+    "la: via lactea"
+   ],
+   "answers": [
+    {
+     "code": "many-stars",
+     "label": "A crowd of small stars"
+    },
+    {
+     "code": "meteor",
+     "label": "A meteor in the air, of vapours drawn up by the stars"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:open"
+   ]
+  },
+  {
+   "id": "new-observations",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "When new observations seem to conflict with what the ancients taught about nature, which should give way?",
+   "answers": [
+    {
+     "code": "observations",
+     "label": "The ancients' teaching gives way to exact observations"
+    },
+    {
+     "code": "ancients-unless-proven",
+     "label": "The newer observations, unless well explored; most fit the ancients on a closer look"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:why",
+    "1675-body:why"
+   ]
+  },
+  {
+   "id": "planet-satellites",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do planets other than the earth have moons of their own?",
+   "names": [
+    "la: satellites",
+    "la: planetae minores"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-heavens:why"
+   ]
+  },
+  {
+   "id": "occult-qualities",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Have bodies powers that the senses do not perceive and that heat, cold, moisture and dryness do not explain, known only by their effects, such as the magnet's drawing of iron or the action of a poison?",
+   "names": [
+    "la: qualitates occultae",
+    "la: proprietates occultae",
+    "gr: ἰδιότητες ἄρρητοι"
+   ],
+   "expected_names": [
+    "fr: qualités occultes",
+    "en: occult qualities",
+    "en: specific virtues"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: occult qualities, real powers distinct from the manifest qualities"
+    },
+    {
+     "code": "no",
+     "label": "No: 'occult quality' names an unknown cause; every effect comes from the size, shape and motion of parts or from the manifest qualities"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:why"
+   ]
+  },
+  {
+   "id": "natural-magic",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Is there a natural magic: a lawful knowledge of the hidden powers of things, applied to work wonders by the force of nature alone?",
+   "names": [
+    "la: magia naturalis",
+    "la: magia licita"
+   ],
+   "expected_names": [
+    "en: natural magic",
+    "it: magia naturale",
+    "de: natürliche Magie"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: natural magic is lawful knowledge and art, working by occult or deeper-seen manifest qualities"
+    },
+    {
+     "code": "no",
+     "label": "No: every magic works by demons or by fraud"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "natural-magic-scope",
+   "theme": "method",
+   "status": "local",
+   "wording": "What belongs to natural magic?",
+   "names": [
+    "la: magia naturalis",
+    "la: thaumaturgica"
+   ],
+   "answers": [
+    {
+     "code": "hidden-powers",
+     "label": "The knowledge and use of singular, hidden powers of things for wonderful works, not tricks or common physics"
+    },
+    {
+     "code": "curiosities",
+     "label": "Every curious or surprising experiment and trick of art"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "magic-pact",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Do magicians and witches work by a compact with the devil?",
+   "names": [
+    "la: foedus cum Diabolo",
+    "la: pactio",
+    "la: mancipia Diaboli"
+   ],
+   "expected_names": [
+    "de: Teufelspakt",
+    "en: compact with the devil"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they enter covenants with the devil and serve him"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:common"
+   ]
+  },
+  {
+   "id": "demon-powers",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can demons produce real effects in bodies, and not only deceive the senses?",
+   "names": [
+    "la: magia effectoria",
+    "la: magia praestigiatoria",
+    "la: praestigiae"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they work real effects within nature's powers, besides deceptions of the senses"
+    },
+    {
+     "code": "illusion-only",
+     "label": "Only deceptions of the senses and the imagination"
+    },
+    {
+     "code": "no",
+     "label": "No: they can do nothing in bodies"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:common"
+   ]
+  },
+  {
+   "id": "creature-supernatural",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can any creature, an angel or a demon, act above nature, as God does?",
+   "names": [
+    "la: agere supra naturam"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: to act above nature belongs to God alone; spirits act only through nature's powers"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:why"
+   ]
+  },
+  {
+   "id": "divination-power",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "By what power, if any, do the arts of divination by dreams, lots, mirrors, entrails, birds and the like learn hidden or future things?",
+   "names": [
+    "la: magia divinatoria",
+    "gr: -μαντεία"
+   ],
+   "answers": [
+    {
+     "code": "demons",
+     "label": "By the help of demons"
+    },
+    {
+     "code": "none",
+     "label": "By none: they learn nothing, and their successes are chance or fraud"
+    },
+    {
+     "code": "natural-signs",
+     "label": "By natural signs that truly go with what they foretell"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:common"
+   ]
+  },
+  {
+   "id": "words-power",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Have spoken or written words, characters, figures, ceremonies or images any power of their own to change bodies?",
+   "names": [
+    "la: verba",
+    "la: characteres",
+    "la: ceremoniae",
+    "la: imagines",
+    "la: sigilla"
+   ],
+   "expected_names": [
+    "en: charms",
+    "en: spells",
+    "en: amulets"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: they are signs made by men, with no power to act"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "charm-effects",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "When cures or harms follow spells, characters, images or ceremonies, what brings them about?",
+   "names": [
+    "la: incantationes"
+   ],
+   "answers": [
+    {
+     "code": "demons",
+     "label": "Demons, working by natural means"
+    },
+    {
+     "code": "imagination",
+     "label": "The imagination of the patient or the operator"
+    },
+    {
+     "code": "chance-or-fraud",
+     "label": "Chance, fraud or the course of the illness"
+    },
+    {
+     "code": "hidden-virtues",
+     "label": "Hidden virtues in the words or figures themselves"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "invisibility",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can a body be made invisible, or proof against blows, by herbs, words or other natural means?",
+   "names": [
+    "la: corpora inconspicua",
+    "la: contra ictuum iniuriam immunia"
+   ],
+   "expected_names": [
+    "de: Festmachen",
+    "en: proof against shot"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "homunculus",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a man be made by art, from the male seed alone, outside the womb?",
+   "names": [
+    "la: homunculus"
+   ],
+   "expected_names": [
+    "la: homunculus Paracelsi"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "soul-leaves-body",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a living person's soul be carried out of the body and returned to it, as the witches say happens on their journeys to the sabbath?",
+   "names": [
+    "la: animarum abreptio et reunitio"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: to part soul and body and join them again is God's alone"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "witch-confessions",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Do the confessions of witches prove what they confess?",
+   "names": [
+    "la: sagarum confessio"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: they come from corrupt judgement and depraved imagination"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "witch-flight",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Are witches really carried through the air to their night assemblies?",
+   "names": [
+    "la: nocturna comitia",
+    "la: conventicula",
+    "la: furcis aut scopis insidentes"
+   ],
+   "expected_names": [
+    "de: Hexenflug",
+    "en: the sabbath"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, by the devil, in body"
+    },
+    {
+     "code": "dream",
+     "label": "No: they dream or imagine it"
+    },
+    {
+     "code": "not-shown",
+     "label": "The devil could carry them, but it is not shown that he does; they are often found asleep at home"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "lycanthropy",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are men ever really changed into wolves or other beasts?",
+   "names": [
+    "la: lycanthropi",
+    "la: metamorphosis hominum in figuram luporum"
+   ],
+   "expected_names": [
+    "de: Werwolf",
+    "en: werewolves"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "lycanthropy-cause",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "lycanthropy",
+   "wording": "What lies behind the reports of men changed into wolves?",
+   "names": [
+    "la: ludibria Satanae",
+    "la: phantasmata"
+   ],
+   "answers": [
+    {
+     "code": "devil-illusion",
+     "label": "Illusions and phantasms sent by the devil, the bodies lying asleep"
+    },
+    {
+     "code": "disease",
+     "label": "A disease of the brain or melancholy"
+    },
+    {
+     "code": "fable",
+     "label": "Fables and false confessions"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "demon-generation",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can demons beget children on women?",
+   "names": [
+    "la: incubi",
+    "la: succubi"
+   ],
+   "expected_names": [
+    "en: incubi and succubi"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: they have no seed, and carrying another's seed is not begetting"
+    },
+    {
+     "code": "with-human-seed",
+     "label": "Yes, with seed taken from a man and carried to a woman"
+    },
+    {
+     "code": "yes",
+     "label": "Yes, of themselves"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "changelings",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What are the changelings, infants said to have been put in the place of stolen children?",
+   "names": [
+    "la: infantes suppositii",
+    "de: Wechselbälge",
+    "de: Kielkröpfe"
+   ],
+   "expected_names": [
+    "en: changelings"
+   ],
+   "answers": [
+    {
+     "code": "devil-made",
+     "label": "The devil's work: bodies he fashions and moves, or infants he exchanges"
+    },
+    {
+     "code": "sick-children",
+     "label": "Sickly or malformed children"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:open"
+   ]
+  },
+  {
+   "id": "omens",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Do common omens, such as a magpie's chatter, crows' croaking, a sneeze or a ringing ear, foretell anything?",
+   "names": [
+    "la: dicteria magica",
+    "la: ventosae leges"
+   ],
+   "expected_names": [
+    "en: superstitions"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: they are vain sayings of the crowd"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:common"
+   ]
+  },
+  {
+   "id": "weapon-salve",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a salve applied to the weapon that made a wound heal the wound at a distance?",
+   "names": [
+    "la: unguentum armarium"
+   ],
+   "expected_names": [
+    "en: weapon-salve",
+    "en: powder of sympathy",
+    "la: unguentum sympatheticum"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, by sympathy, through the blood and spirit on the weapon"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "cruentation",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does the corpse of a murdered man bleed in the presence of the murderer?",
+   "names": [
+    "la: sanguis fluens e cadavere occisi ad praesentiam homicidae"
+   ],
+   "expected_names": [
+    "de: Bahrprobe",
+    "en: ordeal of the bier"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: the bleeding comes from blood kept in the veins, moved by any disturbance"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "fascination",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a person's eyes harm another by looking, as with the evil eye?",
+   "names": [
+    "la: fascinatio",
+    "la: oculi fascinantium"
+   ],
+   "expected_names": [
+    "en: evil eye",
+    "it: malocchio"
+   ],
+   "answers": [
+    {
+     "code": "natural",
+     "label": "Yes, naturally, by venomous qualities or spirits sent out from the eyes"
+    },
+    {
+     "code": "devil",
+     "label": "Harm follows, but the devil does it"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "wolf-voice",
+   "theme": "life",
+   "status": "local",
+   "wording": "Does a wolf that sees a man first take away his voice?",
+   "names": [
+    "la: lupus inducit raucedinem"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-magic:dispute"
+   ]
+  },
+  {
+   "id": "magnet-iron-kin",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "wording": "Are the magnet and iron of one kind?",
+   "names": [
+    "fr: le fer est un ayman imparfait",
+    "la: magnes ferri spiritibus impraegnatus",
+    "la: ad Ferri naturam accedentibus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: iron is an imperfect magnet, or the magnet a stone of iron's nature, and like draws like"
+    },
+    {
+     "code": "no",
+     "label": "No: they are bodies of different kinds"
+    }
+   ],
+   "drawn_from": [
+    "1675-magnet:common"
+   ]
+  },
+  {
+   "id": "magnet-hindered",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "wording": "Do garlic, onion or the diamond take away the magnet's power to draw iron?",
+   "names": [
+    "la: magnetis & allii dissidium",
+    "la: adamas inter magnetis hostes",
+    "fr: l'oignon & l'ail luy font perdre sa vertu"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, by their antipathy to the magnet"
+    },
+    {
+     "code": "no",
+     "label": "No: the stories are false, as experiment shows"
+    }
+   ],
+   "drawn_from": [
+    "1675-magnet:dispute"
+   ]
+  },
+  {
+   "id": "magnet-loss",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "wording": "Can a magnet lose its power, and what takes it away?",
+   "names": [
+    "fr: comment il les peut perdre",
+    "la: vim illam attractricem deponat"
+   ],
+   "answers": [
+    {
+     "code": "pores-destroyed",
+     "label": "Whatever spoils the arrangement of its parts: grinding, rust, fire, the air"
+    },
+    {
+     "code": "spirits-fail",
+     "label": "Crushing or age, by which its spirits fail"
+    }
+   ],
+   "drawn_from": [
+    "1675-magnet:dispute"
+   ]
+  },
+  {
+   "id": "cloud-condensation",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "cloud-nature",
+   "wording": "What gathers the vapours in the air into a cloud?",
+   "names": [
+    "la: media aeris regio",
+    "la: condensatio nubium",
+    "fr: perdant peu à peu leur agitation"
+   ],
+   "answers": [
+    {
+     "code": "cold-middle-region",
+     "label": "The cold of the middle region of the air thickens them"
+    },
+    {
+     "code": "lost-agitation",
+     "label": "The vapours lose their motion, and their particles come together into drops or ice"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:dispute"
+   ]
+  },
+  {
+   "id": "thunder-cause",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "lightning",
+   "wording": "What makes the noise of thunder?",
+   "names": [
+    "la: tonitru",
+    "fr: tonnerre",
+    "de: Donner"
+   ],
+   "answers": [
+    {
+     "code": "cloud-falls-on-cloud",
+     "label": "A higher cloud falls on a lower one and drives out the air between them"
+    },
+    {
+     "code": "exhalation-bursts-cloud",
+     "label": "A kindled exhalation, shut in a cloud, spreads and bursts out of it"
+    },
+    {
+     "code": "nitre-sulphur",
+     "label": "Sulphurous and nitrous exhalations meet and take fire, as in gunpowder"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:dispute"
+   ]
+  },
+  {
+   "id": "thunderstone",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "lightning",
+   "wording": "Does a stone fall from the clouds with the thunderbolt?",
+   "names": [
+    "la: lapis fulminaris",
+    "la: lapis fulmineus",
+    "la: cuneus",
+    "fr: carreau de la foudre"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: a hard stone formed in the cloud falls with it"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:dispute"
+   ]
+  },
+  {
+   "id": "storm-spirits",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Do demons or angels take a part in thunder, lightning and storms?",
+   "names": [
+    "la: aereae potestates",
+    "la: daemonum ludibria"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, at times, by God's permission or as his ministers, besides the natural causes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:dispute"
+   ]
+  },
+  {
+   "id": "snow-figure",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "snow-nature",
+   "wording": "Why do snowflakes, and some hail, take a six-rayed shape?",
+   "names": [
+    "la: figura sexangula",
+    "fr: étoiles à six pointes"
+   ],
+   "answers": [
+    {
+     "code": "six-round-one",
+     "label": "Round flakes lie each ringed by six others and are melted and frozen again into six-pointed stars"
+    },
+    {
+     "code": "nearest-circle",
+     "label": "Freezing parts seek the circle, and of the figures the hexagon comes nearest it"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:dispute"
+   ]
+  },
+  {
+   "id": "meteors-portend",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Do the things that appear in the air foretell events among men?",
+   "names": [
+    "la: finis meteororum",
+    "la: significatio"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: some foretell wars, deaths, dearth or other punishments"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:dispute"
+   ]
+  },
+  {
+   "id": "lightning-immunity",
+   "theme": "meteors",
+   "status": "local",
+   "parent": "lightning",
+   "wording": "Are some things, such as the laurel, the eagle and the skin of the sea-calf, safe from lightning?",
+   "names": [
+    "la: laurus",
+    "la: vitulus marinus",
+    "la: aquila"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, by an antipathy to the fire of the thunderbolt"
+    },
+    {
+     "code": "no",
+     "label": "No: a fable"
+    }
+   ],
+   "drawn_from": [
+    "1675-meteors:open"
+   ]
+  },
+  {
+   "id": "metal-definition",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What sets the metals apart from the other bodies dug from the earth?",
+   "names": [
+    "fr: metaux",
+    "la: metalla fusilia & ductilia"
+   ],
+   "answers": [
+    {
+     "code": "fusible-ductile",
+     "label": "They melt in the fire and can be drawn out or forged under the hammer"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:common"
+   ]
+  },
+  {
+   "id": "gold-making",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "metal-transmutation",
+   "wording": "Can art turn a base metal into true gold?",
+   "names": [
+    "la: chrysopoeia",
+    "la: lapis philosophorum",
+    "fr: transmutation du plomb en or"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: it has been done, as witnesses attest"
+    },
+    {
+     "code": "morally-impossible",
+     "label": "Not contrary to reason, but the parts of the metals and of the ingredients are unknown, so it could succeed only by a chance as unlikely as spilled sand spelling out verses"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "stones-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "metals-origin",
+   "wording": "How are common stones formed?",
+   "names": [
+    "la: succus lapidescens",
+    "la: spiritus lapidificus",
+    "fr: grez"
+   ],
+   "answers": [
+    {
+     "code": "cemented-grains",
+     "label": "Grains of sand or clay bound together by earthy matter that water or exhalations leave in their pores"
+    },
+    {
+     "code": "petrifying-juice",
+     "label": "From a lapidescent juice, shaped by a stone-making spirit or form"
+    },
+    {
+     "code": "coagulated-earth",
+     "label": "From earth coagulated by a viscous, glutinous humour and hardened"
+    },
+    {
+     "code": "heat-or-cold",
+     "label": "By heat, cold or drying alone"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "stones-live",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "minerals-grow",
+   "wording": "Do stones live, taking in nourishment and growing as plants do?",
+   "names": [
+    "la: An lapides vivant?"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: what is called their growth is bare addition from outside, or new generation"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "gem-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "stones-origin",
+   "wording": "How are precious stones formed?",
+   "answers": [
+    {
+     "code": "single-drop",
+     "label": "From one drop of fluid matter that hardens whole, not from grains, and so stays transparent"
+    },
+    {
+     "code": "purest-fluid",
+     "label": "From the purest matter, purged and digested into a limpid fluid, then coagulated"
+    },
+    {
+     "code": "specific-form",
+     "label": "Each from its own specific, seed-like form, put into matter at the creation"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "gem-colour",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What gives precious stones their colours?",
+   "answers": [
+    {
+     "code": "metallic-parts",
+     "label": "Metallic particles mixed into their matter, which modify the light"
+    },
+    {
+     "code": "the-stars",
+     "label": "The stars, whose offspring they are"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "gem-virtues",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Have precious stones and other stones virtues that heal or protect, against poison, plague or bleeding?",
+   "names": [
+    "la: virtutes gemmarum",
+    "fr: vertus des pierres"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No, or not most of those attributed to them"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute",
+    "1675-magic:why"
+   ]
+  },
+  {
+   "id": "diamond-goat-blood",
+   "theme": "earth",
+   "status": "local",
+   "parent": "gem-virtues",
+   "wording": "Does the blood of a goat soften a diamond that iron and fire cannot?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: a fable, and the diamond yields to the hammer"
+    },
+    {
+     "code": "sometimes",
+     "label": "Sometimes: when the goat has eaten loosening herbs"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "crystal-shape",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Why does rock crystal take a six-sided figure?",
+   "answers": [
+    {
+     "code": "pressed-by-six",
+     "label": "Each piece, formed as a drop, is pressed by six others around it"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:common"
+   ]
+  },
+  {
+   "id": "salt-nature",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What is salt?",
+   "answers": [
+    {
+     "code": "straight-particles",
+     "label": "A heap of long, straight, stiff particles, hardened in straight pores of the earth"
+    },
+    {
+     "code": "created-mineral",
+     "label": "A middle mineral created in the earth and waters at the beginning, whose virtue keeps and multiplies itself"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "lime-heat",
+   "theme": "light and fire",
+   "status": "persistent",
+   "wording": "Why does quicklime grow hot when water is poured on it?",
+   "names": [
+    "la: calx",
+    "fr: chaux"
+   ],
+   "answers": [
+    {
+     "code": "hidden-fire",
+     "label": "Fire or fiery spirits left in the burnt stone are roused and break out"
+    },
+    {
+     "code": "water-agitated",
+     "label": "The water's parts are set moving in the lime's pores"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "glass-drops",
+   "theme": "light and fire",
+   "status": "local",
+   "wording": "Why does a drop of glass quenched in water (a 'glass tear') bear the hammer yet burst to dust when its tail is broken?",
+   "names": [
+    "la: lacryma vitrea",
+    "la: vitrum stillatitium"
+   ],
+   "answers": [
+    {
+     "code": "enclosed-fire",
+     "label": "Fiery spirits caught in its pores by the quenching are set loose when the neck is broken"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:dispute"
+   ]
+  },
+  {
+   "id": "malleable-glass",
+   "theme": "earth",
+   "status": "local",
+   "wording": "Can glass be made malleable?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:open"
+   ]
+  },
+  {
+   "id": "crystal-fusible",
+   "theme": "earth",
+   "status": "local",
+   "wording": "Can rock crystal be melted?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:open"
+   ]
+  },
+  {
+   "id": "hen-gold",
+   "theme": "earth",
+   "status": "local",
+   "parent": "potable-gold",
+   "wording": "Does gold or silver leaf fed to a hen pass into its flesh or eggs?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-minerals:open"
+   ]
+  },
+  {
+   "id": "food-pure-element",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a pure element, such as water or earth alone, nourish a living thing?",
+   "names": [
+    "la: an nutrimenta elementaris naturae sint",
+    "la: aqua sola",
+    "la: alimentum"
+   ],
+   "expected_names": [
+    "en: van Helmont's willow"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: food must be a mixed juice, or something already living"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:common"
+   ]
+  },
+  {
+   "id": "sap-rise",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What carries a plant's food up from the root through the plant?",
+   "names": [
+    "la: facultas attractrix",
+    "la: succus alimentarius",
+    "la: pori"
+   ],
+   "answers": [
+    {
+     "code": "vital-attraction",
+     "label": "A drawing power of the living plant; a dead plant draws little or nothing"
+    },
+    {
+     "code": "heat-and-pores",
+     "label": "Heat, or the subtle matter, drives the juice up through the pores; a dead plant's pores are otherwise arranged"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:dispute"
+   ]
+  },
+  {
+   "id": "plant-heat-source",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "vital-heat",
+   "wording": "Where does the heat come from by which a plant sprouts, is nourished and grows?",
+   "names": [
+    "la: calor nativus",
+    "la: calor innatus",
+    "la: calor caelestis"
+   ],
+   "answers": [
+    {
+     "code": "innate-and-sky",
+     "label": "From a heat innate in the plant, too weak alone, roused and helped by the heat of the sun or the heavens"
+    },
+    {
+     "code": "outside",
+     "label": "From outside: the sun's heat left in the earth, underground fires or any fire that reaches the plant"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:dispute"
+   ]
+  },
+  {
+   "id": "kind-change",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can one kind of plant or animal turn into another, as wheat into darnel?",
+   "names": [
+    "la: plantae degenerant",
+    "la: transmutatio",
+    "la: confusio specierum"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: each kind keeps its own generation"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:dispute"
+   ]
+  },
+  {
+   "id": "plant-sympathy",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Why do some plants thrive beside certain others and languish beside others, as the vine beside the cabbage?",
+   "names": [
+    "la: sympathia",
+    "la: antipathia",
+    "la: consensus et dissensus plantarum"
+   ],
+   "answers": [
+    {
+     "code": "sympathy",
+     "label": "A love and hatred between them, a property of their kinds"
+    },
+    {
+     "code": "shared-food",
+     "label": "They feed on the same juice and rob one another, or on different juices and leave each other be"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:dispute"
+   ]
+  },
+  {
+   "id": "plant-size",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Why do some plants grow far larger than any animal?",
+   "names": [
+    "la: magnitudo plantarum"
+   ],
+   "answers": [
+    {
+     "code": "all-to-growth",
+     "label": "Their soul spends itself wholly on growing, nothing being used up in sensing or moving"
+    },
+    {
+     "code": "kind-and-place",
+     "label": "Each kind's form sets its size; sky, soil, moisture and care vary it within the kind"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:dispute"
+   ]
+  },
+  {
+   "id": "plants-feel",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Do plants feel?",
+   "names": [
+    "la: an plantae sentiant",
+    "la: herba sensibilis",
+    "la: pudica"
+   ],
+   "expected_names": [
+    "en: sensitive plant",
+    "la: mimosa"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: what looks like feeling is a shadow of it"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:open"
+   ]
+  },
+  {
+   "id": "plant-sexes",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are there male and female plants?",
+   "names": [
+    "la: an plantis insit sexus",
+    "la: palma femina"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: at most a sympathy between them"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:open"
+   ]
+  },
+  {
+   "id": "seed-matter",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is seed made from: the food, or particles that come away from every part of the parent?",
+   "names": [
+    "la: semen",
+    "la: materia virtutis generativae"
+   ],
+   "answers": [
+    {
+     "code": "from-food",
+     "label": "From the food, turned by the generative power into the new living thing"
+    },
+    {
+     "code": "from-all-parts",
+     "label": "From living particles that fall away from the parent's members and gather into a new one"
+    }
+   ],
+   "drawn_from": [
+    "1675-plants:open",
+    "1675-body:open"
+   ]
+  },
+  {
+   "id": "soul-powers",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What are the chief powers of the rational soul?",
+   "names": [
+    "la: facultates animae rationalis",
+    "la: intellectus",
+    "la: voluntas"
+   ],
+   "answers": [
+    {
+     "code": "intellect-and-will",
+     "label": "The intellect, which knows the true, and the will, which seeks the good"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:common"
+   ]
+  },
+  {
+   "id": "will-free",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the human will free?",
+   "names": [
+    "la: libertas voluntatis",
+    "la: liberum arbitrium"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:common"
+   ]
+  },
+  {
+   "id": "will-indifference",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does the will's freedom lie in its being able to choose either way, indifferent to both?",
+   "names": [
+    "la: indifferentia"
+   ],
+   "parent": "will-free",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: it is free because, bound to no particular good, it can choose or refuse as it judges"
+    },
+    {
+     "code": "no",
+     "label": "No: indifference is the lowest degree of freedom; the will is freest when clear knowledge draws it one way"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "soul-immortal",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does the rational soul of man survive the death of the body, and for ever?",
+   "names": [
+    "la: immortalitas animae",
+    "la: anima immortalis"
+   ],
+   "parent": "soul-separable",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:common"
+   ]
+  },
+  {
+   "id": "immortality-provable",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can natural reason prove that the rational soul is immortal?",
+   "names": [
+    "la: convincit ratio"
+   ],
+   "parent": "soul-immortal",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "faith-only",
+     "label": "No: it is known by faith alone"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:common"
+   ]
+  },
+  {
+   "id": "soul-annihilable",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Could God annihilate the rational soul?",
+   "names": [
+    "la: annihilari"
+   ],
+   "parent": "soul-immortal",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: it is immortal by nature, not by essence; only God has immortality by essence"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:common"
+   ]
+  },
+  {
+   "id": "rational-soul-definition",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is the rational soul?",
+   "names": [
+    "la: anima rationalis",
+    "la: mens humana",
+    "la: res cogitans"
+   ],
+   "answers": [
+    {
+     "code": "form-of-man",
+     "label": "The form of man, the first act of his organic body, by which he is, understands and wills"
+    },
+    {
+     "code": "thinking-substance",
+     "label": "A thinking thing: a substance whose essence is thought"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "soul-in-physics",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Does natural philosophy treat the rational soul as a spirit, in itself, or only as the form of the body?",
+   "names": [
+    "la: Pneumatica",
+    "la: consideratio absoluta, respectiva"
+   ],
+   "parent": "physics-and-metaphysics",
+   "answers": [
+    {
+     "code": "form-only",
+     "label": "Only as the form of the body; the soul as a spirit belongs to pneumatics or metaphysics"
+    },
+    {
+     "code": "spirit-too",
+     "label": "As a spirit too: physics proves it spiritual and immortal"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "innate-ideas",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Has the mind any knowledge or ideas of its own, not drawn from the senses?",
+   "names": [
+    "la: tabula rasa",
+    "la: ideae innatae",
+    "la: nihil est in intellectu quod non prius fuerit in sensu",
+    "la: notitia connata"
+   ],
+   "answers": [
+    {
+     "code": "none",
+     "label": "None: nothing is in the intellect that was not first in the sense"
+    },
+    {
+     "code": "principles",
+     "label": "The first principles, speculative and practical, are born with it as a habit; the rest is acquired"
+    },
+    {
+     "code": "all-ideas",
+     "label": "All its ideas are innate, even those of sensed qualities; the senses only give occasion to form them"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "agent-intellect",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is there in the soul an agent intellect, a power that makes what the imagination holds intelligible?",
+   "names": [
+    "la: intellectus agens",
+    "la: intellectus patiens",
+    "la: phantasmata"
+   ],
+   "parent": "innate-ideas",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:why"
+   ]
+  },
+  {
+   "id": "mind-better-known",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the mind known more evidently than the body?",
+   "names": [
+    "la: cogito, ergo sum",
+    "la: notior quam corpus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: we cannot doubt that we exist while we doubt"
+    },
+    {
+     "code": "no",
+     "label": "No: the mind knows even itself only after the manner of bodily things, by reflection"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "always-thinks",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does the soul think at every moment, even in deep sleep and before birth?",
+   "names": [
+    "la: semper cogitare"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: thought is its essence"
+    },
+    {
+     "code": "no",
+     "label": "No: understanding ceases when the images it needs are lacking, as in sleep and madness"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "intellect-needs-body",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "In this life, does the intellect need the body's organs, the imagination and the brain, in order to understand?",
+   "names": [
+    "la: phantasmata",
+    "la: conversio ad phantasmata",
+    "la: pura intellectio"
+   ],
+   "answers": [
+    {
+     "code": "images",
+     "label": "Yes, not as its organ but for the images from which it draws its species"
+    },
+    {
+     "code": "no",
+     "label": "No: pure understanding needs no organ and no use of the brain"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "mind-body-union",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How is the rational soul joined to the body?",
+   "names": [
+    "la: unio animae et corporis",
+    "la: partes virtuales"
+   ],
+   "answers": [
+    {
+     "code": "as-form",
+     "label": "As its form, giving it being and operation"
+    },
+    {
+     "code": "mutual-dependence",
+     "label": "By the mutual dependence of the mind's thoughts and the body's motions"
+    },
+    {
+     "code": "virtual-extension",
+     "label": "By being virtually extended, with virtual parts fitted to the body's parts"
+    },
+    {
+     "code": "union-mode",
+     "label": "By a mode or bond, something real distinct from both"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "soul-seat",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the rational soul present alike in every part of the body, or chiefly in one part?",
+   "names": [
+    "la: sedes animae",
+    "la: conarion",
+    "la: glandula pinealis",
+    "la: tota in toto"
+   ],
+   "answers": [
+    {
+     "code": "everywhere-alike",
+     "label": "Alike in every part: whole in the whole and whole in each part"
+    },
+    {
+     "code": "pineal-gland",
+     "label": "Chiefly in the pineal gland (conarion) of the brain"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "passions-seat",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Where in the body do the passions of the soul chiefly reside?",
+   "names": [
+    "la: passiones animae",
+    "la: affectus"
+   ],
+   "answers": [
+    {
+     "code": "brain",
+     "label": "In the brain, though felt in the heart"
+    },
+    {
+     "code": "heart",
+     "label": "In the heart"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "powers-distinct",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are the intellect and the will really distinct powers of the soul?",
+   "names": [
+    "la: potentiae animae"
+   ],
+   "parent": "soul-powers",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: one and the same mind, considered as perceiving or as willing"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "intellect-will-rank",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Which is the nobler power of the soul, the intellect or the will?",
+   "names": [
+    "la: nobilior"
+   ],
+   "parent": "soul-powers",
+   "answers": [
+    {
+     "code": "intellect",
+     "label": "The intellect (Thomas Aquinas)"
+    },
+    {
+     "code": "will",
+     "label": "The will (John Duns Scotus)"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "souls-unequal",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are some human souls more perfect in substance than others?",
+   "names": [
+    "la: substantialiter perfectiores"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: a better-disposed body receives a more perfect soul"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "woman-monster",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is a woman a defect or error of nature, a kind of monster?",
+   "names": [
+    "la: femina monstrum",
+    "gr: παράβασις"
+   ],
+   "parent": "monster-nature",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes (Aristotle, Galen)"
+    },
+    {
+     "code": "no",
+     "label": "No: women are rational animals no less than men"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "conscience-power",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "To which power of the soul does conscience belong?",
+   "names": [
+    "la: conscientia",
+    "gr: συντήρησις",
+    "la: synderesis"
+   ],
+   "answers": [
+    {
+     "code": "practical-intellect",
+     "label": "The practical intellect: conscience is its judgment of what to do or leave undone"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "teach-false",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "May a teacher in good conscience teach his pupils an opinion he knows to be false?",
+   "names": [
+    "la: praeceptor",
+    "la: opiniones falsae"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:dispute"
+   ]
+  },
+  {
+   "id": "man-microcosm",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is man a little world?",
+   "names": [
+    "gr: μικρόκοσμος",
+    "la: parvus mundus"
+   ],
+   "answers": [
+    {
+     "code": "by-analogy",
+     "label": "By analogy: he gathers the grades and perfections of all things, and his parts answer to the world's"
+    },
+    {
+     "code": "literally",
+     "label": "Literally: everything in the world, the firmament and planets included, is really in man"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:place"
+   ]
+  },
+  {
+   "id": "separated-soul-knowing",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How does the soul know and feel once separated from the body?",
+   "names": [
+    "la: anima separata",
+    "la: status post mortem"
+   ],
+   "parent": "soul-immortal",
+   "answers": [
+    {
+     "code": "intellect-alone",
+     "label": "By the intellect alone, without senses, memory or imagination"
+    }
+   ],
+   "drawn_from": [
+    "1675-rational-soul:open"
+   ]
+  },
+  {
+   "id": "senses-number",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How many outer senses are there?",
+   "names": [
+    "la: sensus externi",
+    "fr: les sens"
+   ],
+   "answers": [
+    {
+     "code": "five",
+     "label": "Five: sight, hearing, smell, taste and touch"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "sensing-conditions",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What does a sense need in order to perceive its object rightly?",
+   "answers": [
+    {
+     "code": "organ-medium-distance",
+     "label": "A sound organ, a fit medium and the right distance"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "proper-object-error",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a sense be deceived about its own proper object, as sight about colour or taste about savour?",
+   "names": [
+    "la: sensibile proprium"
+   ],
+   "parent": "sensing-conditions",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No, not of itself: the fault lies in the organ, the medium or the distance"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "vision-reception",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Is sight made by something that comes into the eye from the thing seen, or by something the eye sends out?",
+   "names": [
+    "la: receptio specierum",
+    "la: emissio"
+   ],
+   "answers": [
+    {
+     "code": "reception",
+     "label": "By something received from the thing seen"
+    },
+    {
+     "code": "emission",
+     "label": "By something sent out from the eye"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "retina-image",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Where in the eye is the picture of the thing seen formed?",
+   "names": [
+    "la: retina, tunica reticularis",
+    "fr: retine"
+   ],
+   "parent": "vision-reception",
+   "answers": [
+    {
+     "code": "retina",
+     "label": "On the retina at the back of the eye"
+    },
+    {
+     "code": "crystalline",
+     "label": "In the crystalline humour"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "old-sight",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Why do old men see near things confusedly?",
+   "answers": [
+    {
+     "code": "organ",
+     "label": "The form of the eye: its humours and coats can no longer gather the rays from a near thing"
+    },
+    {
+     "code": "faculty",
+     "label": "The power of seeing grows blunt"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "sound-time",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Does sound take time to pass from the sounding body to the ear?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "echo-cause",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "What is an echo?",
+   "names": [
+    "la: Echo",
+    "fr: Echo"
+   ],
+   "answers": [
+    {
+     "code": "reflection",
+     "label": "Sound turned back by a hard or hollow body, as light by a mirror"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "imagination-body",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can the imagination change the body, one's own or another's, and how?",
+   "names": [
+    "la: phantasia",
+    "la: vires imaginationis"
+   ],
+   "answers": [
+    {
+     "code": "through-spirits",
+     "label": "Yes, not of itself but by stirring the spirits, humours and passions"
+    },
+    {
+     "code": "directly",
+     "label": "Yes, of itself, as a power acting on bodies"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:common"
+   ]
+  },
+  {
+   "id": "sensible-species",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does a thing perceived by the senses send them a likeness of itself, or does it only set the organ moving?",
+   "names": [
+    "la: species sensibilis, species intentionalis",
+    "fr: especes intentionnelles"
+   ],
+   "answers": [
+    {
+     "code": "species",
+     "label": "A likeness, the sensible species, is received in the sense"
+    },
+    {
+     "code": "motion-only",
+     "label": "It only moves the nerves of the organ; the soul senses on the occasion of the motion"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "species-nature",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is the likeness of a thing received by the senses: a thin body flowing from it, or a quality produced in the sense?",
+   "names": [
+    "la: idola",
+    "la: effluvia"
+   ],
+   "parent": "sensible-species",
+   "answers": [
+    {
+     "code": "accidental-form",
+     "label": "An accident, spiritual and intentional, caused in the sense"
+    },
+    {
+     "code": "effluvia",
+     "label": "Thin films or bodies flowing from the surface of the thing"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "qualities-resemble",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is what is in a body, by which it is tasted sweet, felt hot or seen coloured, like the sensation it causes in us?",
+   "names": [
+    "fr: qualité toute semblable au sentiment",
+    "la: imagines ipsorum objectorum"
+   ],
+   "answers": [
+    {
+     "code": "like",
+     "label": "Yes: the sense receives an image of what is truly in the thing"
+    },
+    {
+     "code": "unlike",
+     "label": "No: the body has only the size, figure and motion of its parts, which cause a sensation unlike them"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "sensation-seat",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does the soul sense in the organs of the senses, or only in the brain?",
+   "names": [
+    "la: sensorium",
+    "la: organum"
+   ],
+   "answers": [
+    {
+     "code": "organs",
+     "label": "In the organs, where the species are received"
+    },
+    {
+     "code": "brain-only",
+     "label": "Only in the brain, where the motions of the nerves end"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "sight-seat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Which part perceives what the eye receives?",
+   "parent": "sensation-seat",
+   "answers": [
+    {
+     "code": "crystalline",
+     "label": "The crystalline humour"
+    },
+    {
+     "code": "retina",
+     "label": "The retina, or the spirits in its nerves"
+    },
+    {
+     "code": "brain",
+     "label": "A part of the brain to which the motions of the optic nerves are carried"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "two-eyes-one",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Why do we see one thing, and not two, with two eyes?",
+   "answers": [
+    {
+     "code": "brain-union",
+     "label": "The impressions from the two eyes are joined in one place in the brain"
+    },
+    {
+     "code": "nerves-join",
+     "label": "The optic nerves meet and join"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "common-sense-seat",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Where in the head are the common sense and the other inner senses?",
+   "names": [
+    "la: sensus communis",
+    "la: Conarion, glandula pinealis"
+   ],
+   "answers": [
+    {
+     "code": "front-of-brain",
+     "label": "The common sense in the front of the brain, where the nerves of the senses begin, the others behind it"
+    },
+    {
+     "code": "spirits-through-brain",
+     "label": "In the animal spirits spread through the whole brain"
+    },
+    {
+     "code": "pineal-gland",
+     "label": "In the gland in the middle of the brain's ventricles (the conarion)"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "sound-nature",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "What is sound, in the sounding body and in the air?",
+   "names": [
+    "fr: le Son",
+    "la: sonus"
+   ],
+   "answers": [
+    {
+     "code": "motion",
+     "label": "A motion: the trembling of the sounding body and of the air"
+    },
+    {
+     "code": "quality",
+     "label": "A sensible quality arising from the striking of bodies"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "pitch-cause",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "What makes one sound higher than another?",
+   "parent": "sound-nature",
+   "answers": [
+    {
+     "code": "vibration-speed",
+     "label": "The quickness of the strokes the sounding body gives the air"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "smell-organ",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Where is smell perceived: in the nostrils, or in the two processes of the brain behind them?",
+   "names": [
+    "la: processus mammillares",
+    "fr: deux parties avancées du cerveau"
+   ],
+   "answers": [
+    {
+     "code": "mammillary-processes",
+     "label": "In the mammillary processes before the brain's ventricles"
+    },
+    {
+     "code": "nostrils",
+     "label": "In fine nerve fibres in the nostrils"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "inner-senses",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How many inner senses are there?",
+   "names": [
+    "la: sensus interni",
+    "la: aestimativa, cogitativa"
+   ],
+   "answers": [
+    {
+     "code": "two",
+     "label": "Two: the common sense and the phantasy (memory serving the phantasy)"
+    },
+    {
+     "code": "three",
+     "label": "Three: the common sense, the imagination and memory"
+    },
+    {
+     "code": "four",
+     "label": "Four: the common sense, the imagination, the estimative and memory"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:dispute"
+   ]
+  },
+  {
+   "id": "sound-wind",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Does the wind make a sound travel faster or slower?",
+   "parent": "sound-time",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: a sound carried with the wind goes faster and louder"
+    },
+    {
+     "code": "no",
+     "label": "No: every sound crosses a given space in the same time, with the wind or against it"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:open"
+   ]
+  },
+  {
+   "id": "inner-senses-distinct",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are the inner senses powers really distinct from one another?",
+   "parent": "inner-senses",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-senses:open"
+   ]
+  },
+  {
+   "id": "soul-needed",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does a plant or a beast live by a soul, something besides the arrangement and motion of its parts?",
+   "names": [
+    "la: anima",
+    "la: animatum",
+    "la: viventia"
+   ],
+   "parent": "substantial-forms",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: a soul, the form of its organic body, gives it life and its vital operations"
+    },
+    {
+     "code": "no",
+     "label": "No: the fit arrangement of its parts and their motion, kept up by heat, suffice"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:dispute"
+   ]
+  },
+  {
+   "id": "life-definition",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is life, properly speaking?",
+   "names": [
+    "la: vita",
+    "la: vita actuosa existentia",
+    "la: motus vitalis"
+   ],
+   "answers": [
+    {
+     "code": "self-motion",
+     "label": "A thing's moving itself from a principle within (Thomas Aquinas)"
+    },
+    {
+     "code": "first-act",
+     "label": "The first act of a living body, the soul itself, from which the vital operations flow"
+    },
+    {
+     "code": "motion-of-parts",
+     "label": "Active existence: the motion that the purer blood or juice gives to the grosser parts"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:dispute"
+   ]
+  },
+  {
+   "id": "soul-kinds",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What kinds of soul are there?",
+   "names": [
+    "la: anima vegetativa",
+    "la: anima sensitiva",
+    "la: anima rationalis"
+   ],
+   "answers": [
+    {
+     "code": "three",
+     "label": "Three: vegetative, sensitive and rational"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:dispute"
+   ]
+  },
+  {
+   "id": "vital-heat",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is the heat by which living things live?",
+   "names": [
+    "la: calidum innatum",
+    "la: calor nativus",
+    "la: spiritus insitus",
+    "la: calidum influens"
+   ],
+   "answers": [
+    {
+     "code": "distinct-substance",
+     "label": "An innate heat, a substance of its own differing in kind from fire and the elements, the soul's instrument and its bond with the body"
+    },
+    {
+     "code": "fire-by-degree",
+     "label": "A fire that only heats, arising by a kind of fermentation, differing from other fire in degree rather than in nature"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:dispute",
+    "1675-body:dispute"
+   ]
+  },
+  {
+   "id": "soul-number-man",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Has a man one soul, or several: one to nourish, one to sense, one to reason?",
+   "names": [
+    "la: unica anima"
+   ],
+   "answers": [
+    {
+     "code": "one",
+     "label": "One soul, which does all the works of life"
+    },
+    {
+     "code": "several",
+     "label": "As many souls as kinds of life (William of Ockham)"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:dispute",
+    "1675-rational-soul:common"
+   ]
+  },
+  {
+   "id": "blood-alive",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the blood alive, informed by the soul like the solid parts of the body?",
+   "names": [
+    "la: sanguis animatur"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, at least when perfected"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:dispute"
+   ]
+  },
+  {
+   "id": "automata-alive",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a machine made by art be alive?",
+   "names": [
+    "la: automata",
+    "la: horologia"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:common"
+   ]
+  },
+  {
+   "id": "organic-body",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Must a living body be organic, its parts fitted as instruments for its operations?",
+   "names": [
+    "la: corpus organicum"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:common"
+   ]
+  },
+  {
+   "id": "life-heat-moisture",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does life rest on heat and moisture, so that a living thing dies when its heat fails or its moisture is spent?",
+   "names": [
+    "la: humidum radicale",
+    "la: calidum innatum",
+    "la: mors naturalis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:common",
+    "1675-body:common"
+   ]
+  },
+  {
+   "id": "living-nobler",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is every living thing nobler than every lifeless one?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: a lifeless thing, such as the sun, may be nobler than a plant"
+    }
+   ],
+   "drawn_from": [
+    "1675-soul:common"
+   ]
+  },
+  {
+   "id": "venus-around-sun",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do Venus and Mercury go round the sun?",
+   "names": [
+    "la: Venus et Mercurius circa Solem",
+    "fr: Venus tourne autour du Soleil"
+   ],
+   "expected_names": [],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; they circle the sun"
+    },
+    {
+     "code": "no",
+     "label": "No; they circle the earth, below the sun"
+    }
+   ],
+   "drawn_from": [
+    "1675-system:common"
+   ]
+  },
+  {
+   "id": "earth-motion-proper",
+   "theme": "heavens",
+   "status": "local",
+   "parent": "earth-motion",
+   "wording": "If the earth is carried round by the matter of the heavens around it, is it properly said to move?",
+   "names": [
+    "fr: réputée dans un parfait repos",
+    "la: quiescere magis quam moveri"
+   ],
+   "expected_names": [],
+   "answers": [
+    {
+     "code": "moves",
+     "label": "Yes; being carried is moving"
+    },
+    {
+     "code": "at-rest-in-its-heaven",
+     "label": "No; it keeps the same neighbours, so it rests, and the motion belongs to the heaven that carries it"
+    }
+   ],
+   "drawn_from": [
+    "1675-system:dispute"
+   ]
+  },
+  {
+   "id": "falling-bodies-earth-motion",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "earth-motion",
+   "wording": "If the earth turned, would bodies falling or hanging in the air be left behind it?",
+   "names": [
+    "la: globus plumbeus ex altissima turri",
+    "fr: une pierre qu'on lâche d'un lieu fort élevé"
+   ],
+   "expected_names": [],
+   "answers": [
+    {
+     "code": "share-its-motion",
+     "label": "No; they share the earth's motion and fall straight to the place below"
+    },
+    {
+     "code": "left-behind",
+     "label": "Yes; so the earth does not turn"
+    }
+   ],
+   "drawn_from": [
+    "1675-system:dispute"
+   ]
+  },
+  {
+   "id": "simplicity-truth",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "When several accounts save the appearances, should the simplest be taken as the true one?",
+   "names": [
+    "fr: la plus simple, & qui suppose le moins",
+    "la: quæ simplicior apparet, & quæ pauciora supponit"
+   ],
+   "expected_names": [],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; the one that supposes least is to be held"
+    },
+    {
+     "code": "no",
+     "label": "No; simplicity does not show what is"
+    }
+   ],
+   "drawn_from": [
+    "1675-system:dispute"
+   ]
+  },
+  {
+   "id": "stars-distance",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Are the fixed stars so far off that the earth's whole yearly circuit round the sun would be as a point beside their distance?",
+   "names": [
+    "la: per modum puncti",
+    "la: Magnus orbis respectu Firmamenti insensibilis"
+   ],
+   "expected_names": [],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No; such a distance is not to be believed"
+    }
+   ],
+   "drawn_from": [
+    "1675-system:dispute"
+   ]
+  },
+  {
+   "id": "mars-below-sun",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Does Mars come nearer to the earth than the sun does?",
+   "names": [
+    "la: descensus Martis infra Solem"
+   ],
+   "expected_names": [],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, at its opposition to the sun"
+    },
+    {
+     "code": "no",
+     "label": "No; it stays above the sun"
+    }
+   ],
+   "drawn_from": [
+    "1675-system:dispute"
+   ]
+  },
+  {
+   "id": "world-origin",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Where does the world come from?",
+   "names": [
+    "la: compages ordinata a Deo propter Deum facta",
+    "la: ex nihilo",
+    "fr: un jeu de la main de Dieu",
+    "la: creatio"
+   ],
+   "answers": [
+    {
+     "code": "created",
+     "label": "Made by God, out of nothing"
+    },
+    {
+     "code": "chance",
+     "label": "Thrown together by chance, from atoms meeting"
+    },
+    {
+     "code": "eternal",
+     "label": "Uncreated: it has always existed"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:common"
+   ]
+  },
+  {
+   "id": "worlds-possible",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Could God have made more than one world?",
+   "names": [
+    "la: plures Mundi possibiles",
+    "la: implicat plures Mundos esse",
+    "fr: il est impossible qu'il y ait plusieurs Mondes"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: God's power could make other and more perfect worlds"
+    },
+    {
+     "code": "no",
+     "label": "No: this world already fills all the space that can be conceived"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:dispute"
+   ],
+   "parent": "plurality-of-worlds"
+  },
+  {
+   "id": "world-bounds",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Has the world bounds?",
+   "names": [
+    "fr: le monde est indefiny",
+    "la: indefinite extensus",
+    "la: finitam finito spatio commensuratam"
+   ],
+   "answers": [
+    {
+     "code": "finite",
+     "label": "Yes: a finite quantity of matter, fitted to a finite space"
+    },
+    {
+     "code": "indefinite",
+     "label": "No bounds can be assigned or conceived, though it is not called infinite, which belongs to God alone"
+    },
+    {
+     "code": "infinite",
+     "label": "No: it is infinite"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:dispute"
+   ],
+   "parent": "actual-infinite"
+  },
+  {
+   "id": "world-figure",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What shape has the world as a whole?",
+   "names": [
+    "fr: la figure du monde",
+    "la: nulla figura circumscribitur",
+    "la: figura globosa"
+   ],
+   "answers": [
+    {
+     "code": "sphere",
+     "label": "A sphere"
+    },
+    {
+     "code": "none",
+     "label": "None: having no bounds, it has no figure"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:dispute"
+   ]
+  },
+  {
+   "id": "world-beginning",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Did the world have a beginning in time?",
+   "names": [
+    "la: mundus factus in tempore",
+    "la: aeternitas mundi"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: it existed from eternity"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:common"
+   ]
+  },
+  {
+   "id": "beginning-provable",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can natural reason prove that the world began?",
+   "names": [
+    "la: Mundi Creatio Ratione Naturali demonstratur",
+    "la: non potest demonstrari ipsum incoepisse, sed tantum fide creditur"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the creation of the world can be demonstrated by natural reason"
+    },
+    {
+     "code": "faith-only",
+     "label": "No: that it began is held by faith alone, and no demonstration of it compels"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:dispute"
+   ],
+   "parent": "world-beginning"
+  },
+  {
+   "id": "world-eternal-possible",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Could the world have existed from eternity?",
+   "names": [
+    "la: entia permanentia",
+    "la: entia successiva",
+    "la: utrum mundus potuerit esse ab aeterno"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "permanent-only",
+     "label": "As to permanent beings, such as the heavens, the earth and man, yes; successive beings, such as motion, generation and time, more probably not"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:why"
+   ],
+   "parent": "world-beginning"
+  },
+  {
+   "id": "world-perfect",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Is the world perfect?",
+   "names": [
+    "la: mundus perfectus est",
+    "la: perfectissimum specierum omnium systema"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: nothing it needs is lacking, and its imperfect parts serve the beauty of the whole"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:common"
+   ]
+  },
+  {
+   "id": "world-soul",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Has the world a soul?",
+   "names": [
+    "la: anima mundi",
+    "la: spiritus communis",
+    "la: animal magnum"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the world is a great animal"
+    },
+    {
+     "code": "no",
+     "label": "No soul of its own: what the ancients called the world's soul is God, or God's providence governing it"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:common"
+   ]
+  },
+  {
+   "id": "world-ageing",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Is the world growing old, with the powers of nature failing?",
+   "names": [
+    "la: an Mundus senescat",
+    "la: mundi senium"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the heavens, the elements, plants and men are all declining"
+    },
+    {
+     "code": "no",
+     "label": "No: the supposed signs of decay are either false or regular revolutions"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:common",
+    "1675-earth:why"
+   ]
+  },
+  {
+   "id": "world-end",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Will the world come to an end?",
+   "names": [
+    "la: interitus mundi",
+    "la: in die judicii per ignem peritura"
+   ],
+   "answers": [
+    {
+     "code": "perishes",
+     "label": "Yes: the world will perish"
+    },
+    {
+     "code": "renewed",
+     "label": "Its mixed bodies, generations and motions will end, by fire at the judgment; the heavens and the elements will remain, renewed"
+    },
+    {
+     "code": "endless",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:dispute"
+   ]
+  },
+  {
+   "id": "matter-conserved",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Does the same quantity of matter remain in the world?",
+   "names": [
+    "la: eandem semper ejus portionem remanere",
+    "la: nihil in mundo annihilatur"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: nothing is annihilated, and no new matter comes into being"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:dispute"
+   ]
+  },
+  {
+   "id": "world-order-known",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "How can the number and arrangement of the world's parts be known?",
+   "names": [
+    "fr: il n'y a que l'experience qui nous puisse apprendre"
+   ],
+   "answers": [
+    {
+     "code": "experience",
+     "label": "Only by experience: God could have arranged them in countless ways, and no reason from the nature of things shows which he chose"
+    },
+    {
+     "code": "reason",
+     "label": "By reason, from the nature of things"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:why"
+   ]
+  },
+  {
+   "id": "creation-days",
+   "theme": "heavens",
+   "status": "local",
+   "wording": "How are the six days of creation to be understood?",
+   "names": [
+    "la: sex diebus conditum"
+   ],
+   "answers": [
+    {
+     "code": "natural-days",
+     "label": "As natural days of twenty-four hours"
+    },
+    {
+     "code": "angelic-knowledge",
+     "label": "As the order of the angels' knowledge of the works (Augustine)"
+    },
+    {
+     "code": "stages-of-perfection",
+     "label": "As stages in the perfecting of the whole"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:open"
+   ],
+   "parent": "world-beginning"
+  },
+  {
+   "id": "creation-season",
+   "theme": "heavens",
+   "status": "local",
+   "wording": "In what season was the world created?",
+   "names": [
+    "la: qua anni tempestate fuerit conditus orbis"
+   ],
+   "answers": [
+    {
+     "code": "spring",
+     "label": "In spring, the sun in Aries"
+    },
+    {
+     "code": "autumn",
+     "label": "In autumn, the sun in Libra"
+    }
+   ],
+   "drawn_from": [
+    "1675-world:open"
+   ],
+   "parent": "world-beginning"
   }
  ]
 }
