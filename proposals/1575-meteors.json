@@ -1,0 +1,301 @@
+{
+ "questions": [
+  {
+   "id": "air-regions",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Is the air divided into regions that differ in heat and cold?",
+   "names": [
+    "la: tres aeris regiones",
+    "la: suprema, media, infima regio"
+   ],
+   "answers": [
+    {
+     "code": "three-regions",
+     "label": "Yes, into three: the highest hot, the middle cold, the lowest warmed by the sun's rays thrown back from the earth"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-meteors:common"
+   ]
+  },
+  {
+   "id": "middle-region-cold",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "air-regions",
+   "wording": "Why is the air cold at the height where clouds form?",
+   "names": [
+    "la: media aeris regio frigida",
+    "la: antiperistasis"
+   ],
+   "answers": [
+    {
+     "code": "hemmed-by-heat",
+     "label": "Neither the heavens' motion nor the sun's rays thrown back from the earth reach it, and the heat above and below gathers and strengthens its cold"
+    }
+   ],
+   "drawn_from": [
+    "1575-meteors:common"
+   ]
+  },
+  {
+   "id": "weather-signs",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Can rain, storms and fair weather be foretold from signs in the sky and in living things?",
+   "names": [
+    "la: signa pluviae",
+    "la: signa tempestatum",
+    "la: prognostica"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: from the look of the sky, the sun and moon, and the behaviour of animals"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-meteors:common"
+   ]
+  },
+  {
+   "id": "meteors-providence",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Do the things that appear in the air come from natural causes alone, or are they also God's doing?",
+   "names": [
+    "la: verbum eius faciunt",
+    "la: irae Dei indicia",
+    "la: ex voluntate Dei"
+   ],
+   "answers": [
+    {
+     "code": "god-also",
+     "label": "Also God's doing: he commands them, gives them a meaning or uses them as signs, besides their natural causes"
+    },
+    {
+     "code": "natural-only",
+     "label": "From natural causes alone"
+    }
+   ],
+   "drawn_from": [
+    "1575-meteors:why"
+   ]
+  },
+  {
+   "id": "rainbow-before-flood",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Were there rainbows before the Flood?",
+   "names": [
+    "la: iris ante diluvium",
+    "la: signum foederis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-meteors:open"
+   ]
+  }
+ ],
+ "answers": {
+  "rain-cause": [
+   {
+    "code": "sun-melts-cloud",
+    "label": "The sun's heat melts or loosens the cloud, and it falls in drops"
+   }
+  ],
+  "galaxy-nature": [
+   {
+    "code": "lit-heaven",
+    "label": "A part of the heaven itself, denser or more receptive, that takes in and gives back the light of the stars"
+   }
+  ],
+  "thunder-cause": [
+   {
+    "code": "squeezed-exhalation",
+    "label": "A dry exhalation squeezed out of a thickening cloud strikes against the clouds (Aristotle)"
+   }
+  ],
+  "rainbow": [
+   {
+    "code": "watery-cloud",
+    "label": "Sun- or moonlight refracted in a watery cloud breaking into drops, the colours coming as the light weakens or mixes with shade"
+   }
+  ],
+  "meteor-classes": [
+   {
+    "code": "fiery-airy-watery-earthy",
+    "label": "Fiery, airy, watery and earthy (the things dug from the earth)"
+   }
+  ]
+ },
+ "drawn_from": {
+  "meteor-matter": [
+   "1575-meteors:common"
+  ],
+  "antiperistasis": [
+   "1575-meteors:common"
+  ],
+  "vapour-rise": [
+   "1575-meteors:common"
+  ],
+  "fiery-meteors": [
+   "1575-meteors:common"
+  ],
+  "comets-place": [
+   "1575-meteors:common"
+  ],
+  "comets-matter": [
+   "1575-meteors:common"
+  ],
+  "comet-tail": [
+   "1575-meteors:common"
+  ],
+  "comets-portend": [
+   "1575-meteors:common"
+  ],
+  "cloud-condensation": [
+   "1575-meteors:common"
+  ],
+  "snow-nature": [
+   "1575-meteors:common"
+  ],
+  "hail-cause": [
+   "1575-meteors:common"
+  ],
+  "dew-falls": [
+   "1575-meteors:common"
+  ],
+  "winds-cause": [
+   "1575-meteors:common"
+  ],
+  "earthquakes-cause": [
+   "1575-meteors:common"
+  ],
+  "earthquake-signs": [
+   "1575-meteors:common"
+  ],
+  "lightning": [
+   "1575-meteors:common"
+  ],
+  "thunderstone": [
+   "1575-meteors:common"
+  ],
+  "parhelia-cause": [
+   "1575-meteors:common"
+  ],
+  "tides-cause": [
+   "1575-meteors:common"
+  ],
+  "tides-follow-moon": [
+   "1575-meteors:common"
+  ],
+  "springs-fresh": [
+   "1575-meteors:common"
+  ],
+  "sea-salt": [
+   "1575-meteors:common",
+   "1575-meteors:dispute"
+  ],
+  "rain-cause": [
+   "1575-meteors:dispute"
+  ],
+  "galaxy-nature": [
+   "1575-meteors:dispute"
+  ],
+  "thunder-cause": [
+   "1575-meteors:dispute"
+  ],
+  "rainbow": [
+   "1575-meteors:dispute"
+  ],
+  "halo-cause": [
+   "1575-meteors:dispute"
+  ],
+  "springs-origin": [
+   "1575-meteors:dispute"
+  ],
+  "meteor-classes": [
+   "1575-meteors:dispute"
+  ],
+  "meteors-portend": [
+   "1575-meteors:dispute"
+  ],
+  "lightning-immunity": [
+   "1575-meteors:dispute"
+  ],
+  "prodigious-rains": [
+   "1575-meteors:dispute"
+  ],
+  "sea-diminishing": [
+   "1575-meteors:dispute"
+  ],
+  "final-causes": [
+   "1575-meteors:why"
+  ]
+ },
+ "texts": [
+  {
+   "id": "liebler-epitome-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "fills the Protestant German slot under R1 clause 5 for topics Melanchthon's course does not treat (meteors)",
+   "author": {
+    "name": "Georg Liebler",
+    "dates": "1524-1600",
+    "dates_checked": false
+   },
+   "title": "Epitome philosophiae naturalis",
+   "year": 1575,
+   "place": "Basel",
+   "printer": "Johannes Oporinus",
+   "language": "la",
+   "region": "Protestant German lands",
+   "tradition": {
+    "confession": "Lutheran",
+    "institution": "University of Tübingen"
+   },
+   "genre": "epitome",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "editions_in_window": 7,
+    "editions_in_region": 7,
+    "source": "USTC count as given in melanchthon-initia-1575's rivals (2026-11-16); not recounted",
+    "note": "Runner-up to Melanchthon in the Protestant German count. Under clause 5 it takes the topics Melanchthon's Initia and Liber de anima do not treat; for meteors, snapshots.json notes_1575_topics names it. A compendium of Aristotle's natural books in questions and answers."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10169909",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10169909",
+     "note": "Basel 1575; canvas = page + 26 (p. 287 = canvas 313, checked on the images for pp. 287-326)"
+    }
+   ]
+  }
+ ],
+ "texts_notes": "liebler-epitome-1575 is new: the edition count is the one recorded in melanchthon-initia-1575's rivals and was not recounted; author dates from reference works, not checked. titelmans-compendium-1574: Book VI, preface and chs. I-XV (pp. 146-162); /page/n = page - 1 holds for pp. 146-162 (checked on the IA page images, 2026-12-12). valerius-physicae-1575: canvas = page at pp. 37-51 (images).",
+ "snapshot": "1575 topic meteors: status 'published <merge date>'; sections confirmed: France 'VI, preface and chs. I-XV (pp. 146-162)' (the planned 'VI'); Protestant German lands 'Liebler, Epitome, Compendium in libros I-III De meteoris (pp. 287-327)', filled under clause 5 (the planned 'blank'; notes_1575_topics already passes meteors to Liebler); record in topic_texts; Catholic German lands 'blank' under clauses 11 and 13, Toledo having no commentary on the Meteorologica (the planned 'to be checked: Toledo companion commentary (clause 11), else blank'); Iberia (fallback) 'Valerius, Physicae chs. XIX-XXVIII (pp. 37-51)', under clause 13 as amended (R1 v9), Soto having no section. notes_1575_topics: Liebler's contents now checked for meteors. Snapshot status line: one more topic published.",
+ "home": "Add the meteors row after the elements-qualities row (or after generation-mixture if that is merged first) in entries/1575/home.html (Read the entry); status line: one more topic published.",
+ "page_title": "Meteors c. 1575",
+ "cites": "",
+ "notes": "See the judgment calls at the top of the pull request description."
+}
