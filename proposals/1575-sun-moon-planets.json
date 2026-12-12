@@ -1,0 +1,369 @@
+{
+ "questions": [
+  {
+   "id": "planets-order",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "In what order do the planets lie outward from the earth?",
+   "parent": "world-arrangement",
+   "names": [
+    "la: ordo planetarum",
+    "la: de ordine orbium"
+   ],
+   "answers": [
+    {
+     "code": "sun-fourth",
+     "label": "The moon lowest, then Mercury, Venus, the sun, Mars, Jupiter and Saturn: the sun in the middle"
+    },
+    {
+     "code": "sun-second",
+     "label": "The moon lowest, then the sun, with Venus and Mercury above it (Plato's and Aristotle's order)"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common",
+    "1575-sun-moon-planets:why"
+   ]
+  },
+  {
+   "id": "planets-follow-sun",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do the motions of the other planets keep time with the sun's?",
+   "names": [
+    "la: perpetua quaedam lex",
+    "la: Solis comites"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: Venus and Mercury never stray far from it, and the others' turns on their epicycles follow their meetings with and oppositions to the sun"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common"
+   ]
+  },
+  {
+   "id": "eclipse-cause",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What causes eclipses of the sun and the moon?",
+   "names": [
+    "la: eclipsis",
+    "la: defectus luminum",
+    "la: caput et cauda draconis"
+   ],
+   "answers": [
+    {
+     "code": "interposition",
+     "label": "The moon coming between the sun and the earth, and the earth's shadow falling on the moon, when they meet near the nodes"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common"
+   ]
+  },
+  {
+   "id": "sun-eclipse-light",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "In an eclipse of the sun does the sun itself lose its light?",
+   "parent": "eclipse-cause",
+   "names": [
+    "la: Solis deliquia rectius labores dici possent"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No; its light is only hidden from part of the earth"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common"
+   ]
+  },
+  {
+   "id": "sun-size",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Is the sun larger than the earth?",
+   "names": [
+    "la: Solis magnitudo"
+   ],
+   "answers": [
+    {
+     "code": "larger",
+     "label": "Yes, many times larger"
+    },
+    {
+     "code": "smaller",
+     "label": "No, smaller or no larger"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common"
+   ]
+  },
+  {
+   "id": "moon-size",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Is the moon smaller than the earth?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common"
+   ]
+  },
+  {
+   "id": "moon-light",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Does the moon shine by light it receives from the sun?",
+   "parent": "star-light",
+   "names": [
+    "la: aliena luce"
+   ],
+   "answers": [
+    {
+     "code": "from-sun",
+     "label": "Yes; it has no light of its own, and its phases follow from how much of its sunlit half faces us"
+    },
+    {
+     "code": "own",
+     "label": "It has some light of its own"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:common"
+   ]
+  },
+  {
+   "id": "orbs-real",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Are the astronomers' eccentric and epicyclic orbs real bodies in the heavens?",
+   "parent": "orbit-shape",
+   "names": [
+    "la: sculptura orbium",
+    "la: theoricae planetarum"
+   ],
+   "answers": [
+    {
+     "code": "real",
+     "label": "Yes; the heavens are so built"
+    },
+    {
+     "code": "devices",
+     "label": "They are devices for showing and computing the motions; nothing requires them to exist in the heavens"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:dispute"
+   ]
+  },
+  {
+   "id": "torrid-zone",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Can people live in the torrid zone between the tropics?",
+   "names": [
+    "la: zona torrida",
+    "la: inhabitabilis"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes; it has many habitable regions"
+    },
+    {
+     "code": "no",
+     "label": "No; it is uninhabitable for heat"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:dispute"
+   ]
+  },
+  {
+   "id": "passion-darkness",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Was the darkness at Christ's death an eclipse that could happen by nature?",
+   "names": [
+    "la: eclipsis facta tempore passionis Christi"
+   ],
+   "answers": [
+    {
+     "code": "supernatural",
+     "label": "No; it came about only by power above nature, the moon being full"
+    },
+    {
+     "code": "natural",
+     "label": "Yes, a natural eclipse"
+    },
+    {
+     "code": "clouds",
+     "label": "It was a darkness of dense clouds"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:dispute"
+   ]
+  },
+  {
+   "id": "eclipses-portend",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do eclipses of the sun and moon foretell or bring misfortunes on earth?",
+   "names": [
+    "la: Eclypses ominosae & exitiales"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:dispute"
+   ]
+  },
+  {
+   "id": "apsides-move",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Do the apogees of the planets keep their places among the stars?",
+   "names": [
+    "la: Apogeon",
+    "la: aux"
+   ],
+   "answers": [
+    {
+     "code": "move",
+     "label": "No; they move slowly eastward, with the eighth sphere"
+    },
+    {
+     "code": "fixed",
+     "label": "Yes; they stay fixed"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:dispute"
+   ]
+  },
+  {
+   "id": "calendar-drift",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "Does the calendar year keep pace with the sun's year?",
+   "names": [
+    "la: anticipat ingressus Solis in Arietem",
+    "la: annus Iulianus"
+   ],
+   "answers": [
+    {
+     "code": "drifts",
+     "label": "No; the equinox comes gradually earlier in the calendar"
+    },
+    {
+     "code": "keeps",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1575-sun-moon-planets:dispute"
+   ]
+  }
+ ],
+ "answers": {},
+ "drawn_from": {
+  "world-arrangement": [
+   "1575-sun-moon-planets:common"
+  ],
+  "venus-around-sun": [
+   "1575-sun-moon-planets:common"
+  ],
+  "orbit-shape": [
+   "1575-sun-moon-planets:common"
+  ],
+  "retrogradation": [
+   "1575-sun-moon-planets:common"
+  ],
+  "seasons-cause": [
+   "1575-sun-moon-planets:common"
+  ],
+  "moon-spots": [
+   "1575-sun-moon-planets:dispute"
+  ]
+ },
+ "texts": [
+  {
+   "id": "valerius-sphaera-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "companion work of valerius-physicae-1575 under R1 clause 11, for the astronomical topics",
+   "author": {
+    "name": "Cornelius Valerius",
+    "dates": "1512-1578",
+    "dates_checked": false
+   },
+   "title": "De sphaera, et primis astronomiae rudimentis, libellus utilissimus. Cui adiecta sunt brevia quaedam de geographia praecepta",
+   "year": 1575,
+   "place": "Antwerp",
+   "printer": "Christophe Plantin",
+   "language": "la",
+   "region": "Low Countries",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Collegium Trilingue, Louvain (professor of Latin)"
+   },
+   "genre": "compendium",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "note": "Not counted on its own: it fills no slot, but counts as part of Valerius's course under clause 11 (approved 2026-12-11), as the Physicae itself sends the reader to 'the little book De sphaera' (Physicae p. 25). The title page says it was dictated to pupils and now first revised by the author. Edition read under clause 6: Antwerp 1575, printed in the region in the centre year (the IA has Antwerp 1573, bub_gb_2K98IyE8hlYC, whose machine-read text is garbled into Cyrillic letters). Printings found in Europeana: 1561, 1564, 1568, 1573, 1575, 1581, 1585; not counted in the USTC."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10169818",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10169818",
+     "note": "Antwerp: Plantin, 1575 (colophon 1 September 1575), 72 canvases, bound with other works (A.gr.b. 616#Beibd.2); canvas = page (checked on the images at pp. 15-16, 25, 31, 42, 50)"
+    },
+    {
+     "repo": "IA",
+     "id": "bub_gb_2K98IyE8hlYC",
+     "url": "https://archive.org/details/bub_gb_2K98IyE8hlYC",
+     "note": "Antwerp: Plantin, 1573; machine-read text garbled"
+    }
+   ]
+  }
+ ],
+ "texts_notes": "titelmans-compendium-1574: IA bub_gb_zXe9TG_l4iIC, /page/n = page - 1 holds to p. 211 (checked on the images at pp. 193-194, 197-199, 210-211); p. 212 is missing from the scan, so from p. 213 /page/n = page - 2 (checked at pp. 213-218 and 222). Book VII chapters: XX p. 193, XXI p. 193, XXII p. 195, XXIII p. 197, XXIIII p. 200, XXV p. 202, XXVI p. 204, XXX p. 210, XXXI p. 211, XXXIII p. 213, XXXIIII p. 214, XXXV p. 215, XXXVI p. 216, XXXVII p. 217, XXXIX p. 222; Book VII ends p. 223 ('FINIT LIBER SEPTIMVS'), followed by a lament. melanchthon-initia-1575: canvas = page + 16 holds for pp. 84-194 (checked on the images at pp. 84-89, 101, 107, 117, 119-120, 127, 139, 141, 146; running heads in the OCR throughout); 'De orbibus errantium stellarum' p. 84, 'De sole' p. 86, 'De luna' p. 106, 'De mensibus' p. 114, 'De eclipsibus' p. 117, 'De reliquis quinque errantibus stellis' p. 137; Book II opens p. 191. valerius-physicae-1575: canvas = page also at pp. 18 and 26 (images).",
+ "snapshot": "1575 topic sun-moon-planets: status 'published <merge date>'; sections confirmed on the images: France 'VII, chs. XX-XXXIX (pp. 193-223)'; Protestant German lands 'I, De orbibus errantium stellarum to De planetis (pp. 84-190)' (the planned 86-191 missed pp. 84-85, the planets' order, and p. 191 opens Book II); Catholic German lands blank under clauses 11 and 13 (no De caelo commentary by Toledo; record in blank_cells); Iberia (fallback) 'Valerius, Physicae chs. IX-X (pp. 18, 25-26) and De sphaera (Antwerp 1575), pp. 13-16, 25-26, 31, 40-52', under clause 13 as amended (R1 v9) with clause 11 for De sphaera, Soto having no section; record it in topic_texts. Snapshot status line: one more topic published.",
+ "home": "Add the sun-moon-planets row after heavens in entries/1575/home.html (Read the entry); status line: one more topic published.",
+ "page_title": "Sun, Moon and Planets c. 1575",
+ "notes": "Sigla T, M, V as in the world and heavens entries; To has no claims (blank cell). Judgment calls: (1) Valerius's cell takes in his De sphaera, as clause 11 allows and the heavens entry anticipated, read in the Antwerp 1575 printing at Munich rather than the IA's 1573 (clause 6: nearest the centre year, printed in the region). (2) Valerius on orbs-real is coded 'rejects real' from Physicae p. 26 (the epicycles could be shaken by physical reasons) although De sphaera teaches the orbs without that remark, 'as we believe the astrologers'; Melanchthon is 'holds devices' (p. 89). (3) eclipses-portend (Melanchthon pp. 117-118, 125-126) is coded here because it sits in his chapter on eclipses; the planets' and signs' natures, the moon's power over humours, Titelmans's planetary virtues (pp. 193-197, 199-200) and Melanchthon's historical examples of planetary latitudes are left to influence-stars. (4) Titelmans's seasons-cause (pp. 205-206) rests on the OCR only. (5) The tides (Titelmans p. 196, which refers to an earlier book; Valerius De sphaera pp. 42-43) are left to the topic that treats the sea. (6) apsides-move codes are 'move' and 'fixed'. (7) Questions only one text takes up (passion-darkness, eclipses-portend, apsides-move, calendar-drift, moon-spots) are coded as table rows with the others not_taken_up, as in the world and heavens entries. rests_on cites 1575-heavens-008 and -057 and 1575-causes-055, all merged."
+}

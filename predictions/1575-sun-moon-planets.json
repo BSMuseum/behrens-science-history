@@ -1,0 +1,293 @@
+{
+  "entry": "1575-sun-moon-planets",
+  "made": {
+    "date": "2026-12-12",
+    "by": "Claude Opus 5.5"
+  },
+  "read_before": [
+    "CONTRIBUTING.md",
+    "docs/charter.md",
+    "claims/README.md",
+    "data/questions.json",
+    "data/snapshots.json",
+    "claims/1575-heavens.json",
+    "claims/1575-world.json (earth-motion and earth-support claims)",
+    "proposals/1575-heavens.json",
+    "proposals/1575-world.json",
+    "predictions/1575-heavens.json (format)"
+  ],
+  "predictions": [
+    {
+      "question": "world-arrangement",
+      "text": "T",
+      "stance": "holds",
+      "answer": "ptolemaic",
+      "p": 0.9,
+      "why": "all three put the earth at rest in the centre (1575 world entry); the planets' order follows from it"
+    },
+    {
+      "question": "world-arrangement",
+      "text": "M",
+      "stance": "holds",
+      "answer": "ptolemaic",
+      "p": 0.95,
+      "why": "all three put the earth at rest in the centre (1575 world entry); the planets' order follows from it"
+    },
+    {
+      "question": "world-arrangement",
+      "text": "V",
+      "stance": "holds",
+      "answer": "ptolemaic",
+      "p": 0.9,
+      "why": "all three put the earth at rest in the centre (1575 world entry); the planets' order follows from it"
+    },
+    {
+      "question": "orbit-shape",
+      "text": "T",
+      "stance": "holds",
+      "answer": "circles-and-epicycles",
+      "p": 0.6,
+      "why": "compendium with a chapter on the circles; may name eccentrics and epicycles briefly"
+    },
+    {
+      "question": "orbit-shape",
+      "text": "M",
+      "stance": "holds",
+      "answer": "circles-and-epicycles",
+      "p": 0.9,
+      "why": "a hundred pages of astronomy in the Wittenberg tradition of Reinhold and Peucer; theorics of the planets"
+    },
+    {
+      "question": "orbit-shape",
+      "text": "V",
+      "stance": "holds",
+      "answer": "circles-and-epicycles",
+      "p": 0.8,
+      "why": "his Physicae mentions epicycles (heavens entry, pp. 18, 25-26); De sphaera is a sphere text"
+    },
+    {
+      "question": "retrogradation",
+      "text": "T",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "Franciscan compendium is short on planetary theory"
+    },
+    {
+      "question": "retrogradation",
+      "text": "M",
+      "stance": "holds",
+      "answer": "real",
+      "p": 0.75,
+      "why": "explains stations and retrogradations by epicycles"
+    },
+    {
+      "question": "retrogradation",
+      "text": "V",
+      "stance": "holds",
+      "answer": "real",
+      "p": 0.55,
+      "why": "epicycles named; stations may be mentioned"
+    },
+    {
+      "question": "venus-around-sun",
+      "text": "T",
+      "stance": "rejects",
+      "answer": "yes",
+      "p": 0.7,
+      "why": "standard order moon, Mercury, Venus, sun; coded as rejects yes / Venus and Mercury below the sun"
+    },
+    {
+      "question": "venus-around-sun",
+      "text": "M",
+      "stance": "rejects",
+      "answer": "yes",
+      "p": 0.75,
+      "why": "his order of spheres (moon, Mercury, Venus, sun...) in the heavens entry, p. 75"
+    },
+    {
+      "question": "venus-around-sun",
+      "text": "V",
+      "stance": "rejects",
+      "answer": "yes",
+      "p": 0.65,
+      "why": "Ptolemaic order"
+    },
+    {
+      "question": "mars-below-sun",
+      "text": "T",
+      "stance": "not_taken_up",
+      "p": 0.9,
+      "why": "post-Tycho question"
+    },
+    {
+      "question": "mars-below-sun",
+      "text": "M",
+      "stance": "not_taken_up",
+      "p": 0.85,
+      "why": "post-Tycho question"
+    },
+    {
+      "question": "mars-below-sun",
+      "text": "V",
+      "stance": "not_taken_up",
+      "p": 0.9,
+      "why": "post-Tycho question"
+    },
+    {
+      "question": "earth-motion",
+      "text": "M",
+      "stance": "rejects",
+      "answer": "turns-and-circles-sun",
+      "p": 0.7,
+      "why": "repeats in the planets' chapters what p. 62 said against Copernicus, while using Copernican numbers"
+    },
+    {
+      "question": "moon-spots",
+      "text": "T",
+      "stance": "holds",
+      "answer": "dense-and-rare",
+      "p": 0.5,
+      "why": "Aristotelian account; may not take it up"
+    },
+    {
+      "question": "moon-spots",
+      "text": "M",
+      "stance": "holds",
+      "answer": "dense-and-rare",
+      "p": 0.55,
+      "why": "De luna probably gives the Averroist dense-and-rare account"
+    },
+    {
+      "question": "moon-spots",
+      "text": "V",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "short chapters"
+    },
+    {
+      "question": "star-light",
+      "text": "M",
+      "stance": "holds",
+      "answer": "stars-own-planets-borrowed",
+      "p": 0.6,
+      "why": "the moon borrows from the sun; phases explained by it"
+    },
+    {
+      "question": "star-light",
+      "text": "V",
+      "stance": "holds",
+      "answer": "stars-own-planets-borrowed",
+      "p": 0.5,
+      "why": "moon's light from the sun in the phases"
+    },
+    {
+      "question": "seasons-cause",
+      "text": "T",
+      "stance": "holds",
+      "answer": "sun-path",
+      "p": 0.6,
+      "why": "the sun's approach and departure along the zodiac"
+    },
+    {
+      "question": "seasons-cause",
+      "text": "M",
+      "stance": "holds",
+      "answer": "sun-path",
+      "p": 0.85,
+      "why": "De sole: the sun's yearly course in the oblique circle makes the seasons"
+    },
+    {
+      "question": "seasons-cause",
+      "text": "V",
+      "stance": "holds",
+      "answer": "sun-path",
+      "p": 0.85,
+      "why": "the zodiac and tropics in a sphere text"
+    },
+    {
+      "question": "moon-ashen-light",
+      "text": "M",
+      "stance": "not_taken_up",
+      "p": 0.7,
+      "why": "post-1610 question in its usual form"
+    },
+    {
+      "question": "planet-satellites",
+      "text": "M",
+      "stance": "not_taken_up",
+      "p": 0.95,
+      "why": "before the telescope"
+    },
+    {
+      "question": "planet-inhabitants",
+      "text": "M",
+      "stance": "not_taken_up",
+      "p": 0.85,
+      "why": "Lutheran physics opposed to plurality"
+    },
+    {
+      "question": "heavens-medium",
+      "text": "M",
+      "stance": "holds",
+      "answer": "solid-spheres",
+      "p": 0.5,
+      "why": "theorics of the planets with partial orbs; already leans solid in the heavens entry"
+    },
+    {
+      "question": "planet-mover",
+      "text": "M",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "no movers named in the heavens entry; planets' chapters likely silent"
+    },
+    {
+      "question": "galaxy-nature",
+      "text": "M",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "the Milky Way belongs with meteors or the heavens; probably not in the planets' chapters"
+    },
+    {
+      "question": "time-standard",
+      "text": "M",
+      "stance": "holds",
+      "answer": "heavenly-bodies",
+      "p": 0.6,
+      "why": "the year and the month defined by the sun and moon in the calendar passages"
+    }
+  ],
+  "expected": [
+    {
+      "text": "All three teach that an eclipse of the moon is the earth's shadow falling on it and an eclipse of the sun the moon coming between, and that the sun is many times larger than the earth",
+      "p": 0.75
+    },
+    {
+      "text": "Melanchthon says the darkness at Christ's passion was no natural eclipse, since the moon was full",
+      "p": 0.6
+    },
+    {
+      "text": "Melanchthon uses Copernicus's tables or numbers (the sun's apogee, the year's length) while rejecting the earth's motion",
+      "p": 0.65
+    },
+    {
+      "text": "Melanchthon presents the sun in the middle of the planets as a king or heart, ruling the others, a design argument",
+      "p": 0.6
+    },
+    {
+      "text": "Titelmans gives the planets' order as moon, Mercury, Venus, sun, Mars, Jupiter, Saturn, and reports that some put Venus and Mercury above the sun (Plato's order)",
+      "p": 0.5
+    },
+    {
+      "text": "Melanchthon gives each planet's period and its astrological nature, leaving the influences to Book II",
+      "p": 0.6
+    },
+    {
+      "text": "New questions needed: what causes eclipses; how large the sun is against the earth; whether the moon's light is the sun's; how the planets' order is known; whether the eclipse at the Passion was natural",
+      "p": 0.7
+    },
+    {
+      "text": "Valerius's De sphaera, if read, is a Sacrobosco-type sphere, with the circles, the climates and eclipses",
+      "p": 0.6
+    }
+  ]
+}
