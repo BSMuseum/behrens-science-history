@@ -1,0 +1,243 @@
+{
+ "questions": [
+  {
+   "id": "earth-centre",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Is the earth in the middle of the world?",
+   "names": [
+    "la: in medio Mundi",
+    "la: centrum Mundi",
+    "la: medium mundi obtinens"
+   ],
+   "answers": [
+    {
+     "code": "centre",
+     "label": "Yes: it is the centre of the world"
+    },
+    {
+     "code": "off-centre",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-world:common"
+   ]
+  },
+  {
+   "id": "earth-point",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Compared with the heavens, is the whole earth no bigger than a point?",
+   "names": [
+    "la: habet se uelut punctum",
+    "la: non posse aliter quam punctum censeri"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: beside the heaven of the stars it has no notable size"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1575-world:common"
+   ]
+  },
+  {
+   "id": "dry-land-cause",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Why does part of the earth stand bare of the waters, when water lies above earth in the order of the elements?",
+   "names": [
+    "la: terrae discoopertio",
+    "la: terrae denudatio",
+    "la: appareat arida"
+   ],
+   "answers": [
+    {
+     "code": "gods-command",
+     "label": "By God's command at the creation, which the waters still obey"
+    },
+    {
+     "code": "stars-and-dryness",
+     "label": "By the earth's dryness driving back the water, strengthened by cold, dry stars in the north"
+    }
+   ],
+   "drawn_from": [
+    "1575-world:dispute",
+    "1575-world:open"
+   ]
+  },
+  {
+   "id": "earth-water-globe",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Do the earth and the sea together make a single globe?",
+   "names": [
+    "la: unum globum, terram et aquam coniunctas",
+    "la: centrum magnitudinis et grauitatis"
+   ],
+   "answers": [
+    {
+     "code": "one-globe",
+     "label": "Yes: one globe with one centre"
+    },
+    {
+     "code": "water-sphere-larger",
+     "label": "No: the waters make a sphere of their own, larger than the earth's"
+    }
+   ],
+   "drawn_from": [
+    "1575-world:dispute"
+   ]
+  },
+  {
+   "id": "elements-order-cause",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "four-elements",
+   "wording": "Why do the elements lie in the order fire, air, water, earth?",
+   "names": [
+    "la: ordo in elementorum situ"
+   ],
+   "answers": [
+    {
+     "code": "nobility",
+     "label": "By the maker's will, each placed by its nobility: the nearer an element is to the heavenly nature, the nearer its place to the heaven"
+    },
+    {
+     "code": "weight",
+     "label": "By their heaviness and lightness"
+    }
+   ],
+   "drawn_from": [
+    "1575-world:common"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "valerius-physicae-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "second text of the clause 8 fallback slot, for topics Soto does not treat (clause 13 as amended, R1 v9)",
+   "author": {
+    "name": "Cornelius Valerius",
+    "dates": "1512-1578",
+    "dates_checked": false
+   },
+   "title": "Physicae, seu de naturae philosophia institutio",
+   "year": 1575,
+   "place": "Antwerp",
+   "printer": "Christophe Plantin",
+   "language": "la",
+   "region": "Low Countries",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Collegium Trilingue, Louvain (professor of Latin)"
+   },
+   "genre": "compendium",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "editions_in_window": 8,
+    "source": "USTC, 2026-11-16 (the count recorded for the clause 8 tie)",
+    "rivals": "Tied with Soto (Iberia, 7) for Britain's empty slot under clause 8; Soto took it by clause 5 (adds the Dominican order). Fills the slot for the topics Soto does not treat, under clause 13 as amended 2026-12-11.",
+    "note": "One book of 63 chapters covering the whole natural philosophy: principles, causes, motion, place, void and time (I-VI), the world (VII-VIII), the heavens (IX-X), the elements (XI-XV), meteors, the sea, minerals, plants, animals, fishes and the soul (to LXIII). His De sphaera (Plantin) is a companion work under clause 11."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11104792",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792",
+     "note": "Antwerp: Plantin, 1575, 101 pp., 108 canvases; canvas = page for pp. 15-18 (checked on the images)"
+    },
+    {
+     "repo": "IA",
+     "id": "bub_gb_EMMAyD9GA8sC",
+     "url": "https://archive.org/details/bub_gb_EMMAyD9GA8sC",
+     "note": "Antwerp: Plantin, 1584; the machine-read text is garbled into Cyrillic letters"
+    }
+   ]
+  }
+ ],
+ "answers": {
+  "earth-support": [
+   {
+    "code": "gods-word",
+    "label": "God's word and command, which founded it firm; no more fitting cause can be assigned"
+   }
+  ]
+ },
+ "drawn_from": {
+  "beginning-provable": [
+   "1575-world:dispute"
+  ],
+  "earth-age": [
+   "1575-world:dispute"
+  ],
+  "earth-figure": [
+   "1575-world:common"
+  ],
+  "earth-motion": [
+   "1575-world:common"
+  ],
+  "earth-support": [
+   "1575-world:dispute"
+  ],
+  "elemental-fire-unseen": [
+   "1575-world:common"
+  ],
+  "fire-sphere": [
+   "1575-world:common"
+  ],
+  "four-elements": [
+   "1575-world:common"
+  ],
+  "heavens-matter": [
+   "1575-world:dispute"
+  ],
+  "mountains-origin": [
+   "1575-world:common"
+  ],
+  "plurality-of-worlds": [
+   "1575-world:dispute"
+  ],
+  "scripture-nature": [
+   "1575-world:why"
+  ],
+  "world-ageing": [
+   "1575-world:dispute"
+  ],
+  "world-beginning": [
+   "1575-world:common"
+  ],
+  "world-bounds": [
+   "1575-world:common"
+  ],
+  "world-end": [
+   "1575-world:dispute"
+  ],
+  "world-figure": [
+   "1575-world:common"
+  ],
+  "world-for-man": [
+   "1575-world:common"
+  ],
+  "world-origin": [
+   "1575-world:common"
+  ],
+  "world-soul": [
+   "1575-world:dispute"
+  ]
+ },
+ "snapshot": "1575 topic world: status 'published <merge date>'; sections confirmed on the images: France 'VII, preface and chs. I-VIII (pp. 165-180)' (ch. IX, on how the heavenly region differs from the elementary, and the rest of Book VII are left to the heavens and the sun, moon and planets); Protestant German lands 'I, Quid est mundus? to An sit aeternus mundus (pp. 58-73)' (the planned 58-74 includes 'Divisio corporum simplicium', pp. 73-74, on whether the heaven is of elementary matter, left to the heavens); Catholic German lands blank under clauses 11 and 13 (no De caelo commentary by Toledo; record in blank_cells); Iberia (fallback) 'Valerius, Physicae, chs. VII-VIII (pp. 15-18)', under clause 13 as amended (R1 v9, PR #61), Soto having no section; record it in topic_texts. Snapshot status line: one more topic published.",
+ "texts_notes": "titelmans-compendium-1574: IA bub_gb_zXe9TG_l4iIC (Lyon 1574), /page/n = page - 1 also for pp. 164-181 (checked on the images at pp. 165, 168-179); Book VII opens on p. 165, and its chapters run: I p. 165, II p. 168, III p. 169, IV p. 172, V p. 174, VI p. 177, VII p. 177, VIII p. 179, IX p. 180. The Lyon 1574 scan does hold Book VII (the earlier note says Books I-VII). melanchthon-initia-1575: MDZ bsb11273497, canvas = page + 16 for pp. 58-73 (checked on the images); 'Quid est mundus?' p. 58, 'Estne mundus finitus' p. 59, 'Quae est figura mundi' p. 61, 'Quis est motus mundi' p. 62, unity of the world p. 68, eternity p. 70, 'Divisio corporum simplicium' p. 73. The Munich copy is annotated by an early reader (underlinings on pp. 67, 68 and 72). valerius-physicae-1575 (new): MDZ bsb11104792, canvas = page for pp. 15-18; chapter heads located in the MDZ machine-read text: IX canvas 18, X 21, XI 26, XIV 31, XV 32, XXIV 45, XXV 47, XXVIII 50, XXIX 51, XXXIII 57, XXXVIII-XXXIX 66, XLV 73, LI 80, LVI 85, LIX 92, LXIII 99. toledo-physica-1579 and soto-physicorum-1582: no companion commentary on De caelo exists for either (Toledo published on the logic, the Physics, De generatione and De anima; Soto on the logic and the Physics), so clause 11 adds nothing for world, heavens or sun-moon-planets.",
+ "home": "Add the world row after place-void-time in entries/1575/home.html (Read the entry); status line: one more topic published.",
+ "page_title": "The World as a Whole c. 1575",
+ "notes": "Sigla as in the other 1575 entries: T Titelmans, M Melanchthon; V Valerius (new), in Soto's fallback slot under R1 v9 (PR #61, which must be merged first); To has no claims (blank cell). The Valerius claims were added after the reading, so the predictions file has none for V. Questions only one text takes up are coded as table rows with the other text not_taken_up, as in the god-providence entry. world-for-man and scripture-nature restate positions coded in the causes and god-providence entries, from these pages. Melanchthon's beginning-provable (faith-only) and world-beginning come from pp. 70-72, which the god-providence entry did not read (its claims 021 and 024 say not taken up in Book I's chapters on God, which stays true of the pages read there). Judgment calls: (1) Titelmans's world-end coded 'renewed' (mixed bodies end and the water takes back its place) though he says nothing of fire; (2) Melanchthon's world-end coded 'endless' from 'Mundum sine fine mansurum esse domicilium Angelorum & hominum' and the margin 'Mundus aeternus futurus'; (3) Melanchthon's earth-support coded 'own-weight' from his arguments that heavy parts rest at the centre; (4) heavens-matter (Titelmans ch. IX, Melanchthon pp. 73-74) left to the heavens entry. (5) heavens-matter is coded here only for Valerius, whose chapter on the nature of the world makes the heavens of one nature with the earth; Titelmans and Melanchthon treat it in their heavens chapters, so their cells are not_found and the heavens entry should code them."
+}
