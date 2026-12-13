@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-13",
-   "by": "Claude Opus 5.5"
+   "by": "Claude Opus 5.5 (reread of the cited pages)"
   },
   "coverage": "Four regional texts. Titelmans, Compendium Book XI, 'De intellectu', chs. I-XXIIII, fol. 197v-221r, read in the Venice 1572 edition (IA bub_gb_xANNK0YDhNkC, n397-444), the Lyon 1574 scan used for the early 1575 topics having only Books I-VII; from the images at fol. 198r, 200r, 200v, 202v, 203r, 206v and 210r, the rest from the OCR. Melanchthon's Initia has no section on the intellect; his cell is filled from his Liber de anima (Wittenberg: Schwertel, 1575, MDZ bsb11423014) under R1 clause 11, as for the outer senses: the rational power from sig. Q4v (canvas 250) to R7r (canvas 271) and the section on immortality, sig. V3r-V8v (canvases 311-322); unpaginated, cited by signature (canvas = 195 + 16g + 2(leaf-1), +1 for a verso, g = 0 for N); from the images at Q6r, R2r, R6v, R7r, V6v, V7v and V8r, the rest from the OCR. Toledo's Physics has no section either; his cell is filled from his commentary and questions on De anima (Cologne: heirs of Arnold Birckmann, 1576, MDZ bsb10150362), also under clause 11: Book III, chs. IIII-V, qq. IX-XVIII (fol. 130v-160r); from the images at fol. 134r, 139r, 141v, 144r, 145r, 148v and 149r, the rest from the OCR. His earlier question on the rational soul's informing the body, to which q. X refers for the unity of the intellect, was not read. Valerius fills Britain's fallback slot under clause 13 as amended (R1 v9), Soto having no section on the soul: Physicae chs. LIX-LXII, pp. 92-99, from the images at pp. 92-97. The origin of the soul (created by God for each body) is treated by all four but left to the open PR 69's question soul-origin and given here in prose only; the will is left to its own topic. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -285,7 +285,15 @@
     "orig": "secundum quas immortales sumus incorruptibiles, & impassibiles",
     "translation": "by which we are immortal, incorruptible and impassible",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-001",
+     "kind": "premise",
+     "detail": "men are immortal according to the intellect and will; no creature lacking them can be immortal",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-006",
@@ -408,6 +416,12 @@
      "section": "XI, ch. IIII"
     },
     {
+     "page": "fol. 202v",
+     "url": "https://archive.org/details/bub_gb_xANNK0YDhNkC/page/n407/mode/1up",
+     "read_from": "image",
+     "section": "XI, ch. VI"
+    },
+    {
      "page": "fol. 203r",
      "url": "https://archive.org/details/bub_gb_xANNK0YDhNkC/page/n408/mode/1up",
      "read_from": "image",
@@ -418,7 +432,21 @@
     "orig": "iuxta Aristotelis, cæterorumq; eius in hac parte sequacium traditionem",
     "translation": "according to the teaching of Aristotle and his other followers in this matter",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-019",
+     "kind": "premise",
+     "detail": "no bodily thing can act on a spiritual power without organ, hence the necessity of positing the agent intellect",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-outer-senses-005",
+     "kind": "premise",
+     "detail": "unlike the senses, on which the object impresses its species, the intellect's object cannot, so the intellect must partly make its species",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-010",
@@ -499,7 +527,15 @@
     "orig": "Intellectus agens est necessarius. Hanc probo contra primam sententiam Durand. dupliciratione. Altera est ex omnium Philosophorum & Theologorum consensu præter Durand. & paucos alios quosdam.",
     "translation": "The agent intellect is necessary. I prove this against the first opinion, Durand's, by two arguments. One is from the consent of all philosophers and theologians except Durand and a few others.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-021",
+     "kind": "premise",
+     "detail": "the material, divisible phantasm cannot by its own power act on the immaterial, indivisible intellect, so an immaterial cause is needed",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-012",
@@ -687,7 +723,15 @@
     "orig": "Secunda conclusio. Intellectus agens non est substātia aliqua alia separata præter Deum.",
     "translation": "Second conclusion: the agent intellect is not any other separate substance besides God.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-causes-038",
+     "kind": "premise",
+     "detail": "the universal cause concurs only through the particular agents' own powers, else the lower causes would be no causes",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-017",
@@ -715,7 +759,21 @@
     "orig": "Tertia conclusio. Probabiliter Intellectus agens est virtus animæ, & facultas re distincta à passibili.",
     "translation": "Third conclusion: probably the agent intellect is a power of the soul and a faculty really distinct from the passive one.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-016",
+     "kind": "premise",
+     "detail": "follows from the preceding: if not a separate substance, it is the soul itself",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-soul-vegetative-059",
+     "kind": "premise",
+     "detail": "the soul works by its powers and faculties, so the agent intellect is a faculty of the soul",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-018",
@@ -796,7 +854,15 @@
     "orig": "Et hanc potentiam vsitatè nominant inorganicam. Etsi enim in hac vita sensus interiores ei seruiunt, & obiecta offerunt, tamen cum anima discedens à corpore suam quandam habeat actionem, & suos motus, dicitur inorganica.",
     "translation": "And this power they usually call inorganic. For although in this life the inner senses serve it and offer it objects, yet since the soul leaving the body has an action and motions of its own, it is called inorganic.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-052",
+     "kind": "premise",
+     "detail": "the rational power is called inorganic because the soul leaving the body has its own action",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-021",
@@ -830,6 +896,14 @@
      "read_from": "ocr",
      "section": "III, ch. IIII, q. X",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-intellect-053",
+     "kind": "premise",
+     "detail": "seventh reason: an organic intellect would perish with its organ, and the soul after death would understand nothing, which is absurd and erroneous",
+     "basis": "page"
     }
    ]
   },
@@ -871,7 +945,21 @@
     "orig": "pro statu isto mortalis uitæ talis est colligatio animæ in corpore isto crasso & misero, ut nullius rei cognitio possit uenire in intellectum, quæ non primordialiter ex aliquo sensuum exteriorum sumpserit initium",
     "translation": "in the state of this mortal life the soul is so bound in this gross and wretched body that knowledge of nothing can come into the intellect that did not first take its beginning from one of the outer senses",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-040",
+     "kind": "premise",
+     "detail": "the agent intellect forms its species from the phantasms in the phantasy or estimative",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-outer-senses-005",
+     "kind": "premise",
+     "detail": "no intelligible species that was not begged from a sensible species of the five outer senses",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-024",
@@ -902,7 +990,15 @@
     "orig": "obiectum esse res omnes, quæ sensibus percipiuntur",
     "translation": "that its object is all the things that are perceived by the senses",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-036",
+     "kind": "premise",
+     "detail": "'nothing in the intellect not first in sense' is absurd unless rightly understood, since the universal notions were not first in sense",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-025",
@@ -960,7 +1056,15 @@
     "orig": "sed per se tamen sine his nihil intelligere, aut capere possit: quippe cùm omnia, quæ mens comprehendit, ea sint aut corporea atque à sensibus percepta, aut collatione quadam cum rebus corporeis intelligantur.",
     "translation": "but by itself, without these, it can understand or grasp nothing: since everything the mind comprehends is either bodily and perceived by the senses, or understood by some comparison with bodily things.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-004",
+     "kind": "premise",
+     "detail": "the mind understands nothing without the other faculties, through which all it grasps comes",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-027",
@@ -1084,7 +1188,15 @@
     "orig": "Sit igitur prima conclusio. Intellectus per se cognoscit singulare determinatum, ipsiusque intellectionem format, & non tantùm per sensum.",
     "translation": "Let the first conclusion be this: the intellect knows the determinate singular by itself, and forms an understanding of it, and not only through the sense.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-007",
+     "kind": "premise",
+     "detail": "a higher power knows all its subordinate knows, as the common sense perceives all the outer senses perceive",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-030",
@@ -1103,13 +1215,27 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=94",
      "read_from": "image",
      "section": "ch. LXI"
+    },
+    {
+     "page": "95",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=95",
+     "read_from": "image",
+     "section": "ch. LXI"
     }
    ],
    "quote": {
     "orig": "MENS est animi ratione præditi facultas, quæ corporea & corporis expertia, communia & singula intelligit ac ratiocinando diiudicat.",
     "translation": "The mind is the faculty of the rational soul which understands bodily things and things without body, common and single, and judges them by reasoning.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-004",
+     "kind": "premise",
+     "detail": "singulars reach the mind through the common sense, the imagination and memory",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-031",
@@ -1185,7 +1311,21 @@
     "orig": "Quoquo modo autem de hac confirmatione Platonica sentiet aliquis, tamen hoc manifestum est, illas insitas noticias non fallax testimonium esse, quod animæ non casu ortæ, sed magna arte ab æterna mente architectrice conditæ sint.",
     "translation": "However anyone may judge this Platonic proof, this at least is plain: those implanted notions are no false witness that souls did not arise by chance but were made with great art by an eternal architect mind.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-036",
+     "kind": "premise",
+     "detail": "first argument: the inborn notions cannot arise from the elemental nature, so from a better and perpetual one",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-god-providence-034",
+     "kind": "premise",
+     "detail": "second argument: since there is providence, another life must follow in which the good fare well and the wicked are punished",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-033",
@@ -1244,7 +1384,33 @@
     "orig": "Vnde errauit Pompona. dicens, animam mortalem secundum philosophiam: & quanuis non esset fortasse error, dicere, quòd non potest demonstrari naturaliter animæ immortalitas: hoc enim dicit Scot. 4. Sen. d. 43. q. 2. quanquam & hoc ipsum, post concilium Viennense, & Lateranense sub Leone x. videtur dictū temerarium",
     "translation": "Hence Pomponazzi erred in saying that the soul is mortal according to philosophy; and although it would perhaps not be an error to say that the soul's immortality cannot be demonstrated naturally, for Scotus says this in 4 Sent. d. 43 q. 2, yet even this, after the Council of Vienne and the Lateran Council under Leo X, seems rash to say",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-003",
+     "kind": "premise",
+     "detail": "first head: from the infinite capacity and object of the intellect, then of the will",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-intellect-025",
+     "kind": "premise",
+     "detail": "third reason: in the body the intellect cannot grasp immaterial things distinctly, so there is a state after the body in which it does",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-soul-vegetative-063",
+     "kind": "premise",
+     "detail": "sixth head: from the generation (creation) of the rational soul",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-intellect-021",
+     "kind": "premise",
+     "detail": "that the intellect is no organic power and no body does much to prove the rational soul immortal",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-034",
@@ -1283,7 +1449,21 @@
     "orig": "non modo sacrarum litterarum apertissimis testimoniis, quale est illud Christi Domini nostri, Animam occidere non possunt, &c. Et Esaiæ, Viuent mortui: sed ratione etiam probari potest.",
     "translation": "not only by the plainest testimonies of Holy Scripture, such as that of Christ our Lord, 'they cannot kill the soul', and of Isaiah, 'the dead shall live', but it can also be proved by reason.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-004",
+     "kind": "premise",
+     "detail": "the soul has powers other than the body's (reason, counsel, judgment), so it is without body",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-soul-vegetative-064",
+     "kind": "premise",
+     "detail": "made by God in his image; the image of the eternal is eternal",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-035",
@@ -1326,7 +1506,15 @@
     "orig": "intellectum nullam habere sibi connaturalem & cognatam speciem, sed esse uelut tabulam nudam, in qua nihil actu sit descriptum",
     "translation": "that the intellect has no species connatural and inborn to it, but is like a bare tablet on which nothing is actually written",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-061",
+     "kind": "premise",
+     "detail": "Plato's inborn species rejected first because each rational soul is created by God when infused into the body",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-036",
@@ -1447,7 +1635,15 @@
     "orig": "Hæ notitiæ non fuerunt ante corporum animationem corporibus insitæ, vt Plato scripsit; nec tantùm institutione aut doctrina paullatim comparantur, vt Aristoteles docuit; sed vnà cum animis in corpora demissis à Deo simul ingeneratæ.",
     "translation": "These notions were not put into bodies before the bodies were animated, as Plato wrote, nor are they acquired only little by little by teaching and instruction, as Aristotle taught, but were implanted by God together with the souls sent into the bodies.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-064",
+     "kind": "premise",
+     "detail": "the notions are implanted together with the souls God sends into bodies",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-039",
@@ -1508,7 +1704,15 @@
     "orig": "Secundò itē, si vnica esset tantùm, omnia quæ contra Auerrois vnitatem Intellectus allata superiùs fuerunt, contra hanc adduci possent, vnde eius impietas & error opinionis perspicuè constat.",
     "translation": "Second, if there were only one, everything brought above against Averroes's unity of the intellect could be brought against this view, which makes the impiety and error of the opinion plain.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-051",
+     "kind": "premise",
+     "detail": "refers to his question on the rational soul's informing the body, where he argued at length against one intellect",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-042",
@@ -1856,7 +2060,21 @@
     "orig": "Intellectiua autē memoriæ corpore moriente in aīa permanet, & ea quæ seruat nō perdit, sed retinet: eo quòd immateriales sit potentia, & nulli corporeo organo alligata",
     "translation": "But the intellectual memory remains in the soul when the body dies, and does not lose what it keeps but retains it, because it is an immaterial power bound to no bodily organ",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-019",
+     "kind": "premise",
+     "detail": "the intellectual memory stays because it is an immaterial power bound to no bodily organ",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-inner-senses-009",
+     "kind": "premise",
+     "detail": "the sensitive memory has its organ in the back ventricle of the brain and so fails with the body",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-intellect-052",
@@ -1882,6 +2100,14 @@
      "read_from": "ocr",
      "section": "on immortality"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-intellect-006",
+     "kind": "premise",
+     "detail": "the soul survives as a spirit, and since it is a spirit it is not idle",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1902,6 +2128,20 @@
      "read_from": "ocr",
      "section": "III, ch. V",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-intellect-007",
+     "kind": "premise",
+     "detail": "because the soul is immortal it will understand after death, in another way",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-inner-senses-003",
+     "kind": "premise",
+     "detail": "the passive intellect, the imagination, is a power in the body and does not remain",
+     "basis": "page"
     }
    ]
   },
@@ -1928,7 +2168,15 @@
     "orig": "Sed inter omnes animæ vires intelligentia, consilium, & voluntas animæ rationis compotis propria sunt, eámque etiam à corpore separatam comitantur",
     "translation": "But among all the soul's powers, understanding, counsel and will are proper to the rational soul, and go with it even when it is separated from the body",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-intellect-004",
+     "kind": "premise",
+     "detail": "intellect, counsel and will are the rational soul's own powers, so they go with it when separated",
+     "basis": "page"
+    }
+   ]
   }
  ]
 }
