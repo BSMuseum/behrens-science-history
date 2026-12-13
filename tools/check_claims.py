@@ -7,6 +7,8 @@ A flat folder holding all of them together also works, as in the old project lay
 Proposals in proposals/*.json (new questions, answers and texts from entry branches,
 see CONTRIBUTING.md) are added to the registries for the check.
 Exit status 1 if any error is found.
+Dependency coverage: a coded claims file with too few rests_on links, or joined to no other topic
+of its snapshot, is an error (see THIN_DENSITY, ISOLATED_MIN_FILES and LEGACY_THIN below).
 Warnings (printed, not counted as errors): an entry page linking a page of one of its texts
 that no claim or placement of the snapshot cites, outside the front matter and more than two
 leaves from any cited page (see entry_link_warnings).
@@ -30,10 +32,57 @@ DEP_KINDS = {"premise", "same-agent", "instance"}
 DEP_BASIS = {"page", "entry"}
 # Set to True once the rests_on backfill of the existing files is finished (claims/README.md).
 REQUIRE_RESTS_ON = False
+# Dependency coverage (CONTRIBUTING.md "Dependencies", Bruce 2026-12-13). A coded claims file is an
+# error if it has fewer rests_on links than THIN_DENSITY per position claim (holds, rejects, leans,
+# undecided), or if, in a snapshot of at least ISOLATED_MIN_FILES claims files, no link joins it to
+# another topic in either direction (out: its claims rest on another topic's, or on a question and
+# answer not yet written; in: another topic's claims rest on its). The entry block's rests_on
+# marker may carry "thin": "<why>", which turns both into notices; the pull request must say so.
+THIN_DENSITY = 0.10
+ISOLATED_MIN_FILES = 5
+# Files coded before these checks that fail them, exempt until their dependency pass is done.
+# Remove each one as its pass is merged; the checker says when a listed file passes.
+LEGACY_THIN = {"1575-god-providence", "1575-generation-mixture", "1575-meteors", "1575-soul-vegetative",
+               "1575-outer-senses", "1575-inner-senses", "1575-intellect", "1575-appetite-will",
+               "1675-senses", "1775-air"}
 
 PAGE_URL = re.compile(r"^(.*?(?:/page/n|[?&]page=))(\d+)")
 FRONT_MATTER_LEAVES = 25   # links to the first leaves of a scan (title page, preface) need no claim
 NEAR_PAGES = 2             # a link within this many leaves of a cited page counts as backed
+
+def dependency_coverage(files):
+    """(message, "error" | "notice") for coded claims files with too few rests_on links, or
+    joined to no other topic of their snapshot; see THIN_DENSITY and ISOLATED_MIN_FILES."""
+    ids = {fn[:-5]: C for fn, C in files.items()}
+    per_snap = {}
+    for k, C in ids.items():
+        per_snap.setdefault(C["entry"].get("snapshot"), set()).add(k)
+    inbound = {k: 0 for k in ids}
+    for k, C in ids.items():
+        for c in C["claims"]:
+            for r in c.get("rests_on", []):
+                tgt = r.get("claim", "").rsplit("-", 1)[0]
+                if tgt and tgt != k and tgt in inbound: inbound[tgt] += 1
+    out = []
+    for k, C in sorted(ids.items()):
+        marker = C["entry"].get("rests_on")
+        if not isinstance(marker, dict): continue
+        pos = sum(1 for c in C["claims"] if c.get("stance") in ("holds", "rejects", "leans", "undecided"))
+        links = [r for c in C["claims"] for r in c.get("rests_on", [])]
+        outbound = sum(1 for r in links if "claim" not in r or not r["claim"].startswith(k + "-"))
+        problems = []
+        if pos and len(links) < THIN_DENSITY * pos:
+            problems.append(f"{len(links)} rests_on links for {pos} positions (fewer than {THIN_DENSITY:g} per position)")
+        if len(per_snap.get(C["entry"].get("snapshot"), ())) >= ISOLATED_MIN_FILES and not outbound and not inbound[k]:
+            problems.append("no rests_on link to or from any other topic of the snapshot")
+        if not problems:
+            if k in LEGACY_THIN: out.append((f"{k} now passes the dependency checks; remove it from LEGACY_THIN", "notice"))
+            continue
+        msg = f"claims/{k}.json: " + "; ".join(problems) + " (CONTRIBUTING.md, Dependencies)"
+        if marker.get("thin"): out.append((msg + f"; marked thin: {marker['thin']}", "notice"))
+        elif k in LEGACY_THIN: out.append((msg + "; coded before these checks, awaiting its dependency pass", "notice"))
+        else: out.append((msg, "error"))
+    return out
 
 def entry_link_warnings(d, files):
     """Page links (scan URLs with a page number) in entries/<snapshot>/<topic>.html into a text
@@ -186,6 +235,9 @@ def main(d, check_urls):
     # entry prose should link only pages that claims cite (warning, not error)
     warns = entry_link_warnings(d, files)
     for w in warns: print("WARNING", w)
+    for msg, kind in dependency_coverage(files):
+        if kind == "error": E(msg)
+        else: print("NOTICE", msg)
     if uncoded:
         msg = f"{len(uncoded)} claims files without the entry block's rests_on (dependencies not yet coded): " + ", ".join(uncoded)
         if REQUIRE_RESTS_ON: E(msg)

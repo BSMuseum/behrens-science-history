@@ -80,11 +80,23 @@ python3 -I tools/build_site.py            # 0 problems; open _site/c-<snapshot>/
 
 The builder shows an entry not yet listed in `site/pages.json` after the listed ones, titled from its `<h1>`, so the entry can be seen in the built page before it is merged. GitHub runs both checks on the pull request and will not show it green with errors.
 
-The pull request description says what was read and the predictions score, then lists for Bruce's decision only these, or says there are none: any departure from the plan (a text that is not among the snapshot's chosen texts, a cell filled that the plan leaves blank, or a substitute text under R1 clause 11 or 13); any change the entry would need in the plan files (listed under "Who merges"); and anything the merge pass must do by hand. Reading and coding calls (whether a passage holds or leans, which answer code fits, which passage counts) go under the heading "Notes for the verification pass" and are not for approval. New questions and answer codes go in the proposals file, as above. The merge pass leaves `predictions/` in place.
+The pull request description says what was read, the predictions score and the `rests_on` counts (links, and links to other topics), then lists for Bruce's decision only these, or says there are none: any departure from the plan (a text that is not among the snapshot's chosen texts, a cell filled that the plan leaves blank, or a substitute text under R1 clause 11 or 13); any change the entry would need in the plan files (listed under "Who merges"); and anything the merge pass must do by hand. Reading and coding calls (whether a passage holds or leans, which answer code fits, which passage counts) go under the heading "Notes for the verification pass" and are not for approval. New questions and answer codes go in the proposals file, as above. The merge pass leaves `predictions/` in place.
 
 ## Dependencies
 
 Every entry codes, for each claim, the positions of the same text that the text itself uses as grounds for it (`rests_on`, defined in `claims/README.md`), in this topic or any topic already written, and sets the entry block's `rests_on` marker. Where the supporting position belongs to a topic not yet written, give its question and answer code; the tab that writes that topic later replaces them with the claim id, in the earlier file as well as its own (the one exception to "writes only these files", and only for `rests_on`).
+
+Code the links as a step of its own, after the claims file is otherwise complete and before the entry prose is finished:
+
+1. Run `python3 -I tools/rests_on_candidates.py <snapshot>-<topic>`. It lists, text by text, the entry's own positions and the same text's positions in every other topic of the snapshot, and any placeholders (question and answer) that a claim now records.
+2. Go through the entry's cited pages with that list beside you. Code a link only where the text itself joins the two positions ("ergo", "since", "as was shown", a proof that argues from one to the other), not where a modern reader would join them. Analogies and comparisons are `reasons`, not links.
+3. Replace any placeholder the tool lists for this entry's text with the claim id.
+
+The checker treats thin coding as an error (since 2026-12-13): fewer than one link per ten position claims (holds, rejects, leans, undecided), or, in a snapshot of five or more topics, no link to or from any other topic. If a topic really has that few joins, say why in the marker (`"rests_on": {"date": ..., "by": ..., "thin": "<why>"}`), which turns the error into a notice, and list it in the pull request description for Bruce's decision.
+
+The pull request description gives the counts: links coded, and how many go to other topics.
+
+**Topics written in parallel.** A session cannot link to a topic being written at the same time, or to one whose pull request is still open, because those claims are not on `main`. After a batch of parallel entries is merged, each entry of the batch gets a dependency pass: a session checks out `main` with the whole batch in it, runs the tool for the entry, reads the entry's cited pages again for joins to the other topics of the batch (both ways), and opens a pull request `Dependencies <snapshot>-<topic>` that changes only `rests_on` items, the marker, and cites where a join's page was not cited. The merge pass lists the entries of a batch that need one.
 
 ## The proposals file
 
@@ -113,6 +125,7 @@ About once a week, or after a batch of entries:
 2. `python3 -I tools/fold_proposals.py` folds the registry changes into `data/` and deletes the proposals files; it prints the parts to apply by hand.
 3. Apply those: `data/snapshots.json`, the topic's row and the status line in `entries/<snapshot>/home.html`, the entry's place and title in `site/pages.json`, new helpers into `tools/cites.py`, and the status lines in `claims/README.md` and `docs/charter.md`.
 4. Run the checker and the builder and open a pull request. Bruce merges it; the site updates on its own.
+5. In the merge pull request's description, list the entries of the batch that were written while another topic of the same snapshot was open (their pull requests overlapped in time). Each needs a dependency pass (see "Dependencies").
 
 ## The verification pass
 
