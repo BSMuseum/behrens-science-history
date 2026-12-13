@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-12",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-13",
+   "by": "Claude Opus 5.5 (reread of the cited pages)"
   },
   "coverage": "Three regional texts. The Catholic German cell is blank under R1 clauses 11 and 13: Toledo printed no commentary on the Meteorologica, and no other course in the count qualifies. Melanchthon's Initia has no meteors, so under clause 5 the Protestant German cell passes to the next Protestant German course in the count that treats them, Georg Liebler's Epitome philosophiae naturalis (7 editions; snapshots.json notes_1575_topics), proposed as a new texts record. Soto, who fills Britain's slot under clause 8, has no section or companion volume on meteors, so under clause 13 as amended for fallback slots (R1 v9) the cell passes to Valerius. Read: Titelmans, Compendium Book VI, preface and chs. I-XV, pp. 146-162 (Lyon 1574), wholly from the images; the copy has a later reader's strikethroughs and underlinings, and only unstruck printed text is quoted. Liebler, Epitome, 'Compendium in librum primum [secundum, tertium] De meteoris', pp. 287-327 (Basel 1575), from the images except pp. 292-293, 305, 307-309, 315-317, 325 and 327, read from the MDZ machine text (read_from 'ocr' where cited). Valerius, Physicae chs. XIX-XXVIII, pp. 37-51 (Antwerp 1575), from the images except pp. 37 and 40 (machine text). Every quotation is from an image. Left to other topics: Liebler's Meteorologica IV and Valerius's ch. XXIX on metals and things dug from the earth; Titelmans's and Valerius's tides are coded here, as their chapters on the sea stand among the meteors.",
   "built_with": "Claude only",
@@ -141,7 +141,15 @@
     "orig": "Per influxus verò astrorum, & per calorem solis eleuantur à terra & ab aqueis locis (vt ex mari, fluminibus, paludibus)",
     "translation": "By the influence of the stars and by the heat of the sun there are raised from the earth and from watery places (as from the sea, rivers and marshes)",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-influence-stars-001",
+     "kind": "instance",
+     "detail": "fumes are raised from earth and water by the influence of the stars and the heat of the sun",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-002",
@@ -247,7 +255,21 @@
     "orig": "Infima autem regio terrae vicina, ob reflectionem radiorum solis à terra reuerberatorum vehementius incalescit",
     "translation": "But the lowest region, next to the earth, grows hot more strongly from the reflection of the sun's rays thrown back from the earth",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-041",
+     "kind": "premise",
+     "detail": "the highest region is always hot from its nearness to the fire",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-heavens-004",
+     "kind": "premise",
+     "detail": "the highest region is carried round by the motion of the first mobile, a motion enough of itself to make heat",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-005",
@@ -356,6 +378,12 @@
      "claim": "1575-meteors-010",
      "kind": "premise",
      "detail": "the middle region is chilled by antiperistasis",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-elements-qualities-041",
+     "kind": "premise",
+     "detail": "the middle region is cold because it is far from the sphere of fire, so no heat comes to it",
      "basis": "page"
     }
    ]
@@ -612,7 +640,21 @@
     "orig": "ac propter ignis vicinitatem inflammatae, iuxta materiae diuersas dispositiones",
     "translation": "and set on fire by the nearness of the fire, according to the different dispositions of the matter",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-041",
+     "kind": "premise",
+     "detail": "the exhalations in the highest region are kindled by the nearness of the fire",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-meteors-004",
+     "kind": "premise",
+     "detail": "carried round with the air and strongly heated by that motion",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-017",
@@ -663,7 +705,15 @@
     "orig": "Igneorum omnium vna eademque materia est exhalatio calida & sicca",
     "translation": "Of all the fiery meteors the matter is one and the same, a hot and dry exhalation",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-044",
+     "kind": "premise",
+     "detail": "the hot, dry exhalation reaching the highest region is kindled there by the fire, the sun and the speed of motion",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-019",
@@ -839,7 +889,21 @@
     "orig": "orbiumque caelestium impulsu agitato aere ignis attactu accenditur",
     "translation": "and, the air being stirred by the impulse of the heavenly orbs, it is kindled by the touch of fire",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-044",
+     "kind": "premise",
+     "detail": "the comet's exhalation is set on fire by the touch of fire when the air is stirred",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-heavens-006",
+     "kind": "premise",
+     "detail": "the air is stirred by the impulse of the heavenly orbs, and comets follow the stars because the highest air is carried by the heaven's motion",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-025",
@@ -1011,7 +1075,15 @@
     "orig": "vbi in nubem condensetur ratione frigoris",
     "translation": "where it is condensed into a cloud by reason of the cold",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-007",
+     "kind": "premise",
+     "detail": "the vapour is condensed into cloud by the cold of the middle region",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-032",
@@ -1036,7 +1108,15 @@
     "orig": "à frigiditate mediae regionis extinguatur",
     "translation": "is put out by the coldness of the middle region",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-008",
+     "kind": "premise",
+     "detail": "the vapours' heat is put out by the coldness of the middle region and they come together into water",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-033",
@@ -1061,7 +1141,15 @@
     "orig": "Nubes est copiosa exhalatio vi solis euecta, & in media regione aeris frigore coacta",
     "translation": "A cloud is an abundant exhalation carried up by the power of the sun and gathered by the cold in the middle region of the air",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-064",
+     "kind": "premise",
+     "detail": "the exhalation is gathered into cloud by the cold of the middle region",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-034",
@@ -1111,7 +1199,15 @@
     "orig": "Nubes enim cùm frigore, quo circundatur, congelatur: priusquam in aquam spissetur, niuem abijcit",
     "translation": "For when a cloud is frozen by the cold that surrounds it, before it is thickened into water, it throws off snow",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-008",
+     "kind": "premise",
+     "detail": "the cloud is frozen by the cold that surrounds it",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-036",
@@ -1136,7 +1232,15 @@
     "orig": "cùm nubes praeparata pluuiae, antequam in aquam resoluatur, in media regione aëris à circumstante frigore deficiente calore congelatur",
     "translation": "when a cloud prepared for rain, before it is dissolved into water, is frozen in the middle region of the air by the surrounding cold, the heat failing",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-064",
+     "kind": "premise",
+     "detail": "snow is a cloud frozen by the surrounding cold in the middle region",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-037",
@@ -1161,7 +1265,15 @@
     "orig": "Si verò nubes in media regione postquam fuerit versa in aquam congeletur à superueniente immodico frigore, & sic descendat, grandinem habemus",
     "translation": "But if a cloud in the middle region, after it has been turned into water, is frozen by an excessive cold coming upon it, and so comes down, we have hail",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-007",
+     "kind": "premise",
+     "detail": "hail needs the cold of the middle region, so it is rare in winter when that region is not very cold",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-038",
@@ -1199,7 +1311,15 @@
     "orig": "priusquam decidant, in glaciem concrescunt",
     "translation": "before they fall, they harden into ice",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-011",
+     "kind": "premise",
+     "detail": "the middle region grows colder when heat surrounds and confines it, nature making a contrary flee from its contrary",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-039",
@@ -1224,7 +1344,15 @@
     "orig": "Grando est conglaciatus imber",
     "translation": "Hail is frozen rain",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-064",
+     "kind": "premise",
+     "detail": "hail freezes in the lowest part of the colder middle region",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-040",
@@ -1337,7 +1465,15 @@
     "orig": "Venti generantur per Solis virtutem, euaporata à terra exhalatione calida & sicca",
     "translation": "Winds are generated by the power of the sun, a hot and dry exhalation being given off from the earth",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-007",
+     "kind": "premise",
+     "detail": "the rising exhalation is driven back by the cold it meets",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-044",
@@ -1387,7 +1523,15 @@
     "orig": "Ventus, est halitus calidus & siccus, calore solis in altum sublatus",
     "translation": "Wind is a hot and dry breath, lifted on high by the sun's heat",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-064",
+     "kind": "premise",
+     "detail": "the rising breath meets the cold vapours coming down from the middle region and is turned aside",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-046",
@@ -1867,7 +2011,15 @@
     "orig": "ex Luna eam oportet assignari, quae dominatur humidis",
     "translation": "it must be assigned to the moon, which rules over moist things",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-influence-stars-009",
+     "kind": "premise",
+     "detail": "the tide must be assigned to the moon, which rules over moist things",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-062",
@@ -1910,7 +2062,15 @@
     "orig": "illius aestus caussa videtur ad lunam referenda, cuius in aquas imperium est",
     "translation": "the cause of its tide seems to be referred to the moon, which has command over the waters",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-influence-stars-012",
+     "kind": "instance",
+     "detail": "the tide is referred to the moon, which has command over the waters and, nearest the earth, can do most after the sun",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-064",
@@ -2615,7 +2775,15 @@
     "orig": "& exitum hinc inde petens, nubem concutit",
     "translation": "and seeking a way out on this side and that, it shakes the cloud",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-010",
+     "kind": "premise",
+     "detail": "the exhalation shut in the cloud grows hotter by antiperistasis",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-086",
@@ -2659,7 +2827,21 @@
     "orig": "Eodem planè modo spiritus in nubibus excretio, incidens in densitatem nubium, eamque impellens, tonitru efficit",
     "translation": "In just the same way the excretion of spirit in the clouds, falling on the density of the clouds and driving against it, makes thunder",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-meteors-044",
+     "kind": "same-agent",
+     "detail": "thunder and lightning have the same matter as the winds: the same cause makes winds above the earth",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-meteors-047",
+     "kind": "same-agent",
+     "detail": "thunder and lightning have the same matter as earthquakes: the same cause moves the earth within",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-087",
@@ -3010,7 +3192,15 @@
     "orig": "Aër enim qui in poris terrae includitur",
     "translation": "For the air that is shut in the pores of the earth",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-place-void-time-020",
+     "kind": "premise",
+     "detail": "air in the earth's hollows turns to water and other air succeeds at once, lest a void be left, which nature most abhors",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-098",
@@ -3621,7 +3811,15 @@
     "orig": "Si enim dixerit altissimus, statim ignis de coelo, aut pluuia, aut grando, aut ros, aut pruina, aut fulgur, aut tonitru descendet",
     "translation": "For if the Most High says so, at once fire from heaven, or rain, or hail, or dew, or frost, or lightning, or thunder will come down",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-heavens-035",
+     "kind": "premise",
+     "detail": "the heavens and stars are ingenerable and incorruptible and keep fixed laws; the imperfect mixed bodies have none and stand at God's word",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-121",
@@ -3727,7 +3925,15 @@
     "orig": "Magnificet igitur hac in re diuinam magnificentiam",
     "translation": "Let him therefore magnify in this the divine magnificence",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-causes-046",
+     "kind": "instance",
+     "detail": "God's providence gives rain, snow and dew for the earth's fruitfulness and springs for our use",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-meteors-124",
