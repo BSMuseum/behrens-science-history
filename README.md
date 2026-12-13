@@ -34,7 +34,7 @@ Every entry has two forms: a page on the site, and a claims file that records ea
 
 - **c. 1775**, natural philosophy: all 13 topics published, one text per region (Biwald, Graz; Erxleben, Göttingen; Nollet, Paris; Ferguson or Martin, London). Claims not yet independently verified.
 - **c. 1675**, natural philosophy: all 25 topics published, one text per region (Rohault, Paris; Sperling, Wittenberg; Goudin, Cologne; Le Grand, London, with Sennert for generation). One entry (light and colours) has had a verification run; the rest are not yet independently verified.
-- **c. 1575**: texts proposed under rule R1; reading not begun.
+- **c. 1575**, natural philosophy: all 17 topics published, one course per region (Titelmans, Lyon; Melanchthon, Wittenberg; Toledo, Cologne; Soto, Salamanca, or Valerius, Antwerp, in place of the British Isles), with the authors’ companion works for the soul and Liebler’s Epitome for meteors. Claims not yet independently verified.
 
 The plan and its decisions are in [`docs/charter.md`](docs/charter.md); the minimum viable product (three snapshots of natural philosophy) in [`docs/mvp-plan.md`](docs/mvp-plan.md).
 

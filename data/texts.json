@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-08 (reception: English translations and OpenAlex attention counts, proposed)",
+ "updated": "2026-12-13 (merge pass: 1575 scan notes consolidated)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -601,13 +601,13 @@
      "repo": "IA",
      "id": "bub_gb_zXe9TG_l4iIC",
      "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC",
-     "note": "223 images; OCR shows all twelve books"
+     "note": "Lyon 1574, 223 images: Books I-VII only (the front matter lists all twelve). /page/n = page - 1 for pp. 10-211; p. 212 is missing from the scan, so /page/n = page - 2 from p. 213 to the end of Book VII (p. 223). Checked on the images by the 1575 entries, 2026-12-11 to 2026-12-12. An early reader struck through lines on pp. 182-183 and elsewhere; only unstruck text is quoted."
     },
     {
      "repo": "IA",
      "id": "bub_gb_xANNK0YDhNkC",
      "url": "https://archive.org/details/bub_gb_xANNK0YDhNkC",
-     "note": "Venice 1572, backup"
+     "note": "Venice: Farri, 1572, complete; read for Books VIII-XII, which the Lyon scan lacks (clause 6). Foliated: /page/n = 2f+2 for a recto, 2f+3 for a verso. Book VIII fol. 130v-150v at n263-303, IX fol. 152r-174v at n306-351, X fol. 175r-196v at n352-395, XI fol. 197v-221r at n397-444, XII fol. 221r-248r at n444-497; inside Book XII the offset changes between fol. 227 and fol. 230, to 2f+1 for a recto and 2f+2 for a verso (n462 = 230v, n485 = 242r). Checked on the images."
     }
    ],
    "reception": {
@@ -660,7 +660,7 @@
      "repo": "MDZ",
      "id": "bsb11273497",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497",
-     "note": "424 canvases"
+     "note": "424 canvases. canvas = page + 16 throughout the parts read (pp. 25-393, checked on the images by each 1575 entry); Book I opens p. 31 (De Deo), Book II p. 191. Misprints: p. 211 as 210, p. 260 as 160, p. 365 as 165; the machine-read text gives p. 195 as 197. An early reader underlined pp. 67, 68 and 72."
     }
    ],
    "reception": {
@@ -723,13 +723,13 @@
      "repo": "MDZ",
      "id": "bsb00014718",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb00014718",
-     "note": "708 canvases"
+     "note": "708 canvases; the Physics to canvas 502 ('FINIS OCTAVI LIBRI'), then the commentary on De generatione (see toledo-generatione-1579). Foliated, odd canvases rectos as a rule, but the offset drifts: canvas 57 = fol. 24r, 85 = 38r (39 skipped), 95 = 46r (47 skipped), 181 = 83r, 321 = 152r, 433 = 209r, 489 = 238 (239 skipped), 501 = 245. Canvases 112-121 repeat one opening five times and 310-313 repeat 306-309. The copy lacks fol. 40v-41r, 42v-43r and 204v-205r (the first two read in the Venice 1573 edition). Printed numbers swapped at canvases 449 and 453; canvas 467 is fol. 226r, printed 236. Per-canvas OCR at api.digitale-sammlungen.de/ocr/bsb00014718/<canvas>."
     },
     {
      "repo": "IA",
      "id": "bub_gb_G_jbZ5sGxMIC",
      "url": "https://archive.org/details/bub_gb_G_jbZ5sGxMIC",
-     "note": "Venice 1573, first edition"
+     "note": "Venice 1573, first edition; /page/n98 = fol. 43r (even n rectos). Read for fol. 40v-41r and 42v-43r, which the Munich copy lacks; it could also supply fol. 204v-205r."
     }
    ],
    "reception": {
@@ -847,7 +847,7 @@
      "repo": "IA",
      "id": "ARes312112",
      "url": "https://archive.org/details/ARes312112",
-     "note": "quaestiones"
+     "note": "quaestiones. Foliated: fol. = n/2 + 1 to fol. 60 (n40 = 21r, n118 = 60r), then n/2 + 2 from n120 = 62r (the foliation skips 61); checked on the images by the 1575 entries. The running head of fol. 42v misprints 'Super tertium Physicorum'. The machine-read text is poor; the per-leaf text in ARes312112_djvu.xml locates the questions."
     }
    ],
    "reception": {
@@ -1232,7 +1232,7 @@
      "repo": "MDZ",
      "id": "bsb00014718",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb00014718",
-     "note": "the Physics volume; De generatione from canvas 503 (fol. 246); canvas 619 = fol. 309r, 621 = 310r, 641 = 321r (the foliation skips 320), 653 = 327r, 669 = fol. 335r, 673 = fol. 337r (checked on the images at fol. 309r-327r, 335v, 336v and 337r)"
+     "note": "the Physics volume; De generatione from canvas 503 (fol. 246); canvas 619 = fol. 309r, 621 = 310r, 641 = 321r (the foliation skips 320), 653 = 327r, 669 = fol. 335r, 673 = fol. 337r (checked on the images at fol. 309r-327r, 335v, 336v and 337r). Book I: canvas 514 = fol. 252v, 541 = 269r, 577 = 287r, 603 = 301r, 613 = 306r (the foliation is irregular: 252r at canvas 513, 254r at 515); Book II: 615 = 307r, odd canvases rectos to 639 = 319r, 657 = 329r, 661 = 331r (running heads checked on the images)"
     }
    ]
   },
@@ -1305,7 +1305,7 @@
      "repo": "MDZ",
      "id": "bsb11423014",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014",
-     "note": "unpaginated, cite by signature: canvas 199 = N3r, 200 = N3v, 201 = N4r, 202 = N4v, 203 = N5r, 204 = N5v, 205 = N6r, 210 = N8v, 217 = O4r, 218 = O4v (N4r, N4v, N6r checked on the images); eye anatomy at canvases 134-139"
+     "note": "unpaginated, cite by signature. From sig. N: canvas = 195 + 16g + 2(leaf - 1), +1 for a verso, with g = 0 for N, 1 O, 2 P, 3 Q, 4 R, 5 S, 6 T, 7 V (checked on the images from N3r to V8r). Before N: L1r = 163, M1r = 179 (the scan has one leaf fewer before sig. L: L3r = 167, M6r = 189). Eye anatomy at canvases 134-139."
     }
    ]
   },
@@ -1340,7 +1340,7 @@
      "repo": "MDZ",
      "id": "bsb10150362",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10150362",
-     "note": "foliated: canvas = 2f+11 for a recto, 2f+12 for a verso (running heads checked on the images at fol. 84v, 85r, 89r, 92r, 98r, 104v, 105r, 115v)"
+     "note": "foliated: canvas = 2f+11 for a recto, 2f+12 for a verso (running heads checked on the images from fol. 60v to 177r)"
     }
    ]
   },
@@ -1419,7 +1419,7 @@
      "repo": "MDZ",
      "id": "bsb11104792",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792",
-     "note": "Antwerp: Plantin, 1575, 101 pp., 108 canvases; canvas = page for pp. 15-18 (checked on the images)"
+     "note": "Antwerp: Plantin, 1575, 101 pp., 108 canvases; canvas = page throughout (checked on the images by the 1575 entries, pp. 15-101). Chapter heads: IX p. 18, X 21, XI 26, XIV 31, XV 32, XIX 37, XXIV 45, XXV 47, XXVIII 50, XXIX 51, XXXIII 57, XXXIX 66, XLV 73, LI 80, LVI 85, LIX 92, LXIII 99."
     },
     {
      "repo": "IA",
