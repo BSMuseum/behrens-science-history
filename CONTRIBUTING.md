@@ -80,7 +80,7 @@ python3 -I tools/build_site.py            # 0 problems; open _site/c-<snapshot>/
 
 The builder shows an entry not yet listed in `site/pages.json` after the listed ones, titled from its `<h1>`, so the entry can be seen in the built page before it is merged. GitHub runs both checks on the pull request and will not show it green with errors.
 
-The pull request description says what was read, the predictions score, which judgment calls a reviewer should look at, and anything the merge pass must do by hand. The merge pass leaves `predictions/` in place.
+The pull request description says what was read and the predictions score, then lists for Bruce's decision only these, or says there are none: any departure from the plan (a text that is not among the snapshot's chosen texts, a cell filled that the plan leaves blank, or a substitute text under R1 clause 11 or 13); any change the entry would need in the plan files (listed under "Who merges"); and anything the merge pass must do by hand. Reading and coding calls (whether a passage holds or leans, which answer code fits, which passage counts) go under the heading "Notes for the verification pass" and are not for approval. New questions and answer codes go in the proposals file, as above. The merge pass leaves `predictions/` in place.
 
 ## Dependencies
 
