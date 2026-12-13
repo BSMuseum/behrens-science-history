@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-12",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-13",
+   "by": "Claude Opus 5.5 (reread of the cited pages)"
   },
   "coverage": "Four regional texts. The Catholic German cell is filled by Toledo's commentary and questions on De generatione et corruptione, printed in the same Cologne volume as his Physics and counted as part of his course under R1 clause 11: Book I, qq. II-XIX (fol. 252v-306r), and Book II, chs. VII-VIII and q. XI (fol. 328r-331v). Valerius fills Britain's fallback slot under clause 13 as amended (R1 v9), Soto having no section on the subject. Read: Titelmans, Compendium Book V, chs. I-IX and XIIII-XXIIII, pp. 121-128 and 132-144 (Lyon 1574), from the IA's machine-read text, with pp. 127 and 132-136 from the page images; Books VI and VII were searched in the machine-read text for concoction and putrefaction and have no chapter on them. Melanchthon, Initia Book III, pp. 359-393, from the rules of action through mixture, generation, concoction, nutrition, growth and putrefaction (Wittenberg 1575), from the images at pp. 367, 372, 376 and 389, the rest from the OCR. Toledo from the images at fol. 263v, 281v, 301r, 302r, 302v, 304v, 305v, 329v and 331v, the rest from the OCR; folios checked on the images. Valerius, Physicae chs. XVII-XIX, pp. 34-37, with pp. 29, 56, 65 and 71, from the images at pp. 34 and 37, the rest from the OCR. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -155,6 +155,20 @@
      "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC/page/n141/mode/1up",
      "read_from": "ocr",
      "section": "V, ch. XXI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-matter-form-054",
+     "kind": "premise",
+     "detail": "matter cannot be bare of every form, as shown in the first book, so no agent removes one form without bringing another",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-matter-form-062",
+     "kind": "premise",
+     "detail": "several ultimate forms cannot be in the same matter at once, so the agent bringing a new form drives out the old",
+     "basis": "page"
     }
    ]
   },
@@ -371,13 +385,27 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=34",
      "read_from": "image",
      "section": "ch. XVII"
+    },
+    {
+     "page": "36",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=36",
+     "read_from": "image",
+     "section": "ch. XVIII"
     }
    ],
    "quote": {
     "orig": "Concretio naturalis (de hac enim tantum loquimur) est coagmentatio quaedam è quatuor elementorum qualitatibus commodè praeparatis composita.",
     "translation": "Natural concretion (for we speak only of this) is a certain joining together composed of the qualities of the four elements suitably prepared.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-012",
+     "kind": "premise",
+     "detail": "the four first qualities, from which, as said, the elements and all other things are composed",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-009",
@@ -638,6 +666,20 @@
      "read_from": "ocr",
      "section": "V, ch. XXII"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-heavens-004",
+     "kind": "premise",
+     "detail": "the motion of the first mobile, completed in twenty-four hours, causes the change of day and night",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-sun-moon-planets-037",
+     "kind": "premise",
+     "detail": "the sun's own motion through the zodiac causes the changes of the year's parts",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -719,7 +761,21 @@
     "orig": "Omne agens in agendo repatitur: non habet veritatem, nisi in iis quae tertio modo (contactu scilicet Physico) mutua actione, & contrarietate agunt & patiuntur adinuicem",
     "translation": "'Every agent in acting is acted on in turn' is true only of those that act and suffer from one another in the third way (that is, by physical contact), by mutual action and contrariety",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-matter-form-013",
+     "kind": "premise",
+     "detail": "matter is the principle of being acted on, as form is of acting, so only things sharing a receptive matter act on each other",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-heavens-035",
+     "kind": "premise",
+     "detail": "the heavenly bodies receive no impression from the things below, so they act without being acted on",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-022",
@@ -738,6 +794,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497?page=379",
      "read_from": "ocr",
      "section": "III, De mixtione"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-influence-stars-030",
+     "kind": "premise",
+     "detail": "the saying that the agent suffers in acting is not to be applied to agents that act by power, as the heavens",
+     "basis": "page"
     }
    ]
   },
@@ -842,6 +906,14 @@
      "read_from": "ocr",
      "section": "V, ch. VII"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-029",
+     "kind": "instance",
+     "detail": "the vegetative soul is the principle of growth, using natural heat as its instrument",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -915,6 +987,14 @@
      "section": "De gen. I, q. X",
      "work": "In De generatione (Cologne, 1579)"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-015",
+     "kind": "premise",
+     "detail": "a living thing grows in every direction, so its growth is not from any element but from the peculiar form called the soul",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -940,6 +1020,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=71",
      "read_from": "ocr",
      "section": "ch. XLIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-032",
+     "kind": "instance",
+     "detail": "the power of growth works with the help of the natural heat, by which the food is concocted",
+     "basis": "page"
     }
    ]
   },
@@ -1168,7 +1256,21 @@
     "orig": "qui sic ponunt elementa in mixtis remanere, etiam in suis formis, omnia violenta faciunt: ignis enim violenter in loco humanorum corporum detinetur. At verò deus naturae, dulcis opifex est",
     "translation": "those who hold that the elements remain in mixed bodies even in their own forms make everything violent: for fire is held by force in the place of human bodies. But the God of nature is a sweet maker",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-causes-046",
+     "kind": "premise",
+     "detail": "elements kept in their forms would make everything violent, but the God of nature disposes all things sweetly",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-heavens-029",
+     "kind": "premise",
+     "detail": "fire would be held by force in the place of human bodies, against its natural motion upward",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-038",
@@ -1247,13 +1349,33 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497?page=388",
      "read_from": "image",
      "section": "III, De mixtione"
+    },
+    {
+     "page": "373",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497?page=389",
+     "read_from": "image",
+     "section": "De coctione"
     }
    ],
    "quote": {
     "orig": "tamen existimo re ipsa eandem esse cum hac recentiorum sententia, qui dixerunt, esse in mixto Elementorum seu seminum partes formaliter",
     "translation": "yet I judge it to be in fact the same as this opinion of the more recent writers, who said that the parts of the elements or seeds are in the mixed body formally",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-generation-mixture-054",
+     "kind": "premise",
+     "detail": "the bodies pass over with remitted forms, since there is no resolution to first or bare matter",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-generation-mixture-058",
+     "kind": "premise",
+     "detail": "the first parts must be unlike, else there would be no action or mixture",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-040",
@@ -1319,7 +1441,21 @@
     "orig": "manere autem secundum materias, & virtutes temperatas, & loco illarum formarum elementorum succedere formam mixti, virtutes illas eminenter complectentem, atq; ita manere virtute, & potentia",
     "translation": "but they remain by their matters and tempered virtues, and in place of those forms of the elements the form of the mixed body succeeds, embracing those virtues eminently, and so they remain in virtue and power",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-generation-mixture-043",
+     "kind": "premise",
+     "detail": "nothing of the elements' substance remains but matter, known from the preceding: their forms remain neither remitted",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-generation-mixture-042",
+     "kind": "premise",
+     "detail": "nothing of the elements' substance remains but matter, known from the preceding: their forms remain neither perfect",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-042",
@@ -1357,7 +1493,15 @@
     "orig": "Formae elementorum non manent in esse perfecto: haec est contra Auicen. cuius opinio licet falsa, probabilior tamen iudicatur à S. Thoma, quam opinio Auerrois & ego ita credo",
     "translation": "The forms of the elements do not remain in their perfect being: this is against Avicenna, whose opinion, though false, is judged by St Thomas more probable than Averroes' opinion, and so I believe",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-generation-mixture-007",
+     "kind": "premise",
+     "detail": "whole element forms would be complete substances differing in species, which cannot be continued, and without continuation there is no mixture",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-043",
@@ -1447,13 +1591,27 @@
      "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC/page/n134/mode/1up",
      "read_from": "image",
      "section": "V, ch. XVI"
+    },
+    {
+     "page": "136",
+     "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC/page/n135/mode/1up",
+     "read_from": "image",
+     "section": "V, ch. XVII"
     }
    ],
    "quote": {
     "orig": "Verisimile est, ad cuiuslibet mixti compositionem quodlibet elementum concurrere, & quamlibet dictarum quatuor qualitatum aliquo modo in quolibet eorum inueniri",
     "translation": "It is likely that every element concurs in the composition of every mixed body, and that each of the four said qualities is found in some way in every one of them",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-heavens-029",
+     "kind": "premise",
+     "detail": "wood floats on water by the lightness of the fire and air contained in it",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-046",
@@ -1534,7 +1692,15 @@
     "orig": "Concreta porrò corpora vel perfectae concretionis sunt, vel imperfectae. Perfecta sunt, quae naturae suae partibus omnibus absoluta sunt, vt animalia, stirpes, metalla & lapides. Imperfecta, quae ex paucioribus constant, vt ea quae Graece meteora",
     "translation": "Concrete bodies, further, are either of perfect concretion or of imperfect. Perfect are those complete in all the parts of their nature, as animals, plants, metals and stones. Imperfect, those made of fewer, as those called in Greek meteors",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-068",
+     "kind": "premise",
+     "detail": "a simple body has two qualities, as the elements; a concrete body more than two",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-049",
@@ -1772,6 +1938,14 @@
      "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC/page/n127/mode/1up",
      "read_from": "ocr",
      "section": "V, ch. IX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-heavens-035",
+     "kind": "premise",
+     "detail": "the things below cannot act on the heavens because they are wholly unlike them",
+     "basis": "page"
     }
    ]
   },
@@ -2029,6 +2203,14 @@
      "read_from": "ocr",
      "section": "ch. XLIII"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-032",
+     "kind": "instance",
+     "detail": "the food is concocted by the benefit of the natural heat",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2086,7 +2268,15 @@
     "orig": "Putrefactio est corruptio natiui caloris in humido, quae fit ab alieno calore",
     "translation": "Putrefaction is the corruption of the native heat in a moist body, which is made by an outside heat",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-034",
+     "kind": "premise",
+     "detail": "putrefaction is the native heat, which kept and governed the moisture, being overcome by outside heat",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-generation-mixture-071",
