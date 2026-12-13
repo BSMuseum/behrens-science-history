@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-08 (reception: English translations and OpenAlex attention counts, proposed)",
+ "updated": "2026-12-13 (merge pass: 1575 scan notes consolidated)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -601,13 +601,13 @@
      "repo": "IA",
      "id": "bub_gb_zXe9TG_l4iIC",
      "url": "https://archive.org/details/bub_gb_zXe9TG_l4iIC",
-     "note": "223 images; OCR shows all twelve books"
+     "note": "Lyon 1574, 223 images: Books I-VII only (the front matter lists all twelve). /page/n = page - 1 for pp. 10-211; p. 212 is missing from the scan, so /page/n = page - 2 from p. 213 to the end of Book VII (p. 223). Checked on the images by the 1575 entries, 2026-12-11 to 2026-12-12. An early reader struck through lines on pp. 182-183 and elsewhere; only unstruck text is quoted."
     },
     {
      "repo": "IA",
      "id": "bub_gb_xANNK0YDhNkC",
      "url": "https://archive.org/details/bub_gb_xANNK0YDhNkC",
-     "note": "Venice 1572, backup"
+     "note": "Venice: Farri, 1572, complete; read for Books VIII-XII, which the Lyon scan lacks (clause 6). Foliated: /page/n = 2f+2 for a recto, 2f+3 for a verso. Book VIII fol. 130v-150v at n263-303, IX fol. 152r-174v at n306-351, X fol. 175r-196v at n352-395, XI fol. 197v-221r at n397-444, XII fol. 221r-248r at n444-497; inside Book XII the offset changes between fol. 227 and fol. 230, to 2f+1 for a recto and 2f+2 for a verso (n462 = 230v, n485 = 242r). Checked on the images."
     }
    ],
    "reception": {
@@ -660,7 +660,7 @@
      "repo": "MDZ",
      "id": "bsb11273497",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273497",
-     "note": "424 canvases"
+     "note": "424 canvases. canvas = page + 16 throughout the parts read (pp. 25-393, checked on the images by each 1575 entry); Book I opens p. 31 (De Deo), Book II p. 191. Misprints: p. 211 as 210, p. 260 as 160, p. 365 as 165; the machine-read text gives p. 195 as 197. An early reader underlined pp. 67, 68 and 72."
     }
    ],
    "reception": {
@@ -723,13 +723,13 @@
      "repo": "MDZ",
      "id": "bsb00014718",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb00014718",
-     "note": "708 canvases"
+     "note": "708 canvases; the Physics to canvas 502 ('FINIS OCTAVI LIBRI'), then the commentary on De generatione (see toledo-generatione-1579). Foliated, odd canvases rectos as a rule, but the offset drifts: canvas 57 = fol. 24r, 85 = 38r (39 skipped), 95 = 46r (47 skipped), 181 = 83r, 321 = 152r, 433 = 209r, 489 = 238 (239 skipped), 501 = 245. Canvases 112-121 repeat one opening five times and 310-313 repeat 306-309. The copy lacks fol. 40v-41r, 42v-43r and 204v-205r (the first two read in the Venice 1573 edition). Printed numbers swapped at canvases 449 and 453; canvas 467 is fol. 226r, printed 236. Per-canvas OCR at api.digitale-sammlungen.de/ocr/bsb00014718/<canvas>."
     },
     {
      "repo": "IA",
      "id": "bub_gb_G_jbZ5sGxMIC",
      "url": "https://archive.org/details/bub_gb_G_jbZ5sGxMIC",
-     "note": "Venice 1573, first edition"
+     "note": "Venice 1573, first edition; /page/n98 = fol. 43r (even n rectos). Read for fol. 40v-41r and 42v-43r, which the Munich copy lacks; it could also supply fol. 204v-205r."
     }
    ],
    "reception": {
@@ -847,7 +847,7 @@
      "repo": "IA",
      "id": "ARes312112",
      "url": "https://archive.org/details/ARes312112",
-     "note": "quaestiones"
+     "note": "quaestiones. Foliated: fol. = n/2 + 1 to fol. 60 (n40 = 21r, n118 = 60r), then n/2 + 2 from n120 = 62r (the foliation skips 61); checked on the images by the 1575 entries. The running head of fol. 42v misprints 'Super tertium Physicorum'. The machine-read text is poor; the per-leaf text in ARes312112_djvu.xml locates the questions."
     }
    ],
    "reception": {
@@ -1200,6 +1200,234 @@
    ],
    "siglum": "N",
    "first_edition": "Wittenberg 1618 (standard bibliographies; not checked in the USTC)"
+  },
+  {
+   "id": "toledo-generatione-1579",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "companion work of toledo-physica-1579 under R1 clause 11, for the topics of De generatione et corruptione",
+   "author": {
+    "name": "Francisco de Toledo SJ",
+    "dates": "1532-1596",
+    "dates_checked": false
+   },
+   "title": "In libros De generatione et corruptione Aristotelis commentaria una cum quaestionibus",
+   "year": 1579,
+   "place": "Cologne",
+   "printer": "Birckmann",
+   "language": "la",
+   "region": "Catholic German lands",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Jesuit, Collegio Romano"
+   },
+   "genre": "commentary",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "note": "Not counted on its own: it fills no slot, but counts as part of Toledo's course under clause 11 (approved 2026-12-11), which names Toledo's commentary on De generatione. In the Cologne 1579 copy read it is printed in the same volume as the Physics, with continuous foliation: the heading 'In librum primum de generatione et corruptione Aristotelis commentaria una cum quaestionibus' stands on fol. 246 (canvas 503), with no separate title page in the scan. Editions not counted in the USTC."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb00014718",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00014718",
+     "note": "the Physics volume; De generatione from canvas 503 (fol. 246); canvas 619 = fol. 309r, 621 = 310r, 641 = 321r (the foliation skips 320), 653 = 327r, 669 = fol. 335r, 673 = fol. 337r (checked on the images at fol. 309r-327r, 335v, 336v and 337r). Book I: canvas 514 = fol. 252v, 541 = 269r, 577 = 287r, 603 = 301r, 613 = 306r (the foliation is irregular: 252r at canvas 513, 254r at 515); Book II: 615 = 307r, odd canvases rectos to 639 = 319r, 657 = 329r, 661 = 331r (running heads checked on the images)"
+    }
+   ]
+  },
+  {
+   "id": "liebler-epitome-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "fills the Protestant German slot under R1 clause 5 for topics Melanchthon's course does not treat (meteors)",
+   "author": {
+    "name": "Georg Liebler",
+    "dates": "1524-1600",
+    "dates_checked": false
+   },
+   "title": "Epitome philosophiae naturalis",
+   "year": 1575,
+   "place": "Basel",
+   "printer": "Johannes Oporinus",
+   "language": "la",
+   "region": "Protestant German lands",
+   "tradition": {
+    "confession": "Lutheran",
+    "institution": "University of Tübingen"
+   },
+   "genre": "epitome",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "editions_in_window": 7,
+    "editions_in_region": 7,
+    "source": "USTC count as given in melanchthon-initia-1575's rivals (2026-11-16); not recounted",
+    "note": "Runner-up to Melanchthon in the Protestant German count. Under clause 5 it takes the topics Melanchthon's Initia and Liber de anima do not treat; for meteors, snapshots.json notes_1575_topics names it. A compendium of Aristotle's natural books in questions and answers."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10169909",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10169909",
+     "note": "Basel 1575; canvas = page + 26 (p. 287 = canvas 313, checked on the images for pp. 287-326)"
+    }
+   ]
+  },
+  {
+   "id": "melanchthon-anima-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "companion work of melanchthon-initia-1575 under R1 clause 11, for the topics of the soul and the senses",
+   "author": {
+    "name": "Philipp Melanchthon",
+    "dates": "1497-1560",
+    "dates_checked": false
+   },
+   "title": "Liber de anima",
+   "year": 1575,
+   "place": "Wittenberg",
+   "printer": "Johann Schwertel",
+   "language": "la",
+   "region": "Protestant German lands",
+   "tradition": {
+    "confession": "Lutheran",
+    "institution": "University of Wittenberg"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "note": "Not counted on its own: it fills no slot, but counts as part of Melanchthon's course under clause 11, as his own book on the soul, the Initia having no section on it. The Wittenberg 1575 printing is in the region and at the centre year. Editions not counted in the USTC."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11423014",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014",
+     "note": "unpaginated, cite by signature. From sig. N: canvas = 195 + 16g + 2(leaf - 1), +1 for a verso, with g = 0 for N, 1 O, 2 P, 3 Q, 4 R, 5 S, 6 T, 7 V (checked on the images from N3r to V8r). Before N: L1r = 163, M1r = 179 (the scan has one leaf fewer before sig. L: L3r = 167, M6r = 189). Eye anatomy at canvases 134-139."
+    }
+   ]
+  },
+  {
+   "id": "toledo-anima-1576",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "companion work of toledo-physica-1579 under R1 clause 11, for the topics of De anima",
+   "author": {
+    "name": "Francisco de Toledo SJ",
+    "dates": "1532-1596",
+    "dates_checked": false
+   },
+   "title": "Commentaria una cum quaestionibus in tres libros Aristotelis De anima",
+   "year": 1576,
+   "place": "Cologne",
+   "printer": "heirs of Arnold Birckmann",
+   "language": "la",
+   "region": "Catholic German lands",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Jesuit, Collegio Romano"
+   },
+   "genre": "commentary",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "note": "Not counted on its own: it fills no slot, but counts as part of Toledo's course under clause 11, which names his companion commentaries. The title page reads 'nunc primum in lucem edita' (checked on the image); the Cologne 1576 printing is in the region, one year from the centre. A Venice printing of 1575 exists but was not used, being outside the region. Editions not counted in the USTC."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10150362",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10150362",
+     "note": "foliated: canvas = 2f+11 for a recto, 2f+12 for a verso (running heads checked on the images from fol. 60v to 177r)"
+    }
+   ]
+  },
+  {
+   "id": "valerius-sphaera-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "companion work of valerius-physicae-1575 under R1 clause 11, for the astronomical topics",
+   "author": {
+    "name": "Cornelius Valerius",
+    "dates": "1512-1578",
+    "dates_checked": false
+   },
+   "title": "De sphaera, et primis astronomiae rudimentis, libellus utilissimus. Cui adiecta sunt brevia quaedam de geographia praecepta",
+   "year": 1575,
+   "place": "Antwerp",
+   "printer": "Christophe Plantin",
+   "language": "la",
+   "region": "Low Countries",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Collegium Trilingue, Louvain (professor of Latin)"
+   },
+   "genre": "compendium",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "note": "Not counted on its own: it fills no slot, but counts as part of Valerius's course under clause 11 (approved 2026-12-11), as the Physicae itself sends the reader to 'the little book De sphaera' (Physicae p. 25). The title page says it was dictated to pupils and now first revised by the author. Edition read under clause 6: Antwerp 1575, printed in the region in the centre year (the IA has Antwerp 1573, bub_gb_2K98IyE8hlYC, whose machine-read text is garbled into Cyrillic letters). Printings found in Europeana: 1561, 1564, 1568, 1573, 1575, 1581, 1585; not counted in the USTC."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10169818",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10169818",
+     "note": "Antwerp: Plantin, 1575 (colophon 1 September 1575), 72 canvases, bound with other works (A.gr.b. 616#Beibd.2); canvas = page (checked on the images at pp. 15-16, 25, 31, 42, 50)"
+    },
+    {
+     "repo": "IA",
+     "id": "bub_gb_2K98IyE8hlYC",
+     "url": "https://archive.org/details/bub_gb_2K98IyE8hlYC",
+     "note": "Antwerp: Plantin, 1573; machine-read text garbled"
+    }
+   ]
+  },
+  {
+   "id": "valerius-physicae-1575",
+   "status": "candidate",
+   "snapshot": "1575",
+   "role": "second text of the clause 8 fallback slot, for topics Soto does not treat (clause 13 as amended, R1 v9)",
+   "author": {
+    "name": "Cornelius Valerius",
+    "dates": "1512-1578",
+    "dates_checked": false
+   },
+   "title": "Physicae, seu de naturae philosophia institutio",
+   "year": 1575,
+   "place": "Antwerp",
+   "printer": "Christophe Plantin",
+   "language": "la",
+   "region": "Low Countries",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Collegium Trilingue, Louvain (professor of Latin)"
+   },
+   "genre": "compendium",
+   "selection": {
+    "rule": "R1 v9",
+    "window": "1560-1590",
+    "editions_in_window": 8,
+    "source": "USTC, 2026-11-16 (the count recorded for the clause 8 tie)",
+    "rivals": "Tied with Soto (Iberia, 7) for Britain's empty slot under clause 8; Soto took it by clause 5 (adds the Dominican order). Fills the slot for the topics Soto does not treat, under clause 13 as amended 2026-12-11.",
+    "note": "One book of 63 chapters covering the whole natural philosophy: principles, causes, motion, place, void and time (I-VI), the world (VII-VIII), the heavens (IX-X), the elements (XI-XV), meteors, the sea, minerals, plants, animals, fishes and the soul (to LXIII). His De sphaera (Plantin) is a companion work under clause 11."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11104792",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792",
+     "note": "Antwerp: Plantin, 1575, 101 pp., 108 canvases; canvas = page throughout (checked on the images by the 1575 entries, pp. 15-101). Chapter heads: IX p. 18, X 21, XI 26, XIV 31, XV 32, XIX 37, XXIV 45, XXV 47, XXVIII 50, XXIX 51, XXXIII 57, XXXIX 66, XLV 73, LI 80, LVI 85, LIX 92, LXIII 99."
+    },
+    {
+     "repo": "IA",
+     "id": "bub_gb_EMMAyD9GA8sC",
+     "url": "https://archive.org/details/bub_gb_EMMAyD9GA8sC",
+     "note": "Antwerp: Plantin, 1584; the machine-read text is garbled into Cyrillic letters"
+    }
+   ]
   }
  ]
 }
