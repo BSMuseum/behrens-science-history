@@ -23,9 +23,11 @@ def read(*p):
         return f.read()
 
 def js_obj(d):
-    # single-quoted object literal; keys are quoted too, since topic slugs such as
-    # matter-form contain hyphens and are not valid bare JavaScript identifiers
-    return "{ " + ", ".join(f"'{k}': '{v}'" for k, v in d.items()) + " }"
+    # a JSON object literal, which is valid JavaScript: titles may hold apostrophes
+    # ("The Elements and the Chemists' Principles"), which broke the single-quoted literal
+    # this used to write and with it the whole router; "</" is escaped so that no title can
+    # close the <script> element
+    return json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
 
 def build(out):
     if os.path.isdir(out):
@@ -68,6 +70,17 @@ def build(out):
         script = router.replace("__VIEWS__", js_obj(views)).replace("__TITLES__", js_obj(titles))
         html = (shell.replace("{{title}}", P["page_title"]).replace("{{style}}", style)
                      .replace("{{script}}", script).replace("{{body}}", "\n".join(parts)))
+        # every id once per page: the router finds an id's entry with getElementById, so an id
+        # used in two entries (two topics with the same section prefix) opens the wrong one
+        seen = {}
+        for m in re.finditer(r'\bid="([^"]+)"', html):
+            seen[m.group(1)] = seen.get(m.group(1), 0) + 1
+        dups = sorted(k for k, v in seen.items() if v > 1)
+        if dups:
+            problems.append(f"c-{snap}: ids used more than once: {', '.join(dups[:12])}")
+        for k, v in views.items():
+            if seen.get(v) != 1:
+                problems.append(f"c-{snap}: view {v} for #{k} not found once")
         d = os.path.join(out, f"c-{snap}")
         os.makedirs(os.path.join(d, "claims"))
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
