@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-12",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-14",
+   "by": "Claude Opus 5.5 (dependency pass, reread of the cited pages)"
   },
   "coverage": "Four regional texts. Titelmans, Compendium Book VIII, chs. I-XXV, read in the Venice 1572 printing (IA bub_gb_xANNK0YDhNkC, foliated: fol. 130v-150v), because the Lyon 1574 scan used for the other 1575 entries lacks Book VIII and the Lyon 1564 copy at Gallica could not be reached from this session; images read at fol. 131r, 132r-v, 135r, 137r, 139v and 140r, the rest from the OCR. The Protestant German cell is filled by Melanchthon's Liber de anima (Wittenberg: Schwertel, 1575; MDZ bsb11423014, unpaginated, cited by signature), his companion course on the soul, under R1 clause 11: the soul in general (sigs. B4r-C5v) and 'De potentiis animae' to the end of generation (sigs. L2r-M7r); his anatomy (sigs. C6r-L1v), sleep (left to the topic on the inner senses) and the forming of the fetus (sigs. M7v-N3r) are left out. Images at sigs. B7r, C1v, C2r, C3v, L3r and M6r, the rest from the OCR. The Catholic German cell is filled by Toledo's commentary and questions on De anima (Cologne: Birckmann, 1576; MDZ bsb10150362), a companion work under clause 11: Book II, chs. I-IIII with qq. I-XI (fol. 36v-73r); images at fol. 60v, 61v and 71v, the rest from the OCR. Valerius fills the fallback slot under clause 13 as amended (R1 v9), Soto having no section on the subject: Physicae chs. XXXIX-XLIIII, pp. 66-73, images at pp. 67 and 70, the rest from the OCR; his chapters on the rational soul (chs. LIX-LX) are left to the topic on the intellect. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -423,6 +423,20 @@
      "read_from": "ocr",
      "section": "VIII, ch. IIII"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-057",
+     "kind": "premise",
+     "detail": "separability follows from what was said of the powers flowing from the soul's essence (fol. 133r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-intellect-019",
+     "kind": "premise",
+     "detail": "the rational soul has powers that do not depend on matter, and so it can subsist apart (fol. 133r)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -443,6 +457,21 @@
      "read_from": "ocr",
      "section": "Definitio animae rationalis",
      "work": "melanchthon-anima-1575"
+    },
+    {
+     "page": "sig. C3r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=41",
+     "read_from": "ocr",
+     "section": "Definitio animae rationalis",
+     "work": "melanchthon-anima-1575"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-intellect-036",
+     "kind": "premise",
+     "detail": "the inborn notions are not things arising from the bodily mass, so the mind is a nature other than body (sig. C3r)",
+     "basis": "page"
     }
    ]
   },
@@ -459,6 +488,13 @@
    },
    "cites": [
     {
+     "page": "fol. 39r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10150362?page=89",
+     "read_from": "ocr",
+     "section": "II, ch. I",
+     "work": "toledo-anima-1576"
+    },
+    {
      "page": "fol. 39v",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10150362?page=90",
      "read_from": "ocr",
@@ -471,6 +507,14 @@
      "read_from": "ocr",
      "section": "II, q. I",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-intellect-021",
+     "kind": "premise",
+     "detail": "following the exposition he approves, the soul is separable as to the powers that are not organic, that is the intellect (fol. 39r)",
+     "basis": "page"
     }
    ]
   },
@@ -734,6 +778,14 @@
      "section": "De augmentatione",
      "work": "melanchthon-anima-1575"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-034",
+     "kind": "premise",
+     "detail": "growth stops at the prime because the nutritive power then converts no more than is lost, which is understood from the radical moisture and its heat (sig. M5v-M6r)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -788,6 +840,14 @@
      "read_from": "ocr",
      "section": "II, q. X",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-015",
+     "kind": "premise",
+     "detail": "with the three operations laid down as foundation, the generative power is shown distinct from the nutritive and augmentative (fol. 71v)",
+     "basis": "page"
     }
    ]
   },
@@ -869,6 +929,14 @@
      "read_from": "ocr",
      "section": "De generatione",
      "work": "melanchthon-anima-1575"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-causes-010",
+     "kind": "premise",
+     "detail": "since this order is set in nature by the maker, that species are kept by begetting their like, Aristotle calls begetting the most natural work (sig. M6v-M7r)",
+     "basis": "page"
     }
    ]
   },
@@ -964,6 +1032,21 @@
      "read_from": "image",
      "section": "De vegetativa",
      "work": "melanchthon-anima-1575"
+    },
+    {
+     "page": "sig. L5r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=171",
+     "read_from": "ocr",
+     "section": "De vegetativa",
+     "work": "melanchthon-anima-1575"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-018",
+     "kind": "premise",
+     "detail": "assimilation is done by the spirits and natural heat in each member, because each member has the attractive, retentive, alterative and expulsive faculties, of which the heat is the bond (sig. L5r)",
+     "basis": "page"
     }
    ]
   },
@@ -1051,6 +1134,14 @@
      "read_from": "ocr",
      "section": "VIII, ch. XIII"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-065",
+     "kind": "premise",
+     "detail": "the natural heat is of a fiery nature and must be fed continually, so it needs the radical moisture (fol. 140r)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1085,6 +1176,14 @@
      "read_from": "ocr",
      "section": "De radicali humido",
      "work": "melanchthon-anima-1575"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-030",
+     "kind": "premise",
+     "detail": "the weakened heat converts the food less well, so moisture and heat fail together (sig. M6r)",
+     "basis": "page"
     }
    ]
   },
@@ -1146,6 +1245,20 @@
      "read_from": "ocr",
      "section": "VIII, ch. XV"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-033",
+     "kind": "premise",
+     "detail": "from what was said of heat feeding on moisture, the hot and moist complexion lives longest (fol. 141r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-elements-qualities-025",
+     "kind": "premise",
+     "detail": "the sanguine complexion answers to air, hot and moist, whose heat is not in the highest degree (fol. 141r)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1181,6 +1294,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=72",
      "read_from": "ocr",
      "section": "ch. XLIIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-036",
+     "kind": "premise",
+     "detail": "life rests on tempered heat and moisture, and the sanguine temperament has both, so it lasts longest (p. 72)",
+     "basis": "page"
     }
    ]
   },
@@ -1402,7 +1523,15 @@
     "orig": "In homine vno vna est anima, & ea est rationalis virtute alias continens",
     "translation": "In one man there is one soul, and it is the rational, containing the others in power",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-051",
+     "kind": "premise",
+     "detail": "if the intellective soul were not the same in substance with the sensitive, it could not be a form, which it is (fol. 62r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-soul-vegetative-048",
@@ -1511,7 +1640,15 @@
     "orig": "Ac prorsus vicina est Aristotelica sententia Andronici enarrationi, qui ait, ἐνδελέχειαν significare aut κρᾶσιν, aut δύναμιν",
     "translation": "And Aristotle's view is quite near to the account of Andronicus, who says that endelecheia means either temperament or power",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-054",
+     "kind": "premise",
+     "detail": "that substantial agitation which is the soul is in fact a power arising from the temperament (sig. C1v-C2r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-soul-vegetative-051",
@@ -1584,6 +1721,14 @@
      "read_from": "ocr",
      "section": "ch. XL"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-008",
+     "kind": "premise",
+     "detail": "the soul is the first act of the organic body, so Aristotle takes it for a form and not the temperament (p. 67-68)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1651,6 +1796,13 @@
      "work": "melanchthon-anima-1575"
     },
     {
+     "page": "sig. B8r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=35",
+     "read_from": "ocr",
+     "section": "Definitio Aristotelis",
+     "work": "melanchthon-anima-1575"
+    },
+    {
      "page": "sig. B8v",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=36",
      "read_from": "ocr",
@@ -1676,7 +1828,21 @@
     "orig": "Et vtcunque intelligi potest, vitam agitationem esse continuam",
     "translation": "And in any case it can be understood that life is a continuous agitation",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-matter-form-002",
+     "kind": "premise",
+     "detail": "to understand the word one must go back to Aristotle's physics, which divides substances into matter and form, the form being a substantial agitation (sig. B7r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-motion-002",
+     "kind": "premise",
+     "detail": "the word is taken from the definition of motion, motion being an endelechia (sig. B8r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-soul-vegetative-055",
@@ -1843,6 +2009,38 @@
      "section": "II, q. IX",
      "work": "toledo-anima-1576"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-051",
+     "kind": "premise",
+     "detail": "a substance does not act immediately, and the soul is a substance, so it acts through powers (fol. 70r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-elements-qualities-015",
+     "kind": "premise",
+     "detail": "fire acts only through heat and dryness, its accidental instruments (fol. 70r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-soul-vegetative-047",
+     "kind": "premise",
+     "detail": "that there is one soul with many powers can be said only if the powers are really distinct (fol. 70r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-intellect-021",
+     "kind": "premise",
+     "detail": "that the intellect is not an organic power can be said only if the powers are really distinct (fol. 70r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-outer-senses-003",
+     "kind": "premise",
+     "detail": "that there are five outer senses can be said only if the powers are really distinct (fol. 70r)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1876,6 +2074,20 @@
      "url": "https://archive.org/details/bub_gb_xANNK0YDhNkC/page/n269/mode/1up",
      "read_from": "ocr",
      "section": "VIII, ch. IIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-009",
+     "kind": "premise",
+     "detail": "the lower souls depend on matter and are not separable, hence they are said to be drawn from it, not created (fol. 133v)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-matter-form-033",
+     "kind": "instance",
+     "detail": "drawn from the potency of matter as all bodily forms are, by a created agent (fol. 133v)",
+     "basis": "page"
     }
    ]
   },
@@ -1966,6 +2178,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=70",
      "read_from": "image",
      "section": "ch. XLII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-world-052",
+     "kind": "instance",
+     "detail": "God made the world and everything within it, man included, with an immortal soul (p. 69)",
+     "basis": "page"
     }
    ]
   },
@@ -2112,6 +2332,20 @@
      "section": "An sit anima in toto",
      "work": "melanchthon-anima-1575"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-appetite-will-018",
+     "kind": "premise",
+     "detail": "the heart is the fount of life and the seat of all the affections, so let it be the soul's dwelling (sig. C5r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-place-void-time-041",
+     "kind": "premise",
+     "detail": "the soul, a finite spirit, dwells in one place, the heart, and moves its actions at a certain distance from it (sig. C5r)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2139,6 +2373,20 @@
      "read_from": "ocr",
      "section": "An sit anima in toto",
      "work": "melanchthon-anima-1575"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-050",
+     "kind": "premise",
+     "detail": "a beast's soul, being vital spirit or temperament, is something divisible, with parts in different places (sig. C4v)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-place-void-time-041",
+     "kind": "premise",
+     "detail": "finite spirits are in one place, from which they act at a certain distance (sig. C5r)",
+     "basis": "page"
     }
    ]
   },
@@ -2169,11 +2417,38 @@
      "work": "toledo-anima-1576"
     },
     {
+     "page": "fol. 55v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10150362?page=122",
+     "read_from": "ocr",
+     "section": "II, q. V",
+     "work": "toledo-anima-1576"
+    },
+    {
      "page": "fol. 56r",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10150362?page=123",
      "read_from": "ocr",
      "section": "II, q. V",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-051",
+     "kind": "premise",
+     "detail": "the rational soul, proved above to be truly a form, is whole in the whole body (fol. 55r)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-intellect-007",
+     "kind": "premise",
+     "detail": "if the soul were divisible it would be mortal, which is false even by true philosophy (fol. 55v)",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-soul-vegetative-063",
+     "kind": "premise",
+     "detail": "the strongest answer to doubts about its indivisibility is that it is not drawn from the potency of matter (fol. 55v)",
+     "basis": "page"
     }
    ]
   },
@@ -2217,7 +2492,15 @@
     "orig": "Nam lapides non viuunt, quia vitae organa, hoc est, instrumenta eis desunt",
     "translation": "For stones do not live, because they lack the organs of life, that is, its instruments",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-006",
+     "kind": "premise",
+     "detail": "stones do not live because they lack the organs of life named in the definition (sig. C2r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-soul-vegetative-076",
