@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-13",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-14",
+   "by": "Claude Opus 5.5 (dependency pass, reread of the cited pages)"
   },
   "coverage": "Four regional texts. Titelmans, Compendium Book XII, 'De appetitu sensitivo et voluntatis praecellentia', chs. I-XXVI, fol. 221r-248r, read in the Venice 1572 edition (IA bub_gb_xANNK0YDhNkC), the Lyon 1574 scan used for the earlier 1575 topics stopping after Book VII; from the images at fol. 221v, 226v, 233r, 238v and 242r, the rest from the OCR. Melanchthon's Initia has no section on the appetite or the will; his cell is filled from his Liber de anima (Wittenberg: Schwertel, 1575, MDZ bsb11423014) under R1 clause 11: 'Quid est potentia appetitiva?' from sig. O7r (canvas 223) through the affects, the moving power, the will and free choice to sig. T2v (canvas 294); unpaginated, cited by signature; from the images at O8v, P2r, Q4r, S2v, S6v and T2r, the rest from the OCR. Toledo's Physics has no section either; his cell is filled from his commentary and questions on De anima (Cologne, 1576, MDZ bsb10150362), also under clause 11: Book III, chs. IX-XI, qq. XXV-XXVII, fol. 169r-177r; from the images at fol. 173r, 174r, 175v, 176r and 176v, the rest from the OCR. Valerius fills Britain's fallback slot under clause 13 as amended (R1 v9), Soto's commentary covering only the Physics: Physicae chs. LVI-LVIII (pp. 85-92) and LXIII (pp. 99-101), from the images at pp. 86-88, 100 and 101, the rest from the OCR. The intellect itself, and with it the ranking of intellect and will, whether they are really distinct and the seat of conscience, are left to the intellect topic. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -276,7 +276,15 @@
     "orig": "Est enim uoluntas, potentia multò nobilior, non utiq; merè naturaliter patiens ab obiecto, etiam sub ratione sua proposito, sed mouens seipsam ad obiecti propositionem potius, quam ab obiecto moueatur.",
     "translation": "For the will is a much nobler power, not at all merely naturally acted on by its object, even when the object is put to it under its own aspect, but moving itself at the putting of the object rather than being moved by the object.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-028",
+     "kind": "premise",
+     "detail": "the sensitive appetite is moved of necessity by what the estimative judges fitting, as the brute loves the food its estimative judges fitting (fol. 233r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-006",
@@ -340,7 +348,15 @@
     "orig": "Sit prima conclusio. Appetitus rationalis est distinctus à sensitiuo.",
     "translation": "Let the first conclusion be: the rational appetite is distinct from the sensitive.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-059",
+     "kind": "premise",
+     "detail": "the rational and sensitive appetites are proved distinct by their objects, the universal and the singular good, and by their subjects (fol. 176r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-008",
@@ -371,7 +387,15 @@
     "orig": "tertia hominum propria est coniuncta cum ratione cupiditas seu voluntas",
     "translation": "the third, proper to men, is the desire joined with reason, or will",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-004",
+     "kind": "instance",
+     "detail": "the three parts of the appetent soul follow the three powers of the soul: one joined to the nourishing faculty of all living things, one in all that sense, one proper to men, joined with reason (p. 86)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-009",
@@ -525,13 +549,27 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=286",
      "read_from": "image",
      "section": "on free choice"
+    },
+    {
+     "page": "sig. S7r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=287",
+     "read_from": "ocr",
+     "section": "on free choice"
     }
    ],
    "quote": {
     "orig": "Libertatem in diuina voluntate, & in creaturis rationalibus, Angelis & hominibus, esse facultatem voluntatis, qua possit agere, ac non agere, aut sic, aut aliter agere.",
     "translation": "that freedom, in the divine will and in rational creatures, angels and men, is the faculty of the will by which it can act and not act, or act this way or otherwise.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-god-providence-010",
+     "kind": "premise",
+     "detail": "having first set down that God is the freest agent, he says God adorned angels and men with freedom of the will, which he has himself (sig. S6v-S7r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-015",
@@ -830,7 +868,15 @@
     "orig": "Tertia conclusio. Irascibilis, & concupiscibilis sunt duæ potẽtiæ realiter distinctæ.",
     "translation": "Third conclusion. The irascible and the concupiscible are two really distinct powers.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-soul-vegetative-059",
+     "kind": "premise",
+     "detail": "the irascible and concupiscible are proved really distinct because the one is often carried to objects against the other's (fol. 176r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-024",
@@ -1032,6 +1078,18 @@
    },
    "cites": [
     {
+     "page": "sig. S8r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=289",
+     "read_from": "ocr",
+     "section": "on free choice"
+    },
+    {
+     "page": "sig. S8v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=290",
+     "read_from": "ocr",
+     "section": "on free choice"
+    },
+    {
      "page": "sig. T1r",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11423014?page=291",
      "read_from": "ocr",
@@ -1054,7 +1112,15 @@
     "orig": "Voluntas humana non renata luce Euangelij & Spiritu sancto, non potest efficere verum timorem Dei, firmam assensionem, fiduciam ac dilectionem Dei, veram patientiam et constantiam in magnis periculis, & similes spirituales motus, multò minus potest præstare perfectam obedientiam legi Dei.",
     "translation": "The human will not reborn by the light of the Gospel and the Holy Spirit cannot bring about true fear of God, firm assent, trust and love of God, true patience and constancy in great dangers, and like spiritual motions; much less can it render perfect obedience to the law of God.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-god-providence-010",
+     "kind": "premise",
+     "detail": "some freedom remains in fallen men because God wants the difference between a free agent and agents without counsel seen, and himself known as the freest agent, not bound to second causes; hence the rule that freedom to govern the outward members remains (sig. S8r-S8v)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-031",
@@ -1176,6 +1242,12 @@
      "kind": "premise",
      "detail": "the will is free and is neither body nor bodily",
      "basis": "page"
+    },
+    {
+     "claim": "1575-soul-vegetative-057",
+     "kind": "premise",
+     "detail": "the stars act only on bodies, and the will is neither body nor bodily nor sunk in the body, so it takes no effect from them (fol. 242r)",
+     "basis": "page"
     }
    ]
   },
@@ -1274,7 +1346,15 @@
     "orig": "Quanquam non est negãdum astrorum & cõstellationum influxus posse agere in corpus, sicq; appetitum sensitiuum ut corpori immersum posse immutari ab effectu astrorum impresso in corpus, & inclinari ad aliquid appetendum uel fugiendum",
     "translation": "Although it is not to be denied that the influences of the stars and constellations can act on the body, and so that the sensitive appetite, as sunk in the body, can be changed by the effect of the stars pressed into the body, and inclined to want or to flee something",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-influence-stars-005",
+     "kind": "premise",
+     "detail": "the stars' influences act on the body, and the appetite, sunk in the body, is changed and inclined according to the quality they impress (fol. 242r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-039",
@@ -1313,6 +1393,14 @@
      "read_from": "image",
      "section": "III, ch. XI, q. XXVII",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-causes-056",
+     "kind": "premise",
+     "detail": "the appetite is subject to the heavens' influence because it is in the body and its complexion (fol. 176v)",
+     "basis": "page"
     }
    ]
   },
@@ -1377,7 +1465,15 @@
     "orig": "Musculi vibrati mouentur suæ carnis natura, & suis quibusdam fibris, & se dilatant & contrahunt.",
     "translation": "The muscles, being shaken, are moved by the nature of their flesh and by certain fibres of their own, and widen and draw themselves together.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-046",
+     "kind": "premise",
+     "detail": "the motion begins when the knowledge in the brain judges where the members are to be moved, as the thirsty deer imagines the river; the brain, struck by that knowledge, shakes the nerves (sig. Q4r)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-appetite-will-044",
@@ -1430,6 +1526,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11104792?page=91",
      "read_from": "ocr",
      "section": "ch. LVIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-inner-senses-031",
+     "kind": "premise",
+     "detail": "the imagination weighs whether the thing is to be pursued or fled, and the desire it persuades moves the nerves swollen with animal spirits (p. 91)",
+     "basis": "page"
     }
    ]
   },
