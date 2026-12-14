@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-12",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-14",
+   "by": "Claude Opus 5.5 (dependency pass, reread of the cited pages)"
   },
   "coverage": "Four regional texts. Titelmans, Compendium Book IX, chs. I-XXIX, fol. 152r-174v, read in the Venice 1572 edition (IA bub_gb_xANNK0YDhNkC), the only complete public scan found with Book IX, since the Lyon 1574 scan used for the other 1575 topics stops after Book VII; from the images at fol. 153r, 153v, 154v, 157r, 157v and 168r, the rest from the OCR. Melanchthon's Initia has no section on the senses; his cell is filled from his Liber de anima (Wittenberg: Schwertel, 1575, MDZ bsb11423014), counted as part of his course under R1 clause 11: 'De potentia sentiente' from sig. N3r (canvas 199) to sig. O4v (canvas 218), with the eye's anatomy at canvases 134-139; unpaginated, cited by signature; from the images at N4r, N4v and N6r, the rest from the OCR. Toledo's Physics has no section either; his cell is filled from his commentary and questions on De anima (Cologne: heirs of Arnold Birckmann, 1576, MDZ bsb10150362), also under clause 11: Book II, chs. V-XII, qq. XII-XXXIIII (fol. 75v-111r), and Book III, ch. I, q. I on the number of the senses (fol. 114v-115v); from the images at fol. 84v, 85r, 89r, 92r-v, 98r-v, 104v, 105r and 115v, the rest from the OCR. Valerius fills Britain's fallback slot under clause 13 as amended (R1 v9), Soto's commentary covering only the Physics: Physicae chs. XLV-L, pp. 73-80, from the images at pp. 74, 78, 79 and 80, the rest from the OCR. The inner senses, the common sense and imagination, are left to their own topic; Toledo's Book III after q. I and Melanchthon's inner senses were not read. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -222,7 +222,21 @@
     "orig": "Puto ergo non esse, nec esse posse demonstrationem, quòd nō possint esse nisi quinque sensus: hoc enim non est necessarium, sed contingens.",
     "translation": "I think, then, that there is not, and cannot be, a demonstration that there can be only five senses: for this is not necessary but contingent.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-elements-qualities-007",
+     "kind": "premise",
+     "detail": "Aristotle's reason for five senses from their media supposes only four elements; given as a fitting reason, not a demonstration",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-elements-qualities-011",
+     "kind": "premise",
+     "detail": "the same reason supposes only four first qualities, the objects of touch",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-outer-senses-004",
@@ -434,7 +448,15 @@
     "orig": "color est qualitas emittens sui speciem visibilem per corpus perspicuum, lumine collustratum",
     "translation": "colour is a quality that sends out its visible species through a transparent body lit up by light",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-035",
+     "kind": "premise",
+     "detail": "colour moves only a medium that is actually transparent, and light is what makes it so",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-outer-senses-010",
@@ -510,6 +532,20 @@
      "read_from": "ocr",
      "section": "II, ch. VII, q. XVII",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-037",
+     "kind": "premise",
+     "detail": "colour presupposes the actually transparent, whose act is light, so colour is not light itself",
+     "basis": "page"
+    },
+    {
+     "claim": "1575-generation-mixture-047",
+     "kind": "premise",
+     "detail": "true colour arises from the light of the fiery parts of the mixed body joined with the transparency of its water and air and the opacity of its earth",
+     "basis": "page"
     }
    ]
   },
@@ -596,6 +632,14 @@
      "read_from": "image",
      "section": "on hearing"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-057",
+     "kind": "instance",
+     "detail": "the echo is the circles of broken air, carried outward, struck back from a body so that the sound is doubled",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -636,6 +680,14 @@
      "read_from": "ocr",
      "section": "II, ch. VIII, q. XXII",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-058",
+     "kind": "instance",
+     "detail": "the echo is the same sound perceived through reflected species",
+     "basis": "page"
     }
    ]
   },
@@ -1040,7 +1092,15 @@
     "orig": "Prior Aristotelis sententia est, altera Platonis, quam Stoici defendunt, aliique multi philosophi: quæ certè pluribus placet",
     "translation": "The first is Aristotle's opinion, the other Plato's, which the Stoics defend and many other philosophers: which certainly pleases more people",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-008",
+     "kind": "premise",
+     "detail": "seeing stars through darkness may argue for rays sent from the eyes, since nothing but colour moves sight",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-outer-senses-030",
@@ -1256,6 +1316,14 @@
      "read_from": "ocr",
      "section": "II, ch. VII, q. XVII",
      "work": "toledo-anima-1576"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-011",
+     "kind": "premise",
+     "detail": "light is needed only on the side of the medium, because colour is in its subject even without light",
+     "basis": "page"
     }
    ]
   },
@@ -2059,7 +2127,15 @@
     "orig": "Cor non est proximum sensorium tactus.",
     "translation": "The heart is not the nearest organ of touch.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1575-outer-senses-064",
+     "kind": "premise",
+     "detail": "the heart is not the nearest organ of touch, proved by the arguments just given that the flesh is",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1575-outer-senses-066",
