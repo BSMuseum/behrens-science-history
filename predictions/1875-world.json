@@ -1,0 +1,532 @@
+{
+ "entry": "1875-world",
+ "made": {
+  "date": "2026-12-15",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md",
+  "claims/README.md (parts)",
+  "docs/1875-candidates.md",
+  "data/questions.json",
+  "data/snapshots.json",
+  "claims/1875-mind.json (format)",
+  "proposals of PRs 94, 95, 97 (format)",
+  "for choosing the texts, before any page of them: catalogue records (Europeana: Bavarian State Library, Austrian National Library, BnF/Gallica, Bodleian, Complutense; Internet Archive holdings) and the edition statement on the verso of Lockyer's 1888 printing; the tables of contents of Münch 1876 (MDZ canvases 12-22) and Koppe 1878 (end matter), and a keyword search of Ganot's OCR for an astronomy section (none)"
+ ],
+ "predictions": [
+  {
+   "question": "earth-motion",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.97,
+   "why": "every school text after 1850 teaches the earth's rotation and revolution"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.97,
+   "why": "every school text after 1850 teaches the earth's rotation and revolution"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.95,
+   "why": "every school text after 1850 teaches the earth's rotation and revolution"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.97,
+   "why": "every school text after 1850 teaches the earth's rotation and revolution"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.95,
+   "why": "the Copernican arrangement is the only one taught by 1875"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.95,
+   "why": "the Copernican arrangement is the only one taught by 1875"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.9,
+   "why": "the Copernican arrangement is the only one taught by 1875"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.95,
+   "why": "the Copernican arrangement is the only one taught by 1875"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "ellipses",
+   "p": 0.9,
+   "why": "Kepler's first law is standard in cosmography and mathematical geography"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "ellipses",
+   "p": 0.9,
+   "why": "Kepler's first law is standard in cosmography and mathematical geography"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "ellipses",
+   "p": 0.9,
+   "why": "Kepler's first law is standard in cosmography and mathematical geography"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "ellipses",
+   "p": 0.9,
+   "why": "Kepler's first law is standard in cosmography and mathematical geography"
+  },
+  {
+   "question": "retrogradation",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "apparent",
+   "p": 0.85,
+   "why": "stations and retrogradations explained as appearances from the moving earth"
+  },
+  {
+   "question": "retrogradation",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "apparent",
+   "p": 0.8,
+   "why": "stations and retrogradations explained as appearances from the moving earth"
+  },
+  {
+   "question": "retrogradation",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "apparent",
+   "p": 0.85,
+   "why": "stations and retrogradations explained as appearances from the moving earth"
+  },
+  {
+   "question": "retrogradation",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Münch's appendix is short and may skip the planets' apparent paths"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "suns",
+   "p": 0.95,
+   "why": "the stars as distant suns is a commonplace of the period"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "suns",
+   "p": 0.9,
+   "why": "the stars as distant suns is a commonplace of the period"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "suns",
+   "p": 0.85,
+   "why": "the stars as distant suns is a commonplace of the period"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "suns",
+   "p": 0.75,
+   "why": "the stars as distant suns is a commonplace of the period"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "observed",
+   "p": 0.9,
+   "why": "Bessel's parallax of 61 Cygni (1838) is in the textbooks"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "observed",
+   "p": 0.8,
+   "why": "Bessel's parallax of 61 Cygni (1838) is in the textbooks"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "observed",
+   "p": 0.75,
+   "why": "Bessel's parallax of 61 Cygni (1838) is in the textbooks"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "a short appendix on mathematical geography may not reach the stars' distances"
+  },
+  {
+   "question": "planet-mover",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.85,
+   "why": "Newtonian gravitation with an initial tangential motion"
+  },
+  {
+   "question": "planet-mover",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.85,
+   "why": "Newtonian gravitation with an initial tangential motion"
+  },
+  {
+   "question": "planet-mover",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.85,
+   "why": "Newtonian gravitation with an initial tangential motion"
+  },
+  {
+   "question": "planet-mover",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.75,
+   "why": "Newtonian gravitation with an initial tangential motion"
+  },
+  {
+   "question": "heavens-medium",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "rare-aether",
+   "p": 0.5,
+   "why": "the luminiferous aether and perhaps Encke's resisting medium"
+  },
+  {
+   "question": "heavens-medium",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "mathematical geography rarely asks what fills space"
+  },
+  {
+   "question": "heavens-medium",
+   "text": "Du",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "baccalauréat cosmography is descriptive"
+  },
+  {
+   "question": "planet-inhabitants",
+   "text": "Lo",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "an elementary school text may avoid the question"
+  },
+  {
+   "question": "planet-inhabitants",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "popular German natural science of the period inclined to inhabited worlds"
+  },
+  {
+   "question": "planet-inhabitants",
+   "text": "Du",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "programme-bound French cosmography"
+  },
+  {
+   "question": "planet-inhabitants",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "short appendix"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "Lo",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "school astronomy no longer argues with Scripture"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "school astronomy no longer argues with Scripture"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "Du",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "school astronomy no longer argues with Scripture"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "school astronomy no longer argues with Scripture"
+  },
+  {
+   "question": "earth-figure",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.95,
+   "why": "the oblate earth from arc measurements and pendulums"
+  },
+  {
+   "question": "earth-figure",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.95,
+   "why": "the oblate earth from arc measurements and pendulums"
+  },
+  {
+   "question": "earth-figure",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.95,
+   "why": "the oblate earth from arc measurements and pendulums"
+  },
+  {
+   "question": "earth-figure",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.95,
+   "why": "the oblate earth from arc measurements and pendulums"
+  },
+  {
+   "question": "galaxy-nature",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "many-stars",
+   "p": 0.9,
+   "why": "the Milky Way resolved into stars since Herschel"
+  },
+  {
+   "question": "galaxy-nature",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "many-stars",
+   "p": 0.85,
+   "why": "the Milky Way resolved into stars since Herschel"
+  },
+  {
+   "question": "galaxy-nature",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "many-stars",
+   "p": 0.8,
+   "why": "the Milky Way resolved into stars since Herschel"
+  },
+  {
+   "question": "heavens-matter",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "same",
+   "p": 0.9,
+   "why": "spectrum analysis (Kirchhoff and Bunsen, 1859) finds terrestrial elements in the sun and stars"
+  },
+  {
+   "question": "heavens-matter",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "same",
+   "p": 0.7,
+   "why": "spectrum analysis (Kirchhoff and Bunsen, 1859) finds terrestrial elements in the sun and stars"
+  },
+  {
+   "question": "heavens-matter",
+   "text": "Du",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "programme cosmography may leave out physical astronomy"
+  },
+  {
+   "question": "heavens-matter",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "short appendix"
+  },
+  {
+   "question": "daily-motion",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "earth-turning",
+   "p": 0.9,
+   "why": "the heavens' daily turning is the earth's rotation"
+  },
+  {
+   "question": "daily-motion",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "earth-turning",
+   "p": 0.9,
+   "why": "the heavens' daily turning is the earth's rotation"
+  },
+  {
+   "question": "daily-motion",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "earth-turning",
+   "p": 0.9,
+   "why": "the heavens' daily turning is the earth's rotation"
+  },
+  {
+   "question": "daily-motion",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "earth-turning",
+   "p": 0.8,
+   "why": "the heavens' daily turning is the earth's rotation"
+  },
+  {
+   "question": "moon-light",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.95,
+   "why": "phases explained by sunlight"
+  },
+  {
+   "question": "moon-light",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.95,
+   "why": "phases explained by sunlight"
+  },
+  {
+   "question": "moon-light",
+   "text": "Du",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.95,
+   "why": "phases explained by sunlight"
+  },
+  {
+   "question": "planet-satellites",
+   "text": "Lo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "the moons of Jupiter and Saturn, Uranus and Neptune"
+  },
+  {
+   "question": "planet-satellites",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "same"
+  },
+  {
+   "question": "comets-portend",
+   "text": "Sc",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "popular books still combat comet fear"
+  },
+  {
+   "question": "comets-portend",
+   "text": "Du",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "descriptive programme text"
+  }
+ ],
+ "expected": [
+  {
+   "text": "At least two texts give Foucault's pendulum (1851) as a direct proof of the earth's rotation",
+   "p": 0.75
+  },
+  {
+   "text": "At least two texts cite a measured parallax of a fixed star (Bessel, 61 Cygni, 1838) as proof of the earth's yearly motion or of the stars' distance",
+   "p": 0.65
+  },
+  {
+   "text": "At least two texts report spectrum analysis showing that the sun or stars contain elements found on earth",
+   "p": 0.7
+  },
+  {
+   "text": "At least two texts give Laplace's nebular hypothesis for the origin of the solar system, marked as a hypothesis",
+   "p": 0.55
+  },
+  {
+   "text": "At least one text links comets with the periodic showers of shooting stars",
+   "p": 0.5
+  },
+  {
+   "text": "At least one text discusses what keeps up the sun's heat (contraction or falling meteors)",
+   "p": 0.4
+  },
+  {
+   "text": "None of the four argues with Scripture over the earth's motion",
+   "p": 0.7
+  },
+  {
+   "text": "At least two texts tell the discovery of Neptune (1846) from the perturbations of Uranus as a confirmation of gravitation",
+   "p": 0.6
+  },
+  {
+   "text": "The topic needs a new question or code for the nature of comets, since the existing codes (exhalations, new star, dead star, coarse matter) do not fit 1875 teaching",
+   "p": 0.6
+  }
+ ]
+}
