@@ -42,7 +42,7 @@ THIN_DENSITY = 0.10
 ISOLATED_MIN_FILES = 5
 # Files coded before these checks that fail them, exempt until their dependency pass is done.
 # Remove each one as its pass is merged; the checker says when a listed file passes.
-LEGACY_THIN = {"1775-air"}
+LEGACY_THIN = set()   # empty: every coded file has had its dependency pass
 
 PAGE_URL = re.compile(r"^(.*?(?:/page/n|[?&]page=))(\d+)")
 FRONT_MATTER_LEAVES = 25   # links to the first leaves of a scan (title page, preface) need no claim
