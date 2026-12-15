@@ -4049,7 +4049,8 @@
     }
    ],
    "drawn_from": [
-    "1775-earth:open"
+    "1775-earth:open",
+    "1875-mind:dispute"
    ]
   },
   {
@@ -6332,7 +6333,9 @@
     "1675-matter-form:common",
     "1675-rational-soul:common",
     "1575-matter-form:common",
-    "1575-soul-vegetative:common"
+    "1575-soul-vegetative:common",
+    "1875-mind:dispute",
+    "1875-mind:why"
    ]
   },
   {
@@ -7436,11 +7439,21 @@
     {
      "code": "spirits-recalled",
      "label": "The spirits gathered and called back into the brain"
+    },
+    {
+     "code": "exhaustion",
+     "label": "The exhaustion of the powers by waking activity, as a periodic need of repair"
+    },
+    {
+     "code": "less-blood",
+     "label": "Less blood passing through the brain"
     }
    ],
    "drawn_from": [
     "1675-animals:common",
-    "1575-inner-senses:common"
+    "1575-inner-senses:common",
+    "1875-mind:common",
+    "1875-mind:dispute"
    ]
   },
   {
@@ -11111,7 +11124,8 @@
    ],
    "drawn_from": [
     "1675-rational-soul:common",
-    "1575-appetite-will:common"
+    "1575-appetite-will:common",
+    "1875-mind:common"
    ]
   },
   {
@@ -11160,7 +11174,8 @@
    ],
    "drawn_from": [
     "1675-rational-soul:common",
-    "1575-intellect:common"
+    "1575-intellect:common",
+    "1875-mind:dispute"
    ]
   },
   {
@@ -11180,11 +11195,16 @@
     {
      "code": "faith-only",
      "label": "No: it is known by faith alone"
+    },
+    {
+     "code": "postulate",
+     "label": "No: reason must postulate it, but its certainty is practical, from the moral and religious life"
     }
    ],
    "drawn_from": [
     "1675-rational-soul:common",
-    "1575-intellect:dispute"
+    "1575-intellect:dispute",
+    "1875-mind:dispute"
    ]
   },
   {
@@ -11356,7 +11376,8 @@
     }
    ],
    "drawn_from": [
-    "1675-rational-soul:dispute"
+    "1675-rational-soul:dispute",
+    "1875-mind:dispute"
    ]
   },
   {
@@ -11412,7 +11433,8 @@
     }
    ],
    "drawn_from": [
-    "1675-rational-soul:dispute"
+    "1675-rational-soul:dispute",
+    "1875-mind:common"
    ]
   },
   {
@@ -11438,11 +11460,16 @@
     {
      "code": "heart",
      "label": "Chiefly in the heart, the soul's dwelling"
+    },
+    {
+     "code": "brain",
+     "label": "Chiefly in the brain and nerves, its organ or instrument"
     }
    ],
    "drawn_from": [
     "1675-rational-soul:dispute",
-    "1575-soul-vegetative:dispute"
+    "1575-soul-vegetative:dispute",
+    "1875-mind:common"
    ]
   },
   {
@@ -11842,11 +11869,16 @@
     {
      "code": "directly",
      "label": "Yes, of itself, as a power acting on bodies"
+    },
+    {
+     "code": "through-nerves",
+     "label": "Yes, an idea held by attention moves the muscles through the nerves, without the will"
     }
    ],
    "drawn_from": [
     "1675-senses:common",
-    "1575-inner-senses:open"
+    "1575-inner-senses:open",
+    "1875-mind:dispute"
    ]
   },
   {
@@ -14040,10 +14072,15 @@
     {
      "code": "images-moved",
      "label": "Images kept in the inner senses, moved by the spirits or vapours while the outer senses are bound"
+    },
+    {
+     "code": "ideas-unchecked",
+     "label": "The mind's own trains of ideas, running on without the will's direction or the check of the senses, and taken for real"
     }
    ],
    "drawn_from": [
-    "1575-inner-senses:common"
+    "1575-inner-senses:common",
+    "1875-mind:common"
    ]
   },
   {
@@ -15408,6 +15445,191 @@
    ],
    "drawn_from": [
     "1575-world:common"
+   ]
+  },
+  {
+   "id": "mind-from-matter",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can thought, feeling and will be explained as the working of the matter of the body alone?",
+   "names": [
+    "en: materialism",
+    "en: materialistic hypothesis",
+    "de: Materialismus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they are the working of the brain and nerves"
+    },
+    {
+     "code": "no",
+     "label": "No: they need a cause of another kind than matter"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:common"
+   ]
+  },
+  {
+   "id": "mind-affected-by-body",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "mind-body-union",
+   "wording": "Do the body's states, such as drink, fever or disease, disorder the mind itself, or only the bodily instrument it works through?",
+   "names": [
+    "en: intoxicating agents",
+    "de: instrumentaler Gebrauch des Leibes"
+   ],
+   "answers": [
+    {
+     "code": "mind-itself",
+     "label": "The mind itself: its working is in great part determined by the body's condition"
+    },
+    {
+     "code": "instrument-only",
+     "label": "Only the instrument: the mind in itself is untouched"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:dispute"
+   ]
+  },
+  {
+   "id": "skull-reading",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can the strength of a person's particular mental powers be read from the shape of the skull?",
+   "names": [
+    "en: phrenology",
+    "de: Phrenologie",
+    "de: Schädellehre"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:common"
+   ]
+  },
+  {
+   "id": "clairvoyance",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Can a person in a sleep-waking or entranced state perceive what lies beyond the reach of the senses, in place or time?",
+   "names": [
+    "en: clairvoyance",
+    "en: thought-reading",
+    "de: Hellsehen",
+    "de: magnetisches Schlafwachen"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:dispute",
+    "1875-mind:open"
+   ]
+  },
+  {
+   "id": "mesmerism-cause",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "When a mesmerist brings on sleep, insensibility or obedience in a subject, what brings it about?",
+   "names": [
+    "en: mesmerism",
+    "en: animal magnetism",
+    "en: electro-biology",
+    "en: hypnotism",
+    "de: thierischer Magnetismus"
+   ],
+   "answers": [
+    {
+     "code": "operator-agency",
+     "label": "A force or fluid passing from the operator to the subject"
+    },
+    {
+     "code": "subject-mind",
+     "label": "The subject's own mind: expectation, attention and suggestion"
+    },
+    {
+     "code": "fraud",
+     "label": "Fraud or pretence"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:dispute"
+   ]
+  },
+  {
+   "id": "seance-phenomena",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "When tables turn and rap out answers, and messages are written at séances, what brings it about?",
+   "names": [
+    "en: table-turning",
+    "en: table-talking",
+    "en: planchette",
+    "en: spirit-rapping"
+   ],
+   "answers": [
+    {
+     "code": "unconscious-action",
+     "label": "The sitters' own unconscious muscular action, guided by expectation and latent memory"
+    },
+    {
+     "code": "spirits",
+     "label": "Spirits of the dead"
+    },
+    {
+     "code": "psychic-force",
+     "label": "A new force going out from the medium"
+    },
+    {
+     "code": "fraud",
+     "label": "Fraud"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:dispute",
+    "1875-mind:why"
+   ]
+  },
+  {
+   "id": "unconscious-mind",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can the mind work out thoughts without being conscious of the working?",
+   "names": [
+    "en: unconscious cerebration",
+    "en: latent mental modification"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-mind:dispute"
    ]
   }
  ]
