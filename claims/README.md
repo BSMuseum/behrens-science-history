@@ -145,6 +145,15 @@ Decision (Bruce, 2026-11-21): the Grammar is the British text for all five topic
 
 Consequence for 1575 and 1675: clause 5 applies there too. Toledo's Physics commentary does not treat the heavens, the elements or the soul; his commentaries on those books are separate works, so those topics go to whatever course the count gives for them. To be worked out from the tables of contents before reading.
 
+c. 1875 (window 1860-1890). Proposed 2026-12-15, first-pass counts (BnF catalogue for France; Europeana records of the Bayerische Staatsbibliothek, the Austrian National Library, the TIB and the Bodleian for the German lands; Internet Archive holdings for Britain); details in `texts.json` and `docs/1875-candidates.md`. Physics courses only; the other fields are counted when their topics are written (clause 14). Two readings are proposed with it: school level (upper classes, baccalauréat and university only) and the German line after 1871 (by the majority confession of the state of printing).
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France | Langlebert, Physique (baccalauréat manual) | 9 printings in the BnF; edition numbers reach the 40th by 1885 | Ganot about 12 (takes Britain), Drion and Fernet about 10 | Paris 1877 (27e éd.) | none reachable |
+| Protestant German lands | Koppe, Anfangsgründe der Physik | at least 10 (6th 1858, 14th 1878, 15th 1881) | Müller, Grundriss, at least 5 | Essen 1878 | MDZ bsb11378287 |
+| Catholic German lands | Münch, Lehrbuch der Physik | at least 7 (1st 1871 to 7th 1882) | upper-level Austrian courses 2-3; Krist (lower classes) at least 11 | Freiburg 1876 | MDZ bsb11337441 |
+| British Isles | Ganot, Elementary Treatise on Physics, trans. Atkinson | about 13 (1st 1863; 12th by 1879) | Deschanel-Everett at least 9, Stewart at least 7 | 1875 | IA elementarytreat04atkigoog |
+
 ## Decisions
 
 R1 v3 (clauses 1-10) approved by Bruce on 2026-11-16, including Britain c. 1575 empty with Soto as fallback, and no Jesuit slot c. 1675 (Jesuits enter on widening, clause 9).

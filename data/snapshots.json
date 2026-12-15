@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-13",
+ "updated": "2026-12-15 (1875 snapshot proposed)",
  "grid": [
   "1250",
   "1300",
@@ -41,6 +41,140 @@
   "British Isles"
  ],
  "snapshots": [
+  {
+   "id": "1875",
+   "window": "1860-1890",
+   "status": "proposed 2026-12-15 (setup pull request, not yet approved): the physics course of each region chosen under R1 v9 on first-pass counts; topic list proposed; texts for topics outside physics are counted as each topic is written (clause 14). No topic is ready to claim until Bruce approves.",
+   "texts": {
+    "France": "langlebert-physique-1877",
+    "Protestant German lands": "koppe-anfangsgruende-1878",
+    "Catholic German lands": "muench-lehrbuch-1876",
+    "British Isles": "ganot-atkinson-1875"
+   },
+   "texts_note": "These are the regions' physics courses, the field that natural philosophy has narrowed to by 1875. Under R1 clause 14(d) each topic still takes the most-reprinted qualifying text in the region that treats it in a section of its own, whatever its field; candidates in the other fields are in docs/1875-candidates.md and are counted when their topics are written. Counts are first-pass lower bounds (texts.json), so a close runner-up may still change a pick.",
+   "region_reading": "Proposed for Bruce's decision: after 1866-71 the German lands are divided by the majority confession of the state the book was printed in (1871 census): Austria-Hungary, Bavaria, Baden and Alsace-Lorraine are Catholic German lands; Prussia (including the Catholic Rhine Province, where Essen lies), Saxony, Württemberg and the other states, with Switzerland and Scandinavia, are Protestant German lands. The 1575-1775 texts are unaffected (Graz, Cologne, Göttingen, Wittenberg).",
+   "level_reading": "Proposed for Bruce's decision: only courses written for the upper classes of secondary schools, the baccalauréat, or the university are counted, the level of the courses chosen for 1575-1775. Books for the lower classes (Unterklassen, Unterrealschulen, enseignement primaire) are left out. Without this reading the Catholic German slot goes to Krist's Anfangsgründe der Naturlehre für die unteren Classen (Vienna, 11th ed. by 1882).",
+   "topic_source": "Proposed 2026-12-15. R1 clause 14(b): the thirteen 1775 topics carried forward, plus new topics from the 1875 texts' own divisions, read from the table of contents of Münch, Lehrbuch der Physik, 3rd ed. (Freiburg 1876; MDZ bsb11337441, canvases 12-18, OCR): introduction on the general properties of bodies; Part I mechanics (geomechanics, hydromechanics, aeromechanics, with mechanical work and vis viva); Part II wave motion, sound, light, heat (with the mechanical theory of heat), magnetism and electricity; appendices on chemistry and mathematical geography. The other three courses' divisions are to be read from their tables of contents before the list is approved. Mind, mesmerism and spiritualism is Bruce's choice (2026-11-28).",
+   "topics": [
+    {
+     "id": "body",
+     "title": "Body in general and its properties",
+     "source": "carried forward from 1775 (R1 clause 14b)",
+     "status": "proposed"
+    },
+    {
+     "id": "motion",
+     "title": "Motion, force and the balance of forces",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "gravity",
+     "title": "Gravity",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "world",
+     "title": "The system of the world",
+     "source": "carried forward from 1775; in 1875 often in mathematical geography or astronomy (Münch's appendix)",
+     "status": "proposed"
+    },
+    {
+     "id": "water",
+     "title": "Water and other fluids",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "air",
+     "title": "Air and gases",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "fire",
+     "title": "Heat (fire, warmth and cold)",
+     "source": "carried forward from 1775 ('Fire, warmth and cold'); the 1875 physics courses treat it as the doctrine of heat",
+     "status": "proposed"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "electricity",
+     "title": "Electricity",
+     "source": "carried forward from 1775; galvanism and electromagnetism inside it",
+     "status": "proposed"
+    },
+    {
+     "id": "magnet",
+     "title": "The magnet",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "earth",
+     "title": "Earth and the bodies drawn from it",
+     "source": "carried forward from 1775; in 1875 in chemistry and mineralogy (clause 14d)",
+     "status": "proposed"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors (meteorology)",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "globe",
+     "title": "The terraqueous globe",
+     "source": "carried forward from 1775; in 1875 in geology (Lyell) and physical geography (clause 14d)",
+     "status": "proposed"
+    },
+    {
+     "id": "sound",
+     "title": "Sound",
+     "source": "new, from the physics courses' own divisions (Münch 1876, Part II B, 'Akustik oder die Lehre vom Schalle'; Ganot's Book on acoustics)",
+     "status": "proposed"
+    },
+    {
+     "id": "energy",
+     "title": "Work, energy and the mechanical theory of heat",
+     "source": "new, from the physics courses' own divisions (Münch 1876, Part I B c, 'Von der mechanischen Arbeit', and the mechanical theory of heat added to his doctrine of heat, preface to the third edition)",
+     "status": "proposed"
+    },
+    {
+     "id": "elements",
+     "title": "The chemical elements and atoms",
+     "source": "new, from the chemistry appendices of the physics courses (Münch 1876, 'Die Grundlehren der Chemie'; Koppe from the later editions 'mit Einschluss der Chemie'); the thread of 1675's elements and the chemists' principles",
+     "status": "proposed"
+    },
+    {
+     "id": "mind",
+     "title": "Mind, mesmerism and spiritualism",
+     "source": "new; chosen by Bruce on 2026-11-28 as the first 1875 topic, from Carpenter's Principles of Mental Physiology (1874); the thread of the soul, the senses and the rational soul of 1575 and 1675",
+     "status": "proposed"
+    }
+   ],
+   "first_topic": "mind (Bruce, 2026-11-28)",
+   "supplementary_candidates": [
+    "Crookes, Researches in the Phenomena of Spiritualism (London 1874)",
+    "Wallace, On Miracles and Modern Spiritualism (London 1875)",
+    "Balfour Stewart, The Conservation of Energy (1873; London and New York 1875)"
+   ],
+   "sigla": {
+    "La": "langlebert-physique-1877",
+    "K": "koppe-anfangsgruende-1878",
+    "Mu": "muench-lehrbuch-1876",
+    "Ga": "ganot-atkinson-1875"
+   },
+   "boundary_notes": [
+    "Natural philosophy has become physics. The 1875 physics courses keep body, motion, gravity, fluids, air, heat, light, electricity and the magnet, add sound and the mechanical theory of heat, and send minerals to chemistry and mineralogy, the globe to geology, and the soul to mental physiology and psychology. Münch keeps short appendices on the elements of chemistry and on mathematical geography (from the table of contents of the 1876 edition)."
+   ]
+  },
   {
    "id": "1775",
    "window": "1760-1790",
