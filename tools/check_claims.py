@@ -42,9 +42,7 @@ THIN_DENSITY = 0.10
 ISOLATED_MIN_FILES = 5
 # Files coded before these checks that fail them, exempt until their dependency pass is done.
 # Remove each one as its pass is merged; the checker says when a listed file passes.
-LEGACY_THIN = {"1575-god-providence", "1575-generation-mixture", "1575-meteors", "1575-soul-vegetative",
-               "1575-outer-senses", "1575-inner-senses", "1575-intellect", "1575-appetite-will",
-               "1675-senses", "1775-air"}
+LEGACY_THIN = {"1675-senses", "1775-air"}
 
 PAGE_URL = re.compile(r"^(.*?(?:/page/n|[?&]page=))(\d+)")
 FRONT_MATTER_LEAVES = 25   # links to the first leaves of a scan (title page, preface) need no claim
