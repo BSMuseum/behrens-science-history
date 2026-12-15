@@ -22,8 +22,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-11-25",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-15",
+   "by": "Claude Opus 5.5 (dependency pass, reread of the cited pages)"
   },
   "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: winds and sound; most of Erxleben's section and Nollet's two lessons on air; Ferguson's air-pump experiments beyond those cited (pp. 179-200 read in the machine-read text, pp. 197 and 199 from the images); Hales, Boyle and Cavendish themselves. The terms table is not encoded. read_from is 'image' for the Ferguson citations marked so and 'ocr' where only the machine-read text was used; for the other texts, 'image' only where the entry quotes the page, otherwise 'unknown'. The site links Nollet's 'N 182–183' to leaf 208, which is p. 183 (charter); the claims follow the site. The common-ground item 'bodies contain air' cites only Biwald, Erxleben and Ferguson in the entry; Nollet and the Britannica are encoded from the dispute paragraphs. Biwald's two answers on the air from bodies (natural air drawn out unchanged; the products of burning not air) are two claims.",
   "revised": {
@@ -466,6 +466,20 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10130796?page=96",
      "read_from": "unknown"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-fire-005",
+     "kind": "premise",
+     "detail": "air is driven out of heated bodies because fire, 'quod inferius dicemus', expands bodies and loosens their pores",
+     "basis": "page"
+    },
+    {
+     "claim": "1775-air-013",
+     "kind": "premise",
+     "detail": "heat also increases the elasticity of the air held in the pores, which then flies out",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -484,6 +498,20 @@
      "page": "202",
      "url": "https://archive.org/details/anfangsgrndeder00lautgoog/page/n226/mode/1up",
      "read_from": "unknown"
+    },
+    {
+     "page": "203",
+     "url": "https://archive.org/details/anfangsgrndeder00lautgoog/page/n227/mode/1up",
+     "read_from": "ocr",
+     "section": "§ 251"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-water-035",
+     "kind": "same-agent",
+     "detail": "air gets into bodies as water into a sponge, because it coheres strongly with their particles and is attracted by them",
+     "basis": "page"
     }
    ]
   },
@@ -513,10 +541,24 @@
      "vol": "3"
     },
     {
+     "page": "320",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n355/mode/1up",
+     "read_from": "ocr",
+     "vol": "3"
+    },
+    {
      "page": "321",
      "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n356/mode/1up",
      "read_from": "unknown",
      "vol": "3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-air-025",
+     "kind": "premise",
+     "detail": "mixed with a body, the springy filaments of air no longer touch one another and are held by its parts, so their spring is null: air in bodies is therefore in a state of fixity",
+     "basis": "page"
     }
    ]
   },
@@ -865,6 +907,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10130796?page=94",
      "read_from": "unknown"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-air-005",
+     "kind": "premise",
+     "detail": "breathing is owed chiefly to the air's weight and spring, so air too rare does not press the lungs enough",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1178,9 +1228,22 @@
    ],
    "cites": [
     {
+     "page": "81",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10130796?page=91",
+     "read_from": "ocr"
+    },
+    {
      "page": "82",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10130796?page=92",
      "read_from": "unknown"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-air-009",
+     "kind": "premise",
+     "detail": "air is a fluid of its own kind, distinct from vapours, since its spring goes as the compressing weights and that of vapours does not; hence it is not made from water turned to vapour",
+     "basis": "page"
     }
    ]
   },
@@ -1310,7 +1373,15 @@
     "lang": "en",
     "orig": "which shews that a quart of air weighs 16 grains",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1775-gravity-067",
+     "kind": "premise",
+     "detail": "'As air is a body, it must needs have gravity or weight'",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1775-air-051",
@@ -1478,7 +1549,15 @@
     "lang": "en",
     "orig": "The repulsive force of the particles of air is so great, that they can never be brought so near together by condensation as to make them stick or cohere.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-079",
+     "kind": "instance",
+     "detail": "where the sphere of the attraction of cohesion ends a repulsive force begins; in air it is so great that the particles can never be brought near enough to cohere",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1775-air-056",
@@ -1509,7 +1588,15 @@
     "lang": "en",
     "orig": "but the fixed air, which is by much the greater quantity, cannot be got out but by distillation, fermentation, or putrefaction",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-050",
+     "kind": "premise",
+     "detail": "the elastic air in bodies is 'kept in them by the weight of the atmosphere'",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1775-air-057",
