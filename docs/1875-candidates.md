@@ -12,7 +12,7 @@ The union catalogues R1 clause 4 names were only partly reachable from the cloud
 
 | Region | Leader (count in window) | Runners-up | Edition to read | Scan |
 |---|---|---|---|---|
-| France | Langlebert, *Physique* (Paris: Delalain), baccalauréat manual: 9 printings in the BnF; edition numbers reach the 27th by 1877 and the 40th by 1885 | Ganot, *Traité élémentaire de physique* (13e 1868 to 20e 1887; about 12), who takes Britain; Drion and Fernet, *Traité de physique élémentaire* (Masson; 1st 1861 to 10e 1885; about 10); Jamin, *Cours de physique de l'École polytechnique* (3-4); Daguin (3); Privat-Deschanel (1) | 27e éd., 1877 (BnF record) | none found at the IA or Europeana; Gallica not reachable |
+| France | Langlebert, *Physique* (Paris: Delalain), baccalauréat manual: 9 printings in the BnF; edition numbers reach the 27th by 1877 and the 40th by 1885 | Ganot, *Traité élémentaire de physique* (13e 1868 to 20e 1887; about 12), who takes Britain; Drion and Fernet, *Traité de physique élémentaire* (Masson; 1st 1861 to 10e 1885; about 10); Jamin, *Cours de physique de l'École polytechnique* (3-4); Daguin (3); Privat-Deschanel (1) | 40e éd., 1885 (clause 6; Bruce found no 1877 at Gallica) | Gallica bpt6k54066909 |
 | Protestant German lands | Koppe, *Anfangsgründe der Physik* (Essen: Baedeker), upper classes of Gymnasien and Realschulen: 6th 1858, 14th 1878, 15th 1881, so at least 10 | Müller, *Grundriss der Physik und Meteorologie* (Braunschweig; 7th 1860, 11th 1872; at least 5, later editions not checked); Wüllner, *Lehrbuch der Experimentalphysik* (Leipzig; 5); Müller-Pouillet, *Lehrbuch der Physik und Meteorologie* (Braunschweig; 4); Eisenlohr, *Lehrbuch der Physik* (Stuttgart; 4) | 14th, 1878 | MDZ bsb11378287 |
 | Catholic German lands | Münch, *Lehrbuch der Physik* (Freiburg: Herder), upper classes: 1st 1871 to 7th 1882, at least 7 | Upper level, Austria-Hungary and Bavaria: Pisko (Ober-Gymnasien 1860, 1869; Ober-Realschulen 1873, 1877), Handl (Vienna 1877, 1880), Kunzek (Vienna 1864, 1865), Subic (1861), none above 2-3. Lower level: Krist, *Anfangsgründe der Naturlehre für die unteren Classen* (Vienna: Braumüller; 1st 1864 to 11th 1882, at least 11); Pisko, *Physik für Unter-Realschulen* (4th 1859 to 11th 1879) | 3rd, 1876 | MDZ bsb11337441 |
 | British Isles | Ganot, *Elementary Treatise on Physics*, trans. Atkinson (London: Longmans): 1st 1863, 12th by 1879 (Bodleian), about 13 | Privat-Deschanel, *Elementary Treatise on Natural Philosophy*, trans. Everett (Blackie; at least 9 printings at the IA); Balfour Stewart, *Lessons in Elementary Physics* (Macmillan 1870; at least 7, reprint lists not counted) | 1875 (printed in Great Britain, New York issue) | IA elementarytreat04atkigoog |
@@ -46,3 +46,29 @@ Bruce, 2026-11-28: mind, mesmerism and spiritualism, the first topic, chosen for
 | Catholic German lands | Lindner, *Lehrbuch der empirischen Psychologie als inductiver Wissenschaft* (Vienna; 2nd 1868, 3rd 1872, 4th 1875, 5th 1877, 6th 1880): at least 5 | the Austrian Gymnasium course in psychology |
 
 Dissenting and supplementary: Crookes, *Researches in the Phenomena of Spiritualism* (1874); Wallace, *On Miracles and Modern Spiritualism* (1875). Carpenter's *Mesmerism, Spiritualism, &c.* (1877) falls after the centre year but inside the window. The persistent questions the topic touches are to be drafted from the texts.
+
+## Langlebert's divisions (checked 2026-12-15)
+
+Read from the table of contents (pp. 565-568) of the 40e édition, "revue et corrigée conformément aux nouveaux programmes de 1885" (Paris: Delalain frères, November 1885; Gallica bpt6k54066909). The cloud workspace can't reach Gallica, so Bruce supplied Gallica's OCR text. Its 33 chapters run as follows:
+- preliminaries, with the principles of mechanics: force, motion, mass, momentum, mechanical work and vis viva;
+- gravity, falling bodies and the pendulum (chs. 1-3);
+- states of matter (4);
+- hydrostatics (5-6);
+- air and gases (7-10);
+- heat, opening with "notions sommaires sur la théorie mécanique de la chaleur" and closing on the steam engine and the mechanical equivalent of heat (11-15);
+- meteorology, with climates and winds (16);
+- electricity and atmospheric electricity (17-18);
+- magnetism, with terrestrial magnetism (19);
+- galvanism, electromagnetism, induction, the Gramme machine, electric lighting and the telephone, closing on "unité des forces physiques" (20-27);
+- acoustics, with the phonograph (28-29);
+- optics (30-33).
+The 1896 Spanish translation (IA fisica00langgoog) has the same 33 chapters.
+
+Checked against the proposed topics:
+- **With a division of their own (12):** body, motion, gravity, water, air, fire (heat), light, electricity, magnet, meteors, sound and energy.
+- **World and globe:** no division, because cosmography is Catalan's separate part of the same Delalain series.
+- **Elements:** only the preliminary paragraphs on simple and compound bodies, atoms and molecules, because chemistry is Langlebert's separate volume.
+
+This is the pattern of Münch behind the list.
+
+The 40e édition is revised for the 1885 programmes. It carries matter later than 1877: the phonograph, the photophone, electric lighting by incandescence and accumulators. It also prints the 1885 programmes for the classes of Troisième, Seconde and Philosophie, as well as for Mathématiques élémentaires. The OCR text gives no preface on what changed from earlier editions. It is the edition read under R1 clause 6: Bruce checked Gallica on 2026-12-15 and found no 1877 printing. A Gallica scan of the 1881 or 1882 printing, if one turns up, would take precedence.
