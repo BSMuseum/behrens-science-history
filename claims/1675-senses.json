@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-10",
-   "by": "Claude Opus 5.5"
+   "date": "2026-12-15",
+   "by": "Claude Opus 5.5 (dependency pass, reread of the cited pages)"
   },
   "coverage": "One text per region, on the number of the outer senses and what they need to perceive rightly, whether a sense errs about its own object, how sight receives its object and where the picture is formed, why old men see near things badly, the passage of sound and the echo, the imagination's power over the body; and, in dispute, sensible species, whether what is in things is like what we sense, where the soul senses, why two eyes see one thing and where the impressions meet, what sound is and what makes pitch, what makes tastes and smells, where smell is perceived, the inner senses and what colour is; open: the wind and sound, and whether the inner senses are distinct powers. read_from records what was read: 'image' where Claude read the page image, 'ocr' where only the library's machine-read text (MDZ page OCR, IA OCR) was used. Every quotation is from an image. Not covered: Rohault's optics of the eye's humours, lenses and mirrors (I.30, 33-34) and his problems of sight (I.35); the anatomy of the eye and ear in all four beyond what the claims need; Rohault on the taste of wine and its changes (I.24 art. XXV-XXXVIII) beyond a mention; Sperling's sleep and dreams (VIII.3 precepts XVII-XX, q. VI-VIII) and Goudin's sensitive appetite (q. III a. IV), coded in the animals entry or not at all; Le Grand on touch (a. XII) beyond the claim on sense in the brain; Le Grand a. XX-XXII.",
   "built_with": "Claude only",
@@ -1036,7 +1036,15 @@
     "orig": "si supponamus phantasiam, non modo in Cerebrum, sed & in ipsum corpus, cui inest, maximam vim habere",
     "from_image": true,
     "tr": "if we suppose that the phantasy has very great force not only in the brain but also in the body it is in"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1675-animals-041",
+     "kind": "premise",
+     "detail": "nerves carry the animal spirits from the brain to the muscles, 'ut saepe repetitum est'",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-senses-040",
@@ -1219,6 +1227,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=499",
      "read_from": "ocr",
      "section": "IV q. III a. I concl. 7"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-matter-form-031",
+     "kind": "premise",
+     "detail": "major premise 'patet ex dictis prima parte Physicae qu. 3 art. 1': nothing is anything except by its form, which determines each thing to its being",
+     "basis": "page"
     }
    ]
   },
@@ -2204,6 +2220,12 @@
      "kind": "premise",
      "detail": "the two impressions must meet in one simple part",
      "basis": "page"
+    },
+    {
+     "claim": "1675-animals-041",
+     "kind": "premise",
+     "detail": "the seat must be movable so the soul moving it can drive the spirits to some muscles rather than others",
+     "basis": "page"
     }
    ]
   },
@@ -2475,7 +2497,15 @@
     "orig": "ne reconnoissant rien dans les corps que des grandeurs, des figures, & des mouvemens",
     "from_image": true,
     "tr": "recognising nothing in bodies but sizes, figures and motions"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1675-matter-form-013",
+     "kind": "premise",
+     "detail": "recognising nothing in bodies but sizes, figures and motions",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-senses-087",
@@ -3113,6 +3143,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=514",
      "read_from": "ocr",
      "section": "IV q. III a. II, De sensu visus"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-matter-form-060",
+     "kind": "premise",
+     "detail": "Descartes's light as motion of globules is gratuitous and 'initio Physicae refutatum'",
+     "basis": "page"
     }
    ]
   },
