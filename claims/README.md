@@ -149,7 +149,7 @@ c. 1875 (window 1860-1890). Proposed 2026-12-15, first-pass counts (BnF catalogu
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
 |---|---|---|---|---|---|
-| France | Langlebert, Physique (baccalauréat manual) | 9 printings in the BnF; edition numbers reach the 40th by 1885 | Ganot about 12 (takes Britain), Drion and Fernet about 10 | Paris 1877 (27e éd.) | Spanish translation, 1896 (IA fisica00langgoog); no French scan reachable |
+| France | Langlebert, Physique (baccalauréat manual) | 9 printings in the BnF; edition numbers reach the 40th by 1885 | Ganot about 12 (takes Britain), Drion and Fernet about 10 | Paris 1877 (27e éd.) | 40e éd., 1885 (Gallica bpt6k54066909); none found for 1877 |
 | Protestant German lands | Koppe, Anfangsgründe der Physik | at least 10 (6th 1858, 14th 1878, 15th 1881) | Müller, Grundriss, at least 5 | Essen 1878 | MDZ bsb11378287 |
 | Catholic German lands | Münch, Lehrbuch der Physik | at least 7 (1st 1871 to 7th 1882) | upper-level Austrian courses 2-3; Krist (lower classes) at least 11 | Freiburg 1876 | MDZ bsb11337441 |
 | British Isles | Ganot, Elementary Treatise on Physics, trans. Atkinson | about 13 (1st 1863; 12th by 1879) | Deschanel-Everett at least 9, Stewart at least 7 | 1875 | IA elementarytreat04atkigoog |

@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-15 (Langlebert's divisions read from the 1896 Spanish translation)",
+ "updated": "2026-12-15 (Langlebert's divisions read from the 40e édition, Gallica bpt6k54066909)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -1455,14 +1455,20 @@
     "window": "1860-1890",
     "editions_in_window": 9,
     "source": "BnF catalogue (SRU, dublincore), 2026-12-15, author 'Langlebert' and title 'physique'; a lower bound",
-    "note": "Printings in the BnF catalogue in the window: 1860, 1862, 1863, 1864, 1877 (27e éd.), 1881, 1882, 1885 (39e éd.) and 1885 (40e éd.). The edition numbers run to the 40th by 1885, so the true count is higher; the records for 1855-1864 are all catalogued '[2e édition]', which looks like a cataloguing convention, not the title pages. Rivals in France (by catalogue printings and edition numbers): Ganot, Traité élémentaire de physique, 13e (1868) to 20e (1887) in the window, so at least 8 and likely about 12, but Ganot takes the British slot (clause 5: more editions there); Drion and Fernet, Traité de physique élémentaire (Masson), 1st 1861 to 10e 1885, about 10; Jamin, Cours de physique de l'École polytechnique, 3-4; Daguin, Traité élémentaire de physique, 3 (2e 1861-62, 3e 1867-68, 4e 1878-79); Privat-Deschanel, Traité élémentaire de physique, 1 (1868). If the baccalauréat manuals are left out (decision for Bruce), France goes to Ganot, and Ganot, leading in two regions, takes the one with more editions; Drion and Fernet would then be within 80% of him (a tie under clause 5). First printed before 1875 (clause 12): the BnF has a 'Physique' by Langlebert from 1855. Edition read: no public scan of a French edition was found at the Internet Archive, through Europeana or at the MDZ (which holds only the natural-history part of Langlebert and Catalan's Nouveau manuel des aspirants au baccalauréat, 1860; the Physique is its sixth part); Gallica answers the cloud workspace with a bot check. The nearest public scan is the 1896 Spanish translation (scans below), which counts as the same work (clause 3) but is far from the centre year."
+    "note": "Printings in the BnF catalogue in the window: 1860, 1862, 1863, 1864, 1877 (27e éd.), 1881, 1882, 1885 (39e éd.) and 1885 (40e éd.). The edition numbers run to the 40th by 1885, so the true count is higher; the records for 1855-1864 are all catalogued '[2e édition]', which looks like a cataloguing convention, not the title pages. Rivals in France (by catalogue printings and edition numbers): Ganot, Traité élémentaire de physique, 13e (1868) to 20e (1887) in the window, so at least 8 and likely about 12, but Ganot takes the British slot (clause 5: more editions there); Drion and Fernet, Traité de physique élémentaire (Masson), 1st 1861 to 10e 1885, about 10; Jamin, Cours de physique de l'École polytechnique, 3-4; Daguin, Traité élémentaire de physique, 3 (2e 1861-62, 3e 1867-68, 4e 1878-79); Privat-Deschanel, Traité élémentaire de physique, 1 (1868). If the baccalauréat manuals are left out (decision for Bruce), France goes to Ganot, and Ganot, leading in two regions, takes the one with more editions; Drion and Fernet would then be within 80% of him (a tie under clause 5). First printed before 1875 (clause 12): the BnF has a 'Physique' by Langlebert from 1855. Edition read: the nearest public scan found is the 40e édition of 1885 at Gallica (bpt6k54066909), eight years from 1877 and revised for the 1885 programmes. Whether to read it in place of the 1877 27e édition, which has no scan found, is a decision for Bruce. The id stays langlebert-physique-1877 until he decides. No French scan was found at the Internet Archive, through Europeana or at the MDZ, which holds only the natural-history part of Langlebert and Catalan's Nouveau manuel (1860)."
    },
    "scans": [
+    {
+     "repo": "Gallica",
+     "id": "bpt6k54066909",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909",
+     "note": "40e édition, 'revue et corrigée conformément aux nouveaux programmes de 1885' (Paris: Delalain frères, November 1885), 568 pp. with 330 engravings. Gallica's OCR text was supplied by Bruce on 2026-12-15, because the cloud workspace can't reach Gallica. Pages 3-6, 430, 557-559 and 590 did not OCR fully. Table of contents pp. 565-568. Offsets not yet checked."
+    },
     {
      "repo": "IA",
      "id": "fisica00langgoog",
      "url": "https://archive.org/details/fisica00langgoog",
-     "note": "Spanish translation by F. Gutiérrez Brito, Física (Paris: Vda de Ch. Bouret, 1896), xii, 634 pp., from 'la última edición francesa' (its preface); Google scan of the New York Public Library copy. The same work under R1 clause 3, but 21 years after the centre year, so it serves to check the divisions until a French scan near 1877 is found (Gallica is behind a bot check from the cloud workspace). Table of contents (índice) pp. 631-634, read from the IA full text 2026-12-15; offsets not yet checked."
+     "note": "Spanish translation by F. Gutiérrez Brito, Física (Paris: Vda de Ch. Bouret, 1896), xii, 634 pp., made from a French edition after 1891 (its preface mentions Lippmann's colour photography). Same 33 chapters as the 40e édition. The same work under R1 clause 3; a fallback only."
     }
    ]
   },
