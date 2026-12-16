@@ -1,0 +1,1172 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1875-earth",
+  "snapshot": "1875",
+  "topic": "earth",
+  "title": "Earth and the bodies drawn from it",
+  "site": {
+   "page": "c-1875",
+   "view": "#earth"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-16",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry (work in progress: Münch and Koppe read; Langlebert and Roscoe not yet read)"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "WORK IN PROGRESS (2 of 4 texts read). Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie 1-15 (pp. 309-328), read through in the OCR; from the images at pp. 309, 312, 316, 321, 323 and 326. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 125, 128, 129, 132, 133, 151, 155 and 156; also §240 (p. 428), mercury frozen by liquid nitrous oxide, from the OCR. Langlebert's companion volume and Roscoe's Lessons in Elementary Chemistry are still to be read. Not covered so far: the single non-metals and their compounds (oxygen, hydrogen, nitrogen, carbon, chlorine and the rest, which belong to air, water and fire), crystallography and the mineral species.",
+  "rests_on": {
+   "date": null,
+   "by": null
+  },
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-16",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image; none rests on OCR."
+  }
+ },
+ "texts": {
+  "K": {
+   "text": "koppe-anfangsgruende-1878",
+   "parts": "§§79-103, 240 (pp. 124-157, 428); MDZ bsb11378287, canvas = page + 8, checked on the images at pp. 125, 128, 129, 132, 133, 151, 155 and 156"
+  },
+  "Mu": {
+   "text": "muench-lehrbuch-1876",
+   "parts": "Anhang 1-15 (pp. 309-328); MDZ bsb11337441, canvas = page + 22, checked on the images at pp. 309, 312, 316, 321, 323 and 326"
+  }
+ },
+ "placement": [
+  {
+   "text": "Mu",
+   "where": "An appendix after the physics, 'Die Grundlehren der Chemie': elements, combination and its laws, oxidation, atoms and molecules, valence, acids, bases and salts, then the non-metals and the metals one by one, light metals (alkali, alkaline-earth and earth metals) and heavy metals (base and noble)",
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 1-2"
+    },
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=343",
+     "read_from": "image",
+     "section": "Anhang 13"
+    }
+   ]
+  },
+  {
+   "text": "K",
+   "where": "The fifth section, 'Chemische Erscheinungen' (§§79-103), which opens the second part on chemical, magnetic and electric phenomena, after the mechanics, sound, light and heat of the first part and before the magnet: affinity, the elements, proportions and atoms, metals and metalloids, oxygen and combustion, then the single non-metals, salts, and a historical overview",
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=133",
+     "read_from": "image",
+     "section": "§79"
+    },
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1875-earth-001",
+   "question": "element-definition",
+   "text": "Mu",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Bodies that cannot be decomposed are called elements or Grundstoffe; sixty-three are now known, divided into thirteen metalloids and fifty metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 2"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Körper, welche nicht zerlegt werden können, heißen Elemente oder Grundstoffe. Man kennt jetzt 63 Elemente und theilt dieselben ein in Metalloide 13, und in Metalle 50.",
+    "translation": "Bodies which cannot be decomposed are called elements or Grundstoffe. Sixty-three elements are now known, and they are divided into metalloids, 13, and metals, 50.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-002",
+   "question": "metal-composition",
+   "text": "Mu",
+   "answer": "element",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The metals are among the elements: fifty of the sixty-three bodies that cannot be decomposed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 2"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-003",
+   "question": "metal-definition",
+   "text": "Mu",
+   "answer": "lustre-conduction",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The metals have a strong lustre (metallic lustre) and are good conductors of heat and of electricity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 2"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Letztere besitzen einen starken Glanz (Metallglanz), und sind gute Leiter der Wärme (s. II, D, 38) und der Elektricität (s. II, F, 3).",
+    "translation": "The latter possess a strong lustre (metallic lustre) and are good conductors of heat (see II, D, 38) and of electricity (see II, F, 3).",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-004",
+   "question": "matter-principles",
+   "text": "Mu",
+   "answer": "atoms",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The smallest parts of the elements that enter a compound are atoms, which join into molecules; equal volumes of gases hold equal numbers of molecules, and from this the relative weights of the atoms are found.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "ocr",
+     "section": "Anhang 7"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-005",
+   "question": "earth-kinds",
+   "text": "Mu",
+   "answer": "several",
+   "stance": "holds",
+   "part": "common",
+   "statement": "There are several earths: the alkaline earths (lime, baryta, strontia, magnesia, also called Bittererde or Talkerde) and the earths proper, chief of them alumina.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "322",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=344",
+     "read_from": "ocr",
+     "section": "Anhang 13"
+    },
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=345",
+     "read_from": "image",
+     "section": "Anhang 13"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-006",
+   "question": "earths-nature",
+   "text": "Mu",
+   "answer": "metal-oxides",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The alkaline earths are the oxides of the alkaline-earth metals, and the bodies called earths are oxides of the earth metals, insoluble in water and not reducible by carbon or hydrogen; alumina crystallised is corundum, ruby and sapphire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "322",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=344",
+     "read_from": "ocr",
+     "section": "Anhang 13"
+    },
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=345",
+     "read_from": "image",
+     "section": "Anhang 13"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die Oxyde, welche Erden heißen, sind unlöslich im Wasser und weder durch Kohlenstoff noch Wasserstoff reducirbar.",
+    "translation": "The oxides which are called earths are insoluble in water and reducible neither by carbon nor by hydrogen.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-007",
+   "question": "earths-origin",
+   "text": "Mu",
+   "answer": "weathered-rock",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clay, silicate of alumina, is formed by the weathering of feldspar.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=345",
+     "read_from": "image",
+     "section": "Anhang 13"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Durch Verwitterung des Feldspathes bildet sich die kieselsaure Thonerde, der Thon.",
+    "translation": "By the weathering of feldspar the silicate of alumina, clay, is formed.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-008",
+   "question": "metals-fire",
+   "text": "Mu",
+   "answer": "perfect-imperfect",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The heavy metals are base or noble. The base metals oxidise when heated in air; the noble metals do not change in air and little or not at all even at a glow, and their oxides are decomposed by red heat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "324",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=346",
+     "read_from": "ocr",
+     "section": "Anhang 14"
+    },
+    {
+     "page": "326",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=348",
+     "read_from": "image",
+     "section": "Anhang 15"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die edeln Metalle verändern sich an der Luft nicht, selbst beim Glühen wenig oder gar nicht. Ihre Oxyde werden durch die Glühhitze zerlegt.",
+    "translation": "The noble metals do not change in the air, and even at a glow little or not at all. Their oxides are decomposed by red heat.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-009",
+   "question": "calx-reduction",
+   "text": "Mu",
+   "answer": "remove-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Taking oxygen out of a compound is called reduction or deoxidation; combustion is an oxidation with light and heat. The oxides of the noble metals are decomposed by heat alone, and iron is won from its ores in the blast furnace.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "312",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=334",
+     "read_from": "image",
+     "section": "Anhang 6"
+    },
+    {
+     "page": "326",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=348",
+     "read_from": "image",
+     "section": "Anhang 15"
+    },
+    {
+     "page": "324",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=346",
+     "read_from": "ocr",
+     "section": "Anhang 14"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "die Ausscheidung des Sauerstoffs aus einer Verbindung, heißt Reduction oder Desoxydation",
+    "translation": "the removal of oxygen from a compound is called reduction or deoxidation",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-010",
+   "question": "quicksilver-metal",
+   "text": "Mu",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mercury is treated among the noble metals: silver-bright and liquid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "326",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=348",
+     "read_from": "image",
+     "section": "Anhang 15"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-011",
+   "question": "quicksilver-solid",
+   "text": "Mu",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mercury solidifies at -39° and boils at 360°.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "326",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=348",
+     "read_from": "image",
+     "section": "Anhang 15"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "silberglänzend, flüssig, erstarrt bei —39°, siedet bei 360°",
+    "translation": "silver-bright, liquid, solidifies at -39°, boils at 360°",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-012",
+   "question": "platina",
+   "text": "Mu",
+   "answer": "perfect-metal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Platinum is a noble metal, found native in grains in the sand of rivers; it is used for its resistance and in fine division acts by contact (spongy platinum).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "327",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=349",
+     "read_from": "ocr",
+     "section": "Anhang 15"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-013",
+   "question": "salt-nature",
+   "text": "Mu",
+   "answer": "acid-base",
+   "stance": "holds",
+   "part": "common",
+   "statement": "When an electropositive radical, a metal, takes the place of the hydrogen in an acid, a salt is formed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "316",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=338",
+     "read_from": "image",
+     "section": "Anhang 7"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Tritt an die Stelle des Wasserstoffs in einer Säure ein elektropositives Radical (Metall), so entsteht ein Salz.",
+    "translation": "If an electropositive radical (metal) takes the place of the hydrogen in an acid, a salt is formed.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-014",
+   "question": "four-elements",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-015",
+   "question": "metal-transmutation",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-016",
+   "question": "gold-making",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-017",
+   "question": "divining-rod",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-018",
+   "question": "metals-origin",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-019",
+   "question": "minerals-forming",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-020",
+   "question": "element-change",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-021",
+   "question": "element-definition",
+   "text": "K",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Chemistry separates compounds into their parts and soon reaches a limit beyond which it cannot go; the bodies it cannot further decompose are called simple bodies or elements, of which it knows 63, among them sulphur, phosphorus, iron, copper, silver and gold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=133",
+     "read_from": "image",
+     "section": "§79"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Solche Körper, welche wir nicht weiter zu zerlegen vermögen, heißen einfache Stoffe oder Elemente. Die Chemie kennt deren bisher 63.",
+    "translation": "Such bodies as we cannot further decompose are called simple bodies or elements. Chemistry knows 63 of them so far.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-022",
+   "question": "metal-composition",
+   "text": "K",
+   "answer": "element",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements are traditionally divided into metals and non-metals or metalloids; gold and platinum, iron, copper and silver are among the simple bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=133",
+     "read_from": "image",
+     "section": "§79"
+    },
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-023",
+   "question": "metal-definition",
+   "text": "K",
+   "answer": "lustre-conduction",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Metals are mostly marked out by a considerable specific gravity, strong lustre, opacity, malleability, fusibility and by being the best conductors of heat and electricity; but none of these belongs to the metals alone, several do not hold for all metals, and there is no sharp line between metals and non-metals, only a gradual passage, which is why the non-metals are called metalloids.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Es ist daher auch nicht möglich, zwischen den metallischen und nichtmetallischen Stoffen eine scharfe Grenzlinie zu ziehen; vielmehr findet ein allmählicher Uebergang von den einen zu den andern statt.",
+    "translation": "It is therefore also not possible to draw a sharp boundary between the metallic and non-metallic substances; rather there is a gradual passage from the one to the other.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-024",
+   "question": "earth-kinds",
+   "text": "K",
+   "answer": "several",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The alkalis and the earths include potash, soda, lime (Kalkerde), magnesia (Bittererde) and alumina (Thonerde).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-025",
+   "question": "earths-nature",
+   "text": "K",
+   "answer": "metal-oxides",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The alkalis and earths, once held to be simple bodies, consist, as Davy first showed in England in 1807, of a metallic substance and oxygen: potash, soda, lime, magnesia and alumina are compounds of oxygen with the metals named potassium, sodium, calcium, magnesium and aluminium.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    },
+    {
+     "page": "156",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=164",
+     "read_from": "image",
+     "section": "§103"
+    }
+   ],
+   "persons": [
+    "Davy"
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Zu diesen Verbindungen gehören insbesondere die sogenannten Alkalien und die Erden, welche man früher für einfache Stoffe hielt. Dieselben bestehen jedoch, wie zuerst (1807) Davy in England gezeigt hat, aus einem metallischen Stoffe und Sauerstoff.",
+    "translation": "To these compounds belong in particular the so-called alkalis and the earths, which were formerly held to be simple bodies. These consist however, as Davy in England first showed (1807), of a metallic substance and oxygen.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-026",
+   "question": "metals-fire",
+   "text": "K",
+   "answer": "perfect-imperfect",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The heavy metals were formerly divided into noble and base: the base metals (zinc, iron, lead, tin, copper) lose their metallic look when strongly heated in air, combining at the surface with its oxygen; the noble metals (silver, gold, platinum) are easily freed of oxygen by warming and so do not change on melting or glowing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=137",
+     "read_from": "image",
+     "section": "§82"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die unedlen Metalle, zu denen Zink, Eisen, Blei, Zinn und Kupfer gehören, verlieren, wenn sie an der Luft stark erhitzt werden, ihr metallisches Aussehen, indem sie sich an der Oberfläche mit dem Sauerstoff der Luft verbinden.",
+    "translation": "The base metals, among which are zinc, iron, lead, tin and copper, lose their metallic appearance when strongly heated in the air, as they combine at the surface with the oxygen of the air.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-027",
+   "question": "calx-reduction",
+   "text": "K",
+   "answer": "remove-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The opposite of oxidation, freeing a body of oxygen, is deoxidation, with metals usually called reduction. For the noble metals heating alone suffices, as mercuric oxide falls into mercury and oxygen; for the base metals a reducing agent with a stronger affinity for oxygen must be mixed in, such as the charcoal mixed with oxidised ores in smelting works and blast furnaces.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=141",
+     "read_from": "image",
+     "section": "§85"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=137",
+     "read_from": "image",
+     "section": "§83"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Das Gegentheil der Oxydation, also die Befreiung vom Sauerstoff, wird Desoxydation, bei den Metallen gewöhnlich Reduction genannt.",
+    "translation": "The opposite of oxidation, that is, the freeing from oxygen, is called deoxidation, with the metals usually reduction.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-028",
+   "question": "quicksilver-metal",
+   "text": "K",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mercury is the first example given of a noble metal freed from its oxygen by heating alone; it stands in the table of elements with its atomic weight.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=141",
+     "read_from": "image",
+     "section": "§85"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=134",
+     "read_from": "ocr",
+     "section": "§80"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-029",
+   "question": "quicksilver-solid",
+   "text": "K",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mercury poured into liquid nitrous oxide hisses and at once sets into a hard, brittle, silver-white mass (in the heat section, on the liquefaction of gases).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=436",
+     "read_from": "ocr",
+     "section": "§240"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-030",
+   "question": "platina",
+   "text": "K",
+   "answer": "perfect-metal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Platinum, like gold, is found pure in nature, and with silver and gold is one of the noble metals, which heating frees from oxygen and which do not change on melting or glowing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§82"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=137",
+     "read_from": "image",
+     "section": "§82"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-031",
+   "question": "matter-principles",
+   "text": "K",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Combination by fixed and multiple proportions is explained by the atomic hypothesis (Dalton, 1804): bodies consist of indivisible atoms of different weights, which join into molecules. The atomic theory is only a hypothesis and may pass like others, but it brings many remarkable phenomena into order, and experience so far has led to the assumption that matter consists of smallest parts that no force the Creator has put into nature divides further.",
+   "confidence": {
+    "level": "probable",
+    "printed": "nur eine Hypothese ... Die bisherigen Erfahrungen haben zu der Annahme geführt",
+    "translation": "only a hypothesis ... experience so far has led to the assumption"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
+     "read_from": "ocr",
+     "section": "§81"
+    },
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "image",
+     "section": "§81"
+    },
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§102"
+    }
+   ],
+   "persons": [
+    "Dalton",
+    "Wenzel",
+    "Richter",
+    "Berzelius"
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Wenn auch die atomistische Theorie nur eine Hypothese ist, welche möglicher Weise das Schicksal anderer Hypothesen theilen kann, welche entstehn und vergehn, so leistet uns dieselbe doch den erwünschten Dienst, eine Reihe merkwürdiger Erscheinungen in einen übersichtlichen Zusammenhang zu bringen.",
+    "translation": "Even if the atomic theory is only a hypothesis, which may perhaps share the fate of other hypotheses that arise and pass away, it still does us the desired service of bringing a series of remarkable phenomena into a clear connection.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-032",
+   "question": "salt-nature",
+   "text": "K",
+   "answer": "acid-base",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A salt is a body in which the properties of acid and base cancel each other. The older view took an oxygen salt as acid plus base; modern chemistry takes it as a compound of the water type in which the typical hydrogen is replaced partly by an acid radical and partly by a metal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "149",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=157",
+     "read_from": "ocr",
+     "section": "§99"
+    },
+    {
+     "page": "150",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=158",
+     "read_from": "ocr",
+     "section": "§99"
+    },
+    {
+     "page": "151",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=159",
+     "read_from": "image",
+     "section": "§99"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Unter einem Sauerstoffsalze versteht die moderne Chemie also eine Verbindung von dem Typus Wasser, in welcher der typische Wasserstoff zum Theil durch ein Säureradical, zum Theil durch ein Metall ersetzt ist.",
+    "translation": "By an oxygen salt modern chemistry thus understands a compound of the water type in which the typical hydrogen is replaced partly by an acid radical, partly by a metal.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-033",
+   "question": "four-elements",
+   "text": "K",
+   "answer": "yes",
+   "stance": "reports",
+   "part": "place",
+   "statement": "The historical overview opens with the ancient Greeks, who taught (450 BC) that all bodies are composed of four elements, earth, water, air and fire; the section itself counts 63 elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§103"
+    },
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=133",
+     "read_from": "image",
+     "section": "§79"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die alten Griechen lehrten, daß alle Körper aus 4 Elementen, Erde, Wasser, Luft und Feuer zusammengesetzt seien.",
+    "translation": "The ancient Greeks taught that all bodies are composed of 4 elements, earth, water, air and fire.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-034",
+   "question": "gold-making",
+   "text": "K",
+   "answer": "yes",
+   "stance": "reports",
+   "part": "place",
+   "statement": "In a footnote to the historical overview: alchemy sought a preparation, the philosophers' stone, by which all metals could be turned into gold and which would also drive all disease from the body and preserve life; it came from Egypt to the Romans, then to the Arabs and through Spain to all Europe. The experiments of physicians and alchemists (800-1600) led to the notions of chemical analysis and synthesis. No verdict on whether it can be done.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§103"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die Alchemie bezweckte, ein Präparat aufzufinden, durch welches alle Metalle in Gold verwandelt werden könnten",
+    "translation": "Alchemy aimed to find a preparation by which all metals could be changed into gold",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-035",
+   "question": "chemistry-use",
+   "text": "K",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "The chemical section is part of the physics course, and from the laws of combining volumes and weights it draws the physics course's own statement on the divisibility of matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§102"
+    },
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-036",
+   "question": "metal-transmutation",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemical section (§§79-103, pp. 124-157), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=165",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-037",
+   "question": "divining-rod",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemical section (§§79-103, pp. 124-157), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=165",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-038",
+   "question": "metals-origin",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemical section (§§79-103, pp. 124-157), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=165",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-039",
+   "question": "minerals-forming",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemical section (§§79-103, pp. 124-157), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=165",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-040",
+   "question": "element-change",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemical section (§§79-103, pp. 124-157), which was read through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=165",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  }
+ ]
+}
