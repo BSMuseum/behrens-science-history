@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-15 (1875 snapshot proposed)",
+ "updated": "2026-12-15",
  "grid": [
   "1250",
   "1300",
@@ -44,7 +44,7 @@
   {
    "id": "1875",
    "window": "1860-1890",
-   "status": "proposed 2026-12-15 (setup pull request, not yet approved): the physics course of each region chosen under R1 v9 on first-pass counts; topic list proposed; texts for topics outside physics are counted as each topic is written (clause 14). No topic is ready to claim until Bruce approves.",
+   "status": "texts chosen under R1 (setup pull requests #91 and #92, merged 2026-12-14); 1 of 17 topics published (mind, mesmerism and spiritualism, 2026-12-15, a first cut from two of its four texts and part of a third); texts for topics outside physics are counted as each topic is written (clause 14)",
    "texts": {
     "France": "langlebert-physique-1885",
     "Protestant German lands": "koppe-anfangsgruende-1878",
@@ -60,105 +60,123 @@
      "id": "body",
      "title": "Body in general and its properties",
      "source": "carried forward from 1775 (R1 clause 14b)",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "motion",
      "title": "Motion, force and the balance of forces",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "gravity",
      "title": "Gravity",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "world",
      "title": "The system of the world",
      "source": "carried forward from 1775; in 1875 often in mathematical geography or astronomy (Münch's appendix)",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "water",
      "title": "Water and other fluids",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "air",
      "title": "Air and gases",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "fire",
      "title": "Heat (fire, warmth and cold)",
      "source": "carried forward from 1775 ('Fire, warmth and cold'); the 1875 physics courses treat it as the doctrine of heat",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "light",
      "title": "Light and colours",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "electricity",
      "title": "Electricity",
      "source": "carried forward from 1775; galvanism and electromagnetism inside it",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "magnet",
      "title": "The magnet",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "earth",
      "title": "Earth and the bodies drawn from it",
      "source": "carried forward from 1775; in 1875 in chemistry and mineralogy (clause 14d)",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "meteors",
      "title": "Meteors (meteorology)",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "globe",
      "title": "The terraqueous globe",
      "source": "carried forward from 1775; in 1875 in geology (Lyell) and physical geography (clause 14d)",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "sound",
      "title": "Sound",
      "source": "new, from the physics courses' own divisions (Münch 1876, Part II B, 'Akustik oder die Lehre vom Schalle'; Ganot's Book on acoustics)",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "energy",
      "title": "Work, energy and the mechanical theory of heat",
      "source": "new, from the physics courses' own divisions (Münch 1876, Part I B c, 'Von der mechanischen Arbeit', and the mechanical theory of heat added to his doctrine of heat, preface to the third edition)",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "elements",
      "title": "The chemical elements and atoms",
      "source": "new, from the chemistry appendices of the physics courses (Münch 1876, 'Die Grundlehren der Chemie'; Koppe from the later editions 'mit Einschluss der Chemie'); the thread of 1675's elements and the chemists' principles",
-     "status": "proposed"
+     "status": "planned"
     },
     {
      "id": "mind",
      "title": "Mind, mesmerism and spiritualism",
      "source": "new; chosen by Bruce on 2026-11-28 as the first 1875 topic, from Carpenter's Principles of Mental Physiology (1874); the thread of the soul, the senses and the rational soul of 1575 and 1675",
-     "status": "proposed"
+     "status": "published 2026-12-15 (site c. 1875, #mind), from two of four texts and part of Jourdain (Lindner not read)"
     }
    ],
+   "topic_texts": {
+    "mind": {
+     "British Isles": "carpenter-mental-physiology-1876",
+     "Protestant German lands": [
+      "beck-grundriss-1876",
+      "beck-encyklopaedie-1877"
+     ],
+     "France": "jourdain-notions-1877",
+     "Catholic German lands": "lindner-lehrbuch-1875",
+     "field": {
+      "British Isles": "mental physiology",
+      "Protestant German lands": "psychology (philosophical propaedeutic)",
+      "France": "philosophy",
+      "Catholic German lands": "psychology"
+     },
+     "note": "R1 clause 14(d): none of the physics courses treats the mind, so each region takes its most-reprinted text of psychology or mental physiology. Clause 11: Beck's Encyklopädie is Part II of his course. Jourdain was read only in part and Lindner not at all (scans out of reach)."
+    }
+   },
    "first_topic": "mind (Bruce, 2026-11-28)",
    "supplementary_candidates": [
     "Crookes, Researches in the Phenomena of Spiritualism (London 1874)",
@@ -169,11 +187,16 @@
     "La": "langlebert-physique-1885",
     "K": "koppe-anfangsgruende-1878",
     "Mu": "muench-lehrbuch-1876",
-    "Ga": "ganot-atkinson-1875"
+    "Ga": "ganot-atkinson-1875",
+    "C": "carpenter-mental-physiology-1876",
+    "Be": "beck-grundriss-1876",
+    "J": "jourdain-notions-1877",
+    "Li": "lindner-lehrbuch-1875"
    },
    "boundary_notes": [
     "Natural philosophy has become physics. The 1875 physics courses keep body, motion, gravity, fluids, air, heat, light, electricity and the magnet, add sound and the mechanical theory of heat, and send minerals to chemistry and mineralogy, the globe to geology, and the soul to mental physiology and psychology. Münch keeps short appendices on the elements of chemistry and on mathematical geography (from the table of contents of the 1876 edition)."
-   ]
+   ],
+   "sigla_note": "La, K, Mu and Ga are the physics courses; C, Be, J and Li are the texts of the mind topic (R1 clause 14(d)). Be also covers Beck's Encyklopädie, cited 'Be Enc.'."
   },
   {
    "id": "1775",
