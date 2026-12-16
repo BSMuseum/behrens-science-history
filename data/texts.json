@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-15 (Langlebert's edition read: 40e édition, 1885, Gallica bpt6k54066909)",
+ "updated": "2026-12-15 (merge pass: the 1875 body, motion, gravity, world, water and air entries)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -1431,7 +1431,7 @@
   },
   {
    "id": "langlebert-physique-1885",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "La",
    "author": {
@@ -1462,7 +1462,8 @@
      "repo": "Gallica",
      "id": "bpt6k54066909",
      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909",
-     "note": "40e édition, 'revue et corrigée conformément aux nouveaux programmes de 1885' (Paris: Delalain frères, November 1885), 568 pp. with 330 engravings. Gallica's OCR text was supplied by Bruce on 2026-12-15, because the cloud workspace can't reach Gallica. Pages 3-6, 430, 557-559 and 590 did not OCR fully. Table of contents pp. 565-568. Offsets not yet checked."
+     "note": "40e édition, 'revue et corrigée conformément aux nouveaux programmes de 1885' (Paris: Delalain frères, November 1885), 568 pp. with 330 engravings. Gallica's OCR text was supplied by Bruce on 2026-12-15, because the cloud workspace can't reach Gallica. Pages 3-6, 430, 557-559 and 590 did not OCR fully. Table of contents pp. 565-568. Offsets not yet checked.; the 1875 physics entries were first written from its machine-read text (Gallica shows the sessions a human check), whose OCR often reads 1 as 4 in running heads and section numbers (415 for 115) and lacks the body of pp. 32 and 46; every cited page was then checked on the page images of the Gallica PDF (a copy from Bruce, 2026-12-15): printed page = PDF page - 18, and Gallica view f = page + 16 ({view} in the link) (confirmed by Bruce on p. 24 = f40, 2026-12-15). The 1885 edition reports work after 1875 (Cailletet and Pictet, 1877; a footnote of 1884 on the height of the atmosphere)",
+     "link": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f{view}.item"
     },
     {
      "repo": "IA",
@@ -1474,7 +1475,7 @@
   },
   {
    "id": "koppe-anfangsgruende-1878",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "K",
    "author": {
@@ -1505,7 +1506,7 @@
      "repo": "MDZ",
      "id": "bsb11378287",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287",
-     "note": "Essen: Baedeker, 1878, VII, 412 pp., 484 canvases; offsets not yet checked",
+     "note": "Essen: Baedeker, 1878, VII, 412 pp., 484 canvases; canvas = page + 8 (checked on the images at pp. 3, 4, 6, 7, 13, 14, 18, 19, 22, 25, 84, 85, 108, 119, 427, 453)",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page={canvas}"
     },
     {
@@ -1524,14 +1525,14 @@
   },
   {
    "id": "muench-lehrbuch-1876",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "Mu",
    "author": {
     "name": "Peter Münch",
     "dates_checked": false
    },
-   "title": "Lehrbuch der Physik. Mit einem Anhange: Die Grundlehren der Chemie und der mathematischen Geographie",
+   "title": "Lehrbuch der Physik. Mit einem Anhange: Die Grundlehren der Chemie",
    "edition": "3., verm. u. verb. Aufl.",
    "year": 1876,
    "place": "Freiburg im Breisgau",
@@ -1555,7 +1556,7 @@
      "repo": "MDZ",
      "id": "bsb11337441",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441",
-     "note": "Freiburg: Herder, 1876, 3rd ed., XVI, 340 pp., 1 plate, 366 canvases; table of contents canvases 12-18 (from the OCR); offsets not yet checked",
+     "note": "Freiburg: Herder, 1876, 3rd ed., XVI, 340 pp., 1 plate, 366 canvases; table of contents canvases 12-18 (from the OCR); canvas = page + 22 (checked on the images by the body, motion, gravity, water and air entries, at pp. 1-4, 10, 41, 67, 74, 76, 83, 84, 93, 222, 277)",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page={canvas}"
     },
     {
@@ -1568,13 +1569,15 @@
      "repo": "MDZ",
      "id": "bsb11378309",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11378309",
-     "note": "5th ed., 1878"
+     "note": "Freiburg: Herder, 1878, 5th ed., read for the system of the world; title at canvas 9; canvas = page + 24 (checked on the images at pp. 344 and 358, and at pp. 170 and 335 from the running heads); appendix on mathematical geography canvases 358-382",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11378309?page={canvas}"
     }
-   ]
+   ],
+   "title_note": "Title corrected 2026-12-15 from the 1876 title page (MDZ bsb11337441, canvas 7), which names only the chemistry appendix; the longer title, with \"und der mathematischen Geographie\", is that of the 5th edition (1878). The 5th edition is the same work under clause 3 and is read for the system of the world, whose appendix first appears in it (merge pass 2026-12-15; one text record, so that its positions link to the other topics)."
   },
   {
    "id": "ganot-atkinson-1875",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "Ga",
    "author": {
@@ -1606,7 +1609,7 @@
      "repo": "IA",
      "id": "elementarytreat04atkigoog",
      "url": "https://archive.org/details/elementarytreat04atkigoog",
-     "note": "1875, W. Wood imprint, 'Printed in Great Britain', xi, 859 pp.; offsets not yet checked",
+     "note": "1875, W. Wood imprint, 'Printed in Great Britain', xi, 859 pp.; /page/n = page + 22 (checked on the images at pp. 1, 2, 4, 6, 8, 21, 29, 34, 43, 52, 61, 62, 72, 97, 108, 111, 112, 158, 288); the running head of p. 158 reads \"On Gases\" though §198 is on the efflux of liquids",
      "link": "https://archive.org/details/elementarytreat04atkigoog/page/n{leaf}/mode/1up"
     },
     {
@@ -1625,7 +1628,7 @@
   },
   {
    "id": "carpenter-mental-physiology-1876",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "C",
    "author": {
@@ -1669,7 +1672,7 @@
   },
   {
    "id": "beck-grundriss-1876",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "Be",
    "author": {
@@ -1707,7 +1710,7 @@
   },
   {
    "id": "beck-encyklopaedie-1877",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "Be",
    "author": {
@@ -1745,7 +1748,7 @@
   },
   {
    "id": "jourdain-notions-1877",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1875",
    "siglum": "J",
    "author": {
@@ -1814,6 +1817,131 @@
      "id": "+Z154119500",
      "url": "https://data.onb.ac.at/ABO/+Z154119500",
      "note": "ÖNB ABO record +Z154119500; not reached from the session"
+    }
+   ]
+  },
+  {
+   "id": "lockyer-astronomy-1876",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "Lo",
+   "author": {
+    "name": "Joseph Norman Lockyer",
+    "dates": "1836-1920"
+   },
+   "title": "Elementary lessons in astronomy",
+   "edition": "\"sixth edition\" on the scan's title page (a reprint of the 1868 text, revised)",
+   "year": 1876,
+   "place": "London",
+   "printer": "Macmillan and Co.",
+   "language": "en",
+   "region": "British Isles",
+   "tradition": {
+    "confession": "none stated",
+    "institution": "a school textbook in Macmillan's science class-books"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1 v9, clauses 5, 6, 7, 12 and 14(d)",
+    "window": "1860-1890",
+    "editions_in_window": 14,
+    "source": "The printing list in the 1888 New Edition (IA cu31924031321965): first edition 1868, reprinted 1870, 1871, 1873, 1874, 1876, 1877, 1879, 1881, a year the OCR loses, 1885, January and March 1886, New Edition 1888; with the 1889 printings at the IA, at least 14 in the window, counting the two 1886 printings once; a lower bound, 2026-12-15.",
+    "note": "Rival: John Herschel, Outlines of Astronomy (London: Longmans), at least 5 printings in the window found (the British column Bruce pencilled in); Lockyer leads by far. First edition 1868 (clause 12). Edition read: London 1876, the printing nearest the centre year with a complete scan. Field under clause 14(d): astronomy, since none of the physics courses gives the system of the world a section of its own."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "elementarylesso00unkngoog",
+     "url": "https://archive.org/details/elementarylesso00unkngoog",
+     "note": "London: Macmillan, 1876, 394 images; /page/n = page + 23 to p. 38, + 25 for pp. 47-54, + 29 for pp. 55-82, + 35 for pp. 108-111, + 37 from p. 118 (read from the running heads; checked on the images at pp. 37, 53, 64, 142)",
+     "link": "https://archive.org/details/elementarylesso00unkngoog/page/n{leaf}/mode/1up"
+    },
+    {
+     "repo": "IA",
+     "id": "cu31924031321965",
+     "url": "https://archive.org/details/cu31924031321965",
+     "note": "London: Macmillan, New Edition 1888, with the printing list"
+    }
+   ]
+  },
+  {
+   "id": "schoedler-buch-der-natur-1875",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "Sc",
+   "author": {
+    "name": "Friedrich Schoedler",
+    "dates": "1813-1884"
+   },
+   "title": "Das Buch der Natur, die Lehren der Physik, Astronomie, Chemie, Mineralogie, Geologie, Botanik, Physiologie und Zoologie umfassend. Erster Theil: Physik, Astronomie und Chemie",
+   "edition": "20., verb. Aufl.",
+   "year": 1875,
+   "place": "Braunschweig",
+   "printer": "Friedrich Vieweg und Sohn",
+   "language": "de",
+   "region": "Protestant German lands",
+   "tradition": {
+    "confession": "not stated; the author directed the Grand Ducal Hessian Realschule in Mainz",
+    "institution": "dedicated to Gymnasien, Real- and höhere Bürgerschulen (title page)"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1 v9, clauses 5, 6, 7, 12 and 14(d)",
+    "window": "1860-1890",
+    "editions_in_window": 9,
+    "source": "Europeana API (Bavarian State Library records), 2026-12-15: 12th ed. 1863, 14th 1865, 17th 1868, 18th 1871-1872, 19th 1874, 20th 1875, so at least the 12th to the 20th in the window; a lower bound.",
+    "note": "No separate school astronomy of the Protestant German lands was found with more than 3-4 printings in the window. First edition 1846 (clause 12: before the window, so the edition nearest the centre year is read). Its Part I covers physics too, so it may outcount Koppe for the Protestant German physics slot (a question for Bruce, not changed here). Field under clause 14(d): astronomy, as a part of a school natural science."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11313250",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11313250",
+     "note": "Braunschweig: Vieweg, 1875, 20th ed., Part I; title at canvas 7; canvas = page + 38 in the astronomy (checked on the images at pp. 224, 269, 308, 309, 310)",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11313250?page={canvas}"
+    }
+   ]
+  },
+  {
+   "id": "dufailly-cosmographie-1873",
+   "status": "candidate",
+   "snapshot": "1875",
+   "siglum": "Du",
+   "author": {
+    "name": "Dufailly",
+    "dates": "not checked; first name not checked"
+   },
+   "title": "Notes de cosmographie",
+   "edition": "8e éd.",
+   "year": 1873,
+   "place": "Paris",
+   "printer": "not checked",
+   "language": "fr",
+   "region": "France",
+   "tradition": {
+    "confession": "not checked",
+    "institution": "cosmography for the lycée course (not checked on the book)"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1 v9, clauses 5, 6, 12 and 14(d)",
+    "window": "1860-1890",
+    "editions_in_window": 9,
+    "source": "Gallica and Europeana records found in the first pass, 2026-12-15 (the 8th ed. 1873 and the 11th 1879 among them); at least 9 in the window, a lower bound. Not checked against the BnF catalogue, which this session cannot reach.",
+    "note": "Not read: Gallica, which holds the scans, shows this session a human check, and no other copy was found. The 8th edition (1873) is the scan nearest the centre year. The rivals among French cosmographies were not counted against the catalogue; a check for Bruce."
+   },
+   "scans": [
+    {
+     "repo": "Gallica",
+     "id": "bpt6k97632261",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k97632261",
+     "note": "8e éd., 1873; not opened from this session"
+    },
+    {
+     "repo": "Gallica",
+     "id": "bpt6k96399801",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k96399801",
+     "note": "11e éd., 1879; not opened from this session"
     }
    ]
   }
