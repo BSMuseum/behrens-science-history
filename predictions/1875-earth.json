@@ -1,0 +1,406 @@
+{
+ "entry": "1875-earth",
+ "made": {
+  "date": "2026-12-16",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (part)",
+  "claims/README.md (part)",
+  "data/questions.json",
+  "data/snapshots.json",
+  "data/texts.json (the 1875 texts)",
+  "docs/1875-candidates.md",
+  "predictions/1875-body.json (format)",
+  "To choose the texts (before predicting): the table of contents of Münch 1876 (MDZ canvases 17-22, OCR), giving the chemistry appendix's headings; the section headings of Koppe 1878 §§79-103 (MDZ canvases 132-165, OCR, first lines only) and his preface to the 14th edition (canvas 7); Internet Archive catalogue records for Roscoe, Fownes and Langlebert (titles and dates only). No passage on the topic was read."
+ ],
+ "texts": {
+  "La": "Langlebert's course (Paris: Delalain): its chemistry volume or natural history volume as companion parts of the course (clause 11), to be confirmed",
+  "K": "Koppe, Anfangsgründe der Physik, 14th ed. (Essen 1878), Zweite Abtheilung, chemical phenomena, §§79-103",
+  "Mu": "Münch, Lehrbuch der Physik, 3rd ed. (Freiburg 1876), Anhang: Die Grundlehren der Chemie",
+  "R": "Roscoe, Lessons in Elementary Chemistry (London: Macmillan), the British chemistry course, edition to be chosen"
+ },
+ "predictions": [
+  {
+   "question": "four-elements",
+   "text": "La",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "chemistry since Lavoisier counts some sixty simple bodies; earth, water and air are compounds or mixtures"
+  },
+  {
+   "question": "matter-principles",
+   "text": "La",
+   "stance": "holds",
+   "answer": "atoms",
+   "p": 0.75,
+   "why": "atomic weights and molecules are the frame of the 1870s chemistry lessons"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "school chemistry treats metals as elements without discussing transmutation; Roscoe's historical remarks may mention alchemy"
+  },
+  {
+   "question": "element-definition",
+   "text": "La",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.75,
+   "why": "an element is defined as a body that cannot be decomposed into others"
+  },
+  {
+   "question": "quicksilver-metal",
+   "text": "La",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.8,
+   "why": "mercury is listed among the metals (Münch's appendix and Roscoe certainly; Koppe's short section may not reach it)"
+  },
+  {
+   "question": "metal-composition",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "metals are elements, so the old question what they are made of gets no answer of its own; a new code 'element' may be needed instead"
+  },
+  {
+   "question": "divining-rod",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not a subject of 1870s school chemistry"
+  },
+  {
+   "question": "four-elements",
+   "text": "K",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "chemistry since Lavoisier counts some sixty simple bodies; earth, water and air are compounds or mixtures"
+  },
+  {
+   "question": "matter-principles",
+   "text": "K",
+   "stance": "holds",
+   "answer": "atoms",
+   "p": 0.75,
+   "why": "atomic weights and molecules are the frame of the 1870s chemistry lessons"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "school chemistry treats metals as elements without discussing transmutation; Roscoe's historical remarks may mention alchemy"
+  },
+  {
+   "question": "element-definition",
+   "text": "K",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.75,
+   "why": "an element is defined as a body that cannot be decomposed into others"
+  },
+  {
+   "question": "quicksilver-metal",
+   "text": "K",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "mercury is listed among the metals (Münch's appendix and Roscoe certainly; Koppe's short section may not reach it)"
+  },
+  {
+   "question": "metal-composition",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "metals are elements, so the old question what they are made of gets no answer of its own; a new code 'element' may be needed instead"
+  },
+  {
+   "question": "divining-rod",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not a subject of 1870s school chemistry"
+  },
+  {
+   "question": "four-elements",
+   "text": "Mu",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "chemistry since Lavoisier counts some sixty simple bodies; earth, water and air are compounds or mixtures"
+  },
+  {
+   "question": "matter-principles",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "atoms",
+   "p": 0.85,
+   "why": "atomic weights and molecules are the frame of the 1870s chemistry lessons"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "school chemistry treats metals as elements without discussing transmutation; Roscoe's historical remarks may mention alchemy"
+  },
+  {
+   "question": "element-definition",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.75,
+   "why": "an element is defined as a body that cannot be decomposed into others"
+  },
+  {
+   "question": "quicksilver-metal",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.8,
+   "why": "mercury is listed among the metals (Münch's appendix and Roscoe certainly; Koppe's short section may not reach it)"
+  },
+  {
+   "question": "metal-composition",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "metals are elements, so the old question what they are made of gets no answer of its own; a new code 'element' may be needed instead"
+  },
+  {
+   "question": "divining-rod",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not a subject of 1870s school chemistry"
+  },
+  {
+   "question": "four-elements",
+   "text": "R",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "chemistry since Lavoisier counts some sixty simple bodies; earth, water and air are compounds or mixtures"
+  },
+  {
+   "question": "matter-principles",
+   "text": "R",
+   "stance": "holds",
+   "answer": "atoms",
+   "p": 0.85,
+   "why": "atomic weights and molecules are the frame of the 1870s chemistry lessons"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.45,
+   "why": "school chemistry treats metals as elements without discussing transmutation; Roscoe's historical remarks may mention alchemy"
+  },
+  {
+   "question": "element-definition",
+   "text": "R",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.75,
+   "why": "an element is defined as a body that cannot be decomposed into others"
+  },
+  {
+   "question": "quicksilver-metal",
+   "text": "R",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.8,
+   "why": "mercury is listed among the metals (Münch's appendix and Roscoe certainly; Koppe's short section may not reach it)"
+  },
+  {
+   "question": "metal-composition",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "metals are elements, so the old question what they are made of gets no answer of its own; a new code 'element' may be needed instead"
+  },
+  {
+   "question": "divining-rod",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not a subject of 1870s school chemistry"
+  },
+  {
+   "question": "platina",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "new-metal",
+   "p": 0.7,
+   "why": "platinum is treated as a noble metal among the elements"
+  },
+  {
+   "question": "platina",
+   "text": "R",
+   "stance": "holds",
+   "answer": "new-metal",
+   "p": 0.7,
+   "why": "platinum is treated as a noble metal among the elements"
+  },
+  {
+   "question": "platina",
+   "text": "La",
+   "stance": "holds",
+   "answer": "new-metal",
+   "p": 0.55,
+   "why": "platinum is treated as a noble metal among the elements"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "La",
+   "stance": "holds",
+   "answer": "several",
+   "p": 0.65,
+   "why": "lime, magnesia, alumina and silica are distinct; the earths are oxides of metals since Davy"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "K",
+   "stance": "holds",
+   "answer": "several",
+   "p": 0.5,
+   "why": "lime, magnesia, alumina and silica are distinct; the earths are oxides of metals since Davy"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "several",
+   "p": 0.65,
+   "why": "lime, magnesia, alumina and silica are distinct; the earths are oxides of metals since Davy"
+  },
+  {
+   "question": "earth-kinds",
+   "text": "R",
+   "stance": "holds",
+   "answer": "several",
+   "p": 0.65,
+   "why": "lime, magnesia, alumina and silica are distinct; the earths are oxides of metals since Davy"
+  },
+  {
+   "question": "element-change",
+   "text": "R",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the elements are unchangeable in chemistry; may be said against the alchemists"
+  },
+  {
+   "question": "element-change",
+   "text": "La",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the elements are unchangeable in chemistry; may be said against the alchemists"
+  },
+  {
+   "question": "calx-reduction",
+   "text": "R",
+   "stance": "rejects",
+   "answer": "restore-phlogiston",
+   "p": 0.55,
+   "why": "Roscoe explains reduction as removal of oxygen and may name phlogiston historically"
+  },
+  {
+   "question": "calx-reduction",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Münch's appendix is too short to speak of reduction in these terms"
+  },
+  {
+   "question": "minerals-forming",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "chemistry lessons leave the formation of minerals to geology"
+  },
+  {
+   "question": "minerals-forming",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "short chemistry appendix"
+  },
+  {
+   "question": "metals-origin",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "a physics course's chemical section does not ask how ores form"
+  },
+  {
+   "question": "metals-origin",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "short chemistry appendix"
+  },
+  {
+   "question": "chemistry-use",
+   "text": "K",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "Koppe opens by distinguishing physics and chemistry and includes chemical phenomena"
+  },
+  {
+   "question": "salt-nature",
+   "text": "R",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "salts are defined as acid and base, so the old answer codes do not fit; a new code may be needed"
+  }
+ ],
+ "expected": [
+  {
+   "text": "All four count the metals as elements, simple bodies that chemistry cannot decompose",
+   "p": 0.8
+  },
+  {
+   "text": "All four that treat combustion explain it as combination with oxygen, and none teaches phlogiston as true",
+   "p": 0.85
+  },
+  {
+   "text": "The texts divide the elements into metals and metalloids (non-metals)",
+   "p": 0.8
+  },
+  {
+   "text": "Salts are explained as compounds of an acid with a base (or acid with hydrogen replaced by a metal)",
+   "p": 0.75
+  },
+  {
+   "text": "The earths (lime, magnesia, alumina) are taught as oxides of metals",
+   "p": 0.65
+  },
+  {
+   "text": "Atomic weights and valence (Werthigkeit, atomicity) appear in at least three of the four texts",
+   "p": 0.75
+  },
+  {
+   "text": "Langlebert (France) uses equivalent notation rather than atomic notation",
+   "p": 0.5
+  },
+  {
+   "text": "No text treats the formation of ores or the growth of minerals; the topic has become chemistry of the elements, with mineralogy left to natural history",
+   "p": 0.6
+  },
+  {
+   "text": "The entry needs new questions: how many elements there are, how metals differ from non-metals, what a salt is in acid-base terms",
+   "p": 0.7
+  }
+ ]
+}
