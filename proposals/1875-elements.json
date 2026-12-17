@@ -157,16 +157,16 @@
    "1875-elements:common"
   ],
   "elements-distinguished": [
-   "1875-elements:dispute"
+   "1875-elements:common"
   ],
   "water-composition": [
    "1875-elements:common"
   ],
   "matter-conserved": [
-   "1875-elements:dispute"
+   "1875-elements:common"
   ],
   "divisibility": [
-   "1875-elements:dispute"
+   "1875-elements:common"
   ],
   "four-elements": [
    "1875-elements:place"
@@ -178,13 +178,13 @@
    "1875-elements:place"
   ],
   "element-change": [
-   "1875-elements:dispute"
+   "1875-elements:place"
   ],
   "chemical-principles": [
-   "1875-elements:dispute"
+   "1875-elements:place"
   ],
   "gold-making": [
-   "1875-elements:dispute"
+   "1875-elements:place"
   ]
  },
  "texts": [
@@ -225,7 +225,49 @@
      "link": "https://archive.org/details/lessonsinelement00rosc/page/n{n}/mode/1up"
     }
    ]
+  },
+  {
+   "id": "langlebert-chimie-1879",
+   "status": "chosen",
+   "snapshot": "1875",
+   "siglum": "La",
+   "author": {
+    "name": "Jean Langlebert",
+    "dates_checked": false,
+    "note": "BnF's catalogue identifies 'J. Langlebert' as Edmond-Jean-Joseph Langlebert (1817-1894); not checked against the title page."
+   },
+   "title": "Chimie",
+   "edition": "30e édition",
+   "year": 1879,
+   "place": "Paris",
+   "printer": "Delalain frères (Maison Jules Delalain et fils)",
+   "language": "fr",
+   "region": "France",
+   "tradition": {
+    "confession": "none stated",
+    "institution": "lycée course for the baccalauréat ès sciences (Delalain's 'Cours complet' manuals)"
+   },
+   "genre": "manual",
+   "selection": {
+    "rule": "R1 v9, clauses 3, 4, 5 and 14(d)",
+    "window": "1860-1890",
+    "source": "Gallica records, 2026-12-17: 30e éd. 1879 (bpt6k2023106), 34e éd. 1882 (a supplement, bpt6k34125250), 39e éd. 1887 (bpt6k5516153t), 44e-45e éd. 1893-1894 in atomic notation (bpt6k5510597h); at least ten editions in the window (the 30th of 1879 to the 39th of 1887 alone), a lower bound.",
+    "note": "The chemistry of the same Delalain series whose Physique is France's physics text. Under clause 14(d) the elements topic takes the region's most-reprinted qualifying text that treats it in a section of its own; French rivals (e.g. Troost's Précis de chimie) were not counted in this session. The 1893 edition announces the atomic notation, so the editions read for c. 1875 presumably use equivalents.",
+    "editions_in_window": 10
+   },
+   "scans": [
+    {
+     "repo": "Gallica",
+     "id": "bpt6k2023106",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106",
+     "note": "30e édition (Paris: Delalain, 1879), XVI, 480 pp.; Gallica view f = page + 14 throughout (from the page labels of the IIIF manifest, 2026-12-17). Not read: Gallica refused the session after the manifest was read.",
+     "link": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f{view}.item"
+    }
+   ]
   }
  ],
- "notes": "WORK IN PROGRESS: Münch and Koppe read; Langlebert and Roscoe still to read, so the question list, drawn_from parts and texts are provisional. elements-decomposable is proposed identically in PR 107 (proposals/1875-earth.json); the merge pass keeps one copy and merges drawn_from. The other fields (snapshot, home, page_title) are added when the entry is finished."
+ "notes": "Roscoe's text record (roscoe-lessons-1873) and the question elements-decomposable are proposed identically in PR 107 (proposals/1875-earth.json); the merge pass keeps one copy of each and merges drawn_from. langlebert-chimie-1879 is new: France's text for this topic, identified but not read.",
+ "page_title": "The Chemical Elements and Atoms c. 1875",
+ "home": "Add the elements row after energy in the 1875 home view, once PRs 105-111 are on main: 'The chemical elements and atoms' (#elements), three of four texts (Langlebert's Chimie not read); update the status line to 17 of 17 topics.",
+ "snapshot": "data/snapshots.json, 1875, topic elements: status 'published <merge date> (site c. 1875, #elements), from three of four texts (Langlebert's Chimie not read)'; add topic_texts for elements: Roscoe (British Isles, roscoe-lessons-1873), Koppe (Protestant German lands), Münch (Catholic German lands), Langlebert's Chimie (France, langlebert-chimie-1879), under clause 14(d) since the British and French physics courses have no chemistry. If PR 107 is merged first, keep its Roscoe text record and drop this one."
 }

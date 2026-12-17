@@ -20,12 +20,16 @@
    "by": null,
    "date": null
   },
-  "coverage": "WORK IN PROGRESS (2 of 4 texts read). Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie (pp. 309-328), read through in the OCR; from the images at pp. 309, 314 and 315. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 124, 125, 127, 154 and 155. Langlebert and Roscoe not yet read.",
+  "coverage": "Three of the four texts read. Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie (pp. 309-328), read through in the OCR, with the introduction on molecules and atoms (p. 3) and the conservation of force and matter (p. 246); from the images at pp. 246, 309, 314 and 315. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 124, 125, 127, 154 and 155. Roscoe, Lessons in Elementary Chemistry, new ed. (London: Macmillan, 1873; IA lessonsinelement00rosc, /page/n = page + 13): Lessons I (pp. 1-10), II (pp. 15-16), VI on Dalton's atomic theory and combining volumes (pp. 58-61), X on molecules (p. 105) and XVI on atoms, molecules and quantivalence (pp. 168-172), with the classes of the metals (pp. 182-183); from the machine-read text, with the images at pp. 3, 60 and 169. Langlebert, Chimie, 30th ed. (Paris: Delalain, 1879; Gallica bpt6k2023106): not read. It was found on Gallica in this session, but Gallica then refused the session's browser, so France is recorded as not read on every question. Not coded: the non-metals and metals one by one, nomenclature and notation, acids, bases and salts (the earth entry takes the salts), and organic chemistry.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-17",
    "by": "Claude Opus 5.5 (same session; not independent)",
    "result": "Every quotation was transcribed from the page image; none rests on OCR."
+  },
+  "rests_on": {
+   "date": "2026-12-17",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
   }
  },
  "texts": {
@@ -40,6 +44,10 @@
   "R": {
    "text": "roscoe-lessons-1873",
    "parts": "Lessons I (pp. 1-10), II (pp. 15-16), IV (p. 38), VI (pp. 58-61), X (p. 105), XVI (pp. 168-172) and XVII (pp. 176, 182-183); IA lessonsinelement00rosc, /page/n = page + 13 (from the scan's page-number list), checked on the images at pp. 3, 60 and 169"
+  },
+  "La": {
+   "text": "langlebert-chimie-1879",
+   "parts": "not read (Gallica refused the session); Gallica bpt6k2023106, view f = page + 14 throughout (from the page labels of Gallica's IIIF manifest, read 2026-12-17)"
   }
  },
  "placement": [
@@ -149,7 +157,15 @@
     "orig": "Die kleinsten Theile eines Körpers, welche in eine Verbindung eintreten können, heißen Atome, die kleinsten Theile, welche für sich bestehen können, Molecüle",
     "translation": "The smallest parts of a body which can enter into a compound are called atoms, the smallest parts which can exist by themselves, molecules",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-body-028",
+     "kind": "premise",
+     "detail": "atoms and molecules are defined with 's. Einl. B, 3', the introduction's molecules and atoms (p. 314)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-003",
@@ -220,6 +236,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=332",
      "read_from": "ocr",
      "section": "Anhang 3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-002",
+     "kind": "premise",
+     "detail": "compounds are written as atoms joined, the symbol standing each time for one atom (Anhang 7 h, p. 315)",
+     "basis": "page"
     }
    ]
   },
@@ -293,7 +317,21 @@
     "orig": "so muß man annehmen, daß bei gleichem Drucke und gleicher Temperatur gleiche Volumina gleich viel Molecüle und bei einfachen Gasen auch gleich viel Atome enthalten",
     "translation": "so one must assume that at equal pressure and equal temperature equal volumes contain equally many molecules, and in simple gases also equally many atoms",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-air-011",
+     "kind": "premise",
+     "detail": "'Da nun alle Gase ... gleiche Veränderungen des Volumens erleiden (Mariotte'sches und Gay-Lussac'sches Gesetz s. I, D, 9 und II, D, 8), so muß man annehmen' (p. 314)",
+     "basis": "page"
+    },
+    {
+     "claim": "1875-air-030",
+     "kind": "premise",
+     "detail": "the same sentence cites Gay-Lussac's law of expansion by heat, II, D, 8 (p. 314)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-009",
@@ -319,7 +357,15 @@
     "orig": "Eine wichtigere Eintheilung der Elemente als die oben angegebene in Metalloide und Metalle ergibt sich aus ihrem Verhalten zum Wasserstoff, welchen man als Normalelement annimmt",
     "translation": "A more important division of the elements than the one given above into metalloids and metals follows from their behaviour towards hydrogen, which is taken as the standard element",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-002",
+     "kind": "premise",
+     "detail": "valence is the number of hydrogen atoms one atom binds (Anhang 7 f, p. 315)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-010",
@@ -327,7 +373,7 @@
    "text": "Mu",
    "answer": "atomic-weight",
    "stance": "leans",
-   "part": "dispute",
+   "part": "common",
    "statement": "The atoms of the different elements have different relative weights, found from the specific gravities of the simple gases, and the elements differ in valence; he gives no account of what makes an element the element it is.",
    "confidence": {
     "level": "asserted"
@@ -344,6 +390,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
      "read_from": "image",
      "section": "Anhang 7 f"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-008",
+     "kind": "premise",
+     "detail": "'Hieraus folgt, daß die Gewichte der Atome sich wie die specifischen Gewichte der einfachen Gase verhalten' (p. 314)",
+     "basis": "page"
     }
    ]
   },
@@ -373,7 +427,7 @@
    "text": "Mu",
    "answer": "yes",
    "stance": "holds",
-   "part": "dispute",
+   "part": "common",
    "statement": "In the household of nature no force can be lost any more than matter can be destroyed (end of the doctrine of heat); in the chemistry, the weight of a body formed by oxidation equals the sum of the weights of the body and the oxygen.",
    "confidence": {
     "level": "asserted"
@@ -405,7 +459,7 @@
    "text": "Mu",
    "answer": "ends-in-atoms",
    "stance": "leans",
-   "part": "dispute",
+   "part": "common",
    "statement": "Divisibility goes beyond the limits of the senses; the smallest aggregate parts, thought of as indivisible, are molecules, and their parts atoms (introduction); the appendix makes atoms the smallest parts that enter a compound, without asking whether they can be divided further.",
    "confidence": {
     "level": "asserted"
@@ -451,7 +505,7 @@
    "text": "Mu",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -477,7 +531,7 @@
    "text": "Mu",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -503,7 +557,7 @@
    "text": "Mu",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -529,7 +583,7 @@
    "text": "Mu",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -555,7 +609,7 @@
    "text": "Mu",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -659,7 +713,21 @@
     "orig": "Weiter nimmt die Hypothese an, daß jene Atome verschiedenes Gewicht besitzen",
     "translation": "The hypothesis further assumes that those atoms have different weights",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-027",
+     "kind": "premise",
+     "detail": "the fixed and multiple proportions lead to the atomic hypothesis, which is set up to explain them (§§80-81)",
+     "basis": "page"
+    },
+    {
+     "claim": "1875-body-031",
+     "kind": "premise",
+     "detail": "the molecule is the least part that cannot be divided further mechanically, 'vgl. §. 9' (p. 127)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-023",
@@ -730,6 +798,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
      "read_from": "image",
      "section": "§81"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'nach dieser Hypothese' bodies combine only atom with atom (p. 127)",
+     "basis": "page"
     }
    ]
   },
@@ -847,6 +923,14 @@
      "read_from": "ocr",
      "section": "§88"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "valence is counted in atoms of hydrogen bound by one atom (§89)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -855,7 +939,7 @@
    "text": "K",
    "answer": "atomic-weight",
    "stance": "leans",
-   "part": "dispute",
+   "part": "common",
    "statement": "The atomic hypothesis assumes that the atoms of the different elements differ in weight, which gives their atomic weights; the division of the elements into metals and metalloids is kept only as the traditional one, with no sharp line between them.",
    "confidence": {
     "level": "probable",
@@ -881,7 +965,15 @@
     "orig": "Weiter nimmt die Hypothese an, daß jene Atome verschiedenes Gewicht besitzen",
     "translation": "The hypothesis further assumes that those atoms have different weights",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'Weiter nimmt die Hypothese an' that the atoms differ in weight (p. 127)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-031",
@@ -912,7 +1004,7 @@
    "text": "K",
    "answer": "yes",
    "stance": "holds",
-   "part": "dispute",
+   "part": "common",
    "statement": "Lavoisier's work overturned Stahl's mistaken phlogiston theory and established the principle of the conservation of matter, which is the foundation of scientific chemistry.",
    "confidence": {
     "level": "asserted"
@@ -936,7 +1028,7 @@
    "text": "K",
    "answer": "ends-in-atoms",
    "stance": "leans",
-   "part": "dispute",
+   "part": "common",
    "statement": "Matter is divisible without end mathematically, but experience so far has led to the assumption that it is made of smallest parts that no force the Creator put into nature divides further.",
    "confidence": {
     "level": "probable",
@@ -956,7 +1048,15 @@
     "orig": "Die bisherigen Erfahrungen haben zu der Annahme geführt, daß die Materie aus kleinsten Theilen besteht, welche durch keine Thätigkeit der Kräfte, die der Schöpfer in die Natur gelegt hat, in noch kleinere Theile zerlegt werden.",
     "translation": "Experience so far has led to the assumption that matter consists of smallest parts which are not split into still smaller parts by any action of the forces that the Creator has put into nature.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'Wir fassen hiernach unser Wissen über die empirische Theilbarkeit ... zusammen' after the atomic hypothesis (p. 155)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-034",
@@ -1039,7 +1139,7 @@
    "text": "K",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -1065,7 +1165,7 @@
    "text": "K",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -1091,7 +1191,7 @@
    "text": "K",
    "answer": null,
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
    "confidence": {
     "level": "asserted"
@@ -1199,6 +1299,14 @@
      "name": "Dalton",
      "role": "authority"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-047",
+     "kind": "premise",
+     "detail": "'In order to explain this fact we assume that all matter is made up of very small particles' (p. 168); Dalton's theory answers why elements combine only in multiples (p. 59)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1276,6 +1384,14 @@
      "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
      "read_from": "ocr",
      "section": "Lesson I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "chemical compounds are formed by the approximation of unlike atoms (p. 168)",
+     "basis": "page"
     }
    ]
   },
@@ -1369,7 +1485,15 @@
     "orig": "Hence it follows that the same volumes of different gases simple as well as compound always contain the same number of molecules, and this explains the well-known fact that all gaseous bodies obey the same law of expansion by heat, and of alteration of volume by pressure.",
     "translation": "Hence it follows that the same volumes of different gases simple as well as compound always contain the same number of molecules, and this explains the well-known fact that all gaseous bodies obey the same law of expansion by heat, and of alteration of volume by pressure.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "'Hence it follows' from the molecule of every gas occupying the space of two parts of hydrogen, a molecular account (pp. 105, 169)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-049",
@@ -1401,6 +1525,14 @@
      "read_from": "ocr",
      "section": "Lesson XVI"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "quantivalence is counted in atoms of hydrogen combined with one atom (pp. 171-172)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1409,7 +1541,7 @@
    "text": "R",
    "answer": "atomic-weight",
    "stance": "leans",
-   "part": "dispute",
+   "part": "common",
    "statement": "On the atomic theory the atoms of the different elements differ in weight, their relative weights given by the combining weights, and the atom of each element differs essentially from every other; in a natural group, as the alkali metals, the middle member's atomic weight is the mean of the other two.",
    "confidence": {
     "level": "asserted"
@@ -1432,6 +1564,14 @@
      "url": "https://archive.org/details/lessonsinelement00rosc/page/n196/mode/1up",
      "read_from": "ocr",
      "section": "Lesson XVII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "on Dalton's supposition the atoms differ in weight as the combining weights (p. 59)",
+     "basis": "page"
     }
    ]
   },
@@ -1499,7 +1639,7 @@
    "text": "R",
    "answer": "ends-in-atoms",
    "stance": "leans",
-   "part": "dispute",
+   "part": "common",
    "statement": "Dalton's supposition, which he adopts, is that matter is made of small indivisible portions, atoms; the atoms are chemically indivisible and the molecules mechanically indivisible.",
    "confidence": {
     "level": "asserted"
@@ -1523,6 +1663,14 @@
      "read_from": "ocr",
      "section": "Lesson XVI"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "the atoms are Dalton's indivisible portions (p. 59), chemically indivisible (p. 168)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1532,7 +1680,7 @@
    "answer": "yes",
    "stance": "leans",
    "part": "dispute",
-   "statement": "Whether any body now termed elementary may yet be split by more powerful means cannot be answered with certainty, but judging from precedent it is possible or even likely, as Davy showed potash and soda to be compounds in 1807.",
+   "statement": "Whether any body now termed elementary may yet be split by more powerful means cannot be answered with certainty, but judging from precedent it is possible or even likely, as Davy showed potash and soda to be compounds in 1808.",
    "confidence": {
     "level": "probable"
    },
@@ -1554,6 +1702,14 @@
     {
      "name": "Davy",
      "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-041",
+     "kind": "premise",
+     "detail": "the elements are only the bodies not yet split, so stronger means may split some, as potash and soda (pp. 9-10)",
+     "basis": "page"
     }
    ]
   },
@@ -1588,7 +1744,7 @@
    "question": "four-elements",
    "text": "R",
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
    "cites": [
     {
@@ -1610,7 +1766,7 @@
    "question": "metal-transmutation",
    "text": "R",
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
    "cites": [
     {
@@ -1632,7 +1788,7 @@
    "question": "gold-making",
    "text": "R",
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
    "cites": [
     {
@@ -1654,7 +1810,7 @@
    "question": "element-change",
    "text": "R",
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
    "cites": [
     {
@@ -1676,7 +1832,7 @@
    "question": "chemical-principles",
    "text": "R",
    "stance": "not_found",
-   "part": "dispute",
+   "part": "place",
    "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
    "cites": [
     {
@@ -1692,6 +1848,166 @@
      "section": "Lesson XVII"
     }
    ]
+  },
+  {
+   "id": "1875-elements-061",
+   "question": "element-definition",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-062",
+   "question": "matter-principles",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-063",
+   "question": "atoms-established",
+   "text": "La",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-064",
+   "question": "mixture-nature",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-065",
+   "question": "elements-in-mixt",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-066",
+   "question": "combination-cause",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-067",
+   "question": "combining-proportions",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-068",
+   "question": "gas-volumes",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-069",
+   "question": "combining-capacity",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-070",
+   "question": "elements-distinguished",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-071",
+   "question": "water-composition",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-072",
+   "question": "matter-conserved",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-073",
+   "question": "divisibility",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-074",
+   "question": "chemistry-use",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-075",
+   "question": "four-elements",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-076",
+   "question": "element-change",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-077",
+   "question": "metal-transmutation",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-078",
+   "question": "chemical-principles",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-079",
+   "question": "gold-making",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+  },
+  {
+   "id": "1875-elements-080",
+   "question": "elements-decomposable",
+   "text": "La",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
   }
  ]
 }
