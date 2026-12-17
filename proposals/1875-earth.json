@@ -43,7 +43,8 @@
         }
       ],
       "drawn_from": [
-        "1875-earth:dispute"
+        "1875-earth:dispute",
+        "1875-earth:open"
       ]
     }
   ],
@@ -82,6 +83,10 @@
       {
         "code": "aqueous-deposit",
         "label": "Laid down from water: ore filling cracks in the rock (veins), or deposited from solution in sedimentary beds"
+      },
+      {
+        "code": "igneous-injection",
+        "label": "Of igneous origin: the metallic matter was injected into the veins from below, like the granite, porphyry and basalt that fill other veins"
       }
     ]
   },
@@ -95,10 +100,13 @@
     "metal-definition": [
       "1875-earth:common"
     ],
+    "matter-principles": [
+      "1875-earth:common"
+    ],
     "earth-kinds": [
       "1875-earth:common"
     ],
-    "metals-fire": [
+    "earths-origin": [
       "1875-earth:common"
     ],
     "calx-reduction": [
@@ -107,20 +115,77 @@
     "quicksilver-metal": [
       "1875-earth:common"
     ],
+    "quicksilver-solid": [
+      "1875-earth:common"
+    ],
     "platina": [
       "1875-earth:common"
     ],
     "salt-nature": [
       "1875-earth:common"
     ],
-    "earths-origin": [
+    "metals-fire": [
       "1875-earth:dispute"
     ],
     "metals-origin": [
+      "1875-earth:dispute",
+      "1875-earth:open"
+    ],
+    "minerals-forming": [
       "1875-earth:dispute"
+    ],
+    "four-elements": [
+      "1875-earth:place"
+    ],
+    "gold-making": [
+      "1875-earth:place"
+    ],
+    "chemistry-use": [
+      "1875-earth:place"
+    ],
+    "minerals-grow": [
+      "1875-earth:place"
     ]
   },
   "texts": [
+    {
+      "id": "langlebert-histoire-naturelle-1875",
+      "status": "read",
+      "snapshot": "1875",
+      "siglum": "La",
+      "author": {
+        "name": "Jean Langlebert",
+        "dates_checked": false
+      },
+      "title": "Manuel d'histoire naturelle",
+      "edition": "vingt-septième édition (title page, IA manueldhistoiren00languoft)",
+      "year": 1875,
+      "place": "Paris",
+      "printer": "Imprimerie et librairie classiques de Jules Delalain et fils",
+      "language": "fr",
+      "region": "France",
+      "tradition": {
+        "confession": "none stated",
+        "institution": "lycée course for the baccalauréat ès sciences (Delalain's Manuel du baccalauréat ès sciences, eighth part)"
+      },
+      "genre": "manual",
+      "selection": {
+        "rule": "R1 v9, clause 11 (companion volume of langlebert-physique-1885, the France text of the snapshot) with clause 14(d); proposed 2026-12-17, decision for Bruce",
+        "window": "1860-1890",
+        "editions_in_window": null,
+        "source": "edition numbers printed in the series lists: the 1875 natural history is the 27th edition; the series list in the 1885 Physique (Gallica bpt6k54066909, from the OCR) gives the natural history as what reads as the 48th edition. The BnF catalogue could not be reached from this session, so no printing count was taken.",
+        "note": "Clause 11: the series list printed in this volume makes it the eighth part of Langlebert and Catalan's Manuel du baccalauréat ès sciences, whose sixth part is Langlebert's Physique (the snapshot's France text) and seventh his Chimie (24th edition in the same list). The Chimie would be the companion for the chemical questions of this topic, but no scan of a French printing was found at the Internet Archive (only a Mexican Spanish edition of 1902, qumicanotacinat00langgoog, in atomic notation), and Gallica and the BnF catalogue could not be reached. The natural history treats the mineral kingdom (§§1-4) and geology, with veins and a summary of the useful mineral substances, in sections of its own, so it fills France's cell for the parts of the topic it treats; the chemical questions are 'not found' for France. If a Gallica scan of the Chimie printed near 1875 can be read, it should be added for those questions (decision for Bruce)."
+      },
+      "scans": [
+        {
+          "repo": "IA",
+          "id": "manueldhistoiren00languoft",
+          "url": "https://archive.org/details/manueldhistoiren00languoft",
+          "note": "Paris: Jules Delalain et fils, 1875, 27e édition (University of Toronto copy); /page/n = page + 17 (checked on the images at pp. 2, 3, 4, 412, 413, 415, 416, 427, 428 and 429)",
+          "link": "https://archive.org/details/manueldhistoiren00languoft/page/n{n}/mode/1up"
+        }
+      ]
+    },
     {
       "id": "roscoe-lessons-1873",
       "status": "read",
@@ -160,10 +225,10 @@
       ]
     }
   ],
-  "texts_notes": "WORK IN PROGRESS: to be completed when Langlebert is read. muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 throughout the chemistry appendix (canvas 331 is p. 309, 350 is p. 328); koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 133 is p. 125, 164 is p. 156).",
-  "snapshot": "1875 topic earth: status 'published <merge date>'; topic_texts entry to be written when the Langlebert and Roscoe texts are settled (clause 14d: chemistry and mineralogy).",
+  "texts_notes": "langlebert-histoire-naturelle-1875 IA manueldhistoiren00languoft /page/n = page + 17 (n20 is p. 3, n432 p. 415, n446 p. 429). roscoe-lessons-1873 IA lessonsinelement00rosc /page/n = page + 13 throughout (pp. 5-277). muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 throughout the chemistry appendix (canvas 331 is p. 309, 350 is p. 328); koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 133 is p. 125, 164 is p. 156).",
+  "snapshot": "1875 topic earth: status 'published <merge date>'; add a topic_texts entry: \"earth\": {\"British Isles\": \"roscoe-lessons-1873\", \"Protestant German lands\": \"koppe-anfangsgruende-1878\", \"Catholic German lands\": \"muench-lehrbuch-1876\", \"France\": \"langlebert-histoire-naturelle-1875\", \"field\": {\"British Isles\": \"chemistry\", \"Protestant German lands\": \"physics (chemical section)\", \"Catholic German lands\": \"physics (chemistry appendix)\", \"France\": \"natural history (mineral kingdom and geology)\"}, \"note\": \"R1 clause 14(d): Koppe and Münch treat chemistry in sections of their own physics; Ganot's physics has none, so Britain takes its most-reprinted school chemistry (Roscoe); Langlebert's physics leaves chemistry and minerals to other parts of the same series, and his natural history is read under clause 11, his Chimie having no reachable scan (the chemical questions are 'not found' for France).\"}",
   "home": "Add the earth row after magnet in the 1875 home view, once the heat to magnet entries (PRs 103-106) are on main.",
   "page_title": "Earth and the Bodies Drawn from It c. 1875",
   "cites": "",
-  "notes": "Work in progress, 3 of 4 texts read (Münch, Koppe, Roscoe). The drawn_from parts are provisional until the entry page is written. Roscoe (R) is the British text under clause 14(d), in place of Ganot, whose physics has no section on the topic (to be confirmed by the finishing session); the topic_texts entry for 1875-earth should name him."
+  "notes": "Roscoe (R) is the British text under clause 14(d), in place of Ganot, whose physics has no section on the earths, metals or salts; the topic_texts entry for 1875-earth should name him. Langlebert (La) is read from his Manuel d'histoire naturelle (27th ed., Paris 1875) under clause 11, because no French printing of his Chimie could be reached; his column is 'not found' on the chemical questions, and a session that can reach a French Chimie of 1860-1890 could replace those claims. Both choices are for Bruce. Cross-topic rests_on: Koppe's atoms (1875-earth-031) rest on his divisibility of matter (1875-body-031). New code igneous-injection under metals-origin; new questions earths-nature and elements-decomposable."
 }
