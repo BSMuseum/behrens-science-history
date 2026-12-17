@@ -1,0 +1,428 @@
+{
+  "entry": "1875-globe",
+  "made": {
+    "date": "2026-12-17",
+    "by": "Claude Opus 5.5"
+  },
+  "read_before": [
+    "CONTRIBUTING.md",
+    "docs/charter.md (part)",
+    "claims/README.md (part)",
+    "data/questions.json",
+    "data/snapshots.json",
+    "data/texts.json",
+    "docs/1875-candidates.md",
+    "claims/1775-globe.json",
+    "claims/1875-world.json",
+    "claims/1875-earth.json and proposals/1875-earth.json on the open branch entry/1875-earth (PR 107), with the descriptions of PRs 107 and 108",
+    "catalogue records only for the texts chosen (Internet Archive and Europeana search results, MDZ manifests); the publisher's list in the front matter of Page 1877 (IA OCR, first 3,000 characters, searched for edition statements), not the text itself"
+  ],
+  "predictions": [
+    {
+      "question": "earth-figure",
+      "text": "Mu",
+      "stance": "holds",
+      "answer": "flattened-at-poles",
+      "p": 0.95,
+      "why": "his mathematical geography already gives the spheroid (1875-world-029)"
+    },
+    {
+      "question": "earth-figure",
+      "text": "La",
+      "stance": "holds",
+      "answer": "flattened-at-poles",
+      "p": 0.6,
+      "why": "a natural history's geology may open with the figure and size of the globe"
+    },
+    {
+      "question": "earth-figure",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "flattened-at-poles",
+      "p": 0.6,
+      "why": "an introductory geology usually opens on the earth as a planet"
+    },
+    {
+      "question": "earth-figure",
+      "text": "Sc",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "the figure is in Schoedler's Part I astronomy, not the geology of Part II"
+    },
+    {
+      "question": "central-fire",
+      "text": "La",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.8,
+      "why": "French manuals of the period teach chaleur centrale and a molten interior"
+    },
+    {
+      "question": "central-fire",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.8,
+      "why": "German school geology teaches the fire-fluid interior"
+    },
+    {
+      "question": "central-fire",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.7,
+      "why": "Page writes of the igneous or heated interior; may hedge with Thomson's rigidity"
+    },
+    {
+      "question": "central-fire",
+      "text": "Mu",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "physics and mathematical geography rarely raise the inside of the earth"
+    },
+    {
+      "question": "volcano-cause",
+      "text": "La",
+      "stance": "holds",
+      "answer": "central-fire",
+      "p": 0.75,
+      "why": "volcanoes as vents of the molten interior"
+    },
+    {
+      "question": "volcano-cause",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "central-fire",
+      "p": 0.7,
+      "why": "volcanoes as the reaction of the interior on the crust"
+    },
+    {
+      "question": "volcano-cause",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "central-fire",
+      "p": 0.55,
+      "why": "internal heat with water and steam; may give a chemical theory as well"
+    },
+    {
+      "question": "volcano-cause",
+      "text": "Mu",
+      "stance": "not_taken_up",
+      "p": 0.75,
+      "why": "not in a physics course"
+    },
+    {
+      "question": "earthquakes-cause",
+      "text": "La",
+      "stance": "holds",
+      "answer": "underground-fires",
+      "p": 0.5,
+      "why": "tied to volcanic action of the interior"
+    },
+    {
+      "question": "earthquakes-cause",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "underground-fires",
+      "p": 0.5,
+      "why": "tied to volcanic action; collapse of caverns as a second cause"
+    },
+    {
+      "question": "earthquakes-cause",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "underground-fires",
+      "p": 0.5,
+      "why": "volcanic agency"
+    },
+    {
+      "question": "earthquakes-cause",
+      "text": "Mu",
+      "stance": "not_taken_up",
+      "p": 0.75,
+      "why": "not in a physics course"
+    },
+    {
+      "question": "mountains-origin",
+      "text": "La",
+      "stance": "holds",
+      "answer": "raised-by-fire",
+      "p": 0.7,
+      "why": "Élie de Beaumont's upheavals taught in France"
+    },
+    {
+      "question": "mountains-origin",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "raised-by-fire",
+      "p": 0.7,
+      "why": "Hebungstheorie of Buch and Humboldt"
+    },
+    {
+      "question": "mountains-origin",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "raised-by-fire",
+      "p": 0.6,
+      "why": "elevation by subterranean forces, with denudation"
+    },
+    {
+      "question": "mountains-origin",
+      "text": "Mu",
+      "stance": "not_taken_up",
+      "p": 0.8,
+      "why": "not in a physics course"
+    },
+    {
+      "question": "shells-on-mountains",
+      "text": "La",
+      "stance": "holds",
+      "answer": "land-was-sea",
+      "p": 0.7,
+      "why": "strata laid down in former seas and since raised"
+    },
+    {
+      "question": "shells-on-mountains",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "land-was-sea",
+      "p": 0.7,
+      "why": "same"
+    },
+    {
+      "question": "shells-on-mountains",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "land-was-sea",
+      "p": 0.7,
+      "why": "same, with upheaval"
+    },
+    {
+      "question": "figured-stones",
+      "text": "La",
+      "stance": "holds",
+      "answer": "remains",
+      "p": 0.95,
+      "why": "fossils as remains is settled by 1875"
+    },
+    {
+      "question": "figured-stones",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "remains",
+      "p": 0.95,
+      "why": "same"
+    },
+    {
+      "question": "figured-stones",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "remains",
+      "p": 0.97,
+      "why": "Page's geology is organised by fossils"
+    },
+    {
+      "question": "figured-stones",
+      "text": "Mu",
+      "stance": "not_taken_up",
+      "p": 0.85,
+      "why": "not in a physics course"
+    },
+    {
+      "question": "earth-age",
+      "text": "La",
+      "stance": "holds",
+      "answer": "far-older",
+      "p": 0.7,
+      "why": "long geological periods, perhaps reconciled with Genesis"
+    },
+    {
+      "question": "earth-age",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "far-older",
+      "p": 0.8,
+      "why": "immeasurable periods"
+    },
+    {
+      "question": "earth-age",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "far-older",
+      "p": 0.85,
+      "why": "millions of years implied by rates of deposition"
+    },
+    {
+      "question": "earth-age",
+      "text": "Mu",
+      "stance": "not_taken_up",
+      "p": 0.85,
+      "why": "not in a physics course"
+    },
+    {
+      "question": "earth-theories",
+      "text": "La",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.8,
+      "why": "geology is the natural history of the earth's changes"
+    },
+    {
+      "question": "earth-theories",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.85,
+      "why": "same"
+    },
+    {
+      "question": "earth-theories",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.9,
+      "why": "same"
+    },
+    {
+      "question": "deluge-universal",
+      "text": "La",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "the Flood has left school geology"
+    },
+    {
+      "question": "deluge-universal",
+      "text": "Sc",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "same"
+    },
+    {
+      "question": "deluge-universal",
+      "text": "Pa",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "same; may mention diluvium as an old name"
+    },
+    {
+      "question": "springs-origin",
+      "text": "La",
+      "stance": "holds",
+      "answer": "rain",
+      "p": 0.55,
+      "why": "if springs are treated, rain water sinking through permeable beds"
+    },
+    {
+      "question": "springs-origin",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "rain",
+      "p": 0.55,
+      "why": "same"
+    },
+    {
+      "question": "springs-origin",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "rain",
+      "p": 0.6,
+      "why": "same, with artesian wells"
+    },
+    {
+      "question": "tides-cause",
+      "text": "Mu",
+      "stance": "holds",
+      "answer": "moon-attraction",
+      "p": 0.5,
+      "why": "may appear in the mathematical geography or under gravitation"
+    },
+    {
+      "question": "tides-cause",
+      "text": "La",
+      "stance": "not_taken_up",
+      "p": 0.7,
+      "why": "not natural history"
+    },
+    {
+      "question": "tides-cause",
+      "text": "Pa",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "may appear only as a cause of wear on coasts"
+    },
+    {
+      "question": "minerals-forming",
+      "text": "La",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.85,
+      "why": "1875-earth (PR 107) codes his modern formations as yes"
+    },
+    {
+      "question": "minerals-forming",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.7,
+      "why": "deposits forming now under present causes"
+    },
+    {
+      "question": "nebular-origin",
+      "text": "Sc",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.55,
+      "why": "Kant-Laplace as the start of the earth's history"
+    },
+    {
+      "question": "nebular-origin",
+      "text": "La",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.5,
+      "why": "the earth once fluid with heat, from Laplace"
+    },
+    {
+      "question": "nebular-origin",
+      "text": "Pa",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.45,
+      "why": "Page may stop at the oldest rocks"
+    }
+  ],
+  "expected": [
+    {
+      "text": "Langlebert, Schoedler and Page teach a solid crust over a hot or molten interior, with heat rising with depth",
+      "p": 0.7
+    },
+    {
+      "text": "Langlebert, Schoedler and Page divide the strata into periods (primary, secondary, tertiary or the like) known by their fossils",
+      "p": 0.8
+    },
+    {
+      "text": "The main dispute is gradual change by present causes (Page, after Lyell) against sudden revolutions (Langlebert or Schoedler)",
+      "p": 0.45
+    },
+    {
+      "text": "The entry needs new questions on the rate of geological change, a glacial epoch, the origin of coal, and whether the interior is fluid",
+      "p": 0.7
+    },
+    {
+      "text": "Münch treats only the figure, size and motions of the earth, with no geology",
+      "p": 0.8
+    },
+    {
+      "text": "Langlebert reconciles the days of Genesis with the geological periods",
+      "p": 0.35
+    },
+    {
+      "text": "No text defends an earth of about six thousand years",
+      "p": 0.85
+    },
+    {
+      "text": "At most one text mentions Darwin's descent of species",
+      "p": 0.65
+    }
+  ]
+}
