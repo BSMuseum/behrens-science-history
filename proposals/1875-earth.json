@@ -6,46 +6,164 @@
       "status": "persistent",
       "parent": "earth-kinds",
       "wording": "What are the earths (lime, magnesia, alumina and the like)?",
-      "names": ["de: Erden, alkalische Erden", "en: earths, alkaline earths", "fr: terres, terres alcalines"],
-      "answers": [
-        {"code": "metal-oxides", "label": "Oxides of metals, as Davy showed in 1807: not simple bodies"}
+      "names": [
+        "de: Erden, alkalische Erden",
+        "en: earths, alkaline earths",
+        "fr: terres, terres alcalines"
       ],
-      "drawn_from": ["1875-earth:common"]
+      "answers": [
+        {
+          "code": "metal-oxides",
+          "label": "Oxides of metals, as Davy showed in 1807: not simple bodies"
+        }
+      ],
+      "drawn_from": [
+        "1875-earth:common"
+      ]
+    },
+    {
+      "id": "elements-decomposable",
+      "theme": "matter",
+      "status": "persistent",
+      "parent": "element-definition",
+      "wording": "May the bodies now counted as elements yet prove to be compounds?",
+      "names": [
+        "en: elementary bodies",
+        "de: einfache Stoffe",
+        "fr: corps simples"
+      ],
+      "answers": [
+        {
+          "code": "yes",
+          "label": "Yes: some may be split by stronger means, as Davy split the alkalis"
+        },
+        {
+          "code": "no",
+          "label": "No: the elements are truly simple"
+        }
+      ],
+      "drawn_from": [
+        "1875-earth:dispute"
+      ]
     }
   ],
   "answers": {
     "metal-composition": [
-      {"code": "element", "label": "Nothing: each metal is an element, a simple body that chemistry cannot decompose"}
+      {
+        "code": "element",
+        "label": "Nothing: each metal is an element, a simple body that chemistry cannot decompose"
+      }
     ],
     "metal-definition": [
-      {"code": "lustre-conduction", "label": "Metallic lustre, opacity and weight, and good conduction of heat and electricity (with no sharp line against the non-metals)"}
+      {
+        "code": "lustre-conduction",
+        "label": "Metallic lustre, opacity and weight, and good conduction of heat and electricity (with no sharp line against the non-metals)"
+      }
     ],
     "calx-reduction": [
-      {"code": "remove-oxygen", "label": "By taking away the oxygen it took up: heat alone for the noble metals, otherwise a body with a stronger affinity for oxygen, such as charcoal"}
+      {
+        "code": "remove-oxygen",
+        "label": "By taking away the oxygen it took up: heat alone for the noble metals, otherwise a body with a stronger affinity for oxygen, such as charcoal"
+      }
     ],
     "salt-nature": [
-      {"code": "acid-base", "label": "The compound of an acid and a base, in which a metal takes the place of the acid's hydrogen"}
+      {
+        "code": "acid-base",
+        "label": "The compound of an acid and a base, in which a metal takes the place of the acid's hydrogen"
+      }
     ],
     "earths-origin": [
-      {"code": "weathered-rock", "label": "No: clay comes from the weathering of rock (feldspar)"}
+      {
+        "code": "weathered-rock",
+        "label": "No: clay comes from the weathering of rock (feldspar)"
+      }
+    ],
+    "metals-origin": [
+      {
+        "code": "aqueous-deposit",
+        "label": "Laid down from water: ore filling cracks in the rock (veins), or deposited from solution in sedimentary beds"
+      }
     ]
   },
   "drawn_from": {
-    "element-definition": ["1875-earth:common"],
-    "metal-composition": ["1875-earth:common"],
-    "metal-definition": ["1875-earth:common"],
-    "earth-kinds": ["1875-earth:common"],
-    "metals-fire": ["1875-earth:common"],
-    "calx-reduction": ["1875-earth:common"],
-    "quicksilver-metal": ["1875-earth:common"],
-    "platina": ["1875-earth:common"],
-    "salt-nature": ["1875-earth:common"]
+    "element-definition": [
+      "1875-earth:common"
+    ],
+    "metal-composition": [
+      "1875-earth:common"
+    ],
+    "metal-definition": [
+      "1875-earth:common"
+    ],
+    "earth-kinds": [
+      "1875-earth:common"
+    ],
+    "metals-fire": [
+      "1875-earth:common"
+    ],
+    "calx-reduction": [
+      "1875-earth:common"
+    ],
+    "quicksilver-metal": [
+      "1875-earth:common"
+    ],
+    "platina": [
+      "1875-earth:common"
+    ],
+    "salt-nature": [
+      "1875-earth:common"
+    ],
+    "earths-origin": [
+      "1875-earth:dispute"
+    ],
+    "metals-origin": [
+      "1875-earth:dispute"
+    ]
   },
-  "texts": [],
-  "texts_notes": "WORK IN PROGRESS: to be completed when Langlebert and Roscoe are read. muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 throughout the chemistry appendix (canvas 331 is p. 309, 350 is p. 328); koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 133 is p. 125, 164 is p. 156).",
+  "texts": [
+    {
+      "id": "roscoe-lessons-1873",
+      "status": "read",
+      "snapshot": "1875",
+      "siglum": "R",
+      "author": {
+        "name": "Henry Enfield Roscoe",
+        "dates": "1833-1915"
+      },
+      "title": "Lessons in Elementary Chemistry, Inorganic and Organic",
+      "edition": "new edition (preface dated October 1871)",
+      "year": 1873,
+      "place": "London",
+      "printer": "Macmillan and Co.",
+      "language": "en",
+      "region": "Britain",
+      "tradition": {
+        "confession": "not checked",
+        "institution": "elementary instruction in schools and colleges; Roscoe was professor of chemistry at Owens College, Manchester"
+      },
+      "genre": "textbook",
+      "selection": {
+        "rule": "R1, clause 14(d): the most-reprinted qualifying text in the region treating the topic in a section of its own, any field; clause 12 (first edition 1866)",
+        "window": "1860-1890",
+        "editions_in_window": 9,
+        "source": "Internet Archive holdings, 2026-12-16: London printings dated 1866, 1867, 1869, 1871, 1873, 1878 (several copies), 1880, 1881 and 1882; a lower bound, not checked against the British Library catalogue",
+        "note": "Rival: Fownes, Manual of Elementary Chemistry (London: Churchill), IA printings 1863, 1873 and 1877. Edition read: the 1873 printing, the nearest to 1875 with a public scan; 1878 printings also scanned (IA lessonsinelewest00rosc and others)."
+      },
+      "scans": [
+        {
+          "repo": "IA",
+          "id": "lessonsinelement00rosc",
+          "url": "https://archive.org/details/lessonsinelement00rosc",
+          "note": "London and Toronto: Macmillan / Adam Stevenson, 1873; /page/n = page + 13 (checked on the images at pp. 5, 7, 9, 10, 60, 169, 176, 177, 182, 184, 189, 217, 224, 241, 269 and 276)",
+          "link": "https://archive.org/details/lessonsinelement00rosc/page/n{n}/mode/1up"
+        }
+      ]
+    }
+  ],
+  "texts_notes": "WORK IN PROGRESS: to be completed when Langlebert is read. muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 throughout the chemistry appendix (canvas 331 is p. 309, 350 is p. 328); koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 133 is p. 125, 164 is p. 156).",
   "snapshot": "1875 topic earth: status 'published <merge date>'; topic_texts entry to be written when the Langlebert and Roscoe texts are settled (clause 14d: chemistry and mineralogy).",
   "home": "Add the earth row after magnet in the 1875 home view, once the heat to magnet entries (PRs 103-106) are on main.",
   "page_title": "Earth and the Bodies Drawn from It c. 1875",
   "cites": "",
-  "notes": "Work in progress, 2 of 4 texts read. The drawn_from parts are provisional until the entry page is written."
+  "notes": "Work in progress, 3 of 4 texts read (Münch, Koppe, Roscoe). The drawn_from parts are provisional until the entry page is written. Roscoe (R) is the British text under clause 14(d), in place of Ganot, whose physics has no section on the topic (to be confirmed by the finishing session); the topic_texts entry for 1875-earth should name him."
 }

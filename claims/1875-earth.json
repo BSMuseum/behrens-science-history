@@ -13,14 +13,14 @@
   "encoded": {
    "date": "2026-12-16",
    "by": "Claude Opus 5.5",
-   "from": "new reading, with the entry (work in progress: Münch and Koppe read; Langlebert and Roscoe not yet read)"
+   "from": "new reading, with the entry (work in progress: Münch, Koppe and Roscoe read; Langlebert not yet read)"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "WORK IN PROGRESS (2 of 4 texts read). Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie 1-15 (pp. 309-328), read through in the OCR; from the images at pp. 309, 312, 316, 321, 323 and 326. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 125, 128, 129, 132, 133, 151, 155 and 156; also §240 (p. 428), mercury frozen by liquid nitrous oxide, from the OCR. Langlebert's companion volume and Roscoe's Lessons in Elementary Chemistry are still to be read. Not covered so far: the single non-metals and their compounds (oxygen, hydrogen, nitrogen, carbon, chlorine and the rest, which belong to air, water and fire), crystallography and the mineral species.",
+  "coverage": "WORK IN PROGRESS (3 of 4 texts read). Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie 1-15 (pp. 309-328), read through in the OCR; from the images at pp. 309, 312, 316, 321, 323 and 326. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 125, 128, 129, 132, 133, 151, 155 and 156; also §240 (p. 428), mercury frozen by liquid nitrous oxide, from the OCR. Roscoe, Lessons in Elementary Chemistry, Inorganic and Organic, new edition (London: Macmillan, 1873; IA lessonsinelement00rosc, /page/n = page + 13): Lesson I (pp. 1-10), Dalton's atomic theory (pp. 58-60), atoms and molecules (pp. 168-169), Lessons XVII (the metallic elements, pp. 176-190), XX (alkaline earths and earths, pp. 217-224), XXII (iron, pp. 240-241) and XXV (copper, mercury, silver, gold, platinum, pp. 264-278), read in the OCR, which was also searched as a whole; from the images at pp. 5, 9, 10, 60, 176, 177, 182, 184, 189, 217, 224, 241, 269 and 276. Langlebert's companion volume is still to be read. Not covered so far: the single non-metals and their compounds (oxygen, hydrogen, nitrogen, carbon, chlorine and the rest, which belong to air, water and fire), crystallography and the mineral species.",
   "rests_on": {
    "date": null,
    "by": null
@@ -33,6 +33,10 @@
   }
  },
  "texts": {
+  "R": {
+   "text": "roscoe-lessons-1873",
+   "parts": "Lessons I, VI (pp. 58-60), XVI (pp. 168-169), XVII, XX, XXII and XXV (pp. 1-10, 176-190, 217-224, 240-241, 264-278); IA lessonsinelement00rosc, /page/n = page + 13, checked on the images at pp. 5, 9, 10, 60, 176, 177, 182, 184, 189, 217, 224, 241, 269 and 276"
+  },
   "K": {
    "text": "koppe-anfangsgruende-1878",
    "parts": "§§79-103, 240 (pp. 124-157, 428); MDZ bsb11378287, canvas = page + 8, checked on the images at pp. 125, 128, 129, 132, 133, 151, 155 and 156"
@@ -43,6 +47,24 @@
   }
  },
  "placement": [
+  {
+   "text": "R",
+   "where": "A chemistry textbook: after the introduction on elements and compounds (Lesson I) come the non-metals (II-XVI, with Dalton's atomic theory in VI and atoms and molecules in XVI), then the metals (XVII-XXV): their general properties, ores and classes, crystallography, and the classes one by one, then spectrum analysis and organic chemistry",
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
   {
    "text": "Mu",
    "where": "An appendix after the physics, 'Die Grundlehren der Chemie': elements, combination and its laws, oxidation, atoms and molecules, valence, acids, bases and salts, then the non-metals and the metals one by one, light metals (alkali, alkaline-earth and earth metals) and heavy metals (base and noble)",
@@ -1165,6 +1187,665 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=165",
      "read_from": "ocr",
      "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-041",
+   "question": "element-definition",
+   "text": "R",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The chemist divides substances into compounds, which he can split into two or more essentially different materials, and elements or simple substances, which he cannot split up and from which nothing essentially different has been obtained; sixty-three are known.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    },
+    {
+     "page": "6",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n19/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Elements or Simple Substances—those which he is unable thus to split up, and out of which nothing essentially different from the original substances has been obtained.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-042",
+   "question": "elements-decomposable",
+   "text": "R",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Whether any of the bodies now termed elementary may some day be split into simpler constituents cannot be answered with certainty; judging from precedent it is possible or even likely, since potash and soda were held to be elements until Davy proved them compounds in 1808. Other elements doubtless remain undiscovered.",
+   "confidence": {
+    "level": "probable",
+    "printed": "possible, or even likely",
+    "translation": "possible, or even likely"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n22/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    },
+    {
+     "page": "10",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n23/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    }
+   ],
+   "persons": [
+    "Davy"
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Judging, however, from precedent, we may consider the occurrence of such a thing as possible, or even likely; for the alkalies potash and soda were believed to be elements until the year 1808, when Sir H. Davy proved that they were in reality compounds.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-043",
+   "question": "metal-composition",
+   "text": "R",
+   "answer": "element",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements are divided, for convenience, into metals and non-metals; gold, iron, lead, mercury and tin are elements, and forty-eight of the sixty-three elements are metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n19/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-044",
+   "question": "metal-definition",
+   "text": "R",
+   "answer": "lustre-conduction",
+   "stance": "holds",
+   "part": "common",
+   "statement": "All metals but mercury are solid at the ordinary temperature; they reflect light strongly (the metallic lustre), are opaque except in the thinnest films, conduct heat and electricity better than the non-metals and as a rule are heavier. The division into metals and non-metals is one of convenience only and rests on no essential difference: arsenic and antimony are in some respects metals, in others not.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "177",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n190/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "It has already been stated that the division of the elements into these two classes is one of convenience only, and is not founded on any essential difference",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-045",
+   "question": "matter-principles",
+   "text": "R",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "To explain combination in fixed and multiple proportions, chemists assume with Dalton that matter is made of chemically indivisible atoms, alike for each element and different from element to element, which group into molecules; but while the law of multiple proportions, founded on experiment, must ever remain true, the atomic theory that now explains it may in time give place to a better one.",
+   "confidence": {
+    "level": "probable",
+    "printed": "may possibly in time give place",
+    "translation": "may possibly in time give place"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "60",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n73/mode/1up",
+     "read_from": "image",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ],
+   "persons": [
+    "Dalton"
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "whereas the Atomic Theory, by which we now explain this great law, may possibly in time give place to one more perfectly suited to the explanation of new facts.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-046",
+   "question": "earth-kinds",
+   "text": "R",
+   "answer": "several",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The metals of the alkaline earths (calcium, strontium, barium) and the metals of the earths (aluminium and rarer ones) form separate classes; lime, baryta, strontia, magnesia and alumina are distinct oxides.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n196/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "217",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n230/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XX"
+    },
+    {
+     "page": "223",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n236/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XX"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-047",
+   "question": "earths-nature",
+   "text": "R",
+   "answer": "metal-oxides",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Lime is the only oxide of calcium, formed when the metal burns in air, and alumina the only oxide of aluminium, found native as corundum, ruby and sapphire; the oxides of the earth metals are insoluble and cannot be reduced by hydrogen or carbon.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n196/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "217",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n230/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XX"
+    },
+    {
+     "page": "223",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n236/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XX"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "it is a light yellow metal which easily oxidizes in the air, and when heated in air it burns with a bright light, lime, Ca O, the only oxide of calcium, being formed.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-048",
+   "question": "earths-origin",
+   "text": "R",
+   "answer": "weathered-rock",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clay is an aluminium silicate formed by the disintegration and decomposition of felspar by air and water, the soluble alkali being washed away; kaolin is the purest disintegrated felspar.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "224",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n237/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XX"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Clay is an aluminium silicate resulting from the disintegration and decomposition of felspar by the action of air and water, the soluble alkali being washed away.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-049",
+   "question": "metals-origin",
+   "text": "R",
+   "answer": "aqueous-deposit",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "The heavy metals and their ores occur in veins or lodes, cracks running through the old granitic or early sedimentary rocks and filled with ore; other ores, such as ironstone, lie in the more recent sedimentary beds, deposited in large masses probably from solution in water. Their occurrence belongs to geology.",
+   "confidence": {
+    "level": "probable",
+    "printed": "probably",
+    "translation": "probably"
+   },
+   "cites": [
+    {
+     "page": "182",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n195/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Other ores, such as ironstone, are found amongst the more recent sedimentary formations, having been deposited in large masses, probably from aqueous solution.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-050",
+   "question": "metals-fire",
+   "text": "R",
+   "answer": "graded",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The metals differ by degrees in their union with oxygen: the lightest combine most readily, the heavier oxidise with difficulty; zinc, magnesium and calcium burn when heated, gold and silver do not combine directly with oxygen. Silver, mercury and the gold class (gold, platinum and the platinum metals), whose oxides are reduced by heat alone, are the noble metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "177",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n190/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "184",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n197/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "187",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n200/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "those metals which are lightest exhibit the greatest power of union with oxygen, whilst the heavier metals undergo oxidation with difficulty.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-051",
+   "question": "calx-reduction",
+   "text": "R",
+   "answer": "remove-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The oxides of the silver and gold classes are reduced by heat alone; those of the alkaline earths and earths cannot be reduced by hydrogen or carbon; in the blast furnace roasted iron ore is reduced to metallic iron by carbonic oxide from the burning coal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n196/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "184",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n197/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "241",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n254/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XXII"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "The first chemical change which the roasted iron ore, or impure ferric oxide, undergoes in its passage from the top to the bottom of the furnace, is its reduction to a porous mass of metallic iron, by the carbonic oxide gas proceeding from the lower layers of burning coal.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-052",
+   "question": "quicksilver-metal",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mercury is a metal, the single exception among them in being liquid at the ordinary temperature; it is placed in the silver class and counted among the noble metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "177",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n190/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "184",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n197/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "269",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n282/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XXV"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "All metals, with the single exception of mercury (a liquid), are solid at the ordinary temperature",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-053",
+   "question": "quicksilver-solid",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mercury freezes at -40°, crystallising in octahedra; solid, it is malleable, with a specific gravity of 14.0.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "269",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n282/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XXV"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Mercury is the only metal liquid at the ordinary temperature; it freezes at −40°, crystallizing in octahedra; in the solid state it is malleable",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-054",
+   "question": "platina",
+   "text": "R",
+   "answer": "perfect-metal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Platinum is a rare metal, always found native, generally alloyed with palladium, rhodium, iridium, osmium and ruthenium, in grains in the detritus and gravel of Siberia and Brazil; it never tarnishes in air, melts only in the oxyhydrogen flame, dissolves only in aqua regia, and belongs with gold to the noble metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "184",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n197/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "276",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n289/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XXV"
+    },
+    {
+     "page": "277",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n290/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XXV"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Platinum is a comparatively rare metal, which always occurs in the native state, and generally alloyed with five other metals",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-055",
+   "question": "salt-nature",
+   "text": "R",
+   "answer": "acid-base",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Basic oxides and hydroxides neutralise acids and form salts by an exchange of metal for the acid's hydrogen; salts form by direct substitution of metal for the hydrogen of an acid, by combination of an acid-forming oxide with a basic oxide, or by exchange between an acid and a hydroxide; a normal salt has all the replaceable hydrogen exchanged.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "188",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n201/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "189",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n202/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    },
+    {
+     "page": "190",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n203/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "By the direct substitution of metal for the hydrogen of an acid",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-earth-056",
+   "question": "four-elements",
+   "text": "R",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I and XVII-XXV, nor anywhere in a search of the machine-read text of the whole book (alchemy, transmutation, phlogiston, the four elements).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-057",
+   "question": "metal-transmutation",
+   "text": "R",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I and XVII-XXV, nor anywhere in a search of the machine-read text of the whole book (alchemy, transmutation, phlogiston, the four elements).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-058",
+   "question": "gold-making",
+   "text": "R",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I and XVII-XXV, nor anywhere in a search of the machine-read text of the whole book (alchemy, transmutation, phlogiston, the four elements).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-059",
+   "question": "divining-rod",
+   "text": "R",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I and XVII-XXV, nor anywhere in a search of the machine-read text of the whole book (alchemy, transmutation, phlogiston, the four elements).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-060",
+   "question": "minerals-forming",
+   "text": "R",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I and XVII-XXV, nor anywhere in a search of the machine-read text of the whole book (alchemy, transmutation, phlogiston, the four elements).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-earth-061",
+   "question": "element-change",
+   "text": "R",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I and XVII-XXV, nor anywhere in a search of the machine-read text of the whole book (alchemy, transmutation, phlogiston, the four elements).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
     }
    ]
   }
