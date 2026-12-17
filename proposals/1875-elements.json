@@ -1,192 +1,231 @@
 {
-  "questions": [
+ "questions": [
+  {
+   "id": "combination-cause",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "What makes bodies combine chemically?",
+   "names": [
+    "de: chemische Verwandtschaft",
+    "de: Affinität",
+    "fr: affinité",
+    "en: chemical affinity"
+   ],
+   "answers": [
     {
-      "id": "combination-cause",
-      "theme": "matter",
-      "status": "persistent",
-      "wording": "What makes bodies combine chemically?",
-      "names": [
-        "de: chemische Verwandtschaft",
-        "de: Affinität",
-        "fr: affinité",
-        "en: chemical affinity"
-      ],
-      "answers": [
-        {
-          "code": "affinity",
-          "label": "A force of chemical affinity between the bodies, acting only at the closest range and in different degrees"
-        }
-      ],
-      "drawn_from": [
-        "1875-elements:common"
-      ]
-    },
-    {
-      "id": "combining-proportions",
-      "theme": "matter",
-      "status": "persistent",
-      "wording": "Do bodies combine with one another in any proportion, or only in fixed proportions by weight?",
-      "names": [
-        "de: Gesetz der bestimmten Verhältnisse",
-        "de: Verbindungsgewicht",
-        "en: law of definite proportions",
-        "en: law of multiple proportions",
-        "fr: proportions définies"
-      ],
-      "answers": [
-        {
-          "code": "fixed-and-multiple",
-          "label": "Only in fixed proportions by weight, and where two bodies form several compounds, in simple multiples"
-        },
-        {
-          "code": "any",
-          "label": "In any proportion"
-        }
-      ],
-      "drawn_from": [
-        "1875-elements:common"
-      ]
-    },
-    {
-      "id": "gas-volumes",
-      "theme": "matter",
-      "status": "persistent",
-      "parent": "matter-principles",
-      "wording": "Do equal volumes of different gases, at the same pressure and temperature, hold equal numbers of particles?",
-      "names": [
-        "de: gleiche Volumina gleich viel Molecüle",
-        "en: Avogadro's law",
-        "fr: loi d'Avogadro"
-      ],
-      "answers": [
-        {
-          "code": "equal-numbers",
-          "label": "Yes: equally many molecules, from which the relative weights of the molecules and atoms are found"
-        },
-        {
-          "code": "no",
-          "label": "No"
-        }
-      ],
-      "drawn_from": [
-        "1875-elements:common"
-      ]
-    },
-    {
-      "id": "combining-capacity",
-      "theme": "matter",
-      "status": "persistent",
-      "wording": "Does each element have a fixed capacity to bind a certain number of others?",
-      "names": [
-        "de: Werthigkeit",
-        "de: Aequivalenz",
-        "en: valence",
-        "en: atomicity",
-        "fr: atomicité"
-      ],
-      "answers": [
-        {
-          "code": "valence",
-          "label": "Yes: each atom binds a fixed number of hydrogen atoms or their equivalent (one to four), its valence"
-        }
-      ],
-      "drawn_from": [
-        "1875-elements:common"
-      ]
-    },
-    {
-      "id": "elements-decomposable",
-      "theme": "matter",
-      "status": "persistent",
-      "parent": "element-definition",
-      "wording": "May the bodies now counted as elements yet prove to be compounds?",
-      "names": [
-        "en: elementary bodies",
-        "de: einfache Stoffe",
-        "fr: corps simples"
-      ],
-      "answers": [
-        {
-          "code": "yes",
-          "label": "Yes: some may be split by stronger means, as Davy split the alkalis"
-        },
-        {
-          "code": "no",
-          "label": "No: the elements are truly simple"
-        }
-      ],
-      "drawn_from": [
-        "1875-elements:dispute"
-      ]
+     "code": "affinity",
+     "label": "A force of chemical affinity between the bodies, acting only at the closest range and in different degrees"
     }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "combining-proportions",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Do bodies combine with one another in any proportion, or only in fixed proportions by weight?",
+   "names": [
+    "de: Gesetz der bestimmten Verhältnisse",
+    "de: Verbindungsgewicht",
+    "en: law of definite proportions",
+    "en: law of multiple proportions",
+    "fr: proportions définies"
+   ],
+   "answers": [
+    {
+     "code": "fixed-and-multiple",
+     "label": "Only in fixed proportions by weight, and where two bodies form several compounds, in simple multiples"
+    },
+    {
+     "code": "any",
+     "label": "In any proportion"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "gas-volumes",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "matter-principles",
+   "wording": "Do equal volumes of different gases, at the same pressure and temperature, hold equal numbers of particles?",
+   "names": [
+    "de: gleiche Volumina gleich viel Molecüle",
+    "en: Avogadro's law",
+    "fr: loi d'Avogadro"
+   ],
+   "answers": [
+    {
+     "code": "equal-numbers",
+     "label": "Yes: equally many molecules, from which the relative weights of the molecules and atoms are found"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "combining-capacity",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Does each element have a fixed capacity to bind a certain number of others?",
+   "names": [
+    "de: Werthigkeit",
+    "de: Aequivalenz",
+    "en: valence",
+    "en: atomicity",
+    "fr: atomicité"
+   ],
+   "answers": [
+    {
+     "code": "valence",
+     "label": "Yes: each atom binds a fixed number of hydrogen atoms or their equivalent (one to four), its valence"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "elements-decomposable",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "element-definition",
+   "wording": "May the bodies now counted as elements yet prove to be compounds?",
+   "names": [
+    "en: elementary bodies",
+    "de: einfache Stoffe",
+    "fr: corps simples"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: some may be split by stronger means, as Davy split the alkalis"
+    },
+    {
+     "code": "no",
+     "label": "No: the elements are truly simple"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:dispute"
+   ]
+  }
+ ],
+ "answers": {
+  "mixture-nature": [
+   {
+    "code": "chemical-combination",
+    "label": "A chemical combination: the bodies join into a new body whose properties differ wholly from theirs, unlike a mere mixture, whose parts keep their properties and can be separated mechanically"
+   }
   ],
-  "answers": {
-    "mixture-nature": [
-      {
-        "code": "chemical-combination",
-        "label": "A chemical combination: the bodies join into a new body whose properties differ wholly from theirs, unlike a mere mixture, whose parts keep their properties and can be separated mechanically"
-      }
-    ],
-    "elements-in-mixt": [
-      {
-        "code": "atoms-joined",
-        "label": "Yes, as their atoms, unchanged, joined into the molecules of the compound and given back whole when it is decomposed"
-      }
-    ],
-    "elements-distinguished": [
-      {
-        "code": "atomic-weight",
-        "label": "The weight of their atoms (and the properties that go with it)"
-      }
-    ]
-  },
-  "drawn_from": {
-    "element-definition": [
-      "1875-elements:common"
-    ],
-    "matter-principles": [
-      "1875-elements:common"
-    ],
-    "atoms-established": [
-      "1875-elements:dispute"
-    ],
-    "mixture-nature": [
-      "1875-elements:common"
-    ],
-    "elements-in-mixt": [
-      "1875-elements:common"
-    ],
-    "elements-distinguished": [
-      "1875-elements:dispute"
-    ],
-    "water-composition": [
-      "1875-elements:common"
-    ],
-    "matter-conserved": [
-      "1875-elements:dispute"
-    ],
-    "divisibility": [
-      "1875-elements:dispute"
-    ],
-    "four-elements": [
-      "1875-elements:place"
-    ],
-    "metal-transmutation": [
-      "1875-elements:place"
-    ],
-    "chemistry-use": [
-      "1875-elements:place"
-    ],
-    "element-change": [
-      "1875-elements:dispute"
-    ],
-    "chemical-principles": [
-      "1875-elements:dispute"
-    ],
-    "gold-making": [
-      "1875-elements:dispute"
-    ]
-  },
-  "texts": [],
-  "notes": "WORK IN PROGRESS: Münch and Koppe read; Langlebert and Roscoe still to read, so the question list, drawn_from parts and texts are provisional. elements-decomposable is proposed identically in PR 107 (proposals/1875-earth.json); the merge pass keeps one copy and merges drawn_from. The other fields (snapshot, home, page_title) are added when the entry is finished."
+  "elements-in-mixt": [
+   {
+    "code": "atoms-joined",
+    "label": "Yes, as their atoms, unchanged, joined into the molecules of the compound and given back whole when it is decomposed"
+   }
+  ],
+  "elements-distinguished": [
+   {
+    "code": "atomic-weight",
+    "label": "The weight of their atoms (and the properties that go with it)"
+   }
+  ]
+ },
+ "drawn_from": {
+  "element-definition": [
+   "1875-elements:common"
+  ],
+  "matter-principles": [
+   "1875-elements:common"
+  ],
+  "atoms-established": [
+   "1875-elements:dispute"
+  ],
+  "mixture-nature": [
+   "1875-elements:common"
+  ],
+  "elements-in-mixt": [
+   "1875-elements:common"
+  ],
+  "elements-distinguished": [
+   "1875-elements:dispute"
+  ],
+  "water-composition": [
+   "1875-elements:common"
+  ],
+  "matter-conserved": [
+   "1875-elements:dispute"
+  ],
+  "divisibility": [
+   "1875-elements:dispute"
+  ],
+  "four-elements": [
+   "1875-elements:place"
+  ],
+  "metal-transmutation": [
+   "1875-elements:place"
+  ],
+  "chemistry-use": [
+   "1875-elements:place"
+  ],
+  "element-change": [
+   "1875-elements:dispute"
+  ],
+  "chemical-principles": [
+   "1875-elements:dispute"
+  ],
+  "gold-making": [
+   "1875-elements:dispute"
+  ]
+ },
+ "texts": [
+  {
+   "id": "roscoe-lessons-1873",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "R",
+   "author": {
+    "name": "Henry Enfield Roscoe",
+    "dates": "1833-1915"
+   },
+   "title": "Lessons in Elementary Chemistry, Inorganic and Organic",
+   "edition": "new edition (preface dated October 1871)",
+   "year": 1873,
+   "place": "London",
+   "printer": "Macmillan and Co.",
+   "language": "en",
+   "region": "Britain",
+   "tradition": {
+    "confession": "not checked",
+    "institution": "elementary instruction in schools and colleges; Roscoe was professor of chemistry at Owens College, Manchester"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1, clause 14(d): the most-reprinted qualifying text in the region treating the topic in a section of its own, any field; clause 12 (first edition 1866)",
+    "window": "1860-1890",
+    "editions_in_window": 9,
+    "source": "Internet Archive holdings, 2026-12-16: London printings dated 1866, 1867, 1869, 1871, 1873, 1878 (several copies), 1880, 1881 and 1882; a lower bound, not checked against the British Library catalogue",
+    "note": "Rival: Fownes, Manual of Elementary Chemistry (London: Churchill), IA printings 1863, 1873 and 1877. Edition read: the 1873 printing, the nearest to 1875 with a public scan; 1878 printings also scanned (IA lessonsinelewest00rosc and others)."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "lessonsinelement00rosc",
+     "url": "https://archive.org/details/lessonsinelement00rosc",
+     "note": "London and Toronto: Macmillan / Adam Stevenson, 1873; /page/n = page + 13 (checked on the images at pp. 5, 7, 9, 10, 60, 169, 176, 177, 182, 184, 189, 217, 224, 241, 269 and 276)",
+     "link": "https://archive.org/details/lessonsinelement00rosc/page/n{n}/mode/1up"
+    }
+   ]
+  }
+ ],
+ "notes": "WORK IN PROGRESS: Münch and Koppe read; Langlebert and Roscoe still to read, so the question list, drawn_from parts and texts are provisional. elements-decomposable is proposed identically in PR 107 (proposals/1875-earth.json); the merge pass keeps one copy and merges drawn_from. The other fields (snapshot, home, page_title) are added when the entry is finished."
 }

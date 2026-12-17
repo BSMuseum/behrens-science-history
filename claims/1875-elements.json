@@ -36,6 +36,10 @@
   "Mu": {
    "text": "muench-lehrbuch-1876",
    "parts": "Anhang 1-15 (pp. 309-328); MDZ bsb11337441, canvas = page + 22, checked on the images at pp. 309, 314 and 315"
+  },
+  "R": {
+   "text": "roscoe-lessons-1873",
+   "parts": "Lessons I (pp. 1-10), II (pp. 15-16), IV (p. 38), VI (pp. 58-61), X (p. 105), XVI (pp. 168-172) and XVII (pp. 176, 182-183); IA lessonsinelement00rosc, /page/n = page + 13 (from the scan's page-number list), checked on the images at pp. 3, 60 and 169"
   }
  },
  "placement": [
@@ -72,6 +76,24 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
      "read_from": "image",
      "section": "Anhang 7 f"
+    }
+   ]
+  },
+  {
+   "text": "R",
+   "where": "A chemistry textbook: after the introduction on elements and compounds (Lesson I) come the non-metals (II-XVI, with Dalton's atomic theory in VI and atoms and molecules in XVI), then the metals (XVII-XXV): their general properties, ores and classes, crystallography, and the classes one by one, then spectrum analysis and organic chemistry",
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
     }
    ]
   }
@@ -350,33 +372,51 @@
    "question": "matter-conserved",
    "text": "Mu",
    "answer": "yes",
-   "stance": "leans",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "He states only that the weight of a body formed by oxidation equals the sum of the weights of the body and of the oxygen it took up; the conservation of matter is not stated as a principle.",
+   "statement": "In the household of nature no force can be lost any more than matter can be destroyed (end of the doctrine of heat); in the chemistry, the weight of a body formed by oxidation equals the sum of the weights of the body and the oxygen.",
    "confidence": {
     "level": "asserted"
    },
    "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=268",
+     "read_from": "image",
+     "section": "II.D.43"
+    },
     {
      "page": "312",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=334",
      "read_from": "ocr",
      "section": "Anhang 6"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "also kann auch im gesammten Haushalte der Natur eben so wenig Kraft verloren gehen, als Stoff vernichtet werden kann.",
+    "translation": "so in the whole household of nature no more can force be lost than matter can be destroyed.",
+    "from_image": true
+   }
   },
   {
    "id": "1875-elements-013",
    "question": "divisibility",
    "text": "Mu",
-   "answer": null,
-   "stance": "not_taken_up",
+   "answer": "ends-in-atoms",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "The appendix defines atoms as the smallest parts that enter a compound, without asking whether they can be divided further.",
+   "statement": "Divisibility goes beyond the limits of the senses; the smallest aggregate parts, thought of as indivisible, are molecules, and their parts atoms (introduction); the appendix makes atoms the smallest parts that enter a compound, without asking whether they can be divided further.",
    "confidence": {
     "level": "asserted"
    },
    "cites": [
+    {
+     "page": "3",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=25",
+     "read_from": "ocr",
+     "section": "Einleitung B 3"
+    },
     {
      "page": "314",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
@@ -940,12 +980,12 @@
   },
   {
    "id": "1875-elements-035",
-   "question": "metal-transmutation",
+   "question": "gold-making",
    "text": "K",
    "answer": "yes",
    "stance": "reports",
    "part": "place",
-   "statement": "A footnote to the historical overview tells of the alchemists' search for the philosophers' stone, which was to turn base metals into gold and cure all illness.",
+   "statement": "A footnote to the historical overview says alchemy sought a preparation, the philosophers' stone, by which all metals could be turned into gold, and which was also to drive all disease from the body and preserve life.",
    "confidence": {
     "level": "asserted"
    },
@@ -1047,7 +1087,7 @@
   },
   {
    "id": "1875-elements-039",
-   "question": "gold-making",
+   "question": "metal-transmutation",
    "text": "K",
    "answer": null,
    "stance": "not_found",
@@ -1094,6 +1134,562 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=164",
      "read_from": "ocr",
      "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-041",
+   "question": "element-definition",
+   "text": "R",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The chemist divides substances into compounds, which he can split into two or more essentially different materials, and elements or simple substances, which he cannot split and out of which nothing different has been got; sixty-three are known, forty-eight metals and fifteen non-metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "6",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n19/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-042",
+   "question": "matter-principles",
+   "text": "R",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "To explain combination in fixed and multiple proportions chemists assume, with Dalton, that all matter is made of very small particles, chemically indivisible, called atoms; a compound's smallest particle, the molecule, is a group of atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-043",
+   "question": "atoms-established",
+   "text": "R",
+   "answer": "hypothesis",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The law of multiple proportions, founded on experiment, must ever remain true; the atomic theory that now explains it may in time give place to a better one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "60",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n73/mode/1up",
+     "read_from": "image",
+     "section": "Lesson VI"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "the Law of Multiple Proportions being founded on experimental facts stands as a fixed bulwark of the science, which must ever remain true ; whereas the Atomic Theory, by which we now explain this great law, may possibly in time give place to one more perfectly suited to the explanation of new facts.",
+    "translation": "the Law of Multiple Proportions being founded on experimental facts stands as a fixed bulwark of the science, which must ever remain true ; whereas the Atomic Theory, by which we now explain this great law, may possibly in time give place to one more perfectly suited to the explanation of new facts.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-044",
+   "question": "mixture-nature",
+   "text": "R",
+   "answer": "chemical-combination",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Sulphur and copper filings mixed are only mechanically mixed, and the microscope shows the particles side by side; heated, they combine chemically into a black substance with wholly different properties, from which both can be got back in exactly the quantities used.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-045",
+   "question": "elements-in-mixt",
+   "text": "R",
+   "answer": "atoms-joined",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Compounds are formed by the approach of unlike atoms; the molecule of a compound, a group of atoms, can be divided by chemical but not by mechanical means, and in a chemical change only the places of atoms in the groups change.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-046",
+   "question": "combination-cause",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "He speaks of elements combining 'with so much force' and of combining power (quantivalence), but gives no cause of chemical combination and does not use the word affinity in the lessons read (I-VI, X, XVI-XVII).",
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n51/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson IV"
+    },
+    {
+     "page": "171",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n184/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-047",
+   "question": "combining-proportions",
+   "text": "R",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Every definite compound has always the same unalterable composition, or chemistry could not exist; each element combines by its combining weight, and where two form several compounds, as the five oxides of nitrogen, in simple multiples of it (Dalton's law of multiple proportions).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n28/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson II"
+    },
+    {
+     "page": "16",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n29/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson II"
+    },
+    {
+     "page": "58",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n71/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-048",
+   "question": "gas-volumes",
+   "text": "R",
+   "answer": "equal-numbers",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The molecules of all gases, simple or compound, occupy the same volume, so equal volumes of different gases always contain the same number of molecules; this explains why all gases expand alike by heat and pressure, and gives the molecular weight as twice the density against hydrogen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "105",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n118/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson X"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Hence it follows that the same volumes of different gases simple as well as compound always contain the same number of molecules, and this explains the well-known fact that all gaseous bodies obey the same law of expansion by heat, and of alteration of volume by pressure.",
+    "translation": "Hence it follows that the same volumes of different gases simple as well as compound always contain the same number of molecules, and this explains the well-known fact that all gaseous bodies obey the same law of expansion by heat, and of alteration of volume by pressure.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-049",
+   "question": "combining-capacity",
+   "text": "R",
+   "answer": "valence",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements differ in combining power: monads combine atom for atom with hydrogen, dyads take two monad atoms, triads (the nitrogen group and boron) three, tetrads (carbon, silicon) four; this is the quantivalence of the elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n184/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "172",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n185/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-050",
+   "question": "elements-distinguished",
+   "text": "R",
+   "answer": "atomic-weight",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "On the atomic theory the atoms of the different elements differ in weight, their relative weights given by the combining weights, and the atom of each element differs essentially from every other; in a natural group, as the alkali metals, the middle member's atomic weight is the mean of the other two.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "183",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n196/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-051",
+   "question": "water-composition",
+   "text": "R",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Water is a compound that can be split into the two elementary gases hydrogen and oxygen; 88.89 parts of oxygen by weight unite with 11.11 of hydrogen, two volumes of hydrogen with one of oxygen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "38",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n51/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson IV"
+    },
+    {
+     "page": "61",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n74/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-052",
+   "question": "matter-conserved",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The examination of every known chemical action has proved that matter is never lost but indestructible, the first great principle of chemical science, shown by the weights of the reacting substances staying the same before and after.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n16/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "By the careful examination of all the known cases of chemical action it has been satisfactorily proved that a loss of matter never takes place, that matter is indestructible",
+    "translation": "By the careful examination of all the known cases of chemical action it has been satisfactorily proved that a loss of matter never takes place, that matter is indestructible",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-053",
+   "question": "divisibility",
+   "text": "R",
+   "answer": "ends-in-atoms",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Dalton's supposition, which he adopts, is that matter is made of small indivisible portions, atoms; the atoms are chemically indivisible and the molecules mechanically indivisible.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "60",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n73/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-054",
+   "question": "elements-decomposable",
+   "text": "R",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Whether any body now termed elementary may yet be split by more powerful means cannot be answered with certainty, but judging from precedent it is possible or even likely, as Davy showed potash and soda to be compounds in 1807.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n22/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "10",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n23/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Davy",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-055",
+   "question": "chemistry-use",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "Every description of matter yet examined is made of the sixty-three elements, free or combined; chemistry examines the elements and their compounds and the laws of their combination, an experimental science.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "6",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n19/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-056",
+   "question": "four-elements",
+   "text": "R",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-057",
+   "question": "metal-transmutation",
+   "text": "R",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-058",
+   "question": "gold-making",
+   "text": "R",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-059",
+   "question": "element-change",
+   "text": "R",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-060",
+   "question": "chemical-principles",
+   "text": "R",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
     }
    ]
   }
