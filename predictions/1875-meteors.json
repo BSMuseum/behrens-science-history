@@ -1,0 +1,649 @@
+{
+ "entry": "1875-meteors",
+ "made": {
+  "date": "2026-12-17",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (part)",
+  "claims/README.md (part)",
+  "data/questions.json",
+  "data/snapshots.json",
+  "docs/1875-candidates.md",
+  "claims/1775-meteors.json",
+  "predictions/1875-earth.json (format)",
+  "To choose the texts' sections (before predicting): the table of contents of Münch 1876 (MDZ canvases 13-22, OCR); Langlebert's table of contents (project OCR, lines 18031-18175); the list of books in Ganot 1875 (IA OCR) and the first lines of his meteorology (§875, p. 808: the definition of meteors and the first words of its division into aerial, aqueous and luminous meteors, so meteor-classes is not predicted for Ga); the first two lines of each page of Koppe 1878 pp. 412-457 (MDZ canvases 420-465, OCR), read to find his headings, which show winds at §§233-235 and water vapour, fog, clouds and rain at §§244-246. No passage on the topic was read beyond these."
+ ],
+ "texts": {
+  "La": "Langlebert, Physique, 40th ed. (Paris 1885), ch. XVI Météorologie (pp. 255ff.), with atmospheric electricity in ch. XVIII and the rainbow in optics",
+  "K": "Koppe, Anfangsgründe der Physik, 14th ed. (Essen 1878), winds §§233-235, water vapour and precipitation §§244-246, dew under radiant heat, thunderstorms and the northern light in the electricity, the rainbow in optics",
+  "Mu": "Münch, Lehrbuch der Physik, 3rd ed. (Freiburg 1876), II. D. 22-27 (water vapour in the atmosphere, dew and frost, fog and clouds, rain, snow and hail), II. F. 26 (thunderstorm), II. C. 44 (rainbow), I. D. 8 (variation of air pressure)",
+  "Ga": "Ganot, Elementary Treatise on Physics, tr. Atkinson (1875), Elementary Outlines of Meteorology and Climatology (pp. 808-840)"
+ },
+ "predictions": [
+  {
+   "question": "rainbow",
+   "text": "La",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.95,
+   "why": "Descartes' and Newton's account is standard in every optics chapter"
+  },
+  {
+   "question": "lightning",
+   "text": "La",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.97,
+   "why": "Franklin's identification is settled school physics by 1875"
+  },
+  {
+   "question": "winds-cause",
+   "text": "La",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.9,
+   "why": "winds from unequal heating, with the trade winds from the earth's rotation (Hadley, Dove)"
+  },
+  {
+   "question": "dew-falls",
+   "text": "La",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.8,
+   "why": "Wells' theory: dew forms on bodies cooled by radiation; Münch's short paragraph may state it without the falling question"
+  },
+  {
+   "question": "snow-nature",
+   "text": "La",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour condensed below freezing; Koppe may say little"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "La",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "clouds as fogs in the higher air is the usual textbook sentence; Münch has a combined heading on fog and clouds"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "La",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.45,
+   "why": "the vesicle hypothesis (Saussure, Kratzenstein) was still widely taught; some texts may say small drops held by rising currents"
+  },
+  {
+   "question": "meteor-matter",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "meteors are now atmospheric phenomena of heat, water vapour and electricity, not exhalations; a new code may be needed if a text says what they are made of"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "blood rain and the like are seldom in 1870s physics courses; Ganot may mention coloured rain as dust"
+  },
+  {
+   "question": "storm-spirits",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "meteors-portend",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "rainbow",
+   "text": "K",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.95,
+   "why": "Descartes' and Newton's account is standard in every optics chapter"
+  },
+  {
+   "question": "lightning",
+   "text": "K",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.97,
+   "why": "Franklin's identification is settled school physics by 1875"
+  },
+  {
+   "question": "winds-cause",
+   "text": "K",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.9,
+   "why": "winds from unequal heating, with the trade winds from the earth's rotation (Hadley, Dove)"
+  },
+  {
+   "question": "dew-falls",
+   "text": "K",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.8,
+   "why": "Wells' theory: dew forms on bodies cooled by radiation; Münch's short paragraph may state it without the falling question"
+  },
+  {
+   "question": "snow-nature",
+   "text": "K",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour condensed below freezing; Koppe may say little"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "K",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "clouds as fogs in the higher air is the usual textbook sentence; Münch has a combined heading on fog and clouds"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "K",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.45,
+   "why": "the vesicle hypothesis (Saussure, Kratzenstein) was still widely taught; some texts may say small drops held by rising currents"
+  },
+  {
+   "question": "meteor-matter",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "meteors are now atmospheric phenomena of heat, water vapour and electricity, not exhalations; a new code may be needed if a text says what they are made of"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "blood rain and the like are seldom in 1870s physics courses; Ganot may mention coloured rain as dust"
+  },
+  {
+   "question": "storm-spirits",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "meteors-portend",
+   "text": "K",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "rainbow",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.95,
+   "why": "Descartes' and Newton's account is standard in every optics chapter"
+  },
+  {
+   "question": "lightning",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.97,
+   "why": "Franklin's identification is settled school physics by 1875"
+  },
+  {
+   "question": "winds-cause",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.9,
+   "why": "winds from unequal heating, with the trade winds from the earth's rotation (Hadley, Dove)"
+  },
+  {
+   "question": "dew-falls",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.7,
+   "why": "Wells' theory: dew forms on bodies cooled by radiation; Münch's short paragraph may state it without the falling question"
+  },
+  {
+   "question": "snow-nature",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour condensed below freezing; Koppe may say little"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.65,
+   "why": "clouds as fogs in the higher air is the usual textbook sentence; Münch has a combined heading on fog and clouds"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.45,
+   "why": "the vesicle hypothesis (Saussure, Kratzenstein) was still widely taught; some texts may say small drops held by rising currents"
+  },
+  {
+   "question": "meteor-matter",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "meteors are now atmospheric phenomena of heat, water vapour and electricity, not exhalations; a new code may be needed if a text says what they are made of"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "blood rain and the like are seldom in 1870s physics courses; Ganot may mention coloured rain as dust"
+  },
+  {
+   "question": "storm-spirits",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "meteors-portend",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "rainbow",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.95,
+   "why": "Descartes' and Newton's account is standard in every optics chapter"
+  },
+  {
+   "question": "lightning",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.97,
+   "why": "Franklin's identification is settled school physics by 1875"
+  },
+  {
+   "question": "winds-cause",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.9,
+   "why": "winds from unequal heating, with the trade winds from the earth's rotation (Hadley, Dove)"
+  },
+  {
+   "question": "dew-falls",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.8,
+   "why": "Wells' theory: dew forms on bodies cooled by radiation; Münch's short paragraph may state it without the falling question"
+  },
+  {
+   "question": "snow-nature",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour condensed below freezing; Koppe may say little"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "clouds as fogs in the higher air is the usual textbook sentence; Münch has a combined heading on fog and clouds"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.45,
+   "why": "the vesicle hypothesis (Saussure, Kratzenstein) was still widely taught; some texts may say small drops held by rising currents"
+  },
+  {
+   "question": "meteor-matter",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "meteors are now atmospheric phenomena of heat, water vapour and electricity, not exhalations; a new code may be needed if a text says what they are made of"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "blood rain and the like are seldom in 1870s physics courses; Ganot may mention coloured rain as dust"
+  },
+  {
+   "question": "storm-spirits",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "meteors-portend",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "not raised in physics courses"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "La",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.95,
+   "why": "lightning rods are a standard section in the electricity chapter"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.95,
+   "why": "lightning rods are a standard section in the electricity chapter"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "K",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.95,
+   "why": "lightning rods are a standard section in the electricity chapter"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.8,
+   "why": "Münch's heading 'Gewitter' probably closes on the conductor"
+  },
+  {
+   "question": "hail-cause",
+   "text": "La",
+   "stance": "holds",
+   "answer": "frozen-drops",
+   "p": 0.5,
+   "why": "hail is usually said to be not fully explained; Volta's electric theory is reported; frozen drops grown by layers is the common core"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "La",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.75,
+   "why": "the aurora is linked to electricity and terrestrial magnetism"
+  },
+  {
+   "question": "weather-signs",
+   "text": "La",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "the barometer as a weather glass and the beginnings of storm warnings; may not be framed as signs"
+  },
+  {
+   "question": "halo-cause",
+   "text": "La",
+   "stance": "holds",
+   "answer": "refraction-in-drops",
+   "p": 0.4,
+   "why": "halos may be put down to ice crystals (a new code), or not treated"
+  },
+  {
+   "question": "hail-cause",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "frozen-drops",
+   "p": 0.5,
+   "why": "hail is usually said to be not fully explained; Volta's electric theory is reported; frozen drops grown by layers is the common core"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.75,
+   "why": "the aurora is linked to electricity and terrestrial magnetism"
+  },
+  {
+   "question": "weather-signs",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "the barometer as a weather glass and the beginnings of storm warnings; may not be framed as signs"
+  },
+  {
+   "question": "halo-cause",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "refraction-in-drops",
+   "p": 0.4,
+   "why": "halos may be put down to ice crystals (a new code), or not treated"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "K",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.6,
+   "why": "Koppe ties the northern light to electricity or magnetism in his electricity section"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "Mu",
+   "stance": "not_found",
+   "p": 0.5,
+   "why": "no heading on the aurora in Münch's contents; terrestrial magnetism may mention it"
+  },
+  {
+   "question": "hail-cause",
+   "text": "K",
+   "stance": "holds",
+   "answer": "frozen-drops",
+   "p": 0.45,
+   "why": "likely a sentence in the paragraph on rain and snow"
+  },
+  {
+   "question": "hail-cause",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "frozen-drops",
+   "p": 0.5,
+   "why": "heading 'Regen, Schnee und Hagel'"
+  },
+  {
+   "question": "rain-cause",
+   "text": "La",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles grow into drops too heavy to float; 'condensed-to-water' is the competing reading"
+  },
+  {
+   "question": "air-regions",
+   "text": "La",
+   "stance": "rejects",
+   "answer": "three-regions",
+   "p": 0.5,
+   "why": "temperature falls steadily with height; the scheme of three regions is gone, though a text may simply not mention it"
+  },
+  {
+   "question": "rain-cause",
+   "text": "K",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles grow into drops too heavy to float; 'condensed-to-water' is the competing reading"
+  },
+  {
+   "question": "air-regions",
+   "text": "K",
+   "stance": "rejects",
+   "answer": "three-regions",
+   "p": 0.5,
+   "why": "temperature falls steadily with height; the scheme of three regions is gone, though a text may simply not mention it"
+  },
+  {
+   "question": "rain-cause",
+   "text": "Mu",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles grow into drops too heavy to float; 'condensed-to-water' is the competing reading"
+  },
+  {
+   "question": "air-regions",
+   "text": "Mu",
+   "stance": "rejects",
+   "answer": "three-regions",
+   "p": 0.5,
+   "why": "temperature falls steadily with height; the scheme of three regions is gone, though a text may simply not mention it"
+  },
+  {
+   "question": "rain-cause",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles grow into drops too heavy to float; 'condensed-to-water' is the competing reading"
+  },
+  {
+   "question": "air-regions",
+   "text": "Ga",
+   "stance": "rejects",
+   "answer": "three-regions",
+   "p": 0.5,
+   "why": "temperature falls steadily with height; the scheme of three regions is gone, though a text may simply not mention it"
+  },
+  {
+   "question": "thunderstone",
+   "text": "La",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.4,
+   "why": "the 'thunderbolt' stone is a popular error; aerolites may be treated with shooting stars"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "La",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "shooting stars and fireballs now belong to astronomy; a physics course's meteorology may leave them out"
+  },
+  {
+   "question": "waterspout-cause",
+   "text": "La",
+   "stance": "holds",
+   "answer": "whirlwind",
+   "p": 0.55,
+   "why": "waterspouts as whirlwinds, possibly with electricity mentioned"
+  },
+  {
+   "question": "meteors-electric",
+   "text": "La",
+   "stance": "holds",
+   "answer": "thunderstorms",
+   "p": 0.5,
+   "why": "electricity chiefly in thunderstorms and the aurora"
+  },
+  {
+   "question": "thunderstone",
+   "text": "Ga",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.4,
+   "why": "the 'thunderbolt' stone is a popular error; aerolites may be treated with shooting stars"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "shooting stars and fireballs now belong to astronomy; a physics course's meteorology may leave them out"
+  },
+  {
+   "question": "waterspout-cause",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "whirlwind",
+   "p": 0.55,
+   "why": "waterspouts as whirlwinds, possibly with electricity mentioned"
+  },
+  {
+   "question": "meteors-electric",
+   "text": "Ga",
+   "stance": "holds",
+   "answer": "thunderstorms",
+   "p": 0.5,
+   "why": "electricity chiefly in thunderstorms and the aurora"
+  }
+ ],
+ "expected": [
+  {
+   "text": "All four explain dew by the cooling of bodies through radiation on clear nights (Wells)",
+   "p": 0.7
+  },
+  {
+   "text": "All four explain the general winds by unequal heating, and at least two explain the trade winds' direction by the earth's rotation",
+   "p": 0.75
+  },
+  {
+   "text": "None of the four treats shooting stars or fireballs as meteors of the air",
+   "p": 0.5
+  },
+  {
+   "text": "At least one text holds that cloud particles are hollow vesicles, and at least one that they are solid drops",
+   "p": 0.4
+  },
+  {
+   "text": "The main dispute is over the cause of hail, which at least two texts call not yet explained",
+   "p": 0.55
+  },
+  {
+   "text": "The source of atmospheric electricity is left open or given as evaporation by at least two texts",
+   "p": 0.5
+  },
+  {
+   "text": "The entry needs new questions or codes: the fall of temperature with height, climates and isotherms, and atmospheric pressure as a weather sign",
+   "p": 0.65
+  },
+  {
+   "text": "Münch treats meteorology only inside his doctrine of heat, which is a placement finding for the boundaries diagram",
+   "p": 0.8
+  }
+ ]
+}
