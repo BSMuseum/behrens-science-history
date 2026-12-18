@@ -1,0 +1,2561 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1875-elements",
+  "snapshot": "1875",
+  "topic": "elements",
+  "title": "The chemical elements and atoms",
+  "site": {
+   "page": "c-1875",
+   "view": "#elements"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-17",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "All four texts read. Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie (pp. 309-328), read through in the OCR, with the introduction on molecules and atoms (p. 3) and the conservation of force and matter (p. 246); from the images at pp. 246, 309, 314 and 315. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 124, 125, 127, 154 and 155. Roscoe, Lessons in Elementary Chemistry, new ed. (London: Macmillan, 1873; IA lessonsinelement00rosc, /page/n = page + 13): Lessons I (pp. 1-10), II (pp. 15-16), VI on Dalton's atomic theory and combining volumes (pp. 58-61), X on molecules (p. 105) and XVI on atoms, molecules and quantivalence (pp. 168-172), with the classes of the metals (pp. 182-183); from the machine-read text, with the images at pp. 3, 60 and 169. Langlebert, Chimie, 30th ed. (Paris: Delalain, 1879; Gallica bpt6k2023106, view f = page + 14): chapters I-II (pp. 1-32) and chapter XIII on the families of the metalloids, the atomic theory and atomicity (pp. 220-230), with the history of water (p. 56) and of sulphur (p. 147), read in Gallica's machine-read text (fetched once, whole, through Bruce's browser), with the images at pp. 226 and 227. Not coded: the non-metals and metals one by one, nomenclature and notation, acids, bases and salts (the earth entry takes the salts), and organic chemistry.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-17",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image; none rests on OCR."
+  },
+  "rests_on": {
+   "date": "2026-12-17",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+  }
+ },
+ "texts": {
+  "K": {
+   "text": "koppe-anfangsgruende-1878",
+   "parts": "§§79-103 (pp. 124-157); MDZ bsb11378287, canvas = page + 8, checked on the images at pp. 124, 125, 127, 154 and 155"
+  },
+  "Mu": {
+   "text": "muench-lehrbuch-1876",
+   "parts": "Anhang 1-15 (pp. 309-328); MDZ bsb11337441, canvas = page + 22, checked on the images at pp. 309, 314 and 315"
+  },
+  "R": {
+   "text": "roscoe-lessons-1873",
+   "parts": "Lessons I (pp. 1-10), II (pp. 15-16), IV (p. 38), VI (pp. 58-61), X (p. 105), XVI (pp. 168-172) and XVII (pp. 176, 182-183); IA lessonsinelement00rosc, /page/n = page + 13 (from the scan's page-number list), checked on the images at pp. 3, 60 and 169"
+  },
+  "La": {
+   "text": "langlebert-chimie-1879",
+   "parts": "chapters I-II (§§1-24, pp. 1-32), the history of water (§46, p. 56), sulphur (§185, p. 147) and chapter XIII on the families of the metalloids, the atomic theory, atomicity and molecular types (§§264-268, pp. 220-230); Gallica bpt6k2023106, view f = page + 14 throughout (from the page labels of Gallica's IIIF manifest), checked on the images at pp. 226 and 227"
+  }
+ },
+ "placement": [
+  {
+   "text": "K",
+   "where": "The fifth section, 'Chemische Erscheinungen' (§§79-103), which opens the second division of the physics on chemical, magnetic and electric phenomena: affinity, the elements, the laws of proportion, atoms and molecules, metals and metalloids, oxygen and combustion, valence and types, the single non-metals and salts, the gas laws, and a historical overview",
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "image",
+     "section": "§79"
+    },
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§§102-103"
+    }
+   ]
+  },
+  {
+   "text": "Mu",
+   "where": "An appendix after the physics, 'Die Grundlehren der Chemie': decomposition and combination, the elements, the laws of combination, atoms, molecules and valence, acids, bases and salts, then the non-metals and the metals one by one",
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 1-2"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
+     "read_from": "image",
+     "section": "Anhang 7 f"
+    }
+   ]
+  },
+  {
+   "text": "R",
+   "where": "A chemistry textbook: after the introduction on elements and compounds (Lesson I) come the non-metals (II-XVI, with Dalton's atomic theory in VI and atoms and molecules in XVI), then the metals (XVII-XXV): their general properties, ores and classes, crystallography, and the classes one by one, then spectrum analysis and organic chemistry",
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVII"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1875-elements-001",
+   "question": "element-definition",
+   "text": "Mu",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Chemistry decomposes bodies into their constituents; the bodies that cannot be decomposed are elements or Grundstoffe, of which sixty-three are now known: thirteen metalloids and fifty metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 2"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Körper, welche nicht zerlegt werden können, heißen Elemente oder Grundstoffe. Man kennt jetzt 63 Elemente und theilt dieselben ein in Metalloide 13, und in Metalle 50.",
+    "translation": "Bodies which cannot be decomposed are called elements or Grundstoffe. Sixty-three elements are now known, and they are divided into metalloids, 13, and metals, 50.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-002",
+   "question": "matter-principles",
+   "text": "Mu",
+   "answer": "atoms",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The smallest parts of a body that can enter a compound are atoms, the smallest that can exist by themselves are molecules; the molecules of hydrogen, chlorine and almost all other elements are of two atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d-e"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die kleinsten Theile eines Körpers, welche in eine Verbindung eintreten können, heißen Atome, die kleinsten Theile, welche für sich bestehen können, Molecüle",
+    "translation": "The smallest parts of a body which can enter into a compound are called atoms, the smallest parts which can exist by themselves, molecules",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-body-028",
+     "kind": "premise",
+     "detail": "atoms and molecules are defined with 's. Einl. B, 3', the introduction's molecules and atoms (p. 314)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-003",
+   "question": "atoms-established",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Atoms and molecules are brought in as definitions in the paragraph on the laws of combination, and the equal number of molecules in equal volumes of gas as what 'one must assume'; whether the atoms themselves are established or a hypothesis is not asked.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-004",
+   "question": "mixture-nature",
+   "text": "Mu",
+   "answer": "chemical-combination",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Chemical decomposition is set against mechanical division: in a chemical combination the constituents join into a new body quite different from them, under a force called chemical affinity, usually with a rise of temperature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 1"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-005",
+   "question": "elements-in-mixt",
+   "text": "Mu",
+   "answer": "atoms-joined",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements are in their compounds as atoms: the atoms are the smallest parts that enter a combination, a compound's formula counts its atoms by their symbols, and decomposition (as of water by the current) gives back the elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
+     "read_from": "image",
+     "section": "Anhang 7 h"
+    },
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=332",
+     "read_from": "ocr",
+     "section": "Anhang 3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-002",
+     "kind": "premise",
+     "detail": "compounds are written as atoms joined, the symbol standing each time for one atom (Anhang 7 h, p. 315)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-006",
+   "question": "combination-cause",
+   "text": "Mu",
+   "answer": "affinity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The force by which bodies combine chemically is called chemical affinity or Verwandtschaft.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 1"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-007",
+   "question": "combining-proportions",
+   "text": "Mu",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Bodies combine only in fixed proportions by weight, each element with its combining weight; where two elements form several compounds, the weights of the one that join a fixed weight of the other stand in simple multiples, as in the oxides of chlorine (1, 3, 5, 7).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "313",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=335",
+     "read_from": "ocr",
+     "section": "Anhang 7 a"
+    },
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 a-b"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-008",
+   "question": "gas-volumes",
+   "text": "Mu",
+   "answer": "equal-numbers",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Since gases combine in simple ratios of volume, one must assume that equal volumes at the same pressure and temperature hold equally many molecules, and for simple gases equally many atoms; so the relative weights of the atoms go as the specific gravities of the simple gases.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 c-d"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so muß man annehmen, daß bei gleichem Drucke und gleicher Temperatur gleiche Volumina gleich viel Molecüle und bei einfachen Gasen auch gleich viel Atome enthalten",
+    "translation": "so one must assume that at equal pressure and equal temperature equal volumes contain equally many molecules, and in simple gases also equally many atoms",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-air-011",
+     "kind": "premise",
+     "detail": "'Da nun alle Gase ... gleiche Veränderungen des Volumens erleiden (Mariotte'sches und Gay-Lussac'sches Gesetz s. I, D, 9 und II, D, 8), so muß man annehmen' (p. 314)",
+     "basis": "page"
+    },
+    {
+     "claim": "1875-air-030",
+     "kind": "premise",
+     "detail": "the same sentence cites Gay-Lussac's law of expansion by heat, II, D, 8 (p. 314)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-009",
+   "question": "combining-capacity",
+   "text": "Mu",
+   "answer": "valence",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements are divided by how many atoms of hydrogen, taken as the standard element, one atom binds: one-, two-, three- and four-valent. He calls this division more important than the one into metalloids and metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
+     "read_from": "image",
+     "section": "Anhang 7 f"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Eine wichtigere Eintheilung der Elemente als die oben angegebene in Metalloide und Metalle ergibt sich aus ihrem Verhalten zum Wasserstoff, welchen man als Normalelement annimmt",
+    "translation": "A more important division of the elements than the one given above into metalloids and metals follows from their behaviour towards hydrogen, which is taken as the standard element",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-002",
+     "kind": "premise",
+     "detail": "valence is the number of hydrogen atoms one atom binds (Anhang 7 f, p. 315)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-010",
+   "question": "elements-distinguished",
+   "text": "Mu",
+   "answer": "atomic-weight",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The atoms of the different elements have different relative weights, found from the specific gravities of the simple gases, and the elements differ in valence; he gives no account of what makes an element the element it is.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
+     "read_from": "image",
+     "section": "Anhang 7 f"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-008",
+     "kind": "premise",
+     "detail": "'Hieraus folgt, daß die Gewichte der Atome sich wie die specifischen Gewichte der einfachen Gase verhalten' (p. 314)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-011",
+   "question": "water-composition",
+   "text": "Mu",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The electric current decomposes water into two volumes of hydrogen and one of oxygen; by weight hydrogen is one eighth of the oxygen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=332",
+     "read_from": "ocr",
+     "section": "Anhang 3"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-012",
+   "question": "matter-conserved",
+   "text": "Mu",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In the household of nature no force can be lost any more than matter can be destroyed (end of the doctrine of heat); in the chemistry, the weight of a body formed by oxidation equals the sum of the weights of the body and the oxygen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=268",
+     "read_from": "image",
+     "section": "II.D.43"
+    },
+    {
+     "page": "312",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=334",
+     "read_from": "ocr",
+     "section": "Anhang 6"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "also kann auch im gesammten Haushalte der Natur eben so wenig Kraft verloren gehen, als Stoff vernichtet werden kann.",
+    "translation": "so in the whole household of nature no more can force be lost than matter can be destroyed.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-013",
+   "question": "divisibility",
+   "text": "Mu",
+   "answer": "ends-in-atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Divisibility goes beyond the limits of the senses; the smallest aggregate parts, thought of as indivisible, are molecules, and their parts atoms (introduction); the appendix makes atoms the smallest parts that enter a compound, without asking whether they can be divided further.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=25",
+     "read_from": "ocr",
+     "section": "Einleitung B 3"
+    },
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-014",
+   "question": "chemistry-use",
+   "text": "Mu",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "Chemistry comes as an appendix to the physics, 'Die Grundlehren der Chemie', which teaches the elements, the laws of combination, atoms, molecules and valence before the non-metals and metals one by one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "image",
+     "section": "Anhang 1-2"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-015",
+   "question": "four-elements",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-016",
+   "question": "element-change",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-017",
+   "question": "metal-transmutation",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-018",
+   "question": "chemical-principles",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-019",
+   "question": "gold-making",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-020",
+   "question": "elements-decomposable",
+   "text": "Mu",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry appendix (pp. 309-328), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=331",
+     "read_from": "ocr",
+     "section": "Anhang"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=350",
+     "read_from": "ocr",
+     "section": "Anhang"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-021",
+   "question": "element-definition",
+   "text": "K",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Chemistry separates compounds into their parts and soon reaches a limit; the bodies it cannot further decompose are simple bodies or elements, of which it knows 63 so far.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=133",
+     "read_from": "image",
+     "section": "§79"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Solche Körper, welche wir nicht weiter zu zerlegen vermögen, heißen einfache Stoffe oder Elemente. Die Chemie kennt deren bisher 63.",
+    "translation": "Such bodies as we cannot further decompose are called simple bodies or elements. Chemistry knows 63 of them so far.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-022",
+   "question": "matter-principles",
+   "text": "K",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The fixed proportions of combination lead to the hypothesis that bodies are made of atoms of different weights, joined into molecules; he keeps the word hypothesis throughout.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Hypothese",
+    "translation": "hypothesis"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
+     "read_from": "image",
+     "section": "§81"
+    },
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§102"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Weiter nimmt die Hypothese an, daß jene Atome verschiedenes Gewicht besitzen",
+    "translation": "The hypothesis further assumes that those atoms have different weights",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-027",
+     "kind": "premise",
+     "detail": "the fixed and multiple proportions lead to the atomic hypothesis, which is set up to explain them (§§80-81)",
+     "basis": "page"
+    },
+    {
+     "claim": "1875-body-031",
+     "kind": "premise",
+     "detail": "the molecule is the least part that cannot be divided further mechanically, 'vgl. §. 9' (p. 127)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-023",
+   "question": "atoms-established",
+   "text": "K",
+   "answer": "hypothesis",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The atomic theory is only a hypothesis, which may share the fate of other hypotheses that come and go, but it serves to bring a series of remarkable phenomena into a clear connection.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§102"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Wenn auch die atomistische Theorie nur eine Hypothese ist, welche möglicher Weise das Schicksal anderer Hypothesen theilen kann, welche entstehn und vergehn, so leistet uns dieselbe doch den erwünschten Dienst, eine Reihe merkwürdiger Erscheinungen in einen übersichtlichen Zusammenhang zu bringen.",
+    "translation": "Even if the atomistic theory is only a hypothesis, which may possibly share the fate of other hypotheses that arise and pass away, it still does us the desired service of bringing a series of remarkable phenomena into a clear connection.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-024",
+   "question": "mixture-nature",
+   "text": "K",
+   "answer": "chemical-combination",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Iron filings and sulphur heated together give a body whose properties differ wholly from those of its parts, a chemical compound; a mere mixture (Gemenge) of the two can be separated again by a magnet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "image",
+     "section": "§79"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "dessen Eigenschaften von den Eigenschaften seiner Bestandtheile durchaus verschieden sind, eine chemische Verbindung",
+    "translation": "whose properties are wholly different from the properties of its constituents, a chemical compound",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-025",
+   "question": "elements-in-mixt",
+   "text": "K",
+   "answer": "atoms-joined",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A compound forms when the atoms of the molecules of its elements join into new molecules, and decomposition reverses this; the molecule of a compound weighs the sum of its atoms, and it can be divided only chemically, with a complete change of properties.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
+     "read_from": "image",
+     "section": "§81"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'nach dieser Hypothese' bodies combine only atom with atom (p. 127)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-026",
+   "question": "combination-cause",
+   "text": "K",
+   "answer": "affinity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Bodies combine by chemical affinity (Verwandtschaft), present in different degrees; cohesion works against it and heat loosens cohesion, and chemical attraction acts only at the closest range.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "image",
+     "section": "§79"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-027",
+   "question": "combining-proportions",
+   "text": "K",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Elements combine always in the same unchanging proportion by weight (iron and sulphur as 56 to 32), and where two elements form several compounds, in multiples of their combining weights; he credits the laws to Wenzel and Richter and the atomic theory to Dalton.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=133",
+     "read_from": "image",
+     "section": "§80"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=134",
+     "read_from": "ocr",
+     "section": "§80"
+    },
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "ocr",
+     "section": "§81"
+    }
+   ],
+   "persons": [
+    "Wenzel",
+    "Richter",
+    "Dalton",
+    "Berzelius"
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "immer nach demselben unwandelbaren Verhältnisse",
+    "translation": "always in the same unchanging proportion",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-028",
+   "question": "gas-volumes",
+   "text": "K",
+   "answer": "equal-numbers",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "From the simple volume ratios in which gases combine it follows of necessity that equal volumes of all gases, at the same temperature and pressure, hold equally many molecules; the molecules of the simple gases are taken by the chemists to be of two atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "154",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=162",
+     "read_from": "image",
+     "section": "§102"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Aus dem eben angeführten Geseke folgt mit Nothwendigkeit das andere: 2) Bei allen Gasen sind in einem gleichen Volum (bei gleicher Temperatur und unter gleichem Drucke) gleich viel Moleküle enthalten.",
+    "translation": "From the law just given there follows of necessity the other: 2) In all gases an equal volume (at equal temperature and under equal pressure) contains equally many molecules.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-029",
+   "question": "combining-capacity",
+   "text": "K",
+   "answer": "valence",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements are one-, two-, three- or four-valent according to how many atoms of hydrogen one atom binds, and compounds are written on the types of hydrochloric acid, water, ammonia and marsh gas.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=144",
+     "read_from": "ocr",
+     "section": "§88"
+    },
+    {
+     "page": "137",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=145",
+     "read_from": "ocr",
+     "section": "§88"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "valence is counted in atoms of hydrogen bound by one atom (§89)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-030",
+   "question": "elements-distinguished",
+   "text": "K",
+   "answer": "atomic-weight",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The atomic hypothesis assumes that the atoms of the different elements differ in weight, which gives their atomic weights; the division of the elements into metals and metalloids is kept only as the traditional one, with no sharp line between them.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Hypothese",
+    "translation": "hypothesis"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
+     "read_from": "image",
+     "section": "§81"
+    },
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=136",
+     "read_from": "ocr",
+     "section": "§82"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Weiter nimmt die Hypothese an, daß jene Atome verschiedenes Gewicht besitzen",
+    "translation": "The hypothesis further assumes that those atoms have different weights",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'Weiter nimmt die Hypothese an' that the atoms differ in weight (p. 127)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-031",
+   "question": "water-composition",
+   "text": "K",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Lavoisier showed that water is a compound; it is two volumes of hydrogen and one of oxygen, one to eight by weight.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=143",
+     "read_from": "ocr",
+     "section": "§86-87"
+    }
+   ],
+   "persons": [
+    "Lavoisier"
+   ]
+  },
+  {
+   "id": "1875-elements-032",
+   "question": "matter-conserved",
+   "text": "K",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Lavoisier's work overturned Stahl's mistaken phlogiston theory and established the principle of the conservation of matter, which is the foundation of scientific chemistry.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=143",
+     "read_from": "ocr",
+     "section": "§86"
+    }
+   ],
+   "persons": [
+    "Lavoisier",
+    "Stahl"
+   ]
+  },
+  {
+   "id": "1875-elements-033",
+   "question": "divisibility",
+   "text": "K",
+   "answer": "ends-in-atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Matter is divisible without end mathematically, but experience so far has led to the assumption that it is made of smallest parts that no force the Creator put into nature divides further.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Annahme",
+    "translation": "assumption"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§102"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die bisherigen Erfahrungen haben zu der Annahme geführt, daß die Materie aus kleinsten Theilen besteht, welche durch keine Thätigkeit der Kräfte, die der Schöpfer in die Natur gelegt hat, in noch kleinere Theile zerlegt werden.",
+    "translation": "Experience so far has led to the assumption that matter consists of smallest parts which are not split into still smaller parts by any action of the forces that the Creator has put into nature.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'Wir fassen hiernach unser Wissen über die empirische Theilbarkeit ... zusammen' after the atomic hypothesis (p. 155)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-034",
+   "question": "four-elements",
+   "text": "K",
+   "answer": "yes",
+   "stance": "reports",
+   "part": "place",
+   "statement": "His historical overview begins with the Greeks, who about 450 BC took four elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-035",
+   "question": "gold-making",
+   "text": "K",
+   "answer": "yes",
+   "stance": "reports",
+   "part": "place",
+   "statement": "A footnote to the historical overview says alchemy sought a preparation, the philosophers' stone, by which all metals could be turned into gold, and which was also to drive all disease from the body and preserve life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-036",
+   "question": "chemistry-use",
+   "text": "K",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "Chemistry is the fifth section of his physics, 'Chemische Erscheinungen', opening the second division, with a historical overview from the Greeks through Stahl, Lavoisier, Dalton, Davy and Berzelius to spectrum analysis.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "image",
+     "section": "§79"
+    },
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=163",
+     "read_from": "image",
+     "section": "§103"
+    }
+   ],
+   "persons": [
+    "Stahl",
+    "Lavoisier",
+    "Dalton",
+    "Davy",
+    "Berzelius",
+    "Bunsen",
+    "Kirchhoff"
+   ]
+  },
+  {
+   "id": "1875-elements-037",
+   "question": "element-change",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "156",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=164",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-038",
+   "question": "chemical-principles",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "156",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=164",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-039",
+   "question": "metal-transmutation",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "156",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=164",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-040",
+   "question": "elements-decomposable",
+   "text": "K",
+   "answer": null,
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Nothing on this in the chemistry section (§§79-103, pp. 124-157), which was read through in the OCR.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=132",
+     "read_from": "ocr",
+     "section": "§79"
+    },
+    {
+     "page": "156",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=164",
+     "read_from": "ocr",
+     "section": "§103"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-041",
+   "question": "element-definition",
+   "text": "R",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The chemist divides substances into compounds, which he can split into two or more essentially different materials, and elements or simple substances, which he cannot split and out of which nothing different has been got; sixty-three are known, forty-eight metals and fifteen non-metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "6",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n19/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-042",
+   "question": "matter-principles",
+   "text": "R",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "To explain combination in fixed and multiple proportions chemists assume, with Dalton, that all matter is made of very small particles, chemically indivisible, called atoms; a compound's smallest particle, the molecule, is a group of atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-047",
+     "kind": "premise",
+     "detail": "'In order to explain this fact we assume that all matter is made up of very small particles' (p. 168); Dalton's theory answers why elements combine only in multiples (p. 59)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-043",
+   "question": "atoms-established",
+   "text": "R",
+   "answer": "hypothesis",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The law of multiple proportions, founded on experiment, must ever remain true; the atomic theory that now explains it may in time give place to a better one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "60",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n73/mode/1up",
+     "read_from": "image",
+     "section": "Lesson VI"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "the Law of Multiple Proportions being founded on experimental facts stands as a fixed bulwark of the science, which must ever remain true ; whereas the Atomic Theory, by which we now explain this great law, may possibly in time give place to one more perfectly suited to the explanation of new facts.",
+    "translation": "the Law of Multiple Proportions being founded on experimental facts stands as a fixed bulwark of the science, which must ever remain true ; whereas the Atomic Theory, by which we now explain this great law, may possibly in time give place to one more perfectly suited to the explanation of new facts.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-044",
+   "question": "mixture-nature",
+   "text": "R",
+   "answer": "chemical-combination",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Sulphur and copper filings mixed are only mechanically mixed, and the microscope shows the particles side by side; heated, they combine chemically into a black substance with wholly different properties, from which both can be got back in exactly the quantities used.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-045",
+   "question": "elements-in-mixt",
+   "text": "R",
+   "answer": "atoms-joined",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Compounds are formed by the approach of unlike atoms; the molecule of a compound, a group of atoms, can be divided by chemical but not by mechanical means, and in a chemical change only the places of atoms in the groups change.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "chemical compounds are formed by the approximation of unlike atoms (p. 168)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-046",
+   "question": "combination-cause",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "He speaks of elements combining 'with so much force' and of combining power (quantivalence), but gives no cause of chemical combination and does not use the word affinity in the lessons read (I-VI, X, XVI-XVII).",
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n51/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson IV"
+    },
+    {
+     "page": "171",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n184/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-047",
+   "question": "combining-proportions",
+   "text": "R",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Every definite compound has always the same unalterable composition, or chemistry could not exist; each element combines by its combining weight, and where two form several compounds, as the five oxides of nitrogen, in simple multiples of it (Dalton's law of multiple proportions).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n28/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson II"
+    },
+    {
+     "page": "16",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n29/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson II"
+    },
+    {
+     "page": "58",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n71/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-048",
+   "question": "gas-volumes",
+   "text": "R",
+   "answer": "equal-numbers",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The molecules of all gases, simple or compound, occupy the same volume, so equal volumes of different gases always contain the same number of molecules; this explains why all gases expand alike by heat and pressure, and gives the molecular weight as twice the density against hydrogen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "169",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n182/mode/1up",
+     "read_from": "image",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "105",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n118/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson X"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "Hence it follows that the same volumes of different gases simple as well as compound always contain the same number of molecules, and this explains the well-known fact that all gaseous bodies obey the same law of expansion by heat, and of alteration of volume by pressure.",
+    "translation": "Hence it follows that the same volumes of different gases simple as well as compound always contain the same number of molecules, and this explains the well-known fact that all gaseous bodies obey the same law of expansion by heat, and of alteration of volume by pressure.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "'Hence it follows' from the molecule of every gas occupying the space of two parts of hydrogen, a molecular account (pp. 105, 169)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-049",
+   "question": "combining-capacity",
+   "text": "R",
+   "answer": "valence",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The elements differ in combining power: monads combine atom for atom with hydrogen, dyads take two monad atoms, triads (the nitrogen group and boron) three, tetrads (carbon, silicon) four; this is the quantivalence of the elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n184/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "172",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n185/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "quantivalence is counted in atoms of hydrogen combined with one atom (pp. 171-172)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-050",
+   "question": "elements-distinguished",
+   "text": "R",
+   "answer": "atomic-weight",
+   "stance": "leans",
+   "part": "common",
+   "statement": "On the atomic theory the atoms of the different elements differ in weight, their relative weights given by the combining weights, and the atom of each element differs essentially from every other; in a natural group, as the alkali metals, the middle member's atomic weight is the mean of the other two.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    },
+    {
+     "page": "183",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n196/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "on Dalton's supposition the atoms differ in weight as the combining weights (p. 59)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-051",
+   "question": "water-composition",
+   "text": "R",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Water is a compound that can be split into the two elementary gases hydrogen and oxygen; 88.89 parts of oxygen by weight unite with 11.11 of hydrogen, two volumes of hydrogen with one of oxygen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "38",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n51/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson IV"
+    },
+    {
+     "page": "61",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n74/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-052",
+   "question": "matter-conserved",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The examination of every known chemical action has proved that matter is never lost but indestructible, the first great principle of chemical science, shown by the weights of the reacting substances staying the same before and after.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n16/mode/1up",
+     "read_from": "image",
+     "section": "Lesson I"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "By the careful examination of all the known cases of chemical action it has been satisfactorily proved that a loss of matter never takes place, that matter is indestructible",
+    "translation": "By the careful examination of all the known cases of chemical action it has been satisfactorily proved that a loss of matter never takes place, that matter is indestructible",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-053",
+   "question": "divisibility",
+   "text": "R",
+   "answer": "ends-in-atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Dalton's supposition, which he adopts, is that matter is made of small indivisible portions, atoms; the atoms are chemically indivisible and the molecules mechanically indivisible.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "60",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n73/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n181/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "the atoms are Dalton's indivisible portions (p. 59), chemically indivisible (p. 168)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-054",
+   "question": "elements-decomposable",
+   "text": "R",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Whether any body now termed elementary may yet be split by more powerful means cannot be answered with certainty, but judging from precedent it is possible or even likely, as Davy showed potash and soda to be compounds in 1808.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n22/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "10",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n23/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Davy",
+     "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-041",
+     "kind": "premise",
+     "detail": "the elements are only the bodies not yet split, so stronger means may split some, as potash and soda (pp. 9-10)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-055",
+   "question": "chemistry-use",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "Every description of matter yet examined is made of the sixty-three elements, free or combined; chemistry examines the elements and their compounds and the laws of their combination, an experimental science.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n18/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "6",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n19/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-056",
+   "question": "four-elements",
+   "text": "R",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-057",
+   "question": "metal-transmutation",
+   "text": "R",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-058",
+   "question": "gold-making",
+   "text": "R",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-059",
+   "question": "element-change",
+   "text": "R",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-060",
+   "question": "chemical-principles",
+   "text": "R",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this in Lessons I-VI, X and XVI-XVII, nor in a search of the machine-read text of the whole book (as in the earth entry, 1875-earth-056 to -061).",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n14/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson I"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson XVII"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-061",
+   "question": "element-definition",
+   "text": "La",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Chemists divide bodies into simple bodies or elements, from which only one kind of matter can be drawn (oxygen, sulphur, iron, gold), and compounds, from which several substances of different nature can be drawn; sixty-seven are known so far, fifteen metalloids and fifty-two metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "2",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f16.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "14",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f28.item",
+     "read_from": "ocr",
+     "section": "§14"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-062",
+   "question": "matter-principles",
+   "text": "La",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "common",
+   "statement": "It is admitted that bodies are made of infinitely small, invisible and uncuttable particles called atoms, which group into molecules, simple in simple bodies and compound in compounds; Dalton's atomic theory rests on a hypothesis but gives a simple and rational account of the inner make-up of bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-067",
+     "kind": "premise",
+     "detail": "'La loi des proportions définies et celle des proportions multiples (17, 18) ont conduit Dalton à reprendre ... l'hypothèse' (p. 225)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-063",
+   "question": "atoms-established",
+   "text": "La",
+   "answer": "hypothesis",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The atomic theory rests on a hypothesis, since atoms are invisible and have never been isolated, though the laws of combination confirm it; the equivalents, a positive fact free of any hypothesis, have so far prevailed in elementary teaching, and the book writes its formulas in them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "31",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f45.item",
+     "read_from": "ocr",
+     "section": "§24"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Cette théorie, bien que reposant sur une hypothèse, puisque les atomes sont invisibles et qu'on n'a jamais pu les isoler, n'en a pas moins l'avantage de donner une interprétation aussi simple que rationnelle de la constitution intime des corps.",
+    "translation": "This theory, although resting on a hypothesis, since the atoms are invisible and have never been isolated, has nonetheless the advantage of giving an interpretation as simple as it is rational of the inner constitution of bodies.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-064",
+   "question": "mixture-nature",
+   "text": "La",
+   "answer": "chemical-combination",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Chemical actions are combinations of simple bodies into compound molecules, held by affinity, set apart from mere mixture: alloys are called combinations 'and even simple mixtures' of metals, and gases mixed beyond the fixed proportion leave the excess free after they combine.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "21",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f35.item",
+     "read_from": "ocr",
+     "section": "§16"
+    },
+    {
+     "page": "22",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f36.item",
+     "read_from": "ocr",
+     "section": "§17"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-065",
+   "question": "elements-in-mixt",
+   "text": "La",
+   "answer": "atoms-joined",
+   "stance": "holds",
+   "part": "common",
+   "statement": "An atom of sulphur joined to an atom of iron makes a compound molecule of iron sulphide; affinity holds the atoms of chlorine to those of sodium in sea salt.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "9",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f23.item",
+     "read_from": "ocr",
+     "section": "§9"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-062",
+     "kind": "premise",
+     "detail": "atoms group into molecules, compound in compounds (p. 3)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-066",
+   "question": "combination-cause",
+   "text": "La",
+   "answer": "affinity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Affinity is the force that joins the atoms or molecules of simple bodies into the molecule of a compound; cohesion is an obstacle to it, heat helps it by lessening cohesion but can destroy it, and light, electricity, pressure, the nascent state and Berzelius's catalytic force modify it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f23.item",
+     "read_from": "ocr",
+     "section": "§9"
+    },
+    {
+     "page": "10",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f24.item",
+     "read_from": "ocr",
+     "section": "§9"
+    },
+    {
+     "page": "11",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f25.item",
+     "read_from": "ocr",
+     "section": "§9"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Berzelius",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-067",
+   "question": "combining-proportions",
+   "text": "La",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Two bodies forming the same compound always unite in invariable proportions (Proust's law), and where they unite in several, the weights of the one that go with the same weight of the other stand in simple ratios (Dalton's law, 1807): nitrogen and oxygen in five compounds as 1, 2, 3, 4, 5.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f36.item",
+     "read_from": "ocr",
+     "section": "§§17-18"
+    },
+    {
+     "page": "23",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f37.item",
+     "read_from": "ocr",
+     "section": "§18"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Proust",
+     "role": "authority"
+    },
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-068",
+   "question": "gas-volumes",
+   "text": "La",
+   "answer": "equal-atoms",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "If one admits with Ampère that all simple gases and vapours, at the same temperature and pressure, hold the same number of atoms in the same volume, the relative weights of the gases are the weights of their atoms; he gives it as the ground of the atomic weights, against the equivalents he teaches by.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Ampère",
+     "role": "reported"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "si l'on admet avec Ampère que tous les gaz ou vapeurs simples, placés dans les mêmes conditions de température et de pression, renferment sous le même volume le même nombre d'atomes, il faut en conclure que les poids relatifs de ces gaz représentent les poids de leurs atomes.",
+    "translation": "if one admits with Ampère that all simple gases or vapours, placed in the same conditions of temperature and pressure, contain in the same volume the same number of atoms, one must conclude that the relative weights of these gases represent the weights of their atoms.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-elements-069",
+   "question": "combining-capacity",
+   "text": "La",
+   "answer": "valence",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Atoms of the first family of metalloids bind one atom of hydrogen, of the second two, of the third three, of the fourth four (monoatomic to tetratomic); this power of combination, called atomicity, is nothing other than chemical affinity itself in its different modes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§267"
+    },
+    {
+     "page": "228",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f242.item",
+     "read_from": "ocr",
+     "section": "§267"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-066",
+     "kind": "same-agent",
+     "detail": "atomicity 'n'est autre que l'affinité chimique elle-même' (p. 228)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-070",
+   "question": "elements-distinguished",
+   "text": "La",
+   "answer": "atomic-weight",
+   "stance": "leans",
+   "part": "common",
+   "statement": "On Dalton's theory the atoms of each simple body have an invariable weight of their own, the atomic weight; the elements are also grouped by Dumas into four natural families by their compounds with hydrogen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "220",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f234.item",
+     "read_from": "ocr",
+     "section": "§264"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    },
+    {
+     "name": "Dumas",
+     "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-062",
+     "kind": "premise",
+     "detail": "Dalton's atoms have for each simple body an invariable weight (p. 226)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-071",
+   "question": "water-composition",
+   "text": "La",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Water, once one of the four elements, is hydrogen and oxygen, 1 to 8 by weight and two volumes to one; Lavoisier first made it from the two gases in 1789.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "56",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f70.item",
+     "read_from": "ocr",
+     "section": "§46"
+    },
+    {
+     "page": "25",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f39.item",
+     "read_from": "ocr",
+     "section": "§19"
+    },
+    {
+     "page": "61",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f75.item",
+     "read_from": "ocr",
+     "section": "§51"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Lavoisier",
+     "role": "authority"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-072",
+   "question": "matter-conserved",
+   "text": "La",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not found in the preliminaries (chapters I-II), the chapter on combustion or the atomic theory (§§266-268), nor in a search of the machine-read text of the whole book for the usual phrasings."
+  },
+  {
+   "id": "1875-elements-073",
+   "question": "divisibility",
+   "text": "La",
+   "answer": "ends-in-atoms",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The atoms are uncuttable, and the laws of definite and multiple proportions in turn prove that matter is not divisible to infinity, which confirms the hypothesis of atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Ces mêmes lois prouvent, à leur tour, que la matière n'est pas divisible à l'infini, ce qui confirme l'hypothèse des atomes.",
+    "translation": "These same laws prove in their turn that matter is not divisible to infinity, which confirms the hypothesis of atoms.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-067",
+     "kind": "premise",
+     "detail": "'Ces mêmes lois prouvent, à leur tour, que la matière n'est pas divisible à l'infini' (p. 226)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-074",
+   "question": "chemistry-use",
+   "text": "La",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "Chemistry studies the particular properties of bodies, their inner constitution, the actions of their molecules on one another and the laws of their combination.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f15.item",
+     "read_from": "ocr",
+     "section": "§1"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-075",
+   "question": "four-elements",
+   "text": "La",
+   "answer": "yes",
+   "stance": "reports",
+   "part": "place",
+   "statement": "The old chemists held water one of the four elements of nature; its composition was found only at the end of the last century.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "56",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f70.item",
+     "read_from": "ocr",
+     "section": "§46"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-076",
+   "question": "element-change",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this, in a search of the machine-read text of the whole book."
+  },
+  {
+   "id": "1875-elements-077",
+   "question": "metal-transmutation",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Nothing on this, in a search of the machine-read text of the whole book."
+  },
+  {
+   "id": "1875-elements-078",
+   "question": "chemical-principles",
+   "text": "La",
+   "answer": "special-principles",
+   "stance": "reports",
+   "part": "place",
+   "statement": "The medieval alchemists held sulphur one of the elements of metals ('Omnia metalla ex sulfure et argento vivo consistunt'); only at the end of the last century did the French chemists rank sulphur among the simple bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f161.item",
+     "read_from": "ocr",
+     "section": "§185"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-079",
+   "question": "gold-making",
+   "text": "La",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "The alchemists appear only as discoverers (Lull, Basil Valentine, Brandt); nothing on making gold, in a search of the machine-read text of the whole book.",
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f149.item",
+     "read_from": "ocr",
+     "section": "§137"
+    },
+    {
+     "page": "177",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f191.item",
+     "read_from": "ocr",
+     "section": "§196"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-080",
+   "question": "elements-decomposable",
+   "text": "La",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "He counts sixty-seven simple bodies 'known so far' (jusqu'à présent) and does not ask whether any may prove compound.",
+   "cites": [
+    {
+     "page": "14",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f28.item",
+     "read_from": "ocr",
+     "section": "§14"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-081",
+   "question": "combining-weights-atomic",
+   "text": "R",
+   "answer": "atomic-weights",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The combining weights in the table of elements are the relative weights of the atoms: on Dalton's theory the atom of oxygen is sixteen times as heavy as that of hydrogen, and formulas are written in atoms (water H2O).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n29/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson II"
+    },
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "61",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n74/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "on Dalton's theory the relation of the atoms' weights is that of the combining weights (p. 59)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-082",
+   "question": "combining-weights-atomic",
+   "text": "K",
+   "answer": "atomic-weights",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The hypothesis takes the atoms' weights to stand in the ratio of the combining weights, 'weshalb die Verbindungsgewichte auch Atomgewichte genannt werden'; formulas are written in atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
+     "read_from": "image",
+     "section": "§81"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'Weiter nimmt die Hypothese an' that the atoms' weights stand as the combining weights (p. 127)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-083",
+   "question": "combining-weights-atomic",
+   "text": "Mu",
+   "answer": "atomic-weights",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The weights of the atoms stand as the specific gravities of the simple gases; the numbers of the table at p. 328 are at once the specific gravities and the atomic weights of the elements, and each symbol stands for one atom.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
+     "read_from": "image",
+     "section": "Anhang 7 h"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-008",
+     "kind": "premise",
+     "detail": "'Hieraus folgt, daß die Gewichte der Atome sich wie die specifischen Gewichte der einfachen Gase verhalten' (p. 314)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-084",
+   "question": "combining-weights-atomic",
+   "text": "La",
+   "answer": "equivalents",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The equivalents express only the proportions by weight in which bodies combine or replace one another, 'abstraction faite de toute hypothèse' on their molecular make-up, and the book writes its formulas in them (water HO); atomic weights, the relative weights of equal volumes, differ from them, and the theory of equivalents has so far prevailed in elementary teaching as simpler and free of hypothesis.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f39.item",
+     "read_from": "ocr",
+     "section": "§20"
+    },
+    {
+     "page": "31",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f45.item",
+     "read_from": "ocr",
+     "section": "§24"
+    },
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la théorie des équivalents a jusqu'à présent prévalu dans l'enseignement élémentaire, parce qu'elle est plus simple et plus facile à saisir, en ce sens qu'elle n'exprime qu'un fait positif, dégagé de toute hypothèse",
+    "translation": "the theory of equivalents has so far prevailed in elementary teaching, because it is simpler and easier to grasp, in that it expresses only a positive fact, free of any hypothesis",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-067",
+     "kind": "premise",
+     "detail": "'Les corps simples se combinant toujours entre eux en proportions définies, il en résulte nécessairement' the proportional numbers and equivalents (pp. 24-25)",
+     "basis": "page"
+    }
+   ]
+  }
+ ]
+}
