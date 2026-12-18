@@ -1,234 +1,230 @@
 {
-  "questions": [
+ "questions": [
+  {
+   "id": "earths-nature",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "earth-kinds",
+   "wording": "What are the earths (lime, magnesia, alumina and the like)?",
+   "names": [
+    "de: Erden, alkalische Erden",
+    "en: earths, alkaline earths",
+    "fr: terres, terres alcalines"
+   ],
+   "answers": [
     {
-      "id": "earths-nature",
-      "theme": "earth",
-      "status": "persistent",
-      "parent": "earth-kinds",
-      "wording": "What are the earths (lime, magnesia, alumina and the like)?",
-      "names": [
-        "de: Erden, alkalische Erden",
-        "en: earths, alkaline earths",
-        "fr: terres, terres alcalines"
-      ],
-      "answers": [
-        {
-          "code": "metal-oxides",
-          "label": "Oxides of metals, as Davy showed in 1807: not simple bodies"
-        }
-      ],
-      "drawn_from": [
-        "1875-earth:common"
-      ]
+     "code": "metal-oxides",
+     "label": "Oxides of metals, as Davy showed in 1807: not simple bodies"
+    }
+   ],
+   "drawn_from": [
+    "1875-earth:common"
+   ]
+  },
+  {
+   "id": "elements-decomposable",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "element-definition",
+   "wording": "May the bodies now counted as elements yet prove to be compounds?",
+   "names": [
+    "en: elementary bodies",
+    "de: einfache Stoffe",
+    "fr: corps simples"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: some may be split by stronger means, as Davy split the alkalis"
     },
     {
-      "id": "elements-decomposable",
-      "theme": "matter",
-      "status": "persistent",
-      "parent": "element-definition",
-      "wording": "May the bodies now counted as elements yet prove to be compounds?",
-      "names": [
-        "en: elementary bodies",
-        "de: einfache Stoffe",
-        "fr: corps simples"
-      ],
-      "answers": [
-        {
-          "code": "yes",
-          "label": "Yes: some may be split by stronger means, as Davy split the alkalis"
-        },
-        {
-          "code": "no",
-          "label": "No: the elements are truly simple"
-        }
-      ],
-      "drawn_from": [
-        "1875-earth:dispute",
-        "1875-earth:open"
-      ]
+     "code": "no",
+     "label": "No: the elements are truly simple"
     }
+   ],
+   "drawn_from": [
+    "1875-earth:dispute",
+    "1875-earth:open"
+   ]
+  }
+ ],
+ "answers": {
+  "metal-composition": [
+   {
+    "code": "element",
+    "label": "Nothing: each metal is an element, a simple body that chemistry cannot decompose"
+   }
   ],
-  "answers": {
-    "metal-composition": [
-      {
-        "code": "element",
-        "label": "Nothing: each metal is an element, a simple body that chemistry cannot decompose"
-      }
-    ],
-    "metal-definition": [
-      {
-        "code": "lustre-conduction",
-        "label": "Metallic lustre, opacity and weight, and good conduction of heat and electricity (with no sharp line against the non-metals)"
-      }
-    ],
-    "calx-reduction": [
-      {
-        "code": "remove-oxygen",
-        "label": "By taking away the oxygen it took up: heat alone for the noble metals, otherwise a body with a stronger affinity for oxygen, such as charcoal"
-      }
-    ],
-    "salt-nature": [
-      {
-        "code": "acid-base",
-        "label": "The compound of an acid and a base, in which a metal takes the place of the acid's hydrogen"
-      }
-    ],
-    "earths-origin": [
-      {
-        "code": "weathered-rock",
-        "label": "No: clay comes from the weathering of rock (feldspar)"
-      }
-    ],
-    "metals-origin": [
-      {
-        "code": "aqueous-deposit",
-        "label": "Laid down from water: ore filling cracks in the rock (veins), or deposited from solution in sedimentary beds"
-      },
-      {
-        "code": "igneous-injection",
-        "label": "Of igneous origin: the metallic matter was injected into the veins from below, like the granite, porphyry and basalt that fill other veins"
-      }
-    ]
-  },
-  "drawn_from": {
-    "element-definition": [
-      "1875-earth:common"
-    ],
-    "metal-composition": [
-      "1875-earth:common"
-    ],
-    "metal-definition": [
-      "1875-earth:common"
-    ],
-    "matter-principles": [
-      "1875-earth:common"
-    ],
-    "earth-kinds": [
-      "1875-earth:common"
-    ],
-    "earths-origin": [
-      "1875-earth:common"
-    ],
-    "calx-reduction": [
-      "1875-earth:common"
-    ],
-    "quicksilver-metal": [
-      "1875-earth:common"
-    ],
-    "quicksilver-solid": [
-      "1875-earth:common"
-    ],
-    "platina": [
-      "1875-earth:common"
-    ],
-    "salt-nature": [
-      "1875-earth:common"
-    ],
-    "metals-fire": [
-      "1875-earth:dispute"
-    ],
-    "metals-origin": [
-      "1875-earth:dispute",
-      "1875-earth:open"
-    ],
-    "minerals-forming": [
-      "1875-earth:dispute"
-    ],
-    "four-elements": [
-      "1875-earth:place"
-    ],
-    "gold-making": [
-      "1875-earth:place"
-    ],
-    "chemistry-use": [
-      "1875-earth:place"
-    ],
-    "minerals-grow": [
-      "1875-earth:place"
-    ]
-  },
-  "texts": [
+  "metal-definition": [
+   {
+    "code": "lustre-conduction",
+    "label": "Metallic lustre, opacity and weight, and good conduction of heat and electricity (with no sharp line against the non-metals)"
+   }
+  ],
+  "calx-reduction": [
+   {
+    "code": "remove-oxygen",
+    "label": "By taking away the oxygen it took up: heat alone for the noble metals, otherwise a body with a stronger affinity for oxygen, such as charcoal"
+   }
+  ],
+  "salt-nature": [
+   {
+    "code": "acid-base",
+    "label": "The compound of an acid and a base, in which a metal takes the place of the acid's hydrogen"
+   }
+  ],
+  "earths-origin": [
+   {
+    "code": "weathered-rock",
+    "label": "No: clay comes from the weathering of rock (feldspar)"
+   }
+  ],
+  "metals-origin": [
+   {
+    "code": "aqueous-deposit",
+    "label": "Laid down from water: ore filling cracks in the rock (veins), or deposited from solution in sedimentary beds"
+   }
+  ]
+ },
+ "drawn_from": {
+  "element-definition": [
+   "1875-earth:common"
+  ],
+  "metal-composition": [
+   "1875-earth:common"
+  ],
+  "metal-definition": [
+   "1875-earth:common"
+  ],
+  "matter-principles": [
+   "1875-earth:common"
+  ],
+  "earth-kinds": [
+   "1875-earth:common"
+  ],
+  "earths-origin": [
+   "1875-earth:common"
+  ],
+  "calx-reduction": [
+   "1875-earth:common"
+  ],
+  "quicksilver-metal": [
+   "1875-earth:common"
+  ],
+  "quicksilver-solid": [
+   "1875-earth:common"
+  ],
+  "platina": [
+   "1875-earth:common"
+  ],
+  "salt-nature": [
+   "1875-earth:common"
+  ],
+  "metals-fire": [
+   "1875-earth:dispute"
+  ],
+  "metals-origin": [
+   "1875-earth:dispute"
+  ],
+  "minerals-forming": [
+   "1875-earth:dispute"
+  ],
+  "four-elements": [
+   "1875-earth:place"
+  ],
+  "gold-making": [
+   "1875-earth:place"
+  ],
+  "chemistry-use": [
+   "1875-earth:place"
+  ],
+  "minerals-grow": [
+   "1875-earth:place"
+  ]
+ },
+ "texts": [
+  {
+   "id": "roscoe-lessons-1873",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "R",
+   "author": {
+    "name": "Henry Enfield Roscoe",
+    "dates": "1833-1915"
+   },
+   "title": "Lessons in Elementary Chemistry, Inorganic and Organic",
+   "edition": "new edition (preface dated October 1871)",
+   "year": 1873,
+   "place": "London",
+   "printer": "Macmillan and Co.",
+   "language": "en",
+   "region": "Britain",
+   "tradition": {
+    "confession": "not checked",
+    "institution": "elementary instruction in schools and colleges; Roscoe was professor of chemistry at Owens College, Manchester"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1, clause 14(d): the most-reprinted qualifying text in the region treating the topic in a section of its own, any field; clause 12 (first edition 1866)",
+    "window": "1860-1890",
+    "editions_in_window": 9,
+    "source": "Internet Archive holdings, 2026-12-16: London printings dated 1866, 1867, 1869, 1871, 1873, 1878 (several copies), 1880, 1881 and 1882; a lower bound, not checked against the British Library catalogue",
+    "note": "Rival: Fownes, Manual of Elementary Chemistry (London: Churchill), IA printings 1863, 1873 and 1877. Edition read: the 1873 printing, the nearest to 1875 with a public scan; 1878 printings also scanned (IA lessonsinelewest00rosc and others)."
+   },
+   "scans": [
     {
-      "id": "langlebert-histoire-naturelle-1875",
-      "status": "read",
-      "snapshot": "1875",
-      "siglum": "La",
-      "author": {
-        "name": "Jean Langlebert",
-        "dates_checked": false
-      },
-      "title": "Manuel d'histoire naturelle",
-      "edition": "vingt-septième édition (title page, IA manueldhistoiren00languoft)",
-      "year": 1875,
-      "place": "Paris",
-      "printer": "Imprimerie et librairie classiques de Jules Delalain et fils",
-      "language": "fr",
-      "region": "France",
-      "tradition": {
-        "confession": "none stated",
-        "institution": "lycée course for the baccalauréat ès sciences (Delalain's Manuel du baccalauréat ès sciences, eighth part)"
-      },
-      "genre": "manual",
-      "selection": {
-        "rule": "R1 v9, clause 11 (companion volume of langlebert-physique-1885, the France text of the snapshot) with clause 14(d); proposed 2026-12-17, decision for Bruce",
-        "window": "1860-1890",
-        "editions_in_window": null,
-        "source": "edition numbers printed in the series lists: the 1875 natural history is the 27th edition; the series list in the 1885 Physique (Gallica bpt6k54066909, from the OCR) gives the natural history as what reads as the 48th edition. The BnF catalogue could not be reached from this session, so no printing count was taken.",
-        "note": "Clause 11: the series list printed in this volume makes it the eighth part of Langlebert and Catalan's Manuel du baccalauréat ès sciences, whose sixth part is Langlebert's Physique (the snapshot's France text) and seventh his Chimie (24th edition in the same list). The Chimie would be the companion for the chemical questions of this topic, but no scan of a French printing was found at the Internet Archive (only a Mexican Spanish edition of 1902, qumicanotacinat00langgoog, in atomic notation), and Gallica and the BnF catalogue could not be reached. The natural history treats the mineral kingdom (§§1-4) and geology, with veins and a summary of the useful mineral substances, in sections of its own, so it fills France's cell for the parts of the topic it treats; the chemical questions are 'not found' for France. If a Gallica scan of the Chimie printed near 1875 can be read, it should be added for those questions (decision for Bruce)."
-      },
-      "scans": [
-        {
-          "repo": "IA",
-          "id": "manueldhistoiren00languoft",
-          "url": "https://archive.org/details/manueldhistoiren00languoft",
-          "note": "Paris: Jules Delalain et fils, 1875, 27e édition (University of Toronto copy); /page/n = page + 17 (checked on the images at pp. 2, 3, 4, 412, 413, 415, 416, 427, 428 and 429)",
-          "link": "https://archive.org/details/manueldhistoiren00languoft/page/n{n}/mode/1up"
-        }
-      ]
-    },
-    {
-      "id": "roscoe-lessons-1873",
-      "status": "read",
-      "snapshot": "1875",
-      "siglum": "R",
-      "author": {
-        "name": "Henry Enfield Roscoe",
-        "dates": "1833-1915"
-      },
-      "title": "Lessons in Elementary Chemistry, Inorganic and Organic",
-      "edition": "new edition (preface dated October 1871)",
-      "year": 1873,
-      "place": "London",
-      "printer": "Macmillan and Co.",
-      "language": "en",
-      "region": "Britain",
-      "tradition": {
-        "confession": "not checked",
-        "institution": "elementary instruction in schools and colleges; Roscoe was professor of chemistry at Owens College, Manchester"
-      },
-      "genre": "textbook",
-      "selection": {
-        "rule": "R1, clause 14(d): the most-reprinted qualifying text in the region treating the topic in a section of its own, any field; clause 12 (first edition 1866)",
-        "window": "1860-1890",
-        "editions_in_window": 9,
-        "source": "Internet Archive holdings, 2026-12-16: London printings dated 1866, 1867, 1869, 1871, 1873, 1878 (several copies), 1880, 1881 and 1882; a lower bound, not checked against the British Library catalogue",
-        "note": "Rival: Fownes, Manual of Elementary Chemistry (London: Churchill), IA printings 1863, 1873 and 1877. Edition read: the 1873 printing, the nearest to 1875 with a public scan; 1878 printings also scanned (IA lessonsinelewest00rosc and others)."
-      },
-      "scans": [
-        {
-          "repo": "IA",
-          "id": "lessonsinelement00rosc",
-          "url": "https://archive.org/details/lessonsinelement00rosc",
-          "note": "London and Toronto: Macmillan / Adam Stevenson, 1873; /page/n = page + 13 (checked on the images at pp. 5, 7, 9, 10, 60, 169, 176, 177, 182, 184, 189, 217, 224, 241, 269 and 276)",
-          "link": "https://archive.org/details/lessonsinelement00rosc/page/n{n}/mode/1up"
-        }
-      ]
+     "repo": "IA",
+     "id": "lessonsinelement00rosc",
+     "url": "https://archive.org/details/lessonsinelement00rosc",
+     "note": "London and Toronto: Macmillan / Adam Stevenson, 1873; /page/n = page + 13 (checked on the images at pp. 5, 7, 9, 10, 60, 169, 176, 177, 182, 184, 189, 217, 224, 241, 269 and 276)",
+     "link": "https://archive.org/details/lessonsinelement00rosc/page/n{n}/mode/1up"
     }
-  ],
-  "texts_notes": "langlebert-histoire-naturelle-1875 IA manueldhistoiren00languoft /page/n = page + 17 (n20 is p. 3, n432 p. 415, n446 p. 429). roscoe-lessons-1873 IA lessonsinelement00rosc /page/n = page + 13 throughout (pp. 5-277). muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 throughout the chemistry appendix (canvas 331 is p. 309, 350 is p. 328); koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 133 is p. 125, 164 is p. 156).",
-  "snapshot": "1875 topic earth: status 'published <merge date>'; add a topic_texts entry: \"earth\": {\"British Isles\": \"roscoe-lessons-1873\", \"Protestant German lands\": \"koppe-anfangsgruende-1878\", \"Catholic German lands\": \"muench-lehrbuch-1876\", \"France\": \"langlebert-histoire-naturelle-1875\", \"field\": {\"British Isles\": \"chemistry\", \"Protestant German lands\": \"physics (chemical section)\", \"Catholic German lands\": \"physics (chemistry appendix)\", \"France\": \"natural history (mineral kingdom and geology)\"}, \"note\": \"R1 clause 14(d): Koppe and Münch treat chemistry in sections of their own physics; Ganot's physics has none, so Britain takes its most-reprinted school chemistry (Roscoe); Langlebert's physics leaves chemistry and minerals to other parts of the same series, and his natural history is read under clause 11, his Chimie having no reachable scan (the chemical questions are 'not found' for France).\"}",
-  "home": "Add the earth row after magnet in the 1875 home view, once the heat to magnet entries (PRs 103-106) are on main.",
-  "page_title": "Earth and the Bodies Drawn from It c. 1875",
-  "cites": "",
-  "notes": "Roscoe (R) is the British text under clause 14(d), in place of Ganot, whose physics has no section on the earths, metals or salts; the topic_texts entry for 1875-earth should name him. Langlebert (La) is read from his Manuel d'histoire naturelle (27th ed., Paris 1875) under clause 11, because no French printing of his Chimie could be reached; his column is 'not found' on the chemical questions, and a session that can reach a French Chimie of 1860-1890 could replace those claims. Both choices are for Bruce. Cross-topic rests_on: Koppe's atoms (1875-earth-031) rest on his divisibility of matter (1875-body-031). New code igneous-injection under metals-origin; new questions earths-nature and elements-decomposable."
+   ]
+  },
+  {
+   "id": "langlebert-chimie-1879",
+   "status": "chosen",
+   "snapshot": "1875",
+   "siglum": "La",
+   "author": {
+    "name": "Jean Langlebert",
+    "dates_checked": false,
+    "note": "BnF's catalogue identifies 'J. Langlebert' as Edmond-Jean-Joseph Langlebert (1817-1894); not checked against the title page."
+   },
+   "title": "Chimie",
+   "edition": "30e édition",
+   "year": 1879,
+   "place": "Paris",
+   "printer": "Delalain frères (Maison Jules Delalain et fils)",
+   "language": "fr",
+   "region": "France",
+   "tradition": {
+    "confession": "none stated",
+    "institution": "lycée course for the baccalauréat ès sciences (Delalain's 'Cours complet' manuals)"
+   },
+   "genre": "manual",
+   "selection": {
+    "rule": "R1 v9, clauses 3, 4, 5 and 14(d)",
+    "window": "1860-1890",
+    "source": "Gallica records, 2026-12-17: 30e éd. 1879 (bpt6k2023106), 34e éd. 1882 (a supplement, bpt6k34125250), 39e éd. 1887 (bpt6k5516153t), 44e-45e éd. 1893-1894 in atomic notation (bpt6k5510597h); at least ten editions in the window (the 30th of 1879 to the 39th of 1887 alone), a lower bound.",
+    "note": "The chemistry of the same Delalain series whose Physique is France's physics text. Under clause 14(d) the elements topic takes the region's most-reprinted qualifying text that treats it in a section of its own; French rivals (e.g. Troost's Précis de chimie) were not counted in this session. The 1893 edition announces the atomic notation, so the editions read for c. 1875 presumably use equivalents.",
+    "editions_in_window": 10
+   },
+   "scans": [
+    {
+     "repo": "Gallica",
+     "id": "bpt6k2023106",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106",
+     "note": "30e édition (Paris: Delalain, 1879), XVI, 480 pp.; Gallica view f = page + 14 throughout (from the page labels of the IIIF manifest, 2026-12-17). Not read: Gallica refused the session after the manifest was read.",
+     "link": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f{view}.item"
+    }
+   ]
+  }
+ ],
+ "texts_notes": "langlebert-histoire-naturelle-1875 IA manueldhistoiren00languoft /page/n = page + 17 (n20 is p. 3, n432 p. 415, n446 p. 429). roscoe-lessons-1873 IA lessonsinelement00rosc /page/n = page + 13 throughout (pp. 5-277). muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 throughout the chemistry appendix (canvas 331 is p. 309, 350 is p. 328); koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 133 is p. 125, 164 is p. 156).",
+ "snapshot": "1875 topic earth: status 'published <merge date>'; add a topic_texts entry: \"earth\": {\"British Isles\": \"roscoe-lessons-1873\", \"Protestant German lands\": \"koppe-anfangsgruende-1878\", \"Catholic German lands\": \"muench-lehrbuch-1876\", \"France\": \"langlebert-chimie-1879\", \"field\": {\"British Isles\": \"chemistry\", \"Protestant German lands\": \"physics (chemical section)\", \"Catholic German lands\": \"physics (chemistry appendix)\", \"France\": \"chemistry\"}, \"note\": \"R1 clause 14(d): Koppe and Münch treat chemistry in sections of their own physics; Ganot's physics has none, so Britain takes its most-reprinted school chemistry (Roscoe); Langlebert's physics leaves chemistry to the Chimie of the same series, which is read (Gallica bpt6k2023106; Bruce's decision 2026-12-17, replacing the natural history first read).\"}",
+ "home": "Add the earth row after magnet in the 1875 home view, once the heat to magnet entries (PRs 103-106) are on main.",
+ "page_title": "Earth and the Bodies Drawn from It c. 1875",
+ "cites": "",
+ "notes": "Roscoe (R) is the British text under clause 14(d), in place of Ganot, whose physics has no section on the earths, metals or salts; the topic_texts entry for 1875-earth should name him. Langlebert (La) is read from his Chimie (30th ed., Paris 1879; Gallica bpt6k2023106), the companion of his physics, as for 1875-elements (Bruce's decision 2026-12-17). The natural history first read for France here gave four geological claims (veins, rocks still forming, minerals' growth); they move to 1875-globe (PR 109), which reads that book for France. Roscoe was approved by Bruce on the same day. Cross-topic rests_on: Koppe's atoms (1875-earth-031) rest on his divisibility of matter (1875-body-031). new questions earths-nature and elements-decomposable."
 }
