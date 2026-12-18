@@ -1,0 +1,143 @@
+{
+ "questions": [
+  {
+   "id": "variation-cause",
+   "theme": "electricity-and-magnet",
+   "status": "local",
+   "parent": "magnet-variation",
+   "wording": "What makes the needle's declination change, through the day and over the years?",
+   "names": [
+    "en: diurnal variation",
+    "en: secular variation",
+    "de: tägliche Variationen",
+    "fr: variations diurnes"
+   ],
+   "answers": [
+    {
+     "code": "unknown",
+     "label": "Unknown"
+    },
+    {
+     "code": "sun-heat",
+     "label": "The sun's heat, which weakens the earth's magnetism unequally as it warms one part of the earth after another"
+    }
+   ],
+   "drawn_from": [
+    "1875-magnet:open"
+   ]
+  },
+  {
+   "id": "agents-unity",
+   "theme": "method",
+   "status": "persistent",
+   "parent": "forces-unity",
+   "wording": "Are heat, light, electricity and magnetism, leaving gravity aside, at bottom one agent or one kind of motion?",
+   "names": [
+    "fr: modes d'une même cause",
+    "de: mechanische Natur der Elektricität",
+    "en: correlation of the physical forces",
+    "en: forms of energy"
+   ],
+   "answers": [
+    {
+     "code": "one-agent",
+     "label": "Yes: modes of one cause, one motion or one energy, turning into one another"
+    },
+    {
+     "code": "distinct",
+     "label": "No: distinct agents or fluids"
+    }
+   ],
+   "coding": "For texts that unify the imponderable agents (often through the mechanical theory of heat or the conservation of energy) without saying whether gravity is among them. A text that includes gravity is coded on forces-unity.",
+   "drawn_from": [
+    "1875-magnet:why"
+   ]
+  }
+ ],
+ "answers": {
+  "magnet-cause": [
+   {
+    "code": "two-fluids",
+    "label": "Two magnetic fluids, austral and boreal, joined in every molecule of a magnetic body and parted within each molecule by magnetising (Coulomb)"
+   },
+   {
+    "code": "electric-currents",
+    "label": "Electric currents circling each molecule of the magnet, which magnetising sets parallel (Ampère)"
+   }
+  ],
+  "magnet-direction": [
+   {
+    "code": "earth-currents",
+    "label": "Electric currents that circle the earth from east to west (Ampère)"
+   }
+  ],
+  "magnet-attracts": [
+   {
+    "code": "all-bodies",
+    "label": "All bodies in some degree: iron, nickel, cobalt and a few others strongly, the rest weakly drawn (magnetic, paramagnetic) or repelled (diamagnetic)"
+   }
+  ],
+  "magnet-loss": [
+   {
+    "code": "heat",
+    "label": "Heat: warming weakens it, and red heat destroys it"
+   }
+  ],
+  "artificial-magnets": [
+   {
+    "code": "by-current",
+    "label": "By an electric current passed round it"
+   }
+  ]
+ },
+ "drawn_from": {
+  "magnet-cause": [
+   "1875-magnet:dispute",
+   "1875-magnet:why"
+  ],
+  "magnet-direction": [
+   "1875-magnet:common",
+   "1875-magnet:dispute"
+  ],
+  "magnet-poles": [
+   "1875-magnet:common"
+  ],
+  "magnet-dip": [
+   "1875-magnet:common"
+  ],
+  "magnet-variation": [
+   "1875-magnet:common"
+  ],
+  "magnet-law": [
+   "1875-magnet:common"
+  ],
+  "magnet-attracts": [
+   "1875-magnet:common"
+  ],
+  "magnet-loss": [
+   "1875-magnet:common"
+  ],
+  "artificial-magnets": [
+   "1875-magnet:common"
+  ],
+  "magnet-through-bodies": [
+   "1875-magnet:common"
+  ],
+  "magnet-iron-kin": [
+   "1875-magnet:common"
+  ],
+  "electric-magnetic-kin": [
+   "1875-magnet:common"
+  ],
+  "magnet-hindered": [
+   "1875-magnet:common"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "ganot-atkinson-1875 IA elementarytreat04atkigoog: in Book VIII, On Magnetism, the scan's /page/n climbs from page + 26 to page + 30: n577 is p. 551, n581 p. 555, n585 p. 559, n591 p. 563, n592 p. 564 and n596 p. 566 (all checked on the images), so the leaves gained between p. 288 (+ 22) and p. 578 (+ 30, PR 105) are partly inside this book; pp. 560-562 and 565 were not pinned down and are not cited. The note in texts.json should give the offset by page range rather than one figure. koppe-anfangsgruende-1878 MDZ bsb11378287 canvas = page + 8 (canvas 165 is p. 157); muench-lehrbuch-1876 MDZ bsb11337441 canvas = page + 22 (canvas 316 is p. 294). langlebert-physique-1885: Gallica shows this session a human check, so pages were read from the machine-read text (view f = page + 16, as in the other 1875 entries).",
+ "snapshot": "1875 topic magnet: status 'published <merge date>'. No topic_texts entry needed: the four physics courses are the texts.",
+ "home": "Add the magnet row (The Magnet) after electricity in the 1875 home view and put 'magnet' in the 1875 page list after electricity, once the heat (PR 103), light (PR 104) and electricity (PR 105) entries are on main; if they are not, after the last of them that is.",
+ "page_title": "The Magnet c. 1875",
+ "cites": "",
+ "notes": "Langlebert was read from the OCR only: every Langlebert citation is read_from ocr and none of his words is quoted; his pages should be checked on the Gallica images in the merge pass, as for the other 1875 entries. Ampère's theory is coded here under magnet-cause and magnet-direction, and under electric-magnetic-kin as in 1875-electricity (PR 105), whose claims 1875-electricity-031 to -034 record the same position on that question for the same four texts; whichever of the two merges second can link or leave both. Münch's forces-unity claim (why part, p. 246) differs from 1875-gravity-055, which codes Münch not_taken_up from p. 2: the two pages differ, and the merge pass or the energy topic should reconcile them. Its rests_on to heat-nature = motion-of-parts is a placeholder until the heat entry (PR 103) is on main; the tab that writes or merges heat replaces it with the claim id. Cross-topic rests_on: Koppe's and Ganot's inverse-square law of the magnet rest on their pendulum laws (1875-gravity-046, -048)."
+}
