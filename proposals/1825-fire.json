@@ -1,0 +1,139 @@
+{
+ "questions": [
+  {
+   "id": "heat-capacity",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Do bodies of different kinds, at the same temperature, hold different quantities of heat, so that warming equal weights of them by the same degree takes different quantities?",
+   "names": [
+    "de: specifische Wärme",
+    "de: Capacität für den Wärmestoff",
+    "en: capacity for heat",
+    "en: specific heat",
+    "fr: chaleur spécifique",
+    "fr: capacité pour le calorique"
+   ],
+   "note": "Can arise only after Black's and Wilcke's mixtures (c. 1760-1772).",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: each kind of body has its own capacity for heat (specific heat), found by mixtures or the calorimeter"
+    },
+    {
+     "code": "no",
+     "label": "No: equal weights at the same temperature hold the same heat"
+    }
+   ],
+   "drawn_from": [
+    "1825-fire:common"
+   ]
+  },
+  {
+   "id": "sun-rays-heat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "How do the sun's rays warm the bodies they fall on?",
+   "names": [
+    "de: Erwärmung durch die Sonnenstrahlen",
+    "de: Wärmestrahlen",
+    "en: calorific rays",
+    "fr: rayons calorifiques"
+   ],
+   "answers": [
+    {
+     "code": "bring-heat",
+     "label": "They bring heat with them: the sun sends heat (caloric, or rays of heat) along with its light, which the bodies take in"
+    },
+    {
+     "code": "light-raises-heat",
+     "label": "The sun sends no heat-matter: its light strengthens or stirs the heat already in the bodies"
+    }
+   ],
+   "drawn_from": [
+    "1825-fire:dispute"
+   ]
+  },
+  {
+   "id": "friction-heat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Why do rubbing, striking and pressing make a body hot?",
+   "names": [
+    "de: Wärme durch Reiben und Schlagen",
+    "en: heat by friction and percussion",
+    "fr: chaleur produite par le frottement"
+   ],
+   "answers": [
+    {
+     "code": "heat-squeezed",
+     "label": "The heat (heat-matter) in the body is pressed into a narrower room, or squeezed out, and so raises the temperature"
+    },
+    {
+     "code": "heat-matter-shaken",
+     "label": "They set the heat-matter in the body into vibration, and its state of motion, not only its quantity, sets the temperature"
+    }
+   ],
+   "drawn_from": [
+    "1825-fire:dispute"
+   ]
+  }
+ ],
+ "answers": {},
+ "drawn_from": {
+  "agents-unity": [
+   "1825-fire:common"
+  ],
+  "calx-weight": [
+   "1825-fire:open"
+  ],
+  "cold-nature": [
+   "1825-fire:common"
+  ],
+  "fire-light-same": [
+   "1825-fire:common"
+  ],
+  "fire-nature": [
+   "1825-fire:common"
+  ],
+  "fire-nature-known": [
+   "1825-fire:common"
+  ],
+  "fire-weight": [
+   "1825-fire:open"
+  ],
+  "flame-air": [
+   "1825-fire:common"
+  ],
+  "flame-nature": [
+   "1825-fire:common"
+  ],
+  "heat-expands": [
+   "1825-fire:common"
+  ],
+  "heat-measure": [
+   "1825-fire:common"
+  ],
+  "heat-nature": [
+   "1825-fire:common"
+  ],
+  "heat-sources": [
+   "1825-fire:common"
+  ],
+  "latent-heat": [
+   "1825-fire:common"
+  ],
+  "radiant-heat": [
+   "1825-fire:common"
+  ],
+  "vital-heat": [
+   "1825-fire:open"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "No new offsets. Fischer vol. 1 (canvas = page + 40) held again on the images at pp. 156, 191, 196, 216, 217 and 218; Playfair vol. 1 (PDF page = page + 14, /page/n = page + 13) on the images at pp. 223, 229, 232, 233, 234, 240, 241 and 242.",
+ "snapshot": "1825 topic fire: status 'published <merge date>', with a note that Despretz and Baumgartner are not yet read. Depends on PR 115 (the 1825 plan) being merged first.",
+ "home": "In entries/1825/home.html, change the heat row's pill to a 'Read the entry' link to #fire, and the status line to count this topic among those written, from two of the four texts.",
+ "page_title": "Heat c. 1825",
+ "cites": "",
+ "notes": "Seventh 1825 entry, from Fischer and Playfair only (Bruce, 2026-12-18: 'Start on the texts you have access to'; 'Keep going'). New questions: heat-capacity (common ground), sun-rays-heat and friction-heat (the two disputes). All three could be put to 1775 and 1875. Two codes wait on the 1875-fire proposals being folded, since absolute-zero and chemical-heat are still only proposed there and the checker reads proposals in file order: (1) chemical-heat needs a code bound-heat-freed ('Heat-matter bound in the combining bodies, in the oxygen, the combustible or both, is set free'), and then a Fischer claim, holds bound-heat-freed, F 208 (XIX.13), 215 (XX.4), 216 (image, XX.4), resting on 1825-fire latent-heat F and heat-capacity F; it is described in the entry but not encoded. (2) absolute-zero 'yes' is labelled for 1875 (about 273°, molecular motion); Playfair's 1440° F below freezing, reckoned from capacities and latent heat, is coded 'yes' on the question's wording, and the label could be widened, or a code all-heat-lost added and Playfair recoded. drawn_from for these two questions is left to that step. Cross-topic rests_on: Fischer heat-expands on air-heat/yes, a placeholder for 1825-air-017 (PR 121). The heat-nature/matter-of-fire placeholders in 1825-body (F and P fluidity, F and P air-spring: 1825-body-025, -026, -029, -030; PR 116) and 1825-air (F and P air-spring: 1825-air-013, -014; PR 121) should become 1825-fire-001 (Fischer) and 1825-fire-003 (Playfair) once all three are on main. Fischer is coded leans, not holds, on heat-matter, as the placeholders' answer code (matter-of-fire) already matches."
+}
