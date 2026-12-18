@@ -1,0 +1,431 @@
+{
+ "entry": "1825-world",
+ "made": {
+  "date": "2026-12-18",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "claims/README.md",
+  "data/questions.json (system-of-the-world questions)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "docs/1825-candidates.md (tables of contents as summarised there)",
+  "claims/1775-world.json and claims/1875-world.json (question ids, parts and stances only)",
+  "PR 118 description (what the 1825 gravity entry read)",
+  "predictions/1825-gravity.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, though only Fischer and Playfair are read now. The plan says Despretz and Fischer leave astronomy out of physics, so their predictions are mostly not_taken_up; if their cells pass to another text under R1 clauses 5, 13 and 14(d), these predictions still refer to Despretz and Fischer.",
+ "predictions": [
+  {
+   "question": "world-arrangement",
+   "text": "P",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.97,
+   "why": "every course after 1800 is Copernican; physical astronomy presupposes it"
+  },
+  {
+   "question": "earth-motion",
+   "text": "P",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.97,
+   "why": "same"
+  },
+  {
+   "question": "daily-motion",
+   "text": "P",
+   "stance": "holds",
+   "answer": "earth-turning",
+   "p": 0.95,
+   "why": "the daily turning of the heaven as the earth's rotation"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "P",
+   "stance": "holds",
+   "answer": "ellipses",
+   "p": 0.95,
+   "why": "Kepler's first law, the sun in one focus"
+  },
+  {
+   "question": "planet-mover",
+   "text": "P",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.9,
+   "why": "Newton's central force with a projectile motion"
+  },
+  {
+   "question": "retrogradation",
+   "text": "P",
+   "stance": "holds",
+   "answer": "apparent",
+   "p": 0.88,
+   "why": "stations and retrogradations explained by the earth's own motion"
+  },
+  {
+   "question": "earth-figure",
+   "text": "P",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.95,
+   "why": "oblate spheroid from the degree measurements and pendulums"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "P",
+   "stance": "holds",
+   "answer": "suns",
+   "p": 0.8,
+   "why": "stars as distant suns"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "P",
+   "stance": "holds",
+   "answer": "not-observed",
+   "p": 0.72,
+   "why": "before Bessel (1838) no annual parallax was accepted as measured"
+  },
+  {
+   "question": "tides-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "moon-attraction",
+   "p": 0.92,
+   "why": "tides from the attraction of the moon and sun"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.945,
+   "why": "every course after 1800 is Copernican; physical astronomy presupposes it"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.945,
+   "why": "same"
+  },
+  {
+   "question": "daily-motion",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "earth-turning",
+   "p": 0.8999999999999999,
+   "why": "the daily turning of the heaven as the earth's rotation"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "ellipses",
+   "p": 0.8999999999999999,
+   "why": "Kepler's first law, the sun in one focus"
+  },
+  {
+   "question": "planet-mover",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.85,
+   "why": "Newton's central force with a projectile motion"
+  },
+  {
+   "question": "retrogradation",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "apparent",
+   "p": 0.83,
+   "why": "stations and retrogradations explained by the earth's own motion"
+  },
+  {
+   "question": "earth-figure",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.8999999999999999,
+   "why": "oblate spheroid from the degree measurements and pendulums"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "suns",
+   "p": 0.75,
+   "why": "stars as distant suns"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "not-observed",
+   "p": 0.6699999999999999,
+   "why": "before Bessel (1838) no annual parallax was accepted as measured"
+  },
+  {
+   "question": "tides-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "moon-attraction",
+   "p": 0.87,
+   "why": "tides from the attraction of the moon and sun"
+  },
+  {
+   "question": "system-stability",
+   "text": "P",
+   "stance": "holds",
+   "answer": "keeps-order",
+   "p": 0.85,
+   "why": "Playfair admired Laplace and Lagrange on the stability of the solar system"
+  },
+  {
+   "question": "system-stability",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "keeps-order",
+   "p": 0.6,
+   "why": "Laplace's results likely reported"
+  },
+  {
+   "question": "obliquity-change",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the secular decrease of the obliquity, within limits, from Lagrange and Laplace"
+  },
+  {
+   "question": "heavens-medium",
+   "text": "P",
+   "stance": "holds",
+   "answer": "empty",
+   "p": 0.5,
+   "why": "no resisting medium detected in the planetary motions"
+  },
+  {
+   "question": "moon-light",
+   "text": "P",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.7,
+   "why": "the phases of the moon"
+  },
+  {
+   "question": "moon-light",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.8,
+   "why": "the phases of the moon"
+  },
+  {
+   "question": "galaxy-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "many-stars",
+   "p": 0.6,
+   "why": "Herschel's star-gauging"
+  },
+  {
+   "question": "sun-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "dark-core",
+   "p": 0.5,
+   "why": "Herschel's dark body with a luminous atmosphere, current in 1824"
+  },
+  {
+   "question": "planet-inhabitants",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "an Edinburgh lecture course of heads; no speculation"
+  },
+  {
+   "question": "nebular-origin",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Laplace's hypothesis possibly passed over"
+  },
+  {
+   "question": "nebular-origin",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "same"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "no theology in the Outlines"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Catholic Austrian course, but physics kept apart from Scripture"
+  },
+  {
+   "question": "rotation-proof",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "before Foucault; the eastward fall of bodies possibly mentioned"
+  },
+  {
+   "question": "comets-matter",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Playfair treats comets' orbits, not their matter"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Fischer leaves astronomy out of physics (plan, from his preface)"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "Fischer leaves astronomy out of physics (plan, from his preface)"
+  },
+  {
+   "question": "retrogradation",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "Fischer leaves astronomy out of physics (plan, from his preface)"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Fischer leaves astronomy out of physics (plan, from his preface)"
+  },
+  {
+   "question": "tides-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Fischer leaves astronomy out of physics (plan, from his preface); tides possibly under gravity or liquids"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Despretz leaves astronomy out of physics (plan, from his preface and divisions)"
+  },
+  {
+   "question": "stellar-parallax",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "Despretz leaves astronomy out of physics (plan, from his preface and divisions)"
+  },
+  {
+   "question": "retrogradation",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "Despretz leaves astronomy out of physics (plan, from his preface and divisions)"
+  },
+  {
+   "question": "fixed-stars",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Despretz leaves astronomy out of physics (plan, from his preface and divisions)"
+  },
+  {
+   "question": "tides-cause",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Despretz leaves astronomy out of physics (plan, from his preface and divisions); tides possibly under gravity or liquids"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "F",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.6,
+   "why": "named in passing in the history of gravity (Kepler, Newton)"
+  },
+  {
+   "question": "planet-mover",
+   "text": "F",
+   "stance": "holds",
+   "answer": "gravity-and-projection",
+   "p": 0.6,
+   "why": "universal gravitation named in the gravity chapter"
+  },
+  {
+   "question": "earth-figure",
+   "text": "F",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.65,
+   "why": "in the chapter on centrifugal force and the pendulum"
+  },
+  {
+   "question": "earth-figure",
+   "text": "De",
+   "stance": "holds",
+   "answer": "flattened-at-poles",
+   "p": 0.6,
+   "why": "with the pendulum"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Fischer has no section of his own on the system of the world, so the Protestant German cell passes to another text under R1 clause 14(d)",
+   "p": 0.75
+  },
+  {
+   "text": "Playfair states Kepler's three laws and derives them from gravitation, naming Newton",
+   "p": 0.9
+  },
+  {
+   "text": "Playfair proves the earth's rotation or revolution from aberration of light (Bradley)",
+   "p": 0.6
+  },
+  {
+   "text": "Playfair gives the periodic inequalities and their bounds (Lagrange, Laplace) as showing the system is stable",
+   "p": 0.7
+  },
+  {
+   "text": "Playfair names Herschel or the discovery of Uranus",
+   "p": 0.75
+  },
+  {
+   "text": "Playfair names the new small planets (Ceres, Pallas, Juno, Vesta)",
+   "p": 0.55
+  },
+  {
+   "text": "Neither read text gives a mechanical cause (aether or vortex) for the planets' motion",
+   "p": 0.9
+  }
+ ]
+}
