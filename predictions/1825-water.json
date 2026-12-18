@@ -1,0 +1,455 @@
+{
+ "entry": "1825-water",
+ "made": {
+  "date": "2026-12-18",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "data/questions.json (water and fluid questions)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-water.json and claims/1875-water.json (question ids and stances only)",
+  "claims/1825-body.json (PR 116), fluidity, density and cohesion rows only",
+  "predictions/1825-gravity.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts. fluidity for F and P was already coded in the body entry (PR 116), and is not predicted again.",
+ "predictions": [
+  {
+   "question": "fluid-pressure",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Pascal's principle: equal pressure in all directions, pressure as depth; the hydrostatic paradox"
+  },
+  {
+   "question": "buoyancy",
+   "text": "De",
+   "stance": "holds",
+   "answer": "displaced-weight",
+   "p": 0.95,
+   "why": "Archimedes' principle, with the hydrostatic balance and specific gravities"
+  },
+  {
+   "question": "capillary-rise",
+   "text": "De",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.85,
+   "why": "attraction of the tube's glass for the liquid, after Clairaut and Laplace"
+  },
+  {
+   "question": "capillary-height",
+   "text": "De",
+   "stance": "holds",
+   "answer": "inverse-to-bore",
+   "p": 0.8,
+   "why": "heights inversely as the diameters (Jurin's rule)"
+  },
+  {
+   "question": "efflux-speed",
+   "text": "De",
+   "stance": "holds",
+   "answer": "fall-from-height",
+   "p": 0.8,
+   "why": "Torricelli's theorem: speed of a body fallen from the height of the surface"
+  },
+  {
+   "question": "water-composition",
+   "text": "De",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.75,
+   "why": "Lavoisier's analysis is settled by 1825; physics courses mention it in passing"
+  },
+  {
+   "question": "fluid-pressure",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Pascal's principle: equal pressure in all directions, pressure as depth; the hydrostatic paradox"
+  },
+  {
+   "question": "buoyancy",
+   "text": "F",
+   "stance": "holds",
+   "answer": "displaced-weight",
+   "p": 0.95,
+   "why": "Archimedes' principle, with the hydrostatic balance and specific gravities"
+  },
+  {
+   "question": "capillary-rise",
+   "text": "F",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.85,
+   "why": "attraction of the tube's glass for the liquid, after Clairaut and Laplace"
+  },
+  {
+   "question": "capillary-height",
+   "text": "F",
+   "stance": "holds",
+   "answer": "inverse-to-bore",
+   "p": 0.8,
+   "why": "heights inversely as the diameters (Jurin's rule)"
+  },
+  {
+   "question": "efflux-speed",
+   "text": "F",
+   "stance": "holds",
+   "answer": "fall-from-height",
+   "p": 0.8,
+   "why": "Torricelli's theorem: speed of a body fallen from the height of the surface"
+  },
+  {
+   "question": "water-composition",
+   "text": "F",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.75,
+   "why": "Lavoisier's analysis is settled by 1825; physics courses mention it in passing"
+  },
+  {
+   "question": "fluid-pressure",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Pascal's principle: equal pressure in all directions, pressure as depth; the hydrostatic paradox"
+  },
+  {
+   "question": "buoyancy",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "displaced-weight",
+   "p": 0.95,
+   "why": "Archimedes' principle, with the hydrostatic balance and specific gravities"
+  },
+  {
+   "question": "capillary-rise",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.85,
+   "why": "attraction of the tube's glass for the liquid, after Clairaut and Laplace"
+  },
+  {
+   "question": "capillary-height",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "inverse-to-bore",
+   "p": 0.8,
+   "why": "heights inversely as the diameters (Jurin's rule)"
+  },
+  {
+   "question": "efflux-speed",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "fall-from-height",
+   "p": 0.8,
+   "why": "Torricelli's theorem: speed of a body fallen from the height of the surface"
+  },
+  {
+   "question": "water-composition",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.75,
+   "why": "Lavoisier's analysis is settled by 1825; physics courses mention it in passing"
+  },
+  {
+   "question": "fluid-pressure",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Pascal's principle: equal pressure in all directions, pressure as depth; the hydrostatic paradox"
+  },
+  {
+   "question": "buoyancy",
+   "text": "P",
+   "stance": "holds",
+   "answer": "displaced-weight",
+   "p": 0.95,
+   "why": "Archimedes' principle, with the hydrostatic balance and specific gravities"
+  },
+  {
+   "question": "capillary-rise",
+   "text": "P",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.85,
+   "why": "attraction of the tube's glass for the liquid, after Clairaut and Laplace"
+  },
+  {
+   "question": "capillary-height",
+   "text": "P",
+   "stance": "holds",
+   "answer": "inverse-to-bore",
+   "p": 0.8,
+   "why": "heights inversely as the diameters (Jurin's rule)"
+  },
+  {
+   "question": "efflux-speed",
+   "text": "P",
+   "stance": "holds",
+   "answer": "fall-from-height",
+   "p": 0.8,
+   "why": "Torricelli's theorem: speed of a body fallen from the height of the surface"
+  },
+  {
+   "question": "water-composition",
+   "text": "P",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.75,
+   "why": "Lavoisier's analysis is settled by 1825; physics courses mention it in passing"
+  },
+  {
+   "question": "water-compressible",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "Canton's experiment is known; Oersted's piezometer is 1822, likely in a French course of 1825"
+  },
+  {
+   "question": "water-compressible",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "Canton and perhaps Oersted (1822); Fischer careful with experiments"
+  },
+  {
+   "question": "water-compressible",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "same, a fresh compendium"
+  },
+  {
+   "question": "water-compressible",
+   "text": "P",
+   "stance": "leans",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "Canton's small compression; Playfair may still call water nearly incompressible, the Florentine experiment"
+  },
+  {
+   "question": "fluid-particles",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "shape of fluid particles is an eighteenth-century question; by 1825 left out"
+  },
+  {
+   "question": "water-natural-state",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "courses treat ice as water deprived of heat in the heat section, not as a question of nature"
+  },
+  {
+   "question": "water-into-earth",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "settled by Lavoisier 1770; no longer raised in physics"
+  },
+  {
+   "question": "fluid-particles",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "shape of fluid particles is an eighteenth-century question; by 1825 left out"
+  },
+  {
+   "question": "water-natural-state",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "courses treat ice as water deprived of heat in the heat section, not as a question of nature"
+  },
+  {
+   "question": "water-into-earth",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "settled by Lavoisier 1770; no longer raised in physics"
+  },
+  {
+   "question": "fluid-particles",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "shape of fluid particles is an eighteenth-century question; by 1825 left out"
+  },
+  {
+   "question": "water-natural-state",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "courses treat ice as water deprived of heat in the heat section, not as a question of nature"
+  },
+  {
+   "question": "water-into-earth",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "settled by Lavoisier 1770; no longer raised in physics"
+  },
+  {
+   "question": "fluid-particles",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "shape of fluid particles is an eighteenth-century question; by 1825 left out"
+  },
+  {
+   "question": "water-natural-state",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "courses treat ice as water deprived of heat in the heat section, not as a question of nature"
+  },
+  {
+   "question": "water-into-earth",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "settled by Lavoisier 1770; no longer raised in physics"
+  },
+  {
+   "question": "heat-fluidity",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "viscosity decreasing with heat noted with efflux"
+  },
+  {
+   "question": "heat-fluidity",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Fischer may not raise it"
+  },
+  {
+   "question": "heat-fluidity",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Playfair's hydraulics brief"
+  },
+  {
+   "question": "endosmosis-cause",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "Dutrochet's endosmosis is 1826-27, after the first edition"
+  },
+  {
+   "question": "endosmosis-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "same; the 3rd edition vol. 1 printed 1826"
+  },
+  {
+   "question": "endosmosis-cause",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "1824 edition precedes Dutrochet"
+  },
+  {
+   "question": "endosmosis-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "1819"
+  },
+  {
+   "question": "water-purity",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "hydrostatics, not chemistry of waters"
+  },
+  {
+   "question": "water-purity",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "mechanical physics"
+  },
+  {
+   "question": "springs-origin",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Playfair's pneumatics has rain, but springs belong to geology, his other work"
+  },
+  {
+   "question": "springs-origin",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "rain",
+   "p": 0.55,
+   "why": "Part III physical geography treats springs"
+  },
+  {
+   "question": "fluid-internal-motion",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "no longer a question"
+  },
+  {
+   "question": "fluid-internal-motion",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Both read texts state the hydrostatic paradox: the pressure on a vessel's base depends on the height of the liquid, not on its quantity",
+   "p": 0.8
+  },
+  {
+   "text": "Both read texts give the hydrostatic press (Bramah's) or another machine built on equal transmission of pressure",
+   "p": 0.6
+  },
+  {
+   "text": "Both read texts give tables or methods of specific gravity (the hydrometer or the hydrostatic balance)",
+   "p": 0.85
+  },
+  {
+   "text": "At least one read text names Laplace's theory of capillary action",
+   "p": 0.65
+  },
+  {
+   "text": "Both read texts treat the flow of water from orifices and in pipes or rivers (hydraulics), with the contraction of the vein",
+   "p": 0.7
+  },
+  {
+   "text": "Neither read text takes the composition of water as part of its own subject, beyond a passing mention",
+   "p": 0.6
+  },
+  {
+   "text": "Playfair treats waves or the resistance of fluids in his hydraulics",
+   "p": 0.55
+  }
+ ]
+}
