@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Three of the four texts read. Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie (pp. 309-328), read through in the OCR, with the introduction on molecules and atoms (p. 3) and the conservation of force and matter (p. 246); from the images at pp. 246, 309, 314 and 315. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 124, 125, 127, 154 and 155. Roscoe, Lessons in Elementary Chemistry, new ed. (London: Macmillan, 1873; IA lessonsinelement00rosc, /page/n = page + 13): Lessons I (pp. 1-10), II (pp. 15-16), VI on Dalton's atomic theory and combining volumes (pp. 58-61), X on molecules (p. 105) and XVI on atoms, molecules and quantivalence (pp. 168-172), with the classes of the metals (pp. 182-183); from the machine-read text, with the images at pp. 3, 60 and 169. Langlebert, Chimie, 30th ed. (Paris: Delalain, 1879; Gallica bpt6k2023106): not read. It was found on Gallica in this session, but Gallica then refused the session's browser, so France is recorded as not read on every question. Not coded: the non-metals and metals one by one, nomenclature and notation, acids, bases and salts (the earth entry takes the salts), and organic chemistry.",
+  "coverage": "All four texts read. Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): Anhang, Die Grundlehren der Chemie (pp. 309-328), read through in the OCR, with the introduction on molecules and atoms (p. 3) and the conservation of force and matter (p. 246); from the images at pp. 246, 309, 314 and 315. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): Zweite Abtheilung, Fünfter Abschnitt, Chemische Erscheinungen §§79-103 (pp. 124-157), read through in the OCR; from the images at pp. 124, 125, 127, 154 and 155. Roscoe, Lessons in Elementary Chemistry, new ed. (London: Macmillan, 1873; IA lessonsinelement00rosc, /page/n = page + 13): Lessons I (pp. 1-10), II (pp. 15-16), VI on Dalton's atomic theory and combining volumes (pp. 58-61), X on molecules (p. 105) and XVI on atoms, molecules and quantivalence (pp. 168-172), with the classes of the metals (pp. 182-183); from the machine-read text, with the images at pp. 3, 60 and 169. Langlebert, Chimie, 30th ed. (Paris: Delalain, 1879; Gallica bpt6k2023106, view f = page + 14): chapters I-II (pp. 1-32) and chapter XIII on the families of the metalloids, the atomic theory and atomicity (pp. 220-230), with the history of water (p. 56) and of sulphur (p. 147), read in Gallica's machine-read text (fetched once, whole, through Bruce's browser), with the images at pp. 226 and 227. Not coded: the non-metals and metals one by one, nomenclature and notation, acids, bases and salts (the earth entry takes the salts), and organic chemistry.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-17",
@@ -47,7 +47,7 @@
   },
   "La": {
    "text": "langlebert-chimie-1879",
-   "parts": "not read (Gallica refused the session); Gallica bpt6k2023106, view f = page + 14 throughout (from the page labels of Gallica's IIIF manifest, read 2026-12-17)"
+   "parts": "chapters I-II (§§1-24, pp. 1-32), the history of water (§46, p. 56), sulphur (§185, p. 147) and chapter XIII on the families of the metalloids, the atomic theory, atomicity and molecular types (§§264-268, pp. 220-230); Gallica bpt6k2023106, view f = page + 14 throughout (from the page labels of Gallica's IIIF manifest), checked on the images at pp. 226 and 227"
   }
  },
  "placement": [
@@ -299,7 +299,7 @@
    "text": "Mu",
    "answer": "equal-numbers",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "statement": "Since gases combine in simple ratios of volume, one must assume that equal volumes at the same pressure and temperature hold equally many molecules, and for simple gases equally many atoms; so the relative weights of the atoms go as the specific gravities of the simple gases.",
    "confidence": {
     "level": "asserted"
@@ -879,7 +879,7 @@
    "text": "K",
    "answer": "equal-numbers",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "statement": "From the simple volume ratios in which gases combine it follows of necessity that equal volumes of all gases, at the same temperature and pressure, hold equally many molecules; the molecules of the simple gases are taken by the chemists to be of two atoms.",
    "confidence": {
     "level": "asserted"
@@ -1461,7 +1461,7 @@
    "text": "R",
    "answer": "equal-numbers",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "statement": "The molecules of all gases, simple or compound, occupy the same volume, so equal volumes of different gases always contain the same number of molecules; this explains why all gases expand alike by heat and pressure, and gives the molecular weight as twice the density against hydrogen.",
    "confidence": {
     "level": "asserted"
@@ -1853,89 +1853,399 @@
    "id": "1875-elements-061",
    "question": "element-definition",
    "text": "La",
-   "stance": "not_found",
+   "answer": "simple-first-body",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Chemists divide bodies into simple bodies or elements, from which only one kind of matter can be drawn (oxygen, sulphur, iron, gold), and compounds, from which several substances of different nature can be drawn; sixty-seven are known so far, fifteen metalloids and fifty-two metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "2",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f16.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "14",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f28.item",
+     "read_from": "ocr",
+     "section": "§14"
+    }
+   ]
   },
   {
    "id": "1875-elements-062",
    "question": "matter-principles",
    "text": "La",
-   "stance": "not_found",
+   "answer": "atoms",
+   "stance": "leans",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "It is admitted that bodies are made of infinitely small, invisible and uncuttable particles called atoms, which group into molecules, simple in simple bodies and compound in compounds; Dalton's atomic theory rests on a hypothesis but gives a simple and rational account of the inner make-up of bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-067",
+     "kind": "premise",
+     "detail": "'La loi des proportions définies et celle des proportions multiples (17, 18) ont conduit Dalton à reprendre ... l'hypothèse' (p. 225)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-063",
    "question": "atoms-established",
    "text": "La",
-   "stance": "not_found",
+   "answer": "hypothesis",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "The atomic theory rests on a hypothesis, since atoms are invisible and have never been isolated, though the laws of combination confirm it; the equivalents, a positive fact free of any hypothesis, have so far prevailed in elementary teaching, and the book writes its formulas in them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "31",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f45.item",
+     "read_from": "ocr",
+     "section": "§24"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Cette théorie, bien que reposant sur une hypothèse, puisque les atomes sont invisibles et qu'on n'a jamais pu les isoler, n'en a pas moins l'avantage de donner une interprétation aussi simple que rationnelle de la constitution intime des corps.",
+    "translation": "This theory, although resting on a hypothesis, since the atoms are invisible and have never been isolated, has nonetheless the advantage of giving an interpretation as simple as it is rational of the inner constitution of bodies.",
+    "from_image": true
+   }
   },
   {
    "id": "1875-elements-064",
    "question": "mixture-nature",
    "text": "La",
-   "stance": "not_found",
+   "answer": "chemical-combination",
+   "stance": "leans",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Chemical actions are combinations of simple bodies into compound molecules, held by affinity, set apart from mere mixture: alloys are called combinations 'and even simple mixtures' of metals, and gases mixed beyond the fixed proportion leave the excess free after they combine.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "21",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f35.item",
+     "read_from": "ocr",
+     "section": "§16"
+    },
+    {
+     "page": "22",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f36.item",
+     "read_from": "ocr",
+     "section": "§17"
+    }
+   ]
   },
   {
    "id": "1875-elements-065",
    "question": "elements-in-mixt",
    "text": "La",
-   "stance": "not_found",
+   "answer": "atoms-joined",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "An atom of sulphur joined to an atom of iron makes a compound molecule of iron sulphide; affinity holds the atoms of chlorine to those of sodium in sea salt.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "9",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f23.item",
+     "read_from": "ocr",
+     "section": "§9"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-062",
+     "kind": "premise",
+     "detail": "atoms group into molecules, compound in compounds (p. 3)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-066",
    "question": "combination-cause",
    "text": "La",
-   "stance": "not_found",
+   "answer": "affinity",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Affinity is the force that joins the atoms or molecules of simple bodies into the molecule of a compound; cohesion is an obstacle to it, heat helps it by lessening cohesion but can destroy it, and light, electricity, pressure, the nascent state and Berzelius's catalytic force modify it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f23.item",
+     "read_from": "ocr",
+     "section": "§9"
+    },
+    {
+     "page": "10",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f24.item",
+     "read_from": "ocr",
+     "section": "§9"
+    },
+    {
+     "page": "11",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f25.item",
+     "read_from": "ocr",
+     "section": "§9"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Berzelius",
+     "role": "authority"
+    }
+   ]
   },
   {
    "id": "1875-elements-067",
    "question": "combining-proportions",
    "text": "La",
-   "stance": "not_found",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Two bodies forming the same compound always unite in invariable proportions (Proust's law), and where they unite in several, the weights of the one that go with the same weight of the other stand in simple ratios (Dalton's law, 1807): nitrogen and oxygen in five compounds as 1, 2, 3, 4, 5.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f36.item",
+     "read_from": "ocr",
+     "section": "§§17-18"
+    },
+    {
+     "page": "23",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f37.item",
+     "read_from": "ocr",
+     "section": "§18"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Proust",
+     "role": "authority"
+    },
+    {
+     "name": "Dalton",
+     "role": "authority"
+    }
+   ]
   },
   {
    "id": "1875-elements-068",
    "question": "gas-volumes",
    "text": "La",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "answer": "equal-atoms",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "If one admits with Ampère that all simple gases and vapours, at the same temperature and pressure, hold the same number of atoms in the same volume, the relative weights of the gases are the weights of their atoms; he gives it as the ground of the atomic weights, against the equivalents he teaches by.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Ampère",
+     "role": "reported"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "si l'on admet avec Ampère que tous les gaz ou vapeurs simples, placés dans les mêmes conditions de température et de pression, renferment sous le même volume le même nombre d'atomes, il faut en conclure que les poids relatifs de ces gaz représentent les poids de leurs atomes.",
+    "translation": "if one admits with Ampère that all simple gases or vapours, placed in the same conditions of temperature and pressure, contain in the same volume the same number of atoms, one must conclude that the relative weights of these gases represent the weights of their atoms.",
+    "from_image": true
+   }
   },
   {
    "id": "1875-elements-069",
    "question": "combining-capacity",
    "text": "La",
-   "stance": "not_found",
+   "answer": "valence",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Atoms of the first family of metalloids bind one atom of hydrogen, of the second two, of the third three, of the fourth four (monoatomic to tetratomic); this power of combination, called atomicity, is nothing other than chemical affinity itself in its different modes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§267"
+    },
+    {
+     "page": "228",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f242.item",
+     "read_from": "ocr",
+     "section": "§267"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-066",
+     "kind": "same-agent",
+     "detail": "atomicity 'n'est autre que l'affinité chimique elle-même' (p. 228)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-070",
    "question": "elements-distinguished",
    "text": "La",
-   "stance": "not_found",
+   "answer": "atomic-weight",
+   "stance": "leans",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "On Dalton's theory the atoms of each simple body have an invariable weight of their own, the atomic weight; the elements are also grouped by Dumas into four natural families by their compounds with hydrogen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    },
+    {
+     "page": "220",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f234.item",
+     "read_from": "ocr",
+     "section": "§264"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Dalton",
+     "role": "authority"
+    },
+    {
+     "name": "Dumas",
+     "role": "authority"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-062",
+     "kind": "premise",
+     "detail": "Dalton's atoms have for each simple body an invariable weight (p. 226)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-071",
    "question": "water-composition",
    "text": "La",
-   "stance": "not_found",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Water, once one of the four elements, is hydrogen and oxygen, 1 to 8 by weight and two volumes to one; Lavoisier first made it from the two gases in 1789.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "56",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f70.item",
+     "read_from": "ocr",
+     "section": "§46"
+    },
+    {
+     "page": "25",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f39.item",
+     "read_from": "ocr",
+     "section": "§19"
+    },
+    {
+     "page": "61",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f75.item",
+     "read_from": "ocr",
+     "section": "§51"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Lavoisier",
+     "role": "authority"
+    }
+   ]
   },
   {
    "id": "1875-elements-072",
@@ -1943,31 +2253,87 @@
    "text": "La",
    "stance": "not_found",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Not found in the preliminaries (chapters I-II), the chapter on combustion or the atomic theory (§§266-268), nor in a search of the machine-read text of the whole book for the usual phrasings."
   },
   {
    "id": "1875-elements-073",
    "question": "divisibility",
    "text": "La",
-   "stance": "not_found",
+   "answer": "ends-in-atoms",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "The atoms are uncuttable, and the laws of definite and multiple proportions in turn prove that matter is not divisible to infinity, which confirms the hypothesis of atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f17.item",
+     "read_from": "ocr",
+     "section": "§3"
+    },
+    {
+     "page": "226",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f240.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Ces mêmes lois prouvent, à leur tour, que la matière n'est pas divisible à l'infini, ce qui confirme l'hypothèse des atomes.",
+    "translation": "These same laws prove in their turn that matter is not divisible to infinity, which confirms the hypothesis of atoms.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-067",
+     "kind": "premise",
+     "detail": "'Ces mêmes lois prouvent, à leur tour, que la matière n'est pas divisible à l'infini' (p. 226)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1875-elements-074",
    "question": "chemistry-use",
    "text": "La",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "place",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Chemistry studies the particular properties of bodies, their inner constitution, the actions of their molecules on one another and the laws of their combination.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f15.item",
+     "read_from": "ocr",
+     "section": "§1"
+    }
+   ]
   },
   {
    "id": "1875-elements-075",
    "question": "four-elements",
    "text": "La",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "reports",
    "part": "place",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "The old chemists held water one of the four elements of nature; its composition was found only at the end of the last century.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "56",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f70.item",
+     "read_from": "ocr",
+     "section": "§46"
+    }
+   ]
   },
   {
    "id": "1875-elements-076",
@@ -1975,7 +2341,7 @@
    "text": "La",
    "stance": "not_found",
    "part": "place",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Nothing on this, in a search of the machine-read text of the whole book."
   },
   {
    "id": "1875-elements-077",
@@ -1983,15 +2349,27 @@
    "text": "La",
    "stance": "not_found",
    "part": "place",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "Nothing on this, in a search of the machine-read text of the whole book."
   },
   {
    "id": "1875-elements-078",
    "question": "chemical-principles",
    "text": "La",
-   "stance": "not_found",
+   "answer": "special-principles",
+   "stance": "reports",
    "part": "place",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "The medieval alchemists held sulphur one of the elements of metals ('Omnia metalla ex sulfure et argento vivo consistunt'); only at the end of the last century did the French chemists rank sulphur among the simple bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f161.item",
+     "read_from": "ocr",
+     "section": "§185"
+    }
+   ]
   },
   {
    "id": "1875-elements-079",
@@ -1999,7 +2377,21 @@
    "text": "La",
    "stance": "not_found",
    "part": "place",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "The alchemists appear only as discoverers (Lull, Basil Valentine, Brandt); nothing on making gold, in a search of the machine-read text of the whole book.",
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f149.item",
+     "read_from": "ocr",
+     "section": "§137"
+    },
+    {
+     "page": "177",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f191.item",
+     "read_from": "ocr",
+     "section": "§196"
+    }
+   ]
   },
   {
    "id": "1875-elements-080",
@@ -2007,7 +2399,163 @@
    "text": "La",
    "stance": "not_found",
    "part": "dispute",
-   "statement": "Not read. France's text for this topic is Langlebert's Chimie (30th ed., Paris: Delalain, 1879; Gallica bpt6k2023106), found on Gallica in this session, but Gallica then refused the session's browser (a human check), so none of it was read. To be coded when it can be read."
+   "statement": "He counts sixty-seven simple bodies 'known so far' (jusqu'à présent) and does not ask whether any may prove compound.",
+   "cites": [
+    {
+     "page": "14",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f28.item",
+     "read_from": "ocr",
+     "section": "§14"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-081",
+   "question": "combining-weights-atomic",
+   "text": "R",
+   "answer": "atomic-weights",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The combining weights in the table of elements are the relative weights of the atoms: on Dalton's theory the atom of oxygen is sixteen times as heavy as that of hydrogen, and formulas are written in atoms (water H2O).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n29/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson II"
+    },
+    {
+     "page": "59",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n72/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    },
+    {
+     "page": "61",
+     "url": "https://archive.org/details/lessonsinelement00rosc/page/n74/mode/1up",
+     "read_from": "ocr",
+     "section": "Lesson VI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-042",
+     "kind": "premise",
+     "detail": "on Dalton's theory the relation of the atoms' weights is that of the combining weights (p. 59)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-082",
+   "question": "combining-weights-atomic",
+   "text": "K",
+   "answer": "atomic-weights",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The hypothesis takes the atoms' weights to stand in the ratio of the combining weights, 'weshalb die Verbindungsgewichte auch Atomgewichte genannt werden'; formulas are written in atoms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=135",
+     "read_from": "image",
+     "section": "§81"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-022",
+     "kind": "premise",
+     "detail": "'Weiter nimmt die Hypothese an' that the atoms' weights stand as the combining weights (p. 127)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-083",
+   "question": "combining-weights-atomic",
+   "text": "Mu",
+   "answer": "atomic-weights",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The weights of the atoms stand as the specific gravities of the simple gases; the numbers of the table at p. 328 are at once the specific gravities and the atomic weights of the elements, and each symbol stands for one atom.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=336",
+     "read_from": "image",
+     "section": "Anhang 7 d"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=337",
+     "read_from": "image",
+     "section": "Anhang 7 h"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-elements-008",
+     "kind": "premise",
+     "detail": "'Hieraus folgt, daß die Gewichte der Atome sich wie die specifischen Gewichte der einfachen Gase verhalten' (p. 314)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-elements-084",
+   "question": "combining-weights-atomic",
+   "text": "La",
+   "answer": "equivalents",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The equivalents express only the proportions by weight in which bodies combine or replace one another, 'abstraction faite de toute hypothèse' on their molecular make-up, and the book writes its formulas in them (water HO); atomic weights, the relative weights of equal volumes, differ from them, and the theory of equivalents has so far prevailed in elementary teaching as simpler and free of hypothesis.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f39.item",
+     "read_from": "ocr",
+     "section": "§20"
+    },
+    {
+     "page": "31",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f45.item",
+     "read_from": "ocr",
+     "section": "§24"
+    },
+    {
+     "page": "227",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2023106/f241.item",
+     "read_from": "image",
+     "section": "§266"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la théorie des équivalents a jusqu'à présent prévalu dans l'enseignement élémentaire, parce qu'elle est plus simple et plus facile à saisir, en ce sens qu'elle n'exprime qu'un fait positif, dégagé de toute hypothèse",
+    "translation": "the theory of equivalents has so far prevailed in elementary teaching, because it is simpler and easier to grasp, in that it expresses only a positive fact, free of any hypothesis",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-elements-067",
+     "kind": "premise",
+     "detail": "'Les corps simples se combinant toujours entre eux en proportions définies, il en résulte nécessairement' the proportional numbers and equivalents (pp. 24-25)",
+     "basis": "page"
+    }
+   ]
   }
  ]
 }
