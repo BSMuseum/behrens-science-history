@@ -1,0 +1,129 @@
+{
+ "questions": [
+  {
+   "id": "force-known",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "Is a moving force known in itself, or only by the motion it produces?",
+   "names": [
+    "de: bewegende Kraft; nie die Kraft selbst, sondern nur die Wirkung",
+    "en: force, accelerating force, measured by the effect"
+   ],
+   "expected_names": [
+    "la: vis motrix",
+    "fr: force motrice"
+   ],
+   "answers": [
+    {
+     "code": "only-by-effect",
+     "label": "Only by its effect: a force is measured by the motion it produces in a given time, never in itself"
+    },
+    {
+     "code": "in-itself",
+     "label": "In itself: the force can be known or measured apart from the motion it produces"
+    }
+   ],
+   "drawn_from": [
+    "1825-motion:common"
+   ]
+  },
+  {
+   "id": "centrifugal-real",
+   "theme": "motion",
+   "status": "persistent",
+   "note": "Can arise only after c. 1670 (Huygens's vis centrifuga).",
+   "wording": "Is the centrifugal force of a body moving in a curve a force of its own?",
+   "names": [
+    "de: Centrifugalkraft, Fliehkraft, Tangentialkraft",
+    "la: vis centrifuga, vis centripeta",
+    "en: centrifugal force"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: the central force joined with the body's persistence in its motion acts as if there were such a force"
+    },
+    {
+     "code": "yes",
+     "label": "Yes: a real force by which the body strives to fly from the centre"
+    }
+   ],
+   "drawn_from": [
+    "1825-motion:open"
+   ]
+  },
+  {
+   "id": "laws-imponderables",
+   "theme": "motion",
+   "status": "persistent",
+   "note": "Arises where a text admits weightless matters (fire, light, the electric and magnetic matters).",
+   "wording": "Do the laws of motion found for heavy bodies hold also for weightless matters?",
+   "names": [
+    "de: unkörperliche (nicht wahrnehmbare) Materien; Mechanik der Wärme, der Elektricität, des Magnetismus und des Lichtes",
+    "en: imponderable fluids"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they hold for all matter"
+    },
+    {
+     "code": "experience-only",
+     "label": "Not without proof: the laws rest on properties of perceptible bodies, and only experience can say how the weightless matters act"
+    }
+   ],
+   "drawn_from": [
+    "1825-motion:open"
+   ]
+  }
+ ],
+ "answers": {},
+ "drawn_from": {
+  "motion-definition": [
+   "1825-motion:common"
+  ],
+  "motion-persistence": [
+   "1825-motion:common"
+  ],
+  "motion-line": [
+   "1825-motion:common"
+  ],
+  "motion-quantity": [
+   "1825-motion:common"
+  ],
+  "force-composition": [
+   "1825-motion:common"
+  ],
+  "balance": [
+   "1825-motion:common"
+  ],
+  "action-reaction": [
+   "1825-motion:common"
+  ],
+  "collision": [
+   "1825-motion:common"
+  ],
+  "inertia-moves": [
+   "1825-motion:common"
+  ],
+  "inertia-force": [
+   "1825-motion:dispute"
+  ],
+  "first-law-grounds": [
+   "1825-motion:dispute"
+  ],
+  "force-measure": [
+   "1825-motion:dispute"
+  ],
+  "action-at-distance": [
+   "1825-motion:dispute"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "No new offsets: fischer-lehrbuch-1827 vol. 1 canvas = page + 40 held on the images at pp. 22, 33, 34, 38, 42, 44, 87, 104 and 122; playfair-outlines-1819 vol. 1 /page/n = page + 13 (leaf = page + 14) held on the images at pp. 19, 24, 26-28, 33, 35, 43-45, 56-57 and 69-70 (both already proposed by 1825-body, PR 116).",
+ "snapshot": "1825 topic motion: status 'published <merge date>', with a note that Despretz and Baumgartner are not yet read. Depends on PR 115 (the 1825 plan) being merged first.",
+ "home": "In entries/1825/home.html, change the motion row's pill to a 'Read the entry' link to #motion, and the status line to count this topic among those written (two of fifteen once 1825-body is merged as well), from two of the four texts.",
+ "page_title": "Motion, Force and the Balance of Forces c. 1825",
+ "cites": "",
+ "notes": "Second 1825 entry, from Fischer and Playfair only (Bruce, 2026-12-18: 'Start on the texts you have access to'). Three new questions: force-known (common), centrifugal-real and laws-imponderables (open). Cross-topic rests_on are placeholders on body positions (1825-body, PR 116, not on this branch): Fischer's action-reaction on penetration/never; Playfair's inertia-force and action-reaction on matter-activity/passive (Playfair §21). When 1825-body and this entry are both on main, replace those placeholders with the 1825-body claim ids, and replace the placeholder motion-persistence/persists-of-itself in 1825-body's Playfair matter-activity claim with this entry's Playfair motion-persistence claim id."
+}
