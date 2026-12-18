@@ -1,339 +1,358 @@
 {
-  "questions": [
+ "questions": [
+  {
+   "id": "geology-change-rate",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Were the past changes of the earth's crust brought about by the causes still at work, acting slowly, or by sudden revolutions of a force no longer seen?",
+   "names": [
+    "en: uniformity, present causes",
+    "de: allmähliche Entwicklung",
+    "fr: causes actuelles, révolutions du globe"
+   ],
+   "answers": [
     {
-      "id": "geology-change-rate",
-      "theme": "earth",
-      "status": "persistent",
-      "wording": "Were the past changes of the earth's crust brought about by the causes still at work, acting slowly, or by sudden revolutions of a force no longer seen?",
-      "names": [
-        "en: uniformity, present causes",
-        "de: allmähliche Entwicklung",
-        "fr: causes actuelles, révolutions du globe"
-      ],
-      "answers": [
-        {
-          "code": "present-causes",
-          "label": "By the causes still at work (rain, rivers, sea, volcanoes, slow rising and sinking), acting through long ages"
-        },
-        {
-          "code": "revolutions",
-          "label": "By sudden revolutions, with forces greater than any now acting"
-        },
-        {
-          "code": "both",
-          "label": "By both: the present causes, and sudden upheavals at several ages"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:dispute"
-      ]
+     "code": "present-causes",
+     "label": "By the causes still at work (rain, rivers, sea, volcanoes, slow rising and sinking), acting through long ages"
     },
     {
-      "id": "species-succession",
-      "theme": "earth",
-      "status": "persistent",
-      "wording": "Were the living things of each geological period destroyed all at once and replaced by a new set?",
-      "names": [
-        "en: succession of life",
-        "de: Aufeinanderfolge der Pflanzen- und Thierwelt",
-        "fr: renouvellement des espèces"
-      ],
-      "answers": [
-        {
-          "code": "no",
-          "label": "No: species died out and new ones came in little by little, some passing from one period to the next"
-        },
-        {
-          "code": "yes",
-          "label": "Yes: each revolution destroyed the living world and a new one followed"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:common"
-      ]
+     "code": "revolutions",
+     "label": "By sudden revolutions, with forces greater than any now acting"
     },
     {
-      "id": "species-origin",
-      "theme": "life",
-      "status": "persistent",
-      "wording": "How did the new species of each period come to be?",
-      "names": [
-        "en: origin of species",
-        "de: Entstehung der Arten, Artbegriff",
-        "fr: origine des espèces"
-      ],
-      "answers": [
-        {
-          "code": "successive-creations",
-          "label": "By successive creations, each higher in the scale of beings"
-        },
-        {
-          "code": "descent",
-          "label": "By descent with change from earlier species"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:dispute",
-        "1875-globe:open"
-      ]
-    },
-    {
-      "id": "erratic-blocks",
-      "theme": "earth",
-      "status": "persistent",
-      "wording": "What carried the erratic blocks far from the rock they came from?",
-      "names": [
-        "en: erratic blocks, boulders, drift",
-        "de: erratische Blöcke, Findlinge",
-        "fr: blocs erratiques"
-      ],
-      "answers": [
-        {
-          "code": "water-currents",
-          "label": "Strong currents of water"
-        },
-        {
-          "code": "ice",
-          "label": "Ice: glaciers, or icebergs dropping them on a sea floor later raised"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:dispute"
-      ]
-    },
-    {
-      "id": "coal-origin",
-      "theme": "earth",
-      "status": "persistent",
-      "wording": "What is coal made from?",
-      "names": [
-        "en: coal, coal measures",
-        "de: Steinkohle",
-        "fr: houille"
-      ],
-      "answers": [
-        {
-          "code": "land-plants",
-          "label": "Land plants that grew where the coal lies or near it, changed as peat is"
-        },
-        {
-          "code": "sea-weed",
-          "label": "Sea-weed"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:common"
-      ]
-    },
-    {
-      "id": "man-antiquity",
-      "theme": "earth",
-      "status": "persistent",
-      "wording": "Did man live alongside the extinct animals of the diluvial age?",
-      "names": [
-        "en: antiquity of man",
-        "de: Alter des Menschengeschlechts",
-        "fr: homme fossile"
-      ],
-      "answers": [
-        {
-          "code": "with-extinct-animals",
-          "label": "Yes: human remains and tools lie with the bones of the mammoth and other extinct animals"
-        },
-        {
-          "code": "later",
-          "label": "No: man came after the extinct animals"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:common"
-      ]
-    },
-    {
-      "id": "granite-origin",
-      "theme": "earth",
-      "status": "persistent",
-      "wording": "Were granite and the other unstratified rocks formed from a melt or laid down from water?",
-      "names": [
-        "en: igneous rocks, Plutonism and Neptunism",
-        "de: Eruptivgesteine, Plutonismus, Neptunismus",
-        "fr: roches ignées, plutoniques"
-      ],
-      "answers": [
-        {
-          "code": "from-melt",
-          "label": "From a melt: igneous or plutonic rocks, come from the molten interior"
-        },
-        {
-          "code": "from-water",
-          "label": "From water: crystallised or laid down from solution"
-        }
-      ],
-      "drawn_from": [
-        "1875-globe:dispute"
-      ]
+     "code": "both",
+     "label": "By both: the present causes, and sudden upheavals at several ages"
     }
-  ],
-  "answers": {
-    "earthquakes-cause": [
-      {
-        "code": "inner-heat",
-        "label": "The heat of the molten interior, the same that drives the volcanoes"
-      },
-      {
-        "code": "crust-shrinking",
-        "label": "The crust shrinking as the earth cools, so that its parts sink and rise"
-      },
-      {
-        "code": "tidal-pull",
-        "label": "Sun and moon drawing the fluid interior against the crust"
-      }
-    ],
-    "mountains-origin": [
-      {
-        "code": "crust-wrinkled",
-        "label": "Wrinkles of the cooling crust that could not follow its shrinking core, like the skin of a drying apple"
-      }
-    ],
-    "creation-days": [
-      {
-        "code": "long-periods",
-        "label": "Long periods of time, beyond measure, matching the geological periods"
-      }
-    ]
+   ],
+   "drawn_from": [
+    "1875-globe:dispute"
+   ]
   },
-  "drawn_from": {
-    "central-fire": [
-      "1875-globe:common"
-    ],
-    "creation-days": [
-      "1875-globe:dispute"
-    ],
-    "deluge-universal": [
-      "1875-globe:dispute"
-    ],
-    "earth-age": [
-      "1875-globe:common"
-    ],
-    "earth-figure": [
-      "1875-globe:common"
-    ],
-    "earthquakes-cause": [
-      "1875-globe:dispute",
-      "1875-globe:why"
-    ],
-    "figured-stones": [
-      "1875-globe:common"
-    ],
-    "final-causes": [
-      "1875-globe:dispute"
-    ],
-    "first-forming-physics": [
-      "1875-globe:dispute"
-    ],
-    "mountains-origin": [
-      "1875-globe:dispute"
-    ],
-    "nebular-origin": [
-      "1875-globe:dispute"
-    ],
-    "shells-on-mountains": [
-      "1875-globe:common"
-    ],
-    "springs-origin": [
-      "1875-globe:common"
-    ],
-    "tides-cause": [
-      "1875-globe:common"
-    ],
-    "volcano-cause": [
-      "1875-globe:common",
-      "1875-globe:why"
-    ]
-  },
-  "texts": [
+  {
+   "id": "species-succession",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Were the living things of each geological period destroyed all at once and replaced by a new set?",
+   "names": [
+    "en: succession of life",
+    "de: Aufeinanderfolge der Pflanzen- und Thierwelt",
+    "fr: renouvellement des espèces"
+   ],
+   "answers": [
     {
-      "id": "langlebert-histoire-naturelle-1875",
-      "status": "read",
-      "snapshot": "1875",
-      "siglum": "La",
-      "author": {
-        "name": "Jean Langlebert",
-        "dates_checked": false
-      },
-      "title": "Manuel d'histoire naturelle",
-      "edition": "vingt-septième édition (title page, IA manueldhistoiren00languoft)",
-      "year": 1875,
-      "place": "Paris",
-      "printer": "Imprimerie et librairie classiques de Jules Delalain et fils",
-      "language": "fr",
-      "region": "France",
-      "tradition": {
-        "confession": "none stated",
-        "institution": "lycée course for the baccalauréat ès sciences (Delalain's Manuel du baccalauréat ès sciences, eighth part)"
-      },
-      "genre": "manual",
-      "selection": {
-        "rule": "R1 v9, clause 11 (companion volume of langlebert-physique-1885, the France text of the snapshot) with clause 14(d); proposed 2026-12-17, decision for Bruce",
-        "window": "1860-1890",
-        "editions_in_window": null,
-        "source": "edition numbers printed in the series lists: the 1875 natural history is the 27th edition; the series list in the 1885 Physique (Gallica bpt6k54066909, from the OCR) gives the natural history as what reads as the 48th edition. The BnF catalogue could not be reached from this session, so no printing count was taken.",
-        "note": "Clause 11: the series list printed in this volume makes it the eighth part of Langlebert and Catalan's Manuel du baccalauréat ès sciences, whose sixth part is Langlebert's Physique (the snapshot's France text) and seventh his Chimie (24th edition in the same list). The Chimie would be the companion for the chemical questions of this topic, but no scan of a French printing was found at the Internet Archive (only a Mexican Spanish edition of 1902, qumicanotacinat00langgoog, in atomic notation), and Gallica and the BnF catalogue could not be reached. The natural history treats the mineral kingdom (§§1-4) and geology, with veins and a summary of the useful mineral substances, in sections of its own, so it fills France's cell for the parts of the topic it treats; the chemical questions are 'not found' for France. If a Gallica scan of the Chimie printed near 1875 can be read, it should be added for those questions (decision for Bruce)."
-      },
-      "scans": [
-        {
-          "repo": "IA",
-          "id": "manueldhistoiren00languoft",
-          "url": "https://archive.org/details/manueldhistoiren00languoft",
-          "note": "Paris: Jules Delalain et fils, 1875, 27e édition (University of Toronto copy); /page/n = page + 17 (checked on the images at pp. 2, 3, 4, 412, 413, 415, 416, 427, 428 and 429)",
-          "link": "https://archive.org/details/manueldhistoiren00languoft/page/n{n}/mode/1up"
-        }
-      ]
+     "code": "no",
+     "label": "No: species died out and new ones came in little by little, some passing from one period to the next"
     },
     {
-      "id": "page-introductory-geology-1877",
-      "status": "read",
-      "snapshot": "1875",
-      "siglum": "Pa",
-      "author": {
-        "name": "David Page",
-        "dates": "1814-1879",
-        "dates_checked": false
-      },
-      "title": "Introductory Text-Book of Geology",
-      "edition": "eleventh edition (list of editions in the preface, MDZ canvas 10)",
-      "year": 1877,
-      "place": "Edinburgh and London",
-      "printer": "William Blackwood and Sons",
-      "language": "en",
-      "region": "British Isles",
-      "tradition": {
-        "confession": "none stated",
-        "institution": "schools and private study (the author's Advanced Text-Book is the companion for further study)"
-      },
-      "genre": "textbook",
-      "selection": {
-        "rule": "R1 v9, clauses 4, 5, 12 and 14(d); proposed 2026-12-17, decision for Bruce",
-        "window": "1860-1890",
-        "editions_in_window": 8,
-        "source": "the list of editions printed in the 11th edition's preface (MDZ bsb11451186, canvas 10, from the image): 1st August 1854, 2nd 1855, 3rd 1857, 4th April 1860, 5th 1861, 6th 1864, 7th 1867, 8th 1869, 9th 1871, 10th 1873, 11th 1877; so the 4th to the 11th, eight, fall in the window, a lower bound (later editions not counted).",
-        "note": "The candidates list (docs/1875-candidates.md) names Lyell's Principles and Student's Elements for British geology, with a query. Counted from the Internet Archive and library records found in this session: Lyell's Student's Elements had about four London printings in the window (1871, 1874, 1878, 1885) and the Principles three (10th 1866-1868, 11th 1872, 12th 1875); Page's Introductory Text-Book is ahead on printings and is a school text like the others in the snapshot. Edition read: the 11th (1877), the printing nearest the centre year with a public scan; the 10th (1873) was current in 1875."
-      },
-      "scans": [
-        {
-          "repo": "MDZ",
-          "id": "bsb11451186",
-          "url": "https://www.digitale-sammlungen.de/en/view/bsb11451186",
-          "note": "Edinburgh and London: Blackwood, 1877, 11th ed.; list of editions in the preface at canvas 10; canvas = page + 4 throughout (checked on the images at pp. 18, 36, 64 and 227)",
-          "link": "https://www.digitale-sammlungen.de/en/view/bsb11451186?page={canvas}"
-        }
-      ]
+     "code": "yes",
+     "label": "Yes: each revolution destroyed the living world and a new one followed"
     }
+   ],
+   "drawn_from": [
+    "1875-globe:common"
+   ]
+  },
+  {
+   "id": "species-origin",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How did the new species of each period come to be?",
+   "names": [
+    "en: origin of species",
+    "de: Entstehung der Arten, Artbegriff",
+    "fr: origine des espèces"
+   ],
+   "answers": [
+    {
+     "code": "successive-creations",
+     "label": "By successive creations, each higher in the scale of beings"
+    },
+    {
+     "code": "descent",
+     "label": "By descent with change from earlier species"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute",
+    "1875-globe:open"
+   ]
+  },
+  {
+   "id": "erratic-blocks",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What carried the erratic blocks far from the rock they came from?",
+   "names": [
+    "en: erratic blocks, boulders, drift",
+    "de: erratische Blöcke, Findlinge",
+    "fr: blocs erratiques"
+   ],
+   "answers": [
+    {
+     "code": "water-currents",
+     "label": "Strong currents of water"
+    },
+    {
+     "code": "ice",
+     "label": "Ice: glaciers, or icebergs dropping them on a sea floor later raised"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute"
+   ]
+  },
+  {
+   "id": "coal-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What is coal made from?",
+   "names": [
+    "en: coal, coal measures",
+    "de: Steinkohle",
+    "fr: houille"
+   ],
+   "answers": [
+    {
+     "code": "land-plants",
+     "label": "Land plants that grew where the coal lies or near it, changed as peat is"
+    },
+    {
+     "code": "sea-weed",
+     "label": "Sea-weed"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:common"
+   ]
+  },
+  {
+   "id": "man-antiquity",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Did man live alongside the extinct animals of the diluvial age?",
+   "names": [
+    "en: antiquity of man",
+    "de: Alter des Menschengeschlechts",
+    "fr: homme fossile"
+   ],
+   "answers": [
+    {
+     "code": "with-extinct-animals",
+     "label": "Yes: human remains and tools lie with the bones of the mammoth and other extinct animals"
+    },
+    {
+     "code": "later",
+     "label": "No: man came after the extinct animals"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:common"
+   ]
+  },
+  {
+   "id": "granite-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Were granite and the other unstratified rocks formed from a melt or laid down from water?",
+   "names": [
+    "en: igneous rocks, Plutonism and Neptunism",
+    "de: Eruptivgesteine, Plutonismus, Neptunismus",
+    "fr: roches ignées, plutoniques"
+   ],
+   "answers": [
+    {
+     "code": "from-melt",
+     "label": "From a melt: igneous or plutonic rocks, come from the molten interior"
+    },
+    {
+     "code": "from-water",
+     "label": "From water: crystallised or laid down from solution"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute"
+   ]
+  }
+ ],
+ "answers": {
+  "earthquakes-cause": [
+   {
+    "code": "inner-heat",
+    "label": "The heat of the molten interior, the same that drives the volcanoes"
+   },
+   {
+    "code": "crust-shrinking",
+    "label": "The crust shrinking as the earth cools, so that its parts sink and rise"
+   },
+   {
+    "code": "tidal-pull",
+    "label": "Sun and moon drawing the fluid interior against the crust"
+   }
   ],
-  "texts_notes": "schoedler-buch-der-natur-1875: add the Part II scan, MDZ bsb11313251 (Braunschweig: Vieweg, 1875, 20th ed., Zweiter Theil: Mineralogie, Geognosie, Geologie, Botanik, Physiologie und Zoologie); canvas = page + 38 to p. 96 (canvas 107 is p. 69, 134 is p. 96) and page + 40 from p. 109 (canvas 149 is p. 109, 197 is p. 157, 200 is p. 160), the step lying in the plates between; read for the terraqueous globe. The record's title names only Part I; Part II is the same work (one text record, so its positions link to the world entry). Part I bsb11313250, canvas = page + 38 also at pp. 290-291 (tides). langlebert-histoire-naturelle-1875 is the record proposed by PR 107 (earth); keep one copy. page-introductory-geology-1877 is new. muench-lehrbuch-1876: bsb11378309 (5th ed.) canvas = page + 24 at pp. 334-358, as recorded; bsb11337441 canvas = page + 22 at pp. 78, 244 and 319.",
-  "snapshot": "1875 topic globe: status 'published <merge date>'; add a topic_texts entry: \"globe\": {\"British Isles\": \"page-introductory-geology-1877\", \"Protestant German lands\": \"schoedler-buch-der-natur-1875\", \"Catholic German lands\": \"muench-lehrbuch-1876\", \"France\": \"langlebert-histoire-naturelle-1875\", \"field\": {\"British Isles\": \"geology\", \"Protestant German lands\": \"geology (Part II of a school natural science)\", \"Catholic German lands\": \"physics (appendix on mathematical geography; the earth's heat)\", \"France\": \"natural history (geology)\"}, \"note\": \"R1 clause 14(d): the globe has gone to geology. Britain takes its most-reprinted school geology (Page) in place of Lyell; Schoedler's Part II is read as the companion of the Part I already read for the system of the world; Langlebert's natural history as in the earth entry (clause 11); no Catholic German school geology was counted, so Münch's physics answers what it raises and is 'not taken up' on the rest.\"}",
-  "home": "Add the globe row after meteors in the 1875 home view, once the heat to meteors entries (PRs 103-108) are on main.",
-  "page_title": "The Terraqueous Globe c. 1875",
-  "cites": "",
-  "notes": "Page (Pa) is the British text in place of Lyell (decision for Bruce). Schoedler's Part II is read as the same text as Part I (decision for Bruce). Langlebert's natural history again under clause 11, as in PR 107. Münch has no geology. New questions: geology-change-rate, species-succession, species-origin, erratic-blocks, coal-origin, man-antiquity, granite-origin; new codes: earthquakes-cause inner-heat, crust-shrinking, tidal-pull; mountains-origin crust-wrinkled; creation-days long-periods. Cross-topic rests_on: Schoedler's central fire (1875-globe) rests on his flattened earth in the world entry (1875-world-028)."
+  "mountains-origin": [
+   {
+    "code": "crust-wrinkled",
+    "label": "Wrinkles of the cooling crust that could not follow its shrinking core, like the skin of a drying apple"
+   }
+  ],
+  "creation-days": [
+   {
+    "code": "long-periods",
+    "label": "Long periods of time, beyond measure, matching the geological periods"
+   }
+  ],
+  "metals-origin": [
+   {
+    "code": "aqueous-deposit",
+    "label": "Laid down from water: ore filling cracks in the rock (veins), or deposited from solution in sedimentary beds"
+   },
+   {
+    "code": "igneous-injection",
+    "label": "Of igneous origin: the metallic matter was injected into the veins from below, like the granite, porphyry and basalt that fill other veins"
+   }
+  ]
+ },
+ "drawn_from": {
+  "central-fire": [
+   "1875-globe:common"
+  ],
+  "creation-days": [
+   "1875-globe:dispute"
+  ],
+  "deluge-universal": [
+   "1875-globe:dispute"
+  ],
+  "earth-age": [
+   "1875-globe:common"
+  ],
+  "earth-figure": [
+   "1875-globe:common"
+  ],
+  "earthquakes-cause": [
+   "1875-globe:dispute",
+   "1875-globe:why"
+  ],
+  "figured-stones": [
+   "1875-globe:common"
+  ],
+  "final-causes": [
+   "1875-globe:dispute"
+  ],
+  "first-forming-physics": [
+   "1875-globe:dispute"
+  ],
+  "mountains-origin": [
+   "1875-globe:dispute"
+  ],
+  "nebular-origin": [
+   "1875-globe:dispute"
+  ],
+  "shells-on-mountains": [
+   "1875-globe:common"
+  ],
+  "springs-origin": [
+   "1875-globe:common"
+  ],
+  "tides-cause": [
+   "1875-globe:common"
+  ],
+  "volcano-cause": [
+   "1875-globe:common",
+   "1875-globe:why"
+  ],
+  "metals-origin": [
+   "1875-globe:dispute"
+  ],
+  "minerals-forming": [
+   "1875-globe:dispute"
+  ],
+  "minerals-grow": [
+   "1875-globe:place"
+  ]
+ },
+ "texts": [
+  {
+   "id": "langlebert-histoire-naturelle-1875",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "La",
+   "author": {
+    "name": "Jean Langlebert",
+    "dates_checked": false
+   },
+   "title": "Manuel d'histoire naturelle",
+   "edition": "vingt-septième édition (title page, IA manueldhistoiren00languoft)",
+   "year": 1875,
+   "place": "Paris",
+   "printer": "Imprimerie et librairie classiques de Jules Delalain et fils",
+   "language": "fr",
+   "region": "France",
+   "tradition": {
+    "confession": "none stated",
+    "institution": "lycée course for the baccalauréat ès sciences (Delalain's Manuel du baccalauréat ès sciences, eighth part)"
+   },
+   "genre": "manual",
+   "selection": {
+    "rule": "R1 v9, clause 11 (companion volume of langlebert-physique-1885, the France text of the snapshot) with clause 14(d); proposed 2026-12-17, decision for Bruce",
+    "window": "1860-1890",
+    "editions_in_window": null,
+    "source": "edition numbers printed in the series lists: the 1875 natural history is the 27th edition; the series list in the 1885 Physique (Gallica bpt6k54066909, from the OCR) gives the natural history as what reads as the 48th edition. The BnF catalogue could not be reached from this session, so no printing count was taken.",
+    "note": "Clause 11: the series list printed in this volume makes it the eighth part of Langlebert and Catalan's Manuel du baccalauréat ès sciences, whose sixth part is Langlebert's Physique (the snapshot's France text) and seventh his Chimie (24th edition in the same list). The Chimie would be the companion for the chemical questions of this topic, but no scan of a French printing was found at the Internet Archive (only a Mexican Spanish edition of 1902, qumicanotacinat00langgoog, in atomic notation), and Gallica and the BnF catalogue could not be reached. The natural history treats the mineral kingdom (§§1-4) and geology, with veins and a summary of the useful mineral substances, in sections of its own, so it fills France's cell for the parts of the topic it treats; the chemical questions are 'not found' for France. If a Gallica scan of the Chimie printed near 1875 can be read, it should be added for those questions (decision for Bruce)."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "manueldhistoiren00languoft",
+     "url": "https://archive.org/details/manueldhistoiren00languoft",
+     "note": "Paris: Jules Delalain et fils, 1875, 27e édition (University of Toronto copy); /page/n = page + 17 (checked on the images at pp. 2, 3, 4, 412, 413, 415, 416, 427, 428 and 429)",
+     "link": "https://archive.org/details/manueldhistoiren00languoft/page/n{n}/mode/1up"
+    }
+   ]
+  },
+  {
+   "id": "page-introductory-geology-1877",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "Pa",
+   "author": {
+    "name": "David Page",
+    "dates": "1814-1879",
+    "dates_checked": false
+   },
+   "title": "Introductory Text-Book of Geology",
+   "edition": "eleventh edition (list of editions in the preface, MDZ canvas 10)",
+   "year": 1877,
+   "place": "Edinburgh and London",
+   "printer": "William Blackwood and Sons",
+   "language": "en",
+   "region": "British Isles",
+   "tradition": {
+    "confession": "none stated",
+    "institution": "schools and private study (the author's Advanced Text-Book is the companion for further study)"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1 v9, clauses 4, 5, 12 and 14(d); proposed 2026-12-17, decision for Bruce",
+    "window": "1860-1890",
+    "editions_in_window": 8,
+    "source": "the list of editions printed in the 11th edition's preface (MDZ bsb11451186, canvas 10, from the image): 1st August 1854, 2nd 1855, 3rd 1857, 4th April 1860, 5th 1861, 6th 1864, 7th 1867, 8th 1869, 9th 1871, 10th 1873, 11th 1877; so the 4th to the 11th, eight, fall in the window, a lower bound (later editions not counted).",
+    "note": "The candidates list (docs/1875-candidates.md) names Lyell's Principles and Student's Elements for British geology, with a query. Counted from the Internet Archive and library records found in this session: Lyell's Student's Elements had about four London printings in the window (1871, 1874, 1878, 1885) and the Principles three (10th 1866-1868, 11th 1872, 12th 1875); Page's Introductory Text-Book is ahead on printings and is a school text like the others in the snapshot. Edition read: the 11th (1877), the printing nearest the centre year with a public scan; the 10th (1873) was current in 1875."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11451186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11451186",
+     "note": "Edinburgh and London: Blackwood, 1877, 11th ed.; list of editions in the preface at canvas 10; canvas = page + 4 throughout (checked on the images at pp. 18, 36, 64 and 227)",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11451186?page={canvas}"
+    }
+   ]
+  }
+ ],
+ "texts_notes": "schoedler-buch-der-natur-1875: add the Part II scan, MDZ bsb11313251 (Braunschweig: Vieweg, 1875, 20th ed., Zweiter Theil: Mineralogie, Geognosie, Geologie, Botanik, Physiologie und Zoologie); canvas = page + 38 to p. 96 (canvas 107 is p. 69, 134 is p. 96) and page + 40 from p. 109 (canvas 149 is p. 109, 197 is p. 157, 200 is p. 160), the step lying in the plates between; read for the terraqueous globe. The record's title names only Part I; Part II is the same work (one text record, so its positions link to the world entry). Part I bsb11313250, canvas = page + 38 also at pp. 290-291 (tides). langlebert-histoire-naturelle-1875 is the record proposed by PR 107 (earth); keep one copy. page-introductory-geology-1877 is new. muench-lehrbuch-1876: bsb11378309 (5th ed.) canvas = page + 24 at pp. 334-358, as recorded; bsb11337441 canvas = page + 22 at pp. 78, 244 and 319.",
+ "snapshot": "1875 topic globe: status 'published <merge date>'; add a topic_texts entry: \"globe\": {\"British Isles\": \"page-introductory-geology-1877\", \"Protestant German lands\": \"schoedler-buch-der-natur-1875\", \"Catholic German lands\": \"muench-lehrbuch-1876\", \"France\": \"langlebert-histoire-naturelle-1875\", \"field\": {\"British Isles\": \"geology\", \"Protestant German lands\": \"geology (Part II of a school natural science)\", \"Catholic German lands\": \"physics (appendix on mathematical geography; the earth's heat)\", \"France\": \"natural history (geology)\"}, \"note\": \"R1 clause 14(d): the globe has gone to geology. Britain takes its most-reprinted school geology (Page) in place of Lyell; Schoedler's Part II is read as the companion of the Part I already read for the system of the world; Langlebert's natural history as in the earth entry (clause 11); no Catholic German school geology was counted, so Münch's physics answers what it raises and is 'not taken up' on the rest.\"}",
+ "home": "Add the globe row after meteors in the 1875 home view, once the heat to meteors entries (PRs 103-108) are on main.",
+ "page_title": "The Terraqueous Globe c. 1875",
+ "cites": "",
+ "notes": "Page (Pa) is the British text in place of Lyell (decision for Bruce). Schoedler's Part II is read as the same text as Part I (decision for Bruce). Langlebert's natural history again under clause 11, as in PR 107. Münch has no geology. New questions: geology-change-rate, species-succession, species-origin, erratic-blocks, coal-origin, man-antiquity, granite-origin; new codes: earthquakes-cause inner-heat, crust-shrinking, tidal-pull; mountains-origin crust-wrinkled; creation-days long-periods. Cross-topic rests_on: Schoedler's central fire (1875-globe) rests on his flattened earth in the world entry (1875-world-028)."
 }
