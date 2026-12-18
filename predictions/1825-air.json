@@ -1,0 +1,514 @@
+{
+ "entry": "1825-air",
+ "made": {
+  "date": "2026-12-18",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "claims/README.md",
+  "data/questions.json (air questions)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-air.json and claims/1875-air.json (question ids and stances only)",
+  "claims/1825-body.json (PR 116), air-spring and void rows only",
+  "predictions/1825-water.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts. air-spring for F and P was already coded in the body entry (PR 116), and is not predicted again.",
+ "predictions": [
+  {
+   "question": "air-weight",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "weighed in an exhausted globe; the barometer"
+  },
+  {
+   "question": "air-nature",
+   "text": "De",
+   "stance": "holds",
+   "answer": "heavy-elastic-fluid",
+   "p": 0.85,
+   "why": "standard definition of the period; may be put as a mixture of oxygen and azote"
+  },
+  {
+   "question": "air-pressure-volume",
+   "text": "De",
+   "stance": "holds",
+   "answer": "inversely",
+   "p": 0.9,
+   "why": "Mariotte's (Boyle's) law with the compression tube"
+  },
+  {
+   "question": "suction-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "air-weight",
+   "p": 0.9,
+   "why": "the pump and the barometer explained by the weight of the atmosphere"
+  },
+  {
+   "question": "tube-top",
+   "text": "De",
+   "stance": "holds",
+   "answer": "nothing",
+   "p": 0.75,
+   "why": "Torricellian vacuum, perhaps with a note of mercury vapour"
+  },
+  {
+   "question": "mercury-height",
+   "text": "De",
+   "stance": "holds",
+   "answer": "varies-with-air",
+   "p": 0.9,
+   "why": "barometric heights and the measurement of heights"
+  },
+  {
+   "question": "air-heat",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion of air by heat, Gay-Lussac's and Dalton's 1/267 or 1/480 law"
+  },
+  {
+   "question": "air-height",
+   "text": "De",
+   "stance": "holds",
+   "answer": "measured",
+   "p": 0.7,
+   "why": "some 45 miles from twilight or a barometric formula"
+  },
+  {
+   "question": "air-weight",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "weighed in an exhausted globe; the barometer"
+  },
+  {
+   "question": "air-nature",
+   "text": "F",
+   "stance": "holds",
+   "answer": "heavy-elastic-fluid",
+   "p": 0.85,
+   "why": "standard definition of the period; may be put as a mixture of oxygen and azote"
+  },
+  {
+   "question": "air-pressure-volume",
+   "text": "F",
+   "stance": "holds",
+   "answer": "inversely",
+   "p": 0.9,
+   "why": "Mariotte's (Boyle's) law with the compression tube"
+  },
+  {
+   "question": "suction-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "air-weight",
+   "p": 0.9,
+   "why": "the pump and the barometer explained by the weight of the atmosphere"
+  },
+  {
+   "question": "tube-top",
+   "text": "F",
+   "stance": "holds",
+   "answer": "nothing",
+   "p": 0.75,
+   "why": "Torricellian vacuum, perhaps with a note of mercury vapour"
+  },
+  {
+   "question": "mercury-height",
+   "text": "F",
+   "stance": "holds",
+   "answer": "varies-with-air",
+   "p": 0.9,
+   "why": "barometric heights and the measurement of heights"
+  },
+  {
+   "question": "air-heat",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion of air by heat, Gay-Lussac's and Dalton's 1/267 or 1/480 law"
+  },
+  {
+   "question": "air-height",
+   "text": "F",
+   "stance": "holds",
+   "answer": "measured",
+   "p": 0.7,
+   "why": "some 45 miles from twilight or a barometric formula"
+  },
+  {
+   "question": "air-weight",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "weighed in an exhausted globe; the barometer"
+  },
+  {
+   "question": "air-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "heavy-elastic-fluid",
+   "p": 0.85,
+   "why": "standard definition of the period; may be put as a mixture of oxygen and azote"
+  },
+  {
+   "question": "air-pressure-volume",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "inversely",
+   "p": 0.9,
+   "why": "Mariotte's (Boyle's) law with the compression tube"
+  },
+  {
+   "question": "suction-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "air-weight",
+   "p": 0.9,
+   "why": "the pump and the barometer explained by the weight of the atmosphere"
+  },
+  {
+   "question": "tube-top",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "nothing",
+   "p": 0.75,
+   "why": "Torricellian vacuum, perhaps with a note of mercury vapour"
+  },
+  {
+   "question": "mercury-height",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "varies-with-air",
+   "p": 0.9,
+   "why": "barometric heights and the measurement of heights"
+  },
+  {
+   "question": "air-heat",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion of air by heat, Gay-Lussac's and Dalton's 1/267 or 1/480 law"
+  },
+  {
+   "question": "air-height",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "measured",
+   "p": 0.7,
+   "why": "some 45 miles from twilight or a barometric formula"
+  },
+  {
+   "question": "air-weight",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "weighed in an exhausted globe; the barometer"
+  },
+  {
+   "question": "air-nature",
+   "text": "P",
+   "stance": "holds",
+   "answer": "heavy-elastic-fluid",
+   "p": 0.85,
+   "why": "standard definition of the period; may be put as a mixture of oxygen and azote"
+  },
+  {
+   "question": "air-pressure-volume",
+   "text": "P",
+   "stance": "holds",
+   "answer": "inversely",
+   "p": 0.9,
+   "why": "Mariotte's (Boyle's) law with the compression tube"
+  },
+  {
+   "question": "suction-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "air-weight",
+   "p": 0.9,
+   "why": "the pump and the barometer explained by the weight of the atmosphere"
+  },
+  {
+   "question": "tube-top",
+   "text": "P",
+   "stance": "holds",
+   "answer": "nothing",
+   "p": 0.75,
+   "why": "Torricellian vacuum, perhaps with a note of mercury vapour"
+  },
+  {
+   "question": "mercury-height",
+   "text": "P",
+   "stance": "holds",
+   "answer": "varies-with-air",
+   "p": 0.9,
+   "why": "barometric heights and the measurement of heights"
+  },
+  {
+   "question": "air-heat",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion of air by heat, Gay-Lussac's and Dalton's 1/267 or 1/480 law"
+  },
+  {
+   "question": "air-height",
+   "text": "P",
+   "stance": "holds",
+   "answer": "measured",
+   "p": 0.7,
+   "why": "some 45 miles from twilight or a barometric formula"
+  },
+  {
+   "question": "air-spring",
+   "text": "De",
+   "stance": "holds",
+   "answer": "repulsion",
+   "p": 0.55,
+   "why": "caloric repulsion between the particles, Laplace's school"
+  },
+  {
+   "question": "air-spring",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "repulsion",
+   "p": 0.5,
+   "why": "repulsive force of heat among the imponderables"
+  },
+  {
+   "question": "gases-vapours",
+   "text": "De",
+   "stance": "holds",
+   "answer": "degree",
+   "p": 0.55,
+   "why": "Faraday's liquefactions of 1823 or vapours as gases near their point of condensation"
+  },
+  {
+   "question": "gases-vapours",
+   "text": "F",
+   "stance": "holds",
+   "answer": "degree",
+   "p": 0.5,
+   "why": "vapours and gases differ in the ease with which they condense"
+  },
+  {
+   "question": "gases-vapours",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "degree",
+   "p": 0.5,
+   "why": "same"
+  },
+  {
+   "question": "gases-vapours",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Playfair's pneumatics is mechanical; vapour treated under heat and moisture"
+  },
+  {
+   "question": "permanent-gases",
+   "text": "De",
+   "stance": "holds",
+   "answer": "probably",
+   "p": 0.5,
+   "why": "Faraday 1823 liquefied chlorine; the permanent gases not yet"
+  },
+  {
+   "question": "permanent-gases",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Fischer's third edition may not mention Faraday"
+  },
+  {
+   "question": "permanent-gases",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "1819, before Faraday's liquefactions"
+  },
+  {
+   "question": "permanent-gases",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "1824 edition, just after Faraday"
+  },
+  {
+   "question": "air-breathing",
+   "text": "De",
+   "stance": "holds",
+   "answer": "vital-part",
+   "p": 0.6,
+   "why": "oxygen consumed in breathing, carbonic acid returned"
+  },
+  {
+   "question": "air-breathing",
+   "text": "F",
+   "stance": "holds",
+   "answer": "vital-part",
+   "p": 0.5,
+   "why": "oxygen named as the breathable part, if breathing is mentioned"
+  },
+  {
+   "question": "air-breathing",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "vital-part",
+   "p": 0.55,
+   "why": "same"
+  },
+  {
+   "question": "air-breathing",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "mechanical pneumatics; breathing belongs to chemistry"
+  },
+  {
+   "question": "elements-pure",
+   "text": "De",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "air as a mixture of oxygen and azote"
+  },
+  {
+   "question": "elements-pure",
+   "text": "F",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.55,
+   "why": "same, said in passing"
+  },
+  {
+   "question": "elements-pure",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Playfair may not treat the composition of air"
+  },
+  {
+   "question": "suction-cause",
+   "text": "F",
+   "stance": "rejects",
+   "answer": "prevent-void",
+   "p": 0.55,
+   "why": "the old horror of a vacuum mentioned and rejected, with the 32 feet of the Florentine pump"
+  },
+  {
+   "question": "suction-cause",
+   "text": "P",
+   "stance": "rejects",
+   "answer": "prevent-void",
+   "p": 0.6,
+   "why": "Playfair gives the history of the pump and Torricelli"
+  },
+  {
+   "question": "air-in-bodies",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "air contained in bodies is no longer a question of physics"
+  },
+  {
+   "question": "air-in-bodies",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "same"
+  },
+  {
+   "question": "air-from-bodies",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "Hales's question settled by pneumatic chemistry"
+  },
+  {
+   "question": "air-from-bodies",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "same"
+  },
+  {
+   "question": "air-vapours",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Dalton's mixed gases may be treated under hygrometry rather than as a strengthening of the spring"
+  },
+  {
+   "question": "air-vapours",
+   "text": "P",
+   "stance": "holds",
+   "answer": "strengthen",
+   "p": 0.45,
+   "why": "Playfair's pneumatics treats moisture and the barometer"
+  },
+  {
+   "question": "air-regions",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "the three regions are gone; decrease of temperature with height belongs to meteors"
+  },
+  {
+   "question": "air-regions",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Both read texts treat the air pump and the condensing syringe as instruments of the section",
+   "p": 0.8
+  },
+  {
+   "text": "Both read texts give a barometric rule for measuring heights (Laplace's or Deluc's formula, or the logarithmic rule)",
+   "p": 0.65
+  },
+  {
+   "text": "Both read texts describe the Magdeburg hemispheres or a like experiment showing the pressure of the air",
+   "p": 0.7
+  },
+  {
+   "text": "At least one read text gives the composition of the atmosphere in proportions of oxygen and azote",
+   "p": 0.6
+  },
+  {
+   "text": "At least one read text treats the resistance of the air or the elasticity of vapours in the same section",
+   "p": 0.6
+  },
+  {
+   "text": "Playfair puts the spring of air under the caloric hypothesis, as in the body entry",
+   "p": 0.55
+  },
+  {
+   "text": "Neither read text names Boyle's law as Boyle's; Fischer calls it Mariotte's law",
+   "p": 0.55
+  }
+ ]
+}

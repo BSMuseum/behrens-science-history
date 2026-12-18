@@ -1,0 +1,1814 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1825-air",
+  "snapshot": "1825",
+  "topic": "air",
+  "title": "Air and gases",
+  "site": {
+   "page": "c-1825",
+   "view": "#air"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-18",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "Two of the four regional texts read; Despretz (France) and Baumgartner (Catholic German lands) not yet read, since their first editions (Paris 1825, Vienna 1824) could not be opened from the workspace; Bruce is looking for scans, and their claims are not_found until then. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section V, airy bodies, chs. XXVII-XXXIII (pp. 307-402), read whole from the MDZ text layer, with the images at pp. 309, 318, 321, 327, 385, 392, 401 and 402; chs. XXXIV-XXXV (hygrometry and the motions of the air, pp. 402-432) read only for the questions coded. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Aerostatics, Sect. I §§328-335 on heat and elastic fluids (pp. 235-242) and Sect. II, Equilibrium of Elastic Fluids, §§336-345 (pp. 242-255); Pneumatics §§347-354 on the syphon, air pump and pumps (pp. 256-262), and §§420-427 on winds, rain and moisture (pp. 311-316), read from the IA text, with the images at pp. 235, 242 and 314. Not covered: the expansion of solids and liquids and the steam engine (heat topic), sound (sound topic), winds and climate (meteors topic), Fischer's hygrometers (ch. XXXIV).",
+  "rests_on": {
+   "date": "2026-12-18",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+  },
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-18",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image; none rests on OCR."
+  }
+ },
+ "texts": {
+  "De": {
+   "text": "despretz-traite-1825",
+   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+  },
+  "F": {
+   "text": "fischer-lehrbuch-1827",
+   "parts": "Vol. 1, Section V, chs. XXVII-XXXIII (pp. 307-402); MDZ bsb10707521, canvas = page + 40"
+  },
+  "Ba": {
+   "text": "baumgartner-naturlehre-1824",
+   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+  },
+  "P": {
+   "text": "playfair-outlines-1819",
+   "parts": "Vol. 1: Aerostatics §§328-345 (pp. 235-255), Pneumatics §§347-354, 420-427 (pp. 256-262, 311-316); IA outlinesofnatura01playrich, /page/n = page + 13"
+  }
+ },
+ "placement": [
+  {
+   "text": "F",
+   "where": "Section V of eight, 'of expansible or airy bodies', after the liquids and before electricity: the airs in general (with oxygen, azote, hydrogen and carbonic acid airs, whose closer study he leaves to chemistry), the barometer and the weight of the air, Mariotte's law, heat and air (the true measure of heat), the air pump, aerostatics and barometric heights, evaporation, hygrometry and the motions of the air",
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=347",
+     "read_from": "ocr",
+     "section": "XXVII.1"
+    },
+    {
+     "page": "311",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=351",
+     "read_from": "ocr",
+     "section": "XXVII.3"
+    },
+    {
+     "page": "317",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=357",
+     "read_from": "ocr",
+     "section": "XXVIII.1"
+    }
+   ]
+  },
+  {
+   "text": "P",
+   "where": "Aerostatics and pneumatics, the parts of hydrodynamics for compressible, elastic fluids, after hydrostatics and hydraulics: aerostatics takes in heat as the cause of elasticity and then the equilibrium of the air and the barometric measure of heights; pneumatics treats the air as moving or resisting bodies (pumps, steam engine, winds), as the vehicle of sound, and as the vehicle of heat and moisture (climate, wind, rain)",
+   "cites": [
+    {
+     "page": "242",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n255/mode/1up",
+     "read_from": "image",
+     "section": "§§336-337"
+    },
+    {
+     "page": "256",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n269/mode/1up",
+     "read_from": "ocr",
+     "section": "§346"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1825-air-001",
+   "question": "air-nature",
+   "text": "F",
+   "answer": "heavy-elastic-fluid",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Air is an expansible fluid, one of many that the new chemistry calls airs or gases; what marks the airy state is expansibility, a constant striving of all its points to move apart, so that it must be shut in on all sides to keep its volume. Atmospheric air is not, as was formerly believed, a simple element but a mixture of two airs, oxygen or vital air and azote, about 1 to 4, with the vapours of countless bodies besides; and it is heavy, pressing on everything with the weight of the whole atmosphere.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "the new chemistry (Lavoisier)"
+    },
+    {
+     "kind": "observation",
+     "detail": "odours, the sweat on window panes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Antoine Laurent Lavoisier",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=347",
+     "read_from": "ocr",
+     "section": "XXVII.1"
+    },
+    {
+     "page": "308",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=348",
+     "read_from": "ocr",
+     "section": "XXVII.1"
+    },
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=349",
+     "read_from": "image",
+     "section": "XXVII.2"
+    },
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=361",
+     "read_from": "image",
+     "section": "XXVIII.5"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "daß die atmosphärische Luft nicht, wie man vormals glaubte, ein einfacher Grundstoff, sondern daß sie selbst eine Mischung von zwei Luftarten, Oxygenluft oder Lebensluft, und Azotluft oder Stickluft sei, und zwar ungefähr im Verhältniß 1:4.",
+    "from_image": true,
+    "translation": "that atmospheric air is not, as was formerly believed, a simple element, but is itself a mixture of two airs, oxygen air or vital air and azote air or stifling air, and about in the ratio 1:4."
+   }
+  },
+  {
+   "id": "1825-air-002",
+   "question": "air-nature",
+   "text": "P",
+   "answer": "heavy-elastic-fluid",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Atmospheric air, the best known of the elastic fluids, is defined as a heavy and elastic fluid that resists compression with forces directly as its density, a definition whose accuracy is known from experience; its properties seem common to all elastic fluids.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the definition is known from experience"
+    }
+   ],
+   "cites": [
+    {
+     "page": "242",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n255/mode/1up",
+     "read_from": "image",
+     "section": "§337"
+    },
+    {
+     "page": "243",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n256/mode/1up",
+     "read_from": "ocr",
+     "section": "§337"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "defining it, A heavy and elastic fluid, which resists compression with forces that are directly as its density, or inversely as the spaces within which the same quantity of it is contained.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1825-air-003",
+   "question": "air-nature",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-004",
+   "question": "air-nature",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-005",
+   "question": "air-weight",
+   "text": "F",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The barometer, sinking as one climbs, puts it beyond all doubt that air, to which some ancient philosophers gave a striving upward against weight, is in truth heavy: a column of air reaching to the end of the atmosphere presses on the mercury with its whole weight. Mercury is about 10944 times, water about 780 times, heavier than air. The air pump shows it twice: a light, bulky body on a balance sinks as the air round it is drawn off, since it loses less of its weight in a rarer fluid; and a glass globe weighed empty and then full gives the weight of a cubic inch of air directly.",
+   "confidence": {
+    "level": "certain",
+    "printed": "außer allem Zweifel",
+    "translation": "beyond all doubt"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the barometer sinks on heights"
+    },
+    {
+     "kind": "experiment",
+     "detail": "the globe weighed exhausted and full"
+    },
+    {
+     "kind": "experiment",
+     "detail": "the baroscope under the receiver"
+    }
+   ],
+   "cites": [
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=361",
+     "read_from": "image",
+     "section": "XXVIII.5-6"
+    },
+    {
+     "page": "359",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=399",
+     "read_from": "ocr",
+     "section": "XXXI.8"
+    },
+    {
+     "page": "360",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=400",
+     "read_from": "ocr",
+     "section": "XXXI.8"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "daß die Luft, der einige alte Philosophen ein der Schwere entgegengesetztes Streben nach oben beilegten, in der That schwer ist.",
+    "from_image": true,
+    "translation": "that the air, to which some ancient philosophers ascribed a striving upward opposed to heaviness, is in fact heavy."
+   },
+   "rests_on": [
+    {
+     "question": "buoyancy",
+     "answer": "displaced-weight",
+     "kind": "premise",
+     "detail": "if air is a heavy fluid, a body in it must lose the weight of the air whose room it takes (XXIII.1)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-006",
+   "question": "air-weight",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The weight of the air is known from the Torricellian experiment, the air pressing on the open end of the tube with a force equal to the weight of the mercury held up, and from a bottle found heavier filled with air than emptied; the pressure is about 14 lb. on every square inch.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the Torricellian experiment"
+    },
+    {
+     "kind": "experiment",
+     "detail": "a bottle weighed full and exhausted"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Evangelista Torricelli",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n256/mode/1up",
+     "read_from": "ocr",
+     "section": "§337"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-007",
+   "question": "air-weight",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-008",
+   "question": "air-weight",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-009",
+   "question": "air-pressure-volume",
+   "text": "F",
+   "answer": "inversely",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Experiments have taught that in every airy substance the volume changes inversely as the pressure, provided temperature and mixture do not change: Mariotte's law, the most proper fundamental law of aerostatics, found at the same time by Mariotte in Paris and by Boyle and his pupil Townley in London. He proves it with the condensing tube and the rarefying tube, holds it established within the bounds of experiment for all airs and vapours alike, and leaves open whether it holds at every degree of density: the atomist denies it, the dynamist affirms it, and experience only shows that it fails when a vapour turns liquid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the condensing (siphon) tube and the rarefying tube"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "atomist and dynamist disagree on its reach"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Edme Mariotte",
+     "role": "credited"
+    },
+    {
+     "name": "Robert Boyle",
+     "role": "credited"
+    },
+    {
+     "name": "Richard Townley",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "327",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=367",
+     "read_from": "image",
+     "section": "XXIX.3"
+    },
+    {
+     "page": "328",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=368",
+     "read_from": "ocr",
+     "section": "XXIX.3"
+    },
+    {
+     "page": "331",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=371",
+     "read_from": "ocr",
+     "section": "XXIX.5"
+    },
+    {
+     "page": "335",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=375",
+     "read_from": "ocr",
+     "section": "XXIX.7"
+    },
+    {
+     "page": "336",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=376",
+     "read_from": "ocr",
+     "section": "XXIX.7"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "daß sich bei jedem luftförmigen Stoffe das Volumen im umgekehrten Verhältnisse mit dem Drucke verändere; vorausgesetzt, daß in der Temperatur und Mischung der Luft keine Veränderung vorgehe.",
+    "from_image": true,
+    "translation": "that in every airy substance the volume changes in the inverse ratio of the pressure; provided that no change takes place in the temperature and mixture of the air."
+   }
+  },
+  {
+   "id": "1825-air-010",
+   "question": "air-pressure-volume",
+   "text": "P",
+   "answer": "inversely",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Air confined in a bent tube and loaded with different weights of mercury is pressed into spaces inversely as the weights; since the weights measure the elasticity, the elasticity is directly as the density, as Mariotte's experiments first proved, the temperature being unchanged. These properties seem common to all elastic fluids.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the bent tube loaded with mercury"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Edme Mariotte",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n256/mode/1up",
+     "read_from": "ocr",
+     "section": "§337"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-011",
+   "question": "air-pressure-volume",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-012",
+   "question": "air-pressure-volume",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-013",
+   "question": "air-spring",
+   "text": "F",
+   "answer": "repulsion",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In the airy state there is no trace of cohesion; all points strive constantly to move apart, and pressure and expansive force are equal in equilibrium. The repulsive force behind this striving is the one he gives in his chapter on bodies in general; heat strengthens it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "308",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=348",
+     "read_from": "ocr",
+     "section": "XXVII.1"
+    },
+    {
+     "page": "332",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=372",
+     "read_from": "ocr",
+     "section": "XXIX.5 Anm. 3"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "heat-nature",
+     "answer": "matter-of-fire",
+     "kind": "same-agent",
+     "detail": "heat strengthens the expansive force of air (XVII)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-014",
+   "question": "air-spring",
+   "text": "P",
+   "answer": "repulsion",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The elastic force of air is proved by a vessel of air inverted in water; on the caloric hypothesis, the particles of an elastic fluid are made to repel one another by the heat combined with them.",
+   "confidence": {
+    "level": "possible",
+    "printed": "may be explained on the hypothesis"
+   },
+   "cites": [
+    {
+     "page": "240",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n253/mode/1up",
+     "read_from": "ocr",
+     "section": "§335"
+    },
+    {
+     "page": "241",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n254/mode/1up",
+     "read_from": "ocr",
+     "section": "§335.2"
+    },
+    {
+     "page": "243",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n256/mode/1up",
+     "read_from": "ocr",
+     "section": "§337"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "heat-nature",
+     "answer": "matter-of-fire",
+     "kind": "premise",
+     "detail": "the heat combined with the particles makes them repel",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-015",
+   "question": "air-spring",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-016",
+   "question": "air-spring",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-017",
+   "question": "air-heat",
+   "text": "F",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Heat strengthens the expansive force of air, and compressing air produces heat. A shut-in mass of permanent air suffers no other change from heat than in its expansive force, so (with Lambert's Pyrometrie) the increase of the expansive force of an absolutely closed mass of air is the only true measure of heat; an air expanding freely at constant pressure measures it by its volume. Gay-Lussac's air expands from 0° to 80° (Réaumur) as 8 to 11.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the air thermometer of Amontons"
+    },
+    {
+     "kind": "mathematics",
+     "detail": "the true measure of heat from Mariotte's law"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Johann Heinrich Lambert",
+     "role": "followed"
+    },
+    {
+     "name": "Guillaume Amontons",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "332",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=372",
+     "read_from": "ocr",
+     "section": "XXIX.5 Anm. 3"
+    },
+    {
+     "page": "340",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=380",
+     "read_from": "ocr",
+     "section": "XXX.1"
+    },
+    {
+     "page": "341",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=381",
+     "read_from": "ocr",
+     "section": "XXX.1"
+    },
+    {
+     "page": "400",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=440",
+     "read_from": "ocr",
+     "section": "XXXIII.15"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-018",
+   "question": "air-heat",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In permanently elastic fluids, as the temperature rises in arithmetical progression the elasticity, and the bulk, rise in geometrical progression, from 1 at freezing to 1.376 at boiling, after Dalton and Gay-Lussac; the barometric formula needs the expansion of air for one degree, where the English figure of Roy and Shuckburgh is probably too great.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Dalton's and Gay-Lussac's experiments"
+    }
+   ],
+   "persons": [
+    {
+     "name": "John Dalton",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    },
+    {
+     "name": "William Roy",
+     "role": "reported"
+    },
+    {
+     "name": "George Shuckburgh",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "238",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n251/mode/1up",
+     "read_from": "ocr",
+     "section": "§333"
+    },
+    {
+     "page": "239",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n252/mode/1up",
+     "read_from": "ocr",
+     "section": "§333"
+    },
+    {
+     "page": "246",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n259/mode/1up",
+     "read_from": "ocr",
+     "section": "§340"
+    },
+    {
+     "page": "248",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n261/mode/1up",
+     "read_from": "ocr",
+     "section": "§342"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-019",
+   "question": "air-heat",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-020",
+   "question": "air-heat",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-021",
+   "question": "suction-cause",
+   "text": "F",
+   "answer": "air-weight",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The pressure of the air carries a column of water some thirty-odd feet; this is why the suction pipe of every water pump must be under thirty feet, the air's pressure being unable to drive the water higher. The siphon too runs because the air's pressure on the water holds the water in both legs together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "322",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=362",
+     "read_from": "ocr",
+     "section": "XXVIII.7"
+    },
+    {
+     "page": "337",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=377",
+     "read_from": "ocr",
+     "section": "XXIX.9"
+    },
+    {
+     "page": "339",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=379",
+     "read_from": "ocr",
+     "section": "XXIX.9"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-005",
+     "kind": "premise",
+     "detail": "the pressure of the air, from its weight, measures what a pump can raise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-022",
+   "question": "suction-cause",
+   "text": "P",
+   "answer": "air-weight",
+   "stance": "holds",
+   "part": "common",
+   "statement": "When the air in the barrel of the sucking pump is rarefied, the water rises on account of the pressure of the external air, so the valve must be within 33 feet of the water; the syphon too is kept flowing by the pressure of the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "257",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n270/mode/1up",
+     "read_from": "ocr",
+     "section": "§347"
+    },
+    {
+     "page": "259",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n272/mode/1up",
+     "read_from": "ocr",
+     "section": "§350"
+    },
+    {
+     "page": "260",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n273/mode/1up",
+     "read_from": "ocr",
+     "section": "§350"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-006",
+     "kind": "premise",
+     "detail": "the pressure of the external air raises the water",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-023",
+   "question": "suction-cause",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-024",
+   "question": "suction-cause",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-025",
+   "question": "mercury-height",
+   "text": "F",
+   "answer": "varies-with-air",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The height of the barometer changes at one place within about two inches, little under the equator and on high mountains, more toward the poles, by the winds and not directly by the weather; and it sinks as one climbs, to about half on the highest mountains of South America, because the column of air pressing on it is shorter and lighter. Heights are measured on this.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "barometric observations on heights and in different latitudes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Leopold von Buch",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "319",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=359",
+     "read_from": "ocr",
+     "section": "XXVIII.4"
+    },
+    {
+     "page": "320",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=360",
+     "read_from": "ocr",
+     "section": "XXVIII.4-5"
+    },
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=361",
+     "read_from": "image",
+     "section": "XXVIII.5"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-005",
+     "kind": "premise",
+     "detail": "the shorter and lighter column of air above",
+     "basis": "page"
+    },
+    {
+     "question": "fluid-pressure",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "by the laws of hydrostatics the mercury could be held only by the air's pressure (XXII.2-3)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-026",
+   "question": "mercury-height",
+   "text": "P",
+   "answer": "varies-with-air",
+   "stance": "holds",
+   "part": "common",
+   "statement": "As one ascends, the density of the air diminishes, each stratum being compressed only by the weight above it, so the columns of mercury in the barometer at heights taken in arithmetical progression decrease in geometrical progression; that the mercury sinks on ascending was first suggested by Pascal. A low barometer is a sign of rain and of the overturning of the atmosphere's equilibrium.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "the logarithmic rule for heights"
+    },
+    {
+     "kind": "observation",
+     "detail": "barometric measurements of mountains"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Blaise Pascal",
+     "role": "credited"
+    },
+    {
+     "name": "Jean-André Deluc",
+     "role": "credited"
+    },
+    {
+     "name": "Pierre-Simon Laplace",
+     "role": "credited"
+    },
+    {
+     "name": "Edmond Halley",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "244",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n257/mode/1up",
+     "read_from": "ocr",
+     "section": "§338"
+    },
+    {
+     "page": "245",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n258/mode/1up",
+     "read_from": "ocr",
+     "section": "§§339-340"
+    },
+    {
+     "page": "249",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n262/mode/1up",
+     "read_from": "ocr",
+     "section": "§342"
+    },
+    {
+     "page": "318",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n331/mode/1up",
+     "read_from": "ocr",
+     "section": "§429"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-006",
+     "kind": "premise",
+     "detail": "each stratum compressed by the weight of those above",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-air-010",
+     "kind": "premise",
+     "detail": "the densities as the compressing forces",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-027",
+   "question": "mercury-height",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-028",
+   "question": "mercury-height",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-029",
+   "question": "air-breathing",
+   "text": "F",
+   "answer": "vital-part",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Without oxygen there is no life, hence its name vital air; azote, carbonic acid air and hydrogen air are unfit for breathing. In much rarefied air small animals of every kind die a painful death, from the impossibility of breathing and from the loss of the balance between the outer pressure and the elasticity of the muscles.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "animals under the receiver of the air pump"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Carl Wilhelm Scheele",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Priestley",
+     "role": "credited"
+    },
+    {
+     "name": "Antoine Laurent Lavoisier",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=350",
+     "read_from": "ocr",
+     "section": "XXVII.3"
+    },
+    {
+     "page": "312",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=352",
+     "read_from": "ocr",
+     "section": "XXVII.4"
+    },
+    {
+     "page": "364",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=404",
+     "read_from": "ocr",
+     "section": "XXXI.9"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-030",
+   "question": "air-breathing",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's aerostatics and pneumatics treat air only as a heavy elastic fluid and a vehicle of sound, heat and moisture; breathing is not mentioned."
+  },
+  {
+   "id": "1825-air-031",
+   "question": "air-breathing",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-032",
+   "question": "air-breathing",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-033",
+   "question": "elements-pure",
+   "text": "F",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Atmospheric air is no simple element but a mixture of oxygen and azote, with countless vapours besides; the lower air in particular is a mixture of endless expansible fluids.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "309",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=349",
+     "read_from": "image",
+     "section": "XXVII.2"
+    },
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=350",
+     "read_from": "ocr",
+     "section": "XXVII.2"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-034",
+   "question": "elements-pure",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Among the causes of irregular winds are the chemical changes carried on in the air and the action of the electric fluid on the different gases that compose the atmosphere.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "311",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n324/mode/1up",
+     "read_from": "ocr",
+     "section": "§420"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-035",
+   "question": "elements-pure",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-036",
+   "question": "elements-pure",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-037",
+   "question": "air-in-bodies",
+   "text": "F",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Carbonic acid air, first called fixed air because it was first known as a part of several solid bodies, makes up almost half the weight of all raw limestones (marble, chalk) and is set free from them by an acid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "313",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=353",
+     "read_from": "ocr",
+     "section": "XXVII.6"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-038",
+   "question": "air-in-bodies",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair does not say whether bodies contain air."
+  },
+  {
+   "id": "1825-air-039",
+   "question": "air-in-bodies",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-040",
+   "question": "air-in-bodies",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-041",
+   "question": "tube-top",
+   "text": "F",
+   "answer": "vapour",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Above the mercury the Torricellian tube holds a wholly airless space, the Torricellian vacuum; but it must not be thought absolutely empty, for light, heat and no doubt other forces act in it, and it is filled with mercury vapour, shown by the droplets that form again on the cooler walls days after they are washed down. The space is not absolutely empty but only empty of air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "mercury droplets reform on the inside of the empty space"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Evangelista Torricelli",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "318",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=358",
+     "read_from": "image",
+     "section": "XXVIII.2 Anm."
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Der Raum über dem Quecksilber ist also nicht absolut leer, sondern nur luftleer.",
+    "from_image": true,
+    "translation": "The space above the mercury is therefore not absolutely empty, but only empty of air."
+   }
+  },
+  {
+   "id": "1825-air-042",
+   "question": "tube-top",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair cites the Torricellian experiment for the weight of the air but does not say what fills the top of the tube.",
+   "cites": [
+    {
+     "page": "243",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n256/mode/1up",
+     "read_from": "ocr",
+     "section": "§337"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-043",
+   "question": "tube-top",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-044",
+   "question": "tube-top",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-045",
+   "question": "gases-vapours",
+   "text": "F",
+   "answer": "degree",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Liquids turned into the perfectly expansible state, vapours (Dunst), do not differ in any mechanical property from the true airs; the chief difference is that they can be brought back to liquid by pressure or cooling alone, but it is conceivable that even this is accidental. After Dalton's and Gay-Lussac's experiments he concludes that the airy and the vapoury states stand under wholly the same laws of aerostatics, the only difference being that a vapour has at each temperature a limit of condensation, so it is quite conceivable that the two states are not essentially different at all.",
+   "confidence": {
+    "level": "possible",
+    "printed": "gar wohl denkbar",
+    "translation": "quite conceivable"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Dalton's and Gay-Lussac's experiments on vapours"
+    },
+    {
+     "kind": "explanatory-scope",
+     "detail": "Mariotte's law and the laws of heat hold for both"
+    }
+   ],
+   "persons": [
+    {
+     "name": "John Dalton",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=347",
+     "read_from": "ocr",
+     "section": "XXVII.1"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=355",
+     "read_from": "ocr",
+     "section": "XXVII.8"
+    },
+    {
+     "page": "401",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=441",
+     "read_from": "image",
+     "section": "XXXIII.16"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Es ist daher gar wohl denkbar, daß der luftförmige und dunstförmige Zustand gar nicht wesentlich verschieden wären.",
+    "from_image": true,
+    "translation": "It is therefore quite conceivable that the airy and the vapoury state were not essentially different at all."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-air-009",
+     "kind": "premise",
+     "detail": "both states stand under Mariotte's law",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-air-017",
+     "kind": "premise",
+     "detail": "both expand alike with heat",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-046",
+   "question": "gases-vapours",
+   "text": "P",
+   "answer": "degree",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The great quantity of heat that becomes latent when water passes from liquid to elastic fluid is true probably of all elastic fluids, and may be true even of those which, like air, appear to be permanently elastic; on the caloric hypothesis more caloric turns any liquid into an aeriform fluid.",
+   "confidence": {
+    "level": "possible",
+    "printed": "it may be true even of those fluids"
+   },
+   "cites": [
+    {
+     "page": "235",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n248/mode/1up",
+     "read_from": "image",
+     "section": "§328"
+    },
+    {
+     "page": "241",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n254/mode/1up",
+     "read_from": "ocr",
+     "section": "§335.2"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "and it may be true even of those fluids, which, like air, appear to be permanently elastic.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1825-air-014",
+     "kind": "same-agent",
+     "detail": "caloric makes both the vapour and the air elastic",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-047",
+   "question": "gases-vapours",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-048",
+   "question": "gases-vapours",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-049",
+   "question": "vapour-in-air",
+   "text": "F",
+   "answer": "own-vapour",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Water can be in the air as floating droplets (Dampf, mist and cloud) or as a perfectly expansible vapour (Dunst), invisible like the air itself. From Dalton's laws, that the greatest expansive force of the vapour is the same in an empty space and in one filled with any air, Dalton rightly concludes that evaporation is solely an effect of heat and not, as was formerly generally assumed, of a chemical affinity of the air for the liquid; but he goes too far in holding that air and vapour have no affinity at all and are to each other as an empty space, since air slows the evaporation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Dalton's barometer-tube experiments with and without air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "John Dalton",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    },
+    {
+     "name": "Jean-André Deluc",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=354",
+     "read_from": "ocr",
+     "section": "XXVII.8"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=355",
+     "read_from": "ocr",
+     "section": "XXVII.8"
+    },
+    {
+     "page": "391",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=431",
+     "read_from": "ocr",
+     "section": "XXXIII.6"
+    },
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=432",
+     "read_from": "image",
+     "section": "XXXIII.7"
+    },
+    {
+     "page": "393",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=433",
+     "read_from": "ocr",
+     "section": "XXXIII.7"
+    },
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=436",
+     "read_from": "ocr",
+     "section": "XXXIII.10"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "folgert Dalton ganz richtig, daß die Verdunstung lediglich einer Wirkung der Wärme, und daher nicht, wie man vormals allgemein annahm, einer chemischen Verwandtschaft der Luft zur Flüssigkeit zuzuschreiben sei.",
+    "from_image": true,
+    "translation": "Dalton concludes quite rightly that evaporation is to be ascribed solely to an effect of heat, and therefore not, as was formerly generally assumed, to a chemical affinity of the air for the liquid."
+   }
+  },
+  {
+   "id": "1825-air-050",
+   "question": "vapour-in-air",
+   "text": "P",
+   "answer": "dissolved",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The vapour rising from water unites itself to the air; it cannot be doubted that the humidity is chemically dissolved in the air, which can then be withdrawn only by substances that attract it powerfully. The air's power to dissolve humidity grows faster than its temperature (Saussure), so two saturated airs of different temperatures, mixed, must let fall moisture: Hutton's theory of clouds and rain.",
+   "confidence": {
+    "level": "certain",
+    "printed": "It cannot be doubted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Saussure's hygrometric experiments"
+    },
+    {
+     "kind": "observation",
+     "detail": "the humidity increases the transparency of the air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Horace-Bénédict de Saussure",
+     "role": "followed"
+    },
+    {
+     "name": "James Hutton",
+     "role": "credited"
+    },
+    {
+     "name": "John Leslie",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n327/mode/1up",
+     "read_from": "image",
+     "section": "§§424-425"
+    },
+    {
+     "page": "315",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n328/mode/1up",
+     "read_from": "ocr",
+     "section": "§426"
+    },
+    {
+     "page": "316",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n329/mode/1up",
+     "read_from": "ocr",
+     "section": "§427"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "It cannot be doubted, that the humidity raised in this manner is chemically dissolved in the air.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1825-air-051",
+   "question": "vapour-in-air",
+   "text": "De",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-052",
+   "question": "vapour-in-air",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-053",
+   "question": "air-height",
+   "text": "F",
+   "answer": "measured",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The height of the atmosphere is a question that can hardly ever be answered unconditionally. If the density falls in geometric progression, halving with each German mile, air at 10 miles is rarer than the best air pump makes and may count as absent to our senses, which agrees with the astronomers' reckoning from twilight; yet shooting stars, fireballs and northern lights seem to show air at 100 miles and more. An unbounded geometric fall would fill all space with our air, which astronomy does not seem to bear out; a real bound is very possible, at a height where cold cancels all the expansive force left by Mariotte's law. Any answer must come from astronomy.",
+   "confidence": {
+    "level": "possible",
+    "printed": "sehr möglich",
+    "translation": "very possible"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "geometric decrease of density from the barometer"
+    },
+    {
+     "kind": "observation",
+     "detail": "twilight"
+    },
+    {
+     "kind": "observation",
+     "detail": "meteors high in the atmosphere"
+    }
+   ],
+   "cites": [
+    {
+     "page": "384",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=424",
+     "read_from": "ocr",
+     "section": "XXXII.16"
+    },
+    {
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=425",
+     "read_from": "image",
+     "section": "XXXII.16"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so erscheint eine wirkliche Begränzung der Atmosphäre als sehr möglich.",
+    "from_image": true,
+    "translation": "so a real bounding of the atmosphere appears very possible."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-air-009",
+     "kind": "premise",
+     "detail": "the geometric fall of density follows from Mariotte's law",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-air-017",
+     "kind": "premise",
+     "detail": "cold could cancel the expansive force",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-054",
+   "question": "air-height",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair gives the height of a homogeneous atmosphere of the same density throughout (4343 fathoms at freezing) and the geometric fall of density with height, but not how far the air reaches.",
+   "cites": [
+    {
+     "page": "245",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n258/mode/1up",
+     "read_from": "ocr",
+     "section": "§340"
+    },
+    {
+     "page": "253",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n266/mode/1up",
+     "read_from": "ocr",
+     "section": "§344"
+    },
+    {
+     "page": "254",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n267/mode/1up",
+     "read_from": "ocr",
+     "section": "§344"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-055",
+   "question": "air-height",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-056",
+   "question": "air-height",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-057",
+   "question": "permanent-gases",
+   "text": "F",
+   "answer": "probably",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Most airs are permanent, staying expansible at all known temperatures; but it may be that for every air, atmospheric air included, a pressure is needed to reduce it to liquid that we cannot easily produce, and it has happened more than once that expansible fluids first taken for permanent airs have turned out to be vapours, brought to the liquid state by cold or pressure.",
+   "confidence": {
+    "level": "possible",
+    "printed": "es könnte wohl",
+    "translation": "it could well be"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=354",
+     "read_from": "ocr",
+     "section": "XXVII.7"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=355",
+     "read_from": "ocr",
+     "section": "XXVII.8"
+    },
+    {
+     "page": "402",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=442",
+     "read_from": "image",
+     "section": "XXXIII.16"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Auch ist schon öfter der Fall vorgekommen, daß ausdehnsame Flüssigkeiten, die man anfänglich für beharrliche Luftarten hielt, sich späterhin als Dünste darstellten, indem sie durch Kälte oder Druck in den tropfbaren Zustand versetzt werden konnten.",
+    "from_image": true,
+    "translation": "It has also happened more than once that expansible fluids first taken for permanent airs later showed themselves to be vapours, since they could be put into the liquid state by cold or pressure."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-air-045",
+     "kind": "premise",
+     "detail": "the airy and vapoury states may not differ essentially",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-058",
+   "question": "permanent-gases",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair says that air appears to be permanently elastic but does not ask whether it, or any gas, has been or could be made liquid.",
+   "cites": [
+    {
+     "page": "235",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n248/mode/1up",
+     "read_from": "image",
+     "section": "§328"
+    }
+   ]
+  },
+  {
+   "id": "1825-air-059",
+   "question": "permanent-gases",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-060",
+   "question": "permanent-gases",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-061",
+   "question": "air-from-bodies",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Fischer's section on airy bodies (chs. XXVII-XXXV) does not take up whether the air drawn out of bodies is true air."
+  },
+  {
+   "id": "1825-air-062",
+   "question": "air-from-bodies",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's aerostatics and pneumatics do not take up whether the air drawn out of bodies is true air."
+  },
+  {
+   "id": "1825-air-063",
+   "question": "air-from-bodies",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-064",
+   "question": "air-from-bodies",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-065",
+   "question": "air-regions",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Fischer's section on airy bodies (chs. XXVII-XXXV) does not take up whether the air is divided into regions of heat and cold."
+  },
+  {
+   "id": "1825-air-066",
+   "question": "air-regions",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's aerostatics and pneumatics do not take up whether the air is divided into regions of heat and cold."
+  },
+  {
+   "id": "1825-air-067",
+   "question": "air-regions",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-068",
+   "question": "air-regions",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-069",
+   "question": "air-into-fire",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Fischer's section on airy bodies (chs. XXVII-XXXV) does not take up whether rarefied air turns into fire."
+  },
+  {
+   "id": "1825-air-070",
+   "question": "air-into-fire",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's aerostatics and pneumatics do not take up whether rarefied air turns into fire."
+  },
+  {
+   "id": "1825-air-071",
+   "question": "air-into-fire",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-072",
+   "question": "air-into-fire",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-073",
+   "question": "air-vapours",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Fischer's section on airy bodies (chs. XXVII-XXXV) does not take up whether vapours mixed with air strengthen or weaken its spring."
+  },
+  {
+   "id": "1825-air-074",
+   "question": "air-vapours",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's aerostatics and pneumatics do not take up whether vapours mixed with air strengthen or weaken its spring."
+  },
+  {
+   "id": "1825-air-075",
+   "question": "air-vapours",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-air-076",
+   "question": "air-vapours",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  }
+ ]
+}
