@@ -1,0 +1,65 @@
+{
+ "questions": [
+  {
+   "id": "imponderable-matters",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Are there kinds of matter that have no weight?",
+   "names": [
+    "de: unwägbare (unsperrbare) Stoffe, imponderabilia, incoërcibilia",
+    "en: imponderable fluids, caloric",
+    "fr: fluides impondérables"
+   ],
+   "expected_names": [
+    "la: levitas absoluta (fire as absolutely light)"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: some matters, such as those of heat, light and electricity, have no weight, or none that can be perceived"
+    },
+    {
+     "code": "no",
+     "label": "No: all matter is heavy"
+    }
+   ],
+   "drawn_from": [
+    "1825-body:open"
+   ]
+  }
+ ],
+ "answers": {
+  "matter-principles": [
+   {
+    "code": "chemical-elements",
+    "label": "The chemical elements: a number of different simple substances, those chemistry has not decomposed, whether or not they are made of atoms"
+   }
+  ]
+ },
+ "drawn_from": {
+  "body-nature": ["1825-body:common"],
+  "division-reach": ["1825-body:common"],
+  "density": ["1825-body:common"],
+  "cohesion": ["1825-body:common"],
+  "gravity-essential": ["1825-body:common"],
+  "atoms-established": ["1825-body:common"],
+  "fluidity": ["1825-body:common"],
+  "air-spring": ["1825-body:common"],
+  "matter-conserved": ["1825-body:common"],
+  "four-elements": ["1825-body:common"],
+  "penetration": ["1825-body:dispute"],
+  "pores": ["1825-body:dispute"],
+  "void": ["1825-body:dispute"],
+  "pores-filled": ["1825-body:dispute"],
+  "divisibility": ["1825-body:dispute"],
+  "matter-activity": ["1825-body:dispute"],
+  "matter-principles": ["1825-body:dispute"]
+ },
+ "texts": [],
+ "texts_notes": "fischer-lehrbuch-1827, scan bsb10707521 (vol. 1): canvas = page + 40, checked on the page images at pp. 8-11, 13-14, 18, 21, 45, 65 and 82-83 (replace 'not yet checked on the images' in its note). playfair-outlines-1819, scan outlinesofnatura01playrich (vol. 1): leaf = page + 14 for every numbered page in the scan's page_numbers.json, so /page/n = page + 13; checked on the images (the IA PDF, whose page = leaf) at pp. 7-10, 12-13, 27, 223 and 240-241 (replace 'offsets not yet checked' in its note). The IA download host for this item (dn790001.ca.archive.org) is refused from the workspace; the files were fetched from the item's own server, ia800808.us.archive.org/20/items/outlinesofnatura01playrich/.",
+ "snapshot": "1825 topic body: status 'published <merge date>', with a note that Despretz and Baumgartner are not yet read. Depends on PR 115 (the 1825 plan) being merged first, since 1825 is not in data/snapshots.json on main.",
+ "home": "In entries/1825/home.html, change the body row's pill to a 'Read the entry' link to #body (as in the 1875 home view), and the status line to: 'Work in progress. One topic of fifteen written, from two of the four texts; Despretz and Baumgartner are still to be read.'",
+ "page_title": "Body in general c. 1825",
+ "cites": "",
+ "notes": "First 1825 entry, from Fischer and Playfair only (Bruce, 2026-12-18: 'Start on the texts you have access to'). Despretz and Baumgartner have not_found claims on every row; a later session reads them, replaces those claims and widens the prose. New question imponderable-matters and new code matter-principles/chemical-elements (Fischer's Grundstoffe). Cross-topic rests_on are placeholders: Fischer's and Playfair's states of matter and spring of gases on heat-nature/matter-of-fire (heat topic), Playfair's inactive matter on motion-persistence/persists-of-itself (motion topic)."
+}
