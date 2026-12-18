@@ -1,0 +1,2281 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1875-electricity",
+  "snapshot": "1875",
+  "topic": "electricity",
+  "title": "Electricity",
+  "site": {
+   "page": "c-1875",
+   "view": "#electricity"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-16",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "All four regional texts read on the topic. Ganot, Elementary Treatise on Physics, tr. Atkinson (London and New York: Longmans, Green and William Wood, 1875; IA elementarytreat04atkigoog): Book IX Frictional Electricity §§667-731 (pp. 581-647), Book X Dynamical Electricity, its opening chapter on the pile §§732-736 (pp. 648-651), Ampère's theory §§806-807 (pp. 718-719), animal electricity and medicine §§872-874 (pp. 805-807), atmospheric electricity and lightning in the Meteorology §§892-901 (pp. 823-831); in this part of the scan /page/n = page + 30 (not + 22 as in the earlier books; checked on the images at pp. 582, 585 and 651); from the images at pp. 582, 585 and 651, the rest from the OCR. Koppe, Anfangsgründe der Physik, 14th ed. by W. Dahl (Essen: Baedeker, 1878; MDZ bsb11378287, canvas = page + 8): the seventh section, Elektricität, §§117-164 (pp. 175-277), statical electricity, atmospheric electricity and lightning, galvanism, electromagnetism and its history; from the image at p. 207, the rest from the OCR. Münch, Lehrbuch der Physik, 3rd ed. (Freiburg im Breisgau: Herder, 1876; MDZ bsb11337441, canvas = page + 22): the opening of Part II, on the molecular motion of bodies (II.A.1, p. 104), and II. F. Die Lehre von der Elektricität 1-76 (pp. 252-308); from the images at pp. 104, 255, 256 and 271, the rest from the OCR. Langlebert, Physique, 40th ed. (Paris: Delalain, 1885; Gallica bpt6k54066909): chs. XVII-XVIII and XX-XXII on electricity, §§209-241 (pp. 267-302), §§272-300 (pp. 322-354), §§319-324 (pp. 372-378); from the machine-read text of the Gallica PDF only (a copy in the project files), since Gallica shows this session a human check and no page images of it were at hand; printed page and section numbers are read from that text, whose OCR misreads some section numbers (e.g. 269 for 209, 215 for 213); no quotations. Not covered: electrometers, machines, condensers, batteries and the effects of the discharge beyond the shock; Ohm's law and measures of the current; electrolysis, thermo-electricity, induction, the telegraph and other applications; the magnet itself is left to magnet, and the unity of the forces and the conservation of energy to energy. The existing questions electric-machine, electric-fire and medicated-tubes were not coded (the texts' plate machines fit no code; the other two are not raised).",
+  "rests_on": {
+   "date": "2026-12-16",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+  },
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-16",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image; none rests on OCR. No Langlebert quotation."
+  }
+ },
+ "texts": {
+  "La": {
+   "text": "langlebert-physique-1885",
+   "parts": "§§209-241, 272-300, 319-324 (pp. 267-302, 322-354, 372-378); Gallica bpt6k54066909, view f = page + 16; read from the machine-read text only"
+  },
+  "K": {
+   "text": "koppe-anfangsgruende-1878",
+   "parts": "§§117-164 (pp. 175-277); MDZ bsb11378287, canvas = page + 8, checked on the image at p. 207"
+  },
+  "Mu": {
+   "text": "muench-lehrbuch-1876",
+   "parts": "II.A.1 (p. 104), II.F.1-76 (pp. 252-308); MDZ bsb11337441, canvas = page + 22, checked on the images at pp. 104, 255, 256 and 271"
+  },
+  "Ga": {
+   "text": "ganot-atkinson-1875",
+   "parts": "§§667-736, 806-807, 872-874, 892-901 (pp. 581-651, 718-719, 805-807, 823-831); IA elementarytreat04atkigoog, /page/n = page + 30 in this part of the scan, checked on the images at pp. 582, 585 and 651"
+  }
+ },
+ "placement": [
+  {
+   "text": "La",
+   "where": "Chapters XVII-XVIII, after heat and the meteorology: statical electricity, then the condenser, the Leyden jar, atmospheric electricity and the lightning conductor; magnetism is chapter XIX; then dynamical electricity, the current, electromagnetism, induction and the applications (chapters XX-XXVI). Electricity is introduced as an imponderable agent, perhaps a mode of the ether",
+   "cites": [
+    {
+     "page": "267",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f283.item",
+     "read_from": "ocr",
+     "section": "§209"
+    },
+    {
+     "page": "298",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f314.item",
+     "read_from": "ocr",
+     "section": "§237"
+    },
+    {
+     "page": "322",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f338.item",
+     "read_from": "ocr",
+     "section": "§272"
+    }
+   ]
+  },
+  {
+   "text": "K",
+   "where": "The seventh section, Elektricität, after magnetism: statical electricity with the electricity of the air and the thunderstorm inside it, then galvanism, electromagnetism, induction, animal electricity and a historical survey",
+   "cites": [
+    {
+     "page": "175",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=183",
+     "read_from": "ocr",
+     "section": "§117"
+    },
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=216",
+     "read_from": "ocr",
+     "section": "§134"
+    },
+    {
+     "page": "217",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=225",
+     "read_from": "ocr",
+     "section": "§140"
+    },
+    {
+     "page": "276",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=284",
+     "read_from": "ocr",
+     "section": "§164"
+    }
+   ]
+  },
+  {
+   "text": "Mu",
+   "where": "Part II, the doctrine of the molecular motion of bodies, section F, after magnetism (E): statical electricity, atmospheric electricity, contact electricity and the current, electromagnetism and induction, animal electricity",
+   "cites": [
+    {
+     "page": "104",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=126",
+     "read_from": "image",
+     "section": "II.A.1"
+    },
+    {
+     "page": "252",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=274",
+     "read_from": "ocr",
+     "section": "II.F.1"
+    },
+    {
+     "page": "271",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=293",
+     "read_from": "image",
+     "section": "II.F.29"
+    }
+   ]
+  },
+  {
+   "text": "Ga",
+   "where": "Book IX, Frictional Electricity, and Book X, Dynamical Electricity, after magnetism (Book VIII); atmospheric electricity, lightning and the conductor come later, in the Meteorology",
+   "cites": [
+    {
+     "page": "581",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n611/mode/1up",
+     "read_from": "ocr",
+     "section": "§667"
+    },
+    {
+     "page": "648",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n678/mode/1up",
+     "read_from": "ocr",
+     "section": "§732"
+    },
+    {
+     "page": "823",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n853/mode/1up",
+     "read_from": "ocr",
+     "section": "§892"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1875-electricity-001",
+   "question": "electric-cause",
+   "text": "La",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "common",
+   "statement": "There are two electricities, vitreous or positive and resinous or negative; of the two hypotheses on their nature, Symmer's two fluids, joined in the natural state and parted by rubbing, and Franklin's single fluid in excess or lack, he keeps Symmer's, with most authors, as the more favourable to clear demonstration.",
+   "confidence": {
+    "level": "possible"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "the two-fluid language makes the demonstrations clearer"
+    }
+   ],
+   "cites": [
+    {
+     "page": "270",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f286.item",
+     "read_from": "ocr",
+     "section": "§§213-214"
+    },
+    {
+     "page": "271",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f287.item",
+     "read_from": "ocr",
+     "section": "§214"
+    }
+   ],
+   "persons": [
+    "Dufay",
+    "Symmer",
+    "Franklin"
+   ]
+  },
+  {
+   "id": "1875-electricity-002",
+   "question": "electric-cause",
+   "text": "K",
+   "answer": "two-fluids",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Experiments show irrefutably that there are two different electricities, du Fay's vitreous and resinous, Franklin's positive and negative, which repel their own kind and attract the other, by the same law as the two magnetisms; every body possesses both, which in the unelectric state are joined and neutralise each other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "rubbed glass and sealing wax with light suspended discs"
+    }
+   ],
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=187",
+     "read_from": "ocr",
+     "section": "§120"
+    },
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=202",
+     "read_from": "ocr",
+     "section": "§127"
+    }
+   ],
+   "persons": [
+    "Dufay",
+    "Franklin"
+   ]
+  },
+  {
+   "id": "1875-electricity-003",
+   "question": "electric-cause",
+   "text": "Mu",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Franklin (1747) and Aepinus (1759) assumed one electricity, of which a body has more or less; Symmer (1759) two, joined in every body in its natural state; the first are called Unitarians, the second Dualists. He describes and explains the basic phenomena on the Dualists' assumption, with the Unitarians' names, positive and negative.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "255",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=277",
+     "read_from": "image",
+     "section": "II.F.7"
+    },
+    {
+     "page": "256",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=278",
+     "read_from": "image",
+     "section": "II.F.7"
+    }
+   ],
+   "persons": [
+    "Franklin",
+    "Aepinus",
+    "Symmer"
+   ]
+  },
+  {
+   "id": "1875-electricity-004",
+   "question": "electric-cause",
+   "text": "Ga",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Symmer's theory of two fluids, each repelling itself and attracting the other, joined into a neutral fluid in every unelectrified body, is now generally admitted and explains most electrical phenomena satisfactorily; but it is only an hypothesis and must not be taken as expressing anything absolute.",
+   "confidence": {
+    "level": "possible",
+    "printed": "it is only an hypothesis",
+    "translation": "it is only an hypothesis"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "explains most electrical phenomena"
+    },
+    {
+     "kind": "consensus",
+     "detail": "now generally admitted"
+    }
+   ],
+   "cites": [
+    {
+     "page": "585",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n615/mode/1up",
+     "read_from": "image",
+     "section": "§672"
+    }
+   ],
+   "persons": [
+    "Symmer"
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "The theory of Symmer, which is now generally admitted, explains in a satisfactory manner most electrical phenomena. But it is only an hypothesis, and must not be accepted as expressing anything absolute.",
+    "translation": "The theory of Symmer, which is now generally admitted, explains in a satisfactory manner most electrical phenomena. But it is only an hypothesis, and must not be accepted as expressing anything absolute.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-005",
+   "question": "electric-states",
+   "text": "La",
+   "answer": "no",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Sets out Franklin's view that the two states are an excess and a lack of one fluid, and keeps instead Symmer's two fluids.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "270",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f286.item",
+     "read_from": "ocr",
+     "section": "§214"
+    },
+    {
+     "page": "271",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f287.item",
+     "read_from": "ocr",
+     "section": "§214"
+    }
+   ],
+   "persons": [
+    "Franklin",
+    "Symmer"
+   ]
+  },
+  {
+   "id": "1875-electricity-006",
+   "question": "electric-states",
+   "text": "K",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Every body possesses both electricities; a body is unelectric when it holds them in equal amounts, joined, and electric when one is in excess at some place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=202",
+     "read_from": "ocr",
+     "section": "§127"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-007",
+   "question": "electric-states",
+   "text": "Mu",
+   "answer": "no",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Reports the Unitarians' excess and lack of one electricity and builds his account on the Dualists' two electricities, of which each body has equal amounts in the natural state.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "255",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=277",
+     "read_from": "image",
+     "section": "II.F.7"
+    },
+    {
+     "page": "256",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=278",
+     "read_from": "image",
+     "section": "II.F.7"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-008",
+   "question": "electric-states",
+   "text": "Ga",
+   "answer": "no",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Sets Franklin's single fluid, in excess or lack, beside Symmer's two fluids and follows Symmer's, as a convenient hypothesis.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "585",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n615/mode/1up",
+     "read_from": "image",
+     "section": "§§672-673"
+    }
+   ],
+   "persons": [
+    "Franklin",
+    "Symmer"
+   ]
+  },
+  {
+   "id": "1875-electricity-009",
+   "question": "electric-classes",
+   "text": "La",
+   "answer": "all-bodies",
+   "stance": "holds",
+   "part": "common",
+   "statement": "All bodies are electrified by rubbing; metals held in the hand show nothing only because the body carries the electricity away to the ground, and a metal on a glass handle rubbed with silk shows it like any other body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a metal on a glass handle rubbed with silk or oiled taffeta"
+    }
+   ],
+   "cites": [
+    {
+     "page": "269",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f285.item",
+     "read_from": "ocr",
+     "section": "§212"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-010",
+   "question": "electric-classes",
+   "text": "K",
+   "answer": "all-bodies",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Under certain conditions all bodies can be made electric; good conductors only when they are insulated, since otherwise the electricity runs off at once. Between good and bad conductors the transition is gradual.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "175",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=183",
+     "read_from": "ocr",
+     "section": "§117"
+    },
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=186",
+     "read_from": "ocr",
+     "section": "§119"
+    }
+   ],
+   "persons": [
+    "Gilbert",
+    "Gray"
+   ]
+  },
+  {
+   "id": "1875-electricity-011",
+   "question": "electric-classes",
+   "text": "Mu",
+   "answer": "all-bodies",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rubbing makes both bodies electric, oppositely, whenever they differ in substance, in surface or in temperature; heating alone does it in the tourmaline, and pressure and burning also excite electricity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "pyroelectricity of the tourmaline, discovered by Aepinus 1756"
+    }
+   ],
+   "cites": [
+    {
+     "page": "256",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=278",
+     "read_from": "image",
+     "section": "II.F.8"
+    }
+   ],
+   "persons": [
+    "Aepinus"
+   ]
+  },
+  {
+   "id": "1875-electricity-012",
+   "question": "electric-classes",
+   "text": "Mu",
+   "answer": "two-classes",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "Gilbert (1600) divided bodies into electric and anelectric, and the electric into idioelectric and symperielectric; Gray (1727) showed the difference between conductors and nonconductors, and the conductors are the bodies formerly called anelectric, the nonconductors those formerly called idioelectric.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "255",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=277",
+     "read_from": "image",
+     "section": "II.F.7"
+    }
+   ],
+   "persons": [
+    "Gilbert",
+    "Gray"
+   ]
+  },
+  {
+   "id": "1875-electricity-013",
+   "question": "electric-classes",
+   "text": "Ga",
+   "answer": "all-bodies",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Bodies were once divided into idioelectrics, electrified by friction, and anelectrics, which seemed not to be; the distinction no longer holds in any absolute sense, for under fit conditions all bodies can be electrified by friction, a metal held by a glass handle as well as glass.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "582",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n612/mode/1up",
+     "read_from": "image",
+     "section": "§668"
+    },
+    {
+     "page": "584",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n614/mode/1up",
+     "read_from": "ocr",
+     "section": "§670"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "These distinctions no longer obtain in any absolute sense; it will presently be seen that, under appropriate conditions, all bodies may be electrified by friction (670).",
+    "translation": "These distinctions no longer obtain in any absolute sense; it will presently be seen that, under appropriate conditions, all bodies may be electrified by friction (670).",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-014",
+   "question": "electric-classes",
+   "text": "Ga",
+   "answer": "two-classes",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "The old division of bodies into idioelectrics and anelectrics no longer obtains in any absolute sense.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "582",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n612/mode/1up",
+     "read_from": "image",
+     "section": "§668"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-015",
+   "question": "electric-law",
+   "text": "La",
+   "answer": "inverse-square",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Electric attractions and repulsions are inversely as the square of the distance and directly as the product of the quantities of electricity, as Coulomb showed with the torsion balance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Coulomb's torsion balance"
+    }
+   ],
+   "cites": [
+    {
+     "page": "271",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f287.item",
+     "read_from": "ocr",
+     "section": "§216"
+    }
+   ],
+   "persons": [
+    "Coulomb"
+   ]
+  },
+  {
+   "id": "1875-electricity-016",
+   "question": "electric-law",
+   "text": "K",
+   "answer": "inverse-square",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Electric attraction and repulsion decrease as the squares of the distances increase, the general law of nature to which nearly all known natural forces, gravity, magnetism, light and heat, are subject; Coulomb established it about 1787 with the torsion balance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Coulomb's torsion balance"
+    },
+    {
+     "kind": "analogy",
+     "detail": "the law common to nearly all natural forces"
+    }
+   ],
+   "cites": [
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=200",
+     "read_from": "ocr",
+     "section": "§126"
+    },
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=201",
+     "read_from": "ocr",
+     "section": "§127"
+    }
+   ],
+   "persons": [
+    "Coulomb"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-gravity-006",
+     "kind": "instance",
+     "detail": "the electric law as a case of the general law of the square of the distance that gravity also obeys (§126)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-017",
+   "question": "electric-law",
+   "text": "Mu",
+   "answer": "inverse-square",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Derives how the electricity spreads over a conductor's surface, evenly on a sphere and densest at points, by a theoretical proof on the assumption that electric action is directly as the quantity of electricity and inversely as the square of the distance, and confirms it with proof planes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "a theoretical proof from the law"
+    },
+    {
+     "kind": "experiment",
+     "detail": "proof planes taken from the surface"
+    }
+   ],
+   "cites": [
+    {
+     "page": "257",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=279",
+     "read_from": "ocr",
+     "section": "II.F.11"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-018",
+   "question": "electric-law",
+   "text": "Ga",
+   "answer": "inverse-square",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Coulomb's laws: the attractions and repulsions of two electrified bodies are inversely as the squares of their distance and, at the same distance, directly as the product of their quantities of electricity; Coulomb found them with the torsion balance he had used for magnetic attractions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Coulomb's torsion balance"
+    }
+   ],
+   "cites": [
+    {
+     "page": "588",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n618/mode/1up",
+     "read_from": "ocr",
+     "section": "§676"
+    },
+    {
+     "page": "589",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n619/mode/1up",
+     "read_from": "ocr",
+     "section": "§677"
+    }
+   ],
+   "persons": [
+    "Coulomb"
+   ]
+  },
+  {
+   "id": "1875-electricity-019",
+   "question": "lightning",
+   "text": "La",
+   "answer": "electricity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Lightning is an electric spark between two clouds or between a cloud and the ground; the identity of lightning and electricity was proved by Dalibard's iron rod at Marly on 10 May 1752 and by Franklin's kite in June of that year.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Dalibard's rod at Marly and Franklin's kite, 1752"
+    }
+   ],
+   "cites": [
+    {
+     "page": "299",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f315.item",
+     "read_from": "ocr",
+     "section": "§238"
+    },
+    {
+     "page": "300",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f316.item",
+     "read_from": "ocr",
+     "section": "§§238-239"
+    }
+   ],
+   "persons": [
+    "Dalibard",
+    "Franklin"
+   ]
+  },
+  {
+   "id": "1875-electricity-020",
+   "question": "lightning",
+   "text": "K",
+   "answer": "electricity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The lightning, like the electric spark, is the product of the union of the two electricities; the lightning that strikes is the union of the electricity of the thunder-cloud with the opposite electricity of the water at or under the surface of the ground. Franklin conjectured the electric nature of thunderstorms and proved it with his kite in June 1752; Richmann was killed in 1753 repeating such experiments.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Franklin's kite, 1752"
+    }
+   ],
+   "cites": [
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=197",
+     "read_from": "ocr",
+     "section": "§125"
+    },
+    {
+     "page": "190",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=198",
+     "read_from": "ocr",
+     "section": "§125"
+    },
+    {
+     "page": "211",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=219",
+     "read_from": "ocr",
+     "section": "§136"
+    }
+   ],
+   "persons": [
+    "Franklin",
+    "Richmann"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-electricity-002",
+     "kind": "instance",
+     "detail": "the lightning, like the spark, is the union of the two electricities (§136)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-021",
+   "question": "lightning",
+   "text": "Mu",
+   "answer": "electricity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Franklin showed in 1752 that the thunderstorm is electric; lightning is the discharge between two clouds or between a cloud and the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Franklin's kite, 1752"
+    }
+   ],
+   "cites": [
+    {
+     "page": "268",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=290",
+     "read_from": "ocr",
+     "section": "II.F.26"
+    },
+    {
+     "page": "269",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=291",
+     "read_from": "ocr",
+     "section": "II.F.26"
+    }
+   ],
+   "persons": [
+    "Franklin"
+   ]
+  },
+  {
+   "id": "1875-electricity-022",
+   "question": "lightning",
+   "text": "Ga",
+   "answer": "electricity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Franklin set out the likeness of lightning and electricity point by point and proved it with his kite in 1752; lightning is the spark that passes between a cloud and the earth or between two clouds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Franklin's kite, 1752"
+    }
+   ],
+   "cites": [
+    {
+     "page": "823",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n853/mode/1up",
+     "read_from": "ocr",
+     "section": "§892"
+    },
+    {
+     "page": "824",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n854/mode/1up",
+     "read_from": "ocr",
+     "section": "§892"
+    },
+    {
+     "page": "827",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n857/mode/1up",
+     "read_from": "ocr",
+     "section": "§897"
+    }
+   ],
+   "persons": [
+    "Franklin"
+   ]
+  },
+  {
+   "id": "1875-electricity-023",
+   "question": "lightning-protection",
+   "text": "La",
+   "answer": "pointed-rods",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The lightning conductor, invented by Franklin, is a pointed iron rod carried down into moist ground; acting by influence and by the power of points it draws off the cloud's electricity quietly and, if struck, leads the lightning to the ground; it protects a circle of about twice its length in radius.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "301",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f317.item",
+     "read_from": "ocr",
+     "section": "§241"
+    },
+    {
+     "page": "302",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f318.item",
+     "read_from": "ocr",
+     "section": "§241"
+    }
+   ],
+   "persons": [
+    "Franklin"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-electricity-019",
+     "kind": "premise",
+     "detail": "the rod works on the cloud's electricity by influence and the power of points (§241)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-024",
+   "question": "lightning-protection",
+   "text": "K",
+   "answer": "pointed-rods",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A lightning conductor ends above in a gilded or silver point and is led down into the ground water; it protects a cone whose radius is one and a half times the height of the rod. Franklin proved the electric nature of lightning and invented the rod in 1752.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "212",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=220",
+     "read_from": "ocr",
+     "section": "§136"
+    },
+    {
+     "page": "213",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=221",
+     "read_from": "ocr",
+     "section": "§136"
+    },
+    {
+     "page": "276",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=284",
+     "read_from": "ocr",
+     "section": "§164"
+    }
+   ],
+   "persons": [
+    "Franklin"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-electricity-020",
+     "kind": "premise",
+     "detail": "the rod is led to the ground water because the striking lightning is the union of the cloud's electricity with the water's (§136)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-025",
+   "question": "lightning-protection",
+   "text": "Mu",
+   "answer": "pointed-rods",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Lightning conductors, invented by Franklin, are iron rods with points of gilded copper, silver or platinum, led into moist ground.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "269",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=291",
+     "read_from": "ocr",
+     "section": "II.F.26"
+    }
+   ],
+   "persons": [
+    "Franklin"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-electricity-021",
+     "kind": "instance",
+     "detail": "the rod as an application of the electric nature of the thunderstorm (II.F.26)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-026",
+   "question": "lightning-protection",
+   "text": "Ga",
+   "answer": "pointed-rods",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The lightning conductor, invented by Franklin in 1755, is a pointed iron rod joined to the ground, through which the ground's electricity, drawn by the opposite electricity of the cloud, flows off from the point; it protects a circle of radius about twice its height.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "830",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n860/mode/1up",
+     "read_from": "ocr",
+     "section": "§901"
+    }
+   ],
+   "persons": [
+    "Franklin"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-electricity-022",
+     "kind": "premise",
+     "detail": "the ground's electricity is drawn by the cloud's opposite electricity and flows off at the point (§901)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-027",
+   "question": "electricity-living",
+   "text": "La",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Electricity gives shocks felt chiefly in the joints, and the discharge of a battery can kill strong animals and endanger a man; the current's physiological effects have been tried as cures, with varying success.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "297",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f313.item",
+     "read_from": "ocr",
+     "section": "§236"
+    },
+    {
+     "page": "298",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f314.item",
+     "read_from": "ocr",
+     "section": "§236"
+    },
+    {
+     "page": "353",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f369.item",
+     "read_from": "ocr",
+     "section": "§300"
+    },
+    {
+     "page": "354",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f370.item",
+     "read_from": "ocr",
+     "section": "§300"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-028",
+   "question": "electricity-living",
+   "text": "K",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Some fishes, the torpedo, the gymnotus and the silurus, give electric shocks, and Du Bois-Reymond has shown electric currents in muscles and nerves.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=283",
+     "read_from": "ocr",
+     "section": "§163"
+    },
+    {
+     "page": "276",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=284",
+     "read_from": "ocr",
+     "section": "§163"
+    }
+   ],
+   "persons": [
+    "Du Bois-Reymond"
+   ]
+  },
+  {
+   "id": "1875-electricity-029",
+   "question": "electricity-living",
+   "text": "Mu",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Strong discharges can paralyse or kill; the shocks of the electric fishes are proved identical with electricity, and nerves and muscles carry electric currents.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "268",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=290",
+     "read_from": "ocr",
+     "section": "II.F.25"
+    },
+    {
+     "page": "308",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=330",
+     "read_from": "ocr",
+     "section": "II.F.76"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-030",
+   "question": "electricity-living",
+   "text": "Ga",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Discharges give shocks felt in the joints and can kill; muscles and nerves have their own currents, the torpedo and the gymnotus give shocks like a Leyden jar, and electricity has been used in medicine since Nollet and Boze, though with much uncertainty about its real effects.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "634",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n664/mode/1up",
+     "read_from": "ocr",
+     "section": "§721"
+    },
+    {
+     "page": "635",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n665/mode/1up",
+     "read_from": "ocr",
+     "section": "§722"
+    },
+    {
+     "page": "805",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n835/mode/1up",
+     "read_from": "ocr",
+     "section": "§§872-873"
+    },
+    {
+     "page": "806",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n836/mode/1up",
+     "read_from": "ocr",
+     "section": "§874"
+    },
+    {
+     "page": "807",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n837/mode/1up",
+     "read_from": "ocr",
+     "section": "§874"
+    }
+   ],
+   "persons": [
+    "Nollet",
+    "Boze"
+   ]
+  },
+  {
+   "id": "1875-electricity-031",
+   "question": "electric-magnetic-kin",
+   "text": "La",
+   "answer": "akin",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Ampère's ingenious theory makes every magnet an assembly of electric currents round its molecules; it does not have the character of absolute certainty, but it agrees faithfully with all the facts, and it explains magnetisation by currents.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "agrees with all the facts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f388.item",
+     "read_from": "ocr",
+     "section": "§319"
+    },
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f389.item",
+     "read_from": "ocr",
+     "section": "§319"
+    },
+    {
+     "page": "377",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f393.item",
+     "read_from": "ocr",
+     "section": "§324"
+    }
+   ],
+   "persons": [
+    "Ampère"
+   ]
+  },
+  {
+   "id": "1875-electricity-032",
+   "question": "electric-magnetic-kin",
+   "text": "K",
+   "answer": "akin",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The two electricities attract and repel by the same law as the two magnetisms; by Ampère's theory a magnet, and the earth itself, owe their magnetism to electric currents round their smallest parts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the same law of attraction and repulsion as magnetism"
+    }
+   ],
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=187",
+     "read_from": "ocr",
+     "section": "§120"
+    },
+    {
+     "page": "261",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=269",
+     "read_from": "ocr",
+     "section": "§159"
+    }
+   ],
+   "persons": [
+    "Ampère"
+   ]
+  },
+  {
+   "id": "1875-electricity-033",
+   "question": "electric-magnetic-kin",
+   "text": "Mu",
+   "answer": "akin",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Ampère's theory explains magnetism by molecular electric currents, all running the same way in a magnet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=316",
+     "read_from": "ocr",
+     "section": "II.F.59"
+    },
+    {
+     "page": "295",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=317",
+     "read_from": "ocr",
+     "section": "II.F.59"
+    }
+   ],
+   "persons": [
+    "Ampère"
+   ]
+  },
+  {
+   "id": "1875-electricity-034",
+   "question": "electric-magnetic-kin",
+   "text": "Ga",
+   "answer": "akin",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Ampère's most ingenious theory replaces the two magnetic fluids by electric currents circulating round the molecules of magnetic bodies, which a magnet sets parallel.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "719",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n749/mode/1up",
+     "read_from": "ocr",
+     "section": "§807"
+    }
+   ],
+   "persons": [
+    "Ampère"
+   ]
+  },
+  {
+   "id": "1875-electricity-035",
+   "question": "electric-cause",
+   "text": "La",
+   "answer": "ether-displacement",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Since heat gives light and electricity, and electricity turns into heat and light, physicists have been led to take heat, light and electricity as modes of one universal agent, the ether: heat and light vibrations passed to it by the molecules, electricity a displacement of the ethereal fluid, condensed or rarefied at the surface of bodies. The analogy of the current with a flowing liquid is a powerful argument that the current is a real flow of the cosmic ether through bodies, as Secchi holds. He keeps the language of a special agent for clarity.",
+   "confidence": {
+    "level": "possible"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "heat, light and electricity turn into one another"
+    },
+    {
+     "kind": "analogy",
+     "detail": "the current behaves like a liquid in pipes"
+    },
+    {
+     "kind": "authority",
+     "detail": "Secchi, The Unity of the Physical Forces"
+    }
+   ],
+   "cites": [
+    {
+     "page": "268",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f284.item",
+     "read_from": "ocr",
+     "section": "§210"
+    },
+    {
+     "page": "351",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f367.item",
+     "read_from": "ocr",
+     "section": "§296"
+    }
+   ],
+   "persons": [
+    "Pouillet",
+    "Secchi"
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-body-033",
+     "kind": "same-agent",
+     "detail": "the ether spread through the universe and the pores of bodies is what the current moves (p. 351)",
+     "basis": "page"
+    },
+    {
+     "claim": "1875-gravity-053",
+     "kind": "instance",
+     "detail": "electricity as one mode of the single universal agent (§210)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-036",
+   "question": "electric-cause",
+   "text": "K",
+   "answer": "molecular-motion",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "What the exciting of electricity rests on is unknown, as is the nature of electricity; it may be supposed that electricity and magnetism, like light and heat, consist in peculiar vibrations of the smallest parts of bodies, but nothing nearer is yet known.",
+   "confidence": {
+    "level": "possible",
+    "printed": "Wenn auch zu vermuthen steht",
+    "translation": "Even if it is to be supposed"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "as light and heat are vibrations of the molecules"
+    }
+   ],
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=215",
+     "read_from": "image",
+     "section": "§133"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-body-035",
+     "kind": "same-agent",
+     "detail": "electricity and magnetism, like light and heat, as vibrations of the smallest parts (§133)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-037",
+   "question": "electric-cause",
+   "text": "Mu",
+   "answer": "molecular-motion",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Every physical phenomenon outside mechanics rests on an oscillating motion of the molecules: beyond doubt sound, light and heat, and most probably magnetism and electricity; so he treats electricity in the part on the molecular motion of bodies.",
+   "confidence": {
+    "level": "probable",
+    "printed": "höchst wahrscheinlich",
+    "translation": "most probably"
+   },
+   "cites": [
+    {
+     "page": "104",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=126",
+     "read_from": "image",
+     "section": "II.A.1"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Allen physikalischen Erscheinungen, mit Ausnahme der in der Mechanik behandelten, liegt eine schwingende oder oscillirende Bewegung der Molecüle zu Grunde. Dies gilt unzweifelhaft vom Schalle, vom Lichte und von der Wärme, und höchst wahrscheinlich auch vom Magnetismus und von der Elektricität.",
+    "translation": "All physical phenomena, except those treated in mechanics, rest on a vibrating or oscillating motion of the molecules. This holds beyond doubt of sound, of light and of heat, and most probably also of magnetism and of electricity.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1875-body-044",
+     "kind": "same-agent",
+     "detail": "electricity put down, like heat, to the motion of the molecules (p. 104)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-038",
+   "question": "electric-cause",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Beyond calling the two fluids an hypothesis, the books on electricity say nothing of what electricity is at bottom.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "585",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n615/mode/1up",
+     "read_from": "image",
+     "section": "§672"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-039",
+   "question": "galvanic-cause",
+   "text": "La",
+   "answer": "chemical-action",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Volta's simple contact of two different bodies is not enough; the two must also act chemically on each other, and the electricity of the pile comes from chemical action, as Fabroni, Wollaston, J. Davy, Becquerel and de la Rive showed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "no electricity where there is no chemical action"
+    }
+   ],
+   "cites": [
+    {
+     "page": "323",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f339.item",
+     "read_from": "ocr",
+     "section": "§275"
+    },
+    {
+     "page": "324",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f340.item",
+     "read_from": "ocr",
+     "section": "§275"
+    },
+    {
+     "page": "328",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f344.item",
+     "read_from": "ocr",
+     "section": "§281"
+    },
+    {
+     "page": "329",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f345.item",
+     "read_from": "ocr",
+     "section": "§281"
+    }
+   ],
+   "persons": [
+    "Volta",
+    "Fabroni",
+    "Wollaston",
+    "Davy",
+    "Becquerel",
+    "de la Rive"
+   ]
+  },
+  {
+   "id": "1875-electricity-040",
+   "question": "galvanic-cause",
+   "text": "La",
+   "answer": "metal-contact",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Rejects Volta's view that the mere contact of two different metals produces the electricity of the pile.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "323",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f339.item",
+     "read_from": "ocr",
+     "section": "§275"
+    },
+    {
+     "page": "324",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f340.item",
+     "read_from": "ocr",
+     "section": "§275"
+    }
+   ],
+   "persons": [
+    "Volta"
+   ]
+  },
+  {
+   "id": "1875-electricity-041",
+   "question": "galvanic-cause",
+   "text": "K",
+   "answer": "metal-contact",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Two different metals in contact become oppositely electric (Volta's fundamental experiment); the electromotive force depends only on the metals, and they form a series of tension.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Volta's fundamental experiment with the condenser"
+    }
+   ],
+   "cites": [
+    {
+     "page": "217",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=225",
+     "read_from": "ocr",
+     "section": "§140"
+    },
+    {
+     "page": "218",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=226",
+     "read_from": "ocr",
+     "section": "§141"
+    },
+    {
+     "page": "219",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=227",
+     "read_from": "ocr",
+     "section": "§141"
+    }
+   ],
+   "persons": [
+    "Galvani",
+    "Volta"
+   ]
+  },
+  {
+   "id": "1875-electricity-042",
+   "question": "galvanic-cause",
+   "text": "K",
+   "answer": "chemical-action",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Against Volta's contact theory de la Rive and Faraday set the chemical theory, which derives the excitation from the chemical action of the liquid on the metals; and in general, though not yet settled in every case, the metal most attacked by the liquid is the more strongly excited, and Volta's experiment succeeds better when the metal is touched with moist fingers.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=228",
+     "read_from": "ocr",
+     "section": "§141"
+    }
+   ],
+   "persons": [
+    "de la Rive",
+    "Faraday",
+    "Volta"
+   ]
+  },
+  {
+   "id": "1875-electricity-043",
+   "question": "galvanic-cause",
+   "text": "Mu",
+   "answer": "contact-with-liquid",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The excitation between metals and liquids is beyond doubt, far stronger than between two metals, and explains all the later phenomena more simply; so he takes account of it alone, a metal becoming the more strongly negative the more the liquid attacks it.",
+   "confidence": {
+    "level": "certain",
+    "printed": "ganz unzweifelhaft",
+    "translation": "beyond all doubt"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "explains everything more simply than adding a force between the metals"
+    }
+   ],
+   "cites": [
+    {
+     "page": "270",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=292",
+     "read_from": "ocr",
+     "section": "II.F.28"
+    },
+    {
+     "page": "271",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=293",
+     "read_from": "image",
+     "section": "II.F.29"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-044",
+   "question": "galvanic-cause",
+   "text": "Ga",
+   "answer": "chemical-action",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Volta found the source in the contact of different metals; the chemical theory of Fabroni, Wollaston, Davy and de la Rive puts it in chemical action, since the signs vanish where there is none, and it needs only that the liquid act more on one metal than on the other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "649",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n679/mode/1up",
+     "read_from": "ocr",
+     "section": "§734"
+    },
+    {
+     "page": "650",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n680/mode/1up",
+     "read_from": "ocr",
+     "section": "§734"
+    },
+    {
+     "page": "651",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n681/mode/1up",
+     "read_from": "image",
+     "section": "§736"
+    }
+   ],
+   "persons": [
+    "Fabroni",
+    "Wollaston",
+    "Davy",
+    "de la Rive"
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "it is not necessary that one of the metals be unaffected by the liquid, but merely that the chemical action upon the one be greater than upon the other",
+    "translation": "it is not necessary that one of the metals be unaffected by the liquid, but merely that the chemical action upon the one be greater than upon the other",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-045",
+   "question": "galvanic-cause",
+   "text": "Ga",
+   "answer": "metal-contact",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Reports Volta's contact theory, his memorable controversy with Galvani and his fundamental experiment, before the chemical theory.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "648",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n678/mode/1up",
+     "read_from": "ocr",
+     "section": "§732"
+    },
+    {
+     "page": "649",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n679/mode/1up",
+     "read_from": "ocr",
+     "section": "§733"
+    }
+   ],
+   "persons": [
+    "Galvani",
+    "Volta"
+   ]
+  },
+  {
+   "id": "1875-electricity-046",
+   "question": "leyden-discovery",
+   "text": "K",
+   "answer": "kleist",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The first experiments with the jar were made by Canon von Kleist at Kamin in Pomerania in November 1745, hence the name Kleist's jar.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "185",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=193",
+     "read_from": "ocr",
+     "section": "§123"
+    },
+    {
+     "page": "276",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=284",
+     "read_from": "ocr",
+     "section": "§164"
+    }
+   ],
+   "persons": [
+    "Kleist"
+   ]
+  },
+  {
+   "id": "1875-electricity-047",
+   "question": "leyden-discovery",
+   "text": "K",
+   "answer": "cunaeus",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Independently, Cunaeus, a pupil of Musschenbroek at Leiden, made the same experiment in March 1746, hence the name Leyden jar.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "185",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=193",
+     "read_from": "ocr",
+     "section": "§123"
+    }
+   ],
+   "persons": [
+    "Cunaeus",
+    "Musschenbroek"
+   ]
+  },
+  {
+   "id": "1875-electricity-048",
+   "question": "leyden-discovery",
+   "text": "Mu",
+   "answer": "kleist",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The Leyden jar was invented in 1745 by von Kleist at Camin.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "264",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=286",
+     "read_from": "ocr",
+     "section": "II.F"
+    }
+   ],
+   "persons": [
+    "Kleist"
+   ]
+  },
+  {
+   "id": "1875-electricity-049",
+   "question": "leyden-discovery",
+   "text": "Mu",
+   "answer": "cunaeus",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "And in 1746 by Cunaeus at Leiden.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "264",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=286",
+     "read_from": "ocr",
+     "section": "II.F"
+    }
+   ],
+   "persons": [
+    "Cunaeus"
+   ]
+  },
+  {
+   "id": "1875-electricity-050",
+   "question": "leyden-discovery",
+   "text": "La",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Names the jar after the town where it was invented and names no inventor.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "290",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f306.item",
+     "read_from": "ocr",
+     "section": "§233"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-051",
+   "question": "leyden-discovery",
+   "text": "Ga",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Names the jar after the town of Leyden, where it was invented, and names no inventor.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "624",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n654/mode/1up",
+     "read_from": "ocr",
+     "section": "§709"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-052",
+   "question": "atmosphere-electricity-source",
+   "text": "La",
+   "answer": "earth-vapours",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The air's electricity has been put down to the friction of the air on the ground, to vegetation, to combustion and to the evaporation of salt waters; the last, after Pouillet, is the only cause rigorously established.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "298",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f314.item",
+     "read_from": "ocr",
+     "section": "§237"
+    }
+   ],
+   "persons": [
+    "Pouillet"
+   ]
+  },
+  {
+   "id": "1875-electricity-053",
+   "question": "atmosphere-electricity-source",
+   "text": "Ga",
+   "answer": "earth-vapours",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Many hypotheses have been offered for the air's electricity, among them evaporation and vegetation; many of the causes may in fact concur.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "826",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n856/mode/1up",
+     "read_from": "ocr",
+     "section": "§895"
+    },
+    {
+     "page": "827",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n857/mode/1up",
+     "read_from": "ocr",
+     "section": "§895"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-054",
+   "question": "atmosphere-electricity-source",
+   "text": "Ga",
+   "answer": "air-friction",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Among the hypotheses for the air's electricity is the friction of the air against the ground.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "826",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n856/mode/1up",
+     "read_from": "ocr",
+     "section": "§895"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-055",
+   "question": "atmosphere-electricity-source",
+   "text": "K",
+   "stance": "declines",
+   "part": "dispute",
+   "statement": "The air is positively electric even in clear weather, but the causes of its electricity have not yet been ascertained; the condensation of vapours is, if not the source, at least a condition of the thunderstorm.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=216",
+     "read_from": "ocr",
+     "section": "§134"
+    },
+    {
+     "page": "209",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=217",
+     "read_from": "ocr",
+     "section": "§135"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-056",
+   "question": "atmosphere-electricity-source",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Says that clear air is positively electric and gives no source of its electricity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "269",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=291",
+     "read_from": "ocr",
+     "section": "II.F.26"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-057",
+   "question": "lightning-upward",
+   "text": "Ga",
+   "answer": "both-ways",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Lightning generally strikes from above, but ascending lightning is also sometimes observed, probably when the clouds are negative and the earth positive.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "829",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n859/mode/1up",
+     "read_from": "ocr",
+     "section": "§899"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-058",
+   "question": "lightning-upward",
+   "text": "K",
+   "stance": "declines",
+   "part": "dispute",
+   "statement": "Whether lightning goes from cloud to earth or from earth to cloud answers itself, since the lightning is the union of the two electricities; direct observation cannot decide it, so great is the lightning's speed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "211",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=219",
+     "read_from": "ocr",
+     "section": "§136"
+    },
+    {
+     "page": "212",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=220",
+     "read_from": "ocr",
+     "section": "§136"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-059",
+   "question": "lightning-upward",
+   "text": "La",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Describes the spark between cloud and ground without asking which way it goes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "300",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f316.item",
+     "read_from": "ocr",
+     "section": "§239"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-060",
+   "question": "lightning-upward",
+   "text": "Mu",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Describes the discharge between cloud and earth without asking which way it goes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "269",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=291",
+     "read_from": "ocr",
+     "section": "II.F.26"
+    }
+   ],
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-061",
+   "question": "electric-matter-known",
+   "text": "K",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "What the exciting of electricity by its various means rests on is unknown to us, as is the nature of electricity itself; of the vibrations one may suppose, nothing nearer is known at present.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=215",
+     "read_from": "image",
+     "section": "§133"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Worauf die Erregung der Elektricität durch die verschiedenen Mittel eigentlich beruht, ist uns unbekannt, so wie ja auch überhaupt das Wesen der Elektricität noch nicht erforscht ist. Wenn auch zu vermuthen steht, daß Elektricität und Magnetismus eben so wie Licht und Wärme in eigenthümlichen Schwingungen der kleinsten Theile (Moleküle) der Körper bestehen, so geht uns doch die nähere Kenntniß hierüber zur Zeit noch gänzlich ab.",
+    "translation": "What the exciting of electricity by its various means really rests on is unknown to us, as indeed the nature of electricity in general has not yet been explored. Even if it is to be supposed that electricity and magnetism, just like light and heat, consist in peculiar vibrations of the smallest parts (molecules) of bodies, we still wholly lack, at present, any nearer knowledge of it.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-062",
+   "question": "electric-matter-known",
+   "text": "Ga",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Of the cause of the production of electricity by friction nothing is known; the two fluids are an hypothesis.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "582",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n612/mode/1up",
+     "read_from": "image",
+     "section": "§668"
+    },
+    {
+     "page": "585",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n615/mode/1up",
+     "read_from": "image",
+     "section": "§672"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "With reference to the cause of the production of electricity by friction nothing is known.",
+    "translation": "With reference to the cause of the production of electricity by friction nothing is known.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-063",
+   "question": "galvanic-cause",
+   "text": "Mu",
+   "stance": "undecided",
+   "part": "open",
+   "statement": "The quarrel among physicists over whether Volta's experiment proves an excitation between two metals, since moisture condensed on their surfaces can hardly be avoided, cannot be regarded as wholly settled even now.",
+   "between": [
+    "metal-contact",
+    "contact-with-liquid"
+   ],
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "271",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=293",
+     "read_from": "image",
+     "section": "II.F.29"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Ein zwischen den Physikern erhobener Streit, in welchem die Beweiskraft des Volta'schen Versuches angezweifelt wurde, weil auch bei ihm die Einwirkung der auf der Oberfläche condensirten Feuchtigkeit kaum zu vermeiden ist, kann zwar auch jetzt nicht als völlig abgeschlossen betrachtet werden; da indeß die Erregung zwischen Flüssigkeiten und Metallen ganz unzweifelhaft feststeht und jedenfalls auch viel bedeutender ist, als die zwischen zwei Metallen, und da aus ihr alle später zu behandelnden Erscheinungen sich vollständig erklären lassen, und zwar einfacher als unter gleichzeitiger Annahme der elektromotorischen Kraft zwischen den Metallen; so wird im Folgenden nur auf sie Rücksicht genommen werden.",
+    "translation": "A dispute raised among physicists, in which the force of Volta's experiment as proof was doubted, because in it too the action of moisture condensed on the surface can hardly be avoided, cannot indeed be regarded even now as wholly closed; but since the excitation between liquids and metals is established beyond all doubt and is in any case far greater than that between two metals, and since all the phenomena to be treated later can be fully explained from it, and more simply than by assuming at the same time an electromotive force between the metals, only it will be taken into account in what follows.",
+    "from_image": true
+   },
+   "answer": null
+  },
+  {
+   "id": "1875-electricity-064",
+   "question": "electric-cause",
+   "text": "La",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "why",
+   "statement": "Why he keeps the two fluids though physicists take electricity for a displacement of the ether: in the present state of science the language of a special agent cannot be changed without gravely harming the clarity of the demonstrations.",
+   "confidence": {
+    "level": "possible"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "clarity of the demonstrations"
+    }
+   ],
+   "cites": [
+    {
+     "page": "268",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f284.item",
+     "read_from": "ocr",
+     "section": "§210"
+    },
+    {
+     "page": "271",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k54066909/f287.item",
+     "read_from": "ocr",
+     "section": "§214"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1875-electricity-035",
+     "kind": "premise",
+     "detail": "the special-agent language is kept although electricity is thought a displacement of the ether (§210)",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1875-electricity-065",
+   "question": "electric-cause",
+   "text": "Ga",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "why",
+   "statement": "Why he keeps the two fluids: the theory is quite hypothetical, but its general adoption is justified by the convenient explanation it gives of electrical phenomena.",
+   "confidence": {
+    "level": "possible"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "convenient explanation of the phenomena"
+    }
+   ],
+   "cites": [
+    {
+     "page": "585",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n615/mode/1up",
+     "read_from": "image",
+     "section": "§§672-673"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "As has been already said, this theory is quite hypothetical; but its general adoption is justified by the convenient explanation which it gives of electrical phenomena.",
+    "translation": "As has been already said, this theory is quite hypothetical; but its general adoption is justified by the convenient explanation which it gives of electrical phenomena.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-066",
+   "question": "electric-cause",
+   "text": "Ga",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "why",
+   "statement": "The current of the pile is described as two fluids flowing in opposite directions, or one positive current; its existence is purely hypothetical, a convenient way of explaining the phenomena in the wire.",
+   "confidence": {
+    "level": "possible"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "a convenient mode of explaining the phenomena"
+    }
+   ],
+   "cites": [
+    {
+     "page": "651",
+     "url": "https://archive.org/details/elementarytreat04atkigoog/page/n681/mode/1up",
+     "read_from": "image",
+     "section": "§735"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "But the existence of this current is purely hypothetical, and must not be taken as more than a convenient mode of explaining the phenomena developed in the wire.",
+    "translation": "But the existence of this current is purely hypothetical, and must not be taken as more than a convenient mode of explaining the phenomena developed in the wire.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-067",
+   "question": "electric-cause",
+   "text": "Mu",
+   "answer": "two-fluids",
+   "stance": "leans",
+   "part": "why",
+   "statement": "Takes the Dualists' assumption for describing and explaining the basic phenomena, but the Unitarians' names for the two electricities.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "255",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=277",
+     "read_from": "image",
+     "section": "II.F.7"
+    },
+    {
+     "page": "256",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11337441?page=278",
+     "read_from": "image",
+     "section": "II.F.7"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Im Folgenden wird bei der Beschreibung und Erklärung der Grunderscheinungen die Annahme der Dualisten, aber die Benennung der Elektricitäten nach den Unitariern zu Grunde gelegt.",
+    "translation": "In what follows, the description and explanation of the basic phenomena rest on the assumption of the Dualists, but on the naming of the electricities after the Unitarians.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1875-electricity-068",
+   "question": "electric-cause",
+   "text": "K",
+   "answer": "two-fluids",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Why he speaks of two electricities without a theory of them: the experiments show two opposite electricities irrefutably, while what electricity is remains unexplored.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "attraction and repulsion of rubbed glass and sealing wax"
+    }
+   ],
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=187",
+     "read_from": "ocr",
+     "section": "§120"
+    },
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11378287?page=215",
+     "read_from": "image",
+     "section": "§133"
+    }
+   ]
+  }
+ ]
+}
