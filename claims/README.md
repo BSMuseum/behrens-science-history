@@ -163,6 +163,15 @@ c. 1875 (window 1860-1890). Proposed 2026-12-15, first-pass counts (BnF catalogu
 | Catholic German lands | Münch, Lehrbuch der Physik | at least 7 (1st 1871 to 7th 1882) | upper-level Austrian courses 2-3; Krist (lower classes) at least 11 | Freiburg 1876 | MDZ bsb11337441 |
 | British Isles | Ganot, Elementary Treatise on Physics, trans. Atkinson | about 13 (1st 1863; 12th by 1879) | Deschanel-Everett at least 9, Stewart at least 7 | 1875 | IA elementarytreat04atkigoog |
 
+c. 1825 (window 1810-1840). Proposed 2026-12-18, first-pass counts (BnF catalogue for France; Europeana records of the Bayerische Staatsbibliothek, the Austrian National Library and others for the German lands; Internet Archive holdings and title pages for Britain); details in `texts.json` and `docs/1825-candidates.md`. Physics courses only; the other fields are counted when their topics are written (clause 14). The 1875 level reading is applied (courses for the upper classes, the collèges royaux, the lyceums and the universities).
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France | Despretz, Traité élémentaire de physique | 4 (1825; 2nd 1827; 3rd inferred; 4th 1836), "adopté par le Conseil royal de l'instruction publique" | Biot, Précis 3; Péclet 3-4 (a tie if his Cours and Traité are one work); Fischer in Biot's translation 3 (takes the Protestant German slot) | Paris 1825 (1st) | ÖNB, BNE and HathiTrust copies (not reachable from the workspace); 2nd ed. 1827 IA traitlmentaired00despgoog |
+| Protestant German lands | Fischer, Lehrbuch der mechanischen Naturlehre | 3 (2nd 1819; 3rd 1826-27; 4th 1837-40) | Mayer, Anfangsgründe der Naturlehre, 3 (a tie; proposed for Fischer on prescribed use of the work in Biot's translation) | Berlin 1826-27 (3rd) | MDZ bsb10707521, bsb10707522 |
+| Catholic German lands | Baumgartner, Die Naturlehre nach ihrem gegenwärtigen Zustande | 6 (1824 to 1839) | Neumann, Lehrbuch der Physik, 2 | Vienna 1824 (1st) | ÖNB (not reachable); 4th ed. 1832 MDZ bsb10130652 |
+| British Isles | Playfair, Outlines of Natural Philosophy | 3 (1812; 2nd inferred; 3rd 1819) | Leslie 2; Ferguson ed. Brewster 2; Marcet and Joyce (for young pupils) left out by the level reading | Edinburgh, vol. 1 1819 (3rd), vol. 2 1816 (2nd) | IA outlinesofnatura01playrich, outlinesofnatura02playrich |
+
 ## Decisions
 
 R1 v3 (clauses 1-10) approved by Bruce on 2026-11-16, including Britain c. 1575 empty with Soto as fallback, and no Jesuit slot c. 1675 (Jesuits enter on widening, clause 9).

@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-15",
+ "updated": "2026-12-18 (1825 snapshot proposed)",
  "grid": [
   "1250",
   "1300",
@@ -213,6 +213,128 @@
     "Natural philosophy has become physics. The 1875 physics courses keep body, motion, gravity, fluids, air, heat, light, electricity and the magnet, add sound and the mechanical theory of heat, and send minerals to chemistry and mineralogy, the globe to geology, and the soul to mental physiology and psychology. Münch keeps short appendices on the elements of chemistry and on mathematical geography (from the table of contents of the 1876 edition)."
    ],
    "sigla_note": "La, K, Mu and Ga are the physics courses; C, Be, J and Li are the texts of the mind topic (R1 clause 14(d)). Be also covers Beck's Encyklopädie, cited 'Be Enc.'. Lo, Sc and Du are the texts of the system of the world (clause 14(d)), with Mu read there in its 5th edition (1878)."
+  },
+  {
+   "id": "1825",
+   "window": "1810-1840",
+   "status": "proposed 2026-12-18 (setup pull request, not yet approved): the physics course of each region chosen under R1 v9 on first-pass counts; topic list proposed; texts for topics outside physics are counted as each topic is written (clause 14). No topic is ready to claim until Bruce approves.",
+   "texts": {
+    "France": "despretz-traite-1825",
+    "Protestant German lands": "fischer-lehrbuch-1827",
+    "Catholic German lands": "baumgartner-naturlehre-1824",
+    "British Isles": "playfair-outlines-1819"
+   },
+   "texts_note": "These are the regions' physics courses. Under R1 clause 14(d) each topic still takes the most-reprinted qualifying text in the region that treats it in a section of its own, whatever its field; where a course has no section on a topic, clause 5 and clause 13 pass it to the next course in the region's count (for Britain, whose course stops at mechanics, fluids, heat, sound and astronomy, that is probably Ferguson's Lectures as edited by Brewster, to be checked topic by topic). Counts are first-pass lower bounds (texts.json, docs/1825-candidates.md), so a close runner-up may still change a pick; the Protestant German slot is a tie (Fischer 3, Mayer 3).",
+   "region_reading": "No new reading needed: the four texts were printed in Paris, Berlin, Vienna and Edinburgh. The German line follows the state of printing, as for 1775 (Prussia Protestant, Austria Catholic).",
+   "level_reading": "The 1875 reading is applied (proposed again for Bruce's confirmation): only courses for the upper classes of secondary schools, the collèges royaux, the lyceums and the universities are counted. Left out: books for children and beginners, among them Marcet's Conversations on Natural Philosophy ('adapted to the comprehension of young pupils', London 1819 and many later printings) and Joyce's Scientific Dialogues ('for the instruction and entertainment of young people'), which outnumber the British university courses.",
+   "topic_source": "Proposed 2026-12-18. R1 clause 14(b): the thirteen 1775 topics carried forward, plus new topics from the 1825 texts' own divisions, read from the tables of contents: Despretz, Traité élémentaire de physique, 2nd ed. (Paris 1827; IA traitlmentaired00despgoog), preface, six divisions: matter, motion and simple machines; heat, gases, vapours and hygrometry; the atmosphere, barometer, densities, pumps and steam engines; electricity, galvanism, magnetism and electrodynamic phenomena; acoustics and optics; meteorology, the temperatures of the globe and the sources of heat (chemistry left out); Baumgartner, Die Naturlehre, 4th ed. (Vienna 1832; MDZ bsb10130652, canvases 15-18, OCR): Part I ponderable matter (bodies in general with their chemical differences; equilibrium of forces, gravity, machines, cohesion, liquids, gases and vapours; motion of solids, liquids and gases; sound), Part II imponderable matter (light, heat, magnetism, electricity), Part III phenomena on the large scale (physical astronomy, physical geography, meteorology); Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27; MDZ bsb10707521-22), eight sections: bodies in general, solids, heat, liquids, gases, electricity, the magnetic force, light; Playfair, Outlines of Natural Philosophy (Edinburgh, vol. 1 3rd ed. 1819, vol. 2 2nd ed. 1816; IA), contents: properties of matter, dynamics, mechanics, hydrostatics, hydraulics, aerostatics (heat), pneumatics (sound, heat and moisture, wind, rain), astronomy and physical astronomy.",
+   "topics": [
+    {
+     "id": "body",
+     "title": "Body in general and its properties",
+     "source": "carried forward from 1775 (R1 clause 14b)",
+     "status": "proposed"
+    },
+    {
+     "id": "motion",
+     "title": "Motion, force and the balance of forces",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "gravity",
+     "title": "Gravity",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "world",
+     "title": "The system of the world",
+     "source": "carried forward from 1775; in Baumgartner's Part III (physical astronomy) and Playfair's second volume; Despretz and Fischer leave astronomy out of physics",
+     "status": "proposed"
+    },
+    {
+     "id": "water",
+     "title": "Water and other fluids",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "air",
+     "title": "Air and gases",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "fire",
+     "title": "Heat (fire, warmth and cold)",
+     "source": "carried forward from 1775 ('Fire, warmth and cold'); a division of its own in all four courses (Baumgartner's 'Wärme' among the imponderables)",
+     "status": "proposed"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "electricity",
+     "title": "Electricity",
+     "source": "carried forward from 1775; galvanism and electromagnetism inside it (Despretz's fourth division, Baumgartner's 'Electricität')",
+     "status": "proposed"
+    },
+    {
+     "id": "magnet",
+     "title": "The magnet",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "earth",
+     "title": "Earth and the bodies drawn from it",
+     "source": "carried forward from 1775; in 1825 in chemistry and mineralogy (clause 14d)",
+     "status": "proposed"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors (meteorology)",
+     "source": "carried forward from 1775",
+     "status": "proposed"
+    },
+    {
+     "id": "globe",
+     "title": "The terraqueous globe",
+     "source": "carried forward from 1775; Baumgartner's 'Physische Geographie' and Despretz's temperatures of the globe; otherwise in geology and mineralogy (clause 14d)",
+     "status": "proposed"
+    },
+    {
+     "id": "sound",
+     "title": "Sound",
+     "source": "new, from the courses' own divisions (Despretz, acoustique; Baumgartner, 'Geseze der schallenden Bewegungen'; Playfair, 'Air, as the vehicle of Sound'); the same topic id as 1875",
+     "status": "proposed"
+    },
+    {
+     "id": "elements",
+     "title": "The chemical elements and atoms",
+     "source": "new, from Baumgartner's 'Chemische Verschiedenheit der Körper' (Part I, ch. 2 B); Despretz and Fischer say in their prefaces that they leave chemistry out, so those cells go to the regions' chemistry texts (clause 14d); the same topic id as 1875",
+     "status": "proposed"
+    }
+   ],
+   "supplementary_candidates": [
+    "Marcet, Conversations on Natural Philosophy (London 1819 and later), left out by the level reading",
+    "Joyce, Scientific Dialogues (London 1807 and later), left out by the level reading",
+    "Arnott, Elements of Physics (London 1827 and later), first printed after the centre year (clause 12)",
+    "Pouillet, Éléments de physique expérimentale et de météorologie (Paris 1827 and later), first printed after the centre year (clause 12)"
+   ],
+   "sigla": {
+    "De": "despretz-traite-1825",
+    "F": "fischer-lehrbuch-1827",
+    "Ba": "baumgartner-naturlehre-1824",
+    "P": "playfair-outlines-1819"
+   },
+   "boundary_notes": [
+    "Physics has become a subject of its own, with chemistry outside it. Despretz drops from his printed course the notions of chemistry he gave in his lectures (preface, 1827), and Fischer argues that the older textbooks (Gren, Erxleben) carry whole chapters that belong to chemistry, physical earth-description or astronomy (preface to the second edition, reprinted 1827). Baumgartner still keeps the chemical differences of bodies, physical astronomy, physical geography and meteorology inside the Naturlehre. The physics courses divide matter into ponderable and imponderable: Baumgartner's Part II groups light, heat, magnetism and electricity as the imponderables (from the tables of contents)."
+   ]
   },
   {
    "id": "1775",
