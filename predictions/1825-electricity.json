@@ -1,0 +1,528 @@
+{
+ "entry": "1825-electricity",
+ "made": {
+  "date": "2026-12-19",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md (claiming, predictions)",
+  "data/questions.json (electricity questions)",
+  "proposals/1875-electricity.json (question ids and codes only)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-electricity.json and claims/1875-electricity.json (question ids only)",
+  "predictions/1825-light.json (format)",
+  "the light entry's working notes (Playfair has no optics)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts. imponderable-matters for F and P was coded in the body entry (PR 116) and is predicted again only for De and Ba.",
+ "predictions": [
+  {
+   "question": "electric-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "two-fluids",
+   "p": 0.7,
+   "why": "Coulomb's and Haüy's two electric fluids were the French and German textbook standard by the 1820s"
+  },
+  {
+   "question": "electric-states",
+   "text": "De",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "two fluids, so the two electricities are not an excess and a lack of one"
+  },
+  {
+   "question": "electric-law",
+   "text": "De",
+   "stance": "holds",
+   "answer": "inverse-square",
+   "p": 0.85,
+   "why": "Coulomb's torsion balance"
+  },
+  {
+   "question": "lightning",
+   "text": "De",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.95,
+   "why": "Franklin's kite and the sentry box are standard"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "De",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.85,
+   "why": "lightning rods"
+  },
+  {
+   "question": "electric-matter-known",
+   "text": "De",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "known by its effects; the fluids are a supposition for the calculation"
+  },
+  {
+   "question": "electricity-living",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "shocks, Galvani's frogs, the torpedo"
+  },
+  {
+   "question": "electric-classes",
+   "text": "De",
+   "stance": "holds",
+   "answer": "all-bodies",
+   "p": 0.6,
+   "why": "all bodies become electric when insulated; conductors and non-conductors differ in degree"
+  },
+  {
+   "question": "galvanic-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "metal-contact",
+   "p": 0.45,
+   "why": "Volta's contact theory still dominant before 1830s"
+  },
+  {
+   "question": "electric-fire",
+   "text": "De",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "electric fluid distinct from heat-matter, though imponderable like it"
+  },
+  {
+   "question": "imponderable-matters",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "electricity counted among the imponderables"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "De",
+   "stance": "holds",
+   "answer": "akin",
+   "p": 0.6,
+   "why": "Oersted 1820 and Ampère make magnetism and electricity closely connected"
+  },
+  {
+   "question": "atmosphere-electricity-source",
+   "text": "De",
+   "stance": "holds",
+   "answer": "earth-vapours",
+   "p": 0.4,
+   "why": "Volta and Saussure: evaporation carries electricity up"
+  },
+  {
+   "question": "leyden-discovery",
+   "text": "De",
+   "stance": "holds",
+   "answer": "musschenbroek",
+   "p": 0.4,
+   "why": "the Leiden jar named after Musschenbroek, perhaps with Kleist"
+  },
+  {
+   "question": "electric-machine",
+   "text": "De",
+   "stance": "holds",
+   "answer": "globe-and-conductor",
+   "p": 0.7,
+   "why": "the plate or cylinder machine with cushion and prime conductor"
+  },
+  {
+   "question": "medicated-tubes",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "an eighteenth-century claim long dropped"
+  },
+  {
+   "question": "electric-flow-direction",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "the brush and star are described but not used to settle the fluid's direction once there are two fluids"
+  },
+  {
+   "question": "electric-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "two-fluids",
+   "p": 0.7,
+   "why": "Coulomb's and Haüy's two electric fluids were the French and German textbook standard by the 1820s"
+  },
+  {
+   "question": "electric-states",
+   "text": "F",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "two fluids, so the two electricities are not an excess and a lack of one"
+  },
+  {
+   "question": "electric-law",
+   "text": "F",
+   "stance": "holds",
+   "answer": "inverse-square",
+   "p": 0.85,
+   "why": "Coulomb's torsion balance"
+  },
+  {
+   "question": "lightning",
+   "text": "F",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.95,
+   "why": "Franklin's kite and the sentry box are standard"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "F",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.85,
+   "why": "lightning rods"
+  },
+  {
+   "question": "electric-matter-known",
+   "text": "F",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "known by its effects; the fluids are a supposition for the calculation"
+  },
+  {
+   "question": "electricity-living",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "shocks, Galvani's frogs, the torpedo"
+  },
+  {
+   "question": "electric-classes",
+   "text": "F",
+   "stance": "holds",
+   "answer": "all-bodies",
+   "p": 0.6,
+   "why": "all bodies become electric when insulated; conductors and non-conductors differ in degree"
+  },
+  {
+   "question": "galvanic-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "metal-contact",
+   "p": 0.45,
+   "why": "Volta's contact theory still dominant before 1830s"
+  },
+  {
+   "question": "electric-fire",
+   "text": "F",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "electric fluid distinct from heat-matter, though imponderable like it"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "F",
+   "stance": "holds",
+   "answer": "akin",
+   "p": 0.6,
+   "why": "Oersted 1820 and Ampère make magnetism and electricity closely connected"
+  },
+  {
+   "question": "atmosphere-electricity-source",
+   "text": "F",
+   "stance": "holds",
+   "answer": "earth-vapours",
+   "p": 0.4,
+   "why": "Volta and Saussure: evaporation carries electricity up"
+  },
+  {
+   "question": "leyden-discovery",
+   "text": "F",
+   "stance": "holds",
+   "answer": "musschenbroek",
+   "p": 0.4,
+   "why": "the Leiden jar named after Musschenbroek, perhaps with Kleist"
+  },
+  {
+   "question": "electric-machine",
+   "text": "F",
+   "stance": "holds",
+   "answer": "globe-and-conductor",
+   "p": 0.7,
+   "why": "the plate or cylinder machine with cushion and prime conductor"
+  },
+  {
+   "question": "medicated-tubes",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "an eighteenth-century claim long dropped"
+  },
+  {
+   "question": "electric-flow-direction",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "the brush and star are described but not used to settle the fluid's direction once there are two fluids"
+  },
+  {
+   "question": "electric-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "two-fluids",
+   "p": 0.7,
+   "why": "Coulomb's and Haüy's two electric fluids were the French and German textbook standard by the 1820s"
+  },
+  {
+   "question": "electric-states",
+   "text": "Ba",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "two fluids, so the two electricities are not an excess and a lack of one"
+  },
+  {
+   "question": "electric-law",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "inverse-square",
+   "p": 0.85,
+   "why": "Coulomb's torsion balance"
+  },
+  {
+   "question": "lightning",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.95,
+   "why": "Franklin's kite and the sentry box are standard"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.85,
+   "why": "lightning rods"
+  },
+  {
+   "question": "electric-matter-known",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "known by its effects; the fluids are a supposition for the calculation"
+  },
+  {
+   "question": "electricity-living",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "shocks, Galvani's frogs, the torpedo"
+  },
+  {
+   "question": "electric-classes",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "all-bodies",
+   "p": 0.6,
+   "why": "all bodies become electric when insulated; conductors and non-conductors differ in degree"
+  },
+  {
+   "question": "galvanic-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "metal-contact",
+   "p": 0.45,
+   "why": "Volta's contact theory still dominant before 1830s"
+  },
+  {
+   "question": "electric-fire",
+   "text": "Ba",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "electric fluid distinct from heat-matter, though imponderable like it"
+  },
+  {
+   "question": "imponderable-matters",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "electricity counted among the imponderables"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "akin",
+   "p": 0.6,
+   "why": "Oersted 1820 and Ampère make magnetism and electricity closely connected"
+  },
+  {
+   "question": "atmosphere-electricity-source",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "earth-vapours",
+   "p": 0.4,
+   "why": "Volta and Saussure: evaporation carries electricity up"
+  },
+  {
+   "question": "leyden-discovery",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "musschenbroek",
+   "p": 0.4,
+   "why": "the Leiden jar named after Musschenbroek, perhaps with Kleist"
+  },
+  {
+   "question": "electric-machine",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "globe-and-conductor",
+   "p": 0.7,
+   "why": "the plate or cylinder machine with cushion and prime conductor"
+  },
+  {
+   "question": "medicated-tubes",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "an eighteenth-century claim long dropped"
+  },
+  {
+   "question": "electric-flow-direction",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "the brush and star are described but not used to settle the fluid's direction once there are two fluids"
+  },
+  {
+   "question": "galvanic-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "contact-with-liquid",
+   "p": 0.25,
+   "why": "de la Rive's chemical objections were Genevan and Parisian"
+  },
+  {
+   "question": "lightning-upward",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "an 1870s question"
+  },
+  {
+   "question": "electric-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "electric-law",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "lightning",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "electric-states",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "galvanic-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "electricity-living",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "Playfair's Outlines has no section on electricity (contents in snapshots.json)"
+  },
+  {
+   "question": "meteors-electric",
+   "text": "F",
+   "stance": "holds",
+   "answer": "thunderstorms",
+   "p": 0.5,
+   "why": "electricity named in thunderstorms; other meteors left to meteorology"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Playfair's Outlines has no section on electricity; his column holds at most passing statements (lightning or the aurora in pneumatics)",
+   "p": 0.85
+  },
+  {
+   "text": "Fischer describes Oersted's deflection of the needle by the galvanic current (1820), in the electricity or the magnetism section",
+   "p": 0.8
+  },
+  {
+   "text": "Fischer treats galvanism (the voltaic pile) inside the electricity section",
+   "p": 0.85
+  },
+  {
+   "text": "Fischer gives the two-fluid hypothesis as the one used in calculation and Franklin's one fluid as the alternative, without deciding which is true",
+   "p": 0.55
+  },
+  {
+   "text": "Fischer describes the electrophorus, the condenser and the electrometer",
+   "p": 0.75
+  },
+  {
+   "text": "Fischer mentions Seebeck's thermoelectricity (1821)",
+   "p": 0.4
+  },
+  {
+   "text": "Fischer names Ampère's theory of magnetism as electric currents",
+   "p": 0.5
+  }
+ ]
+}
