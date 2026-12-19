@@ -145,6 +145,15 @@ Decision (Bruce, 2026-11-21): the Grammar is the British text for all five topic
 
 Consequence for 1575 and 1675: clause 5 applies there too. Toledo's Physics commentary does not treat the heavens, the elements or the soul; his commentaries on those books are separate works, so those topics go to whatever course the count gives for them. To be worked out from the tables of contents before reading.
 
+c. 1725 (window 1710-1740). Proposed 2026-12-19, first-pass counts from K10plus (MARC records with edition statements, which carry VD18) for the German lands and from the BnF catalogue for France and Britain, with Internet Archive holdings; details in `texts.json` and `docs/1725-candidates.md`. The ESTC was not searched. Three slots are ties under clause 5; the texts below are the proposed tie-breaks.
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France | Pourchot, Institutiones philosophicae | 3 (Lyon 1711, 1716-17, 1733) | Polinière, Expériences de physique, 3 (a tie); Rohault 2 in France (takes Britain) | Lyon 1733 | IA b30408064 |
+| Protestant German lands | Wolff, Vernünfftige Gedancken von den Würckungen der Natur, with the Physiologie (clause 11) | 4-5 (Halle 1723, 1725, 1734, 1739; a 1737 record) | Thümmig, Institutiones philosophiae Wolfianae, 4 (a tie on the topics his experimental physics treats); Teichmeyer 3, Verdries 3 | Halle 1725 (2nd); Physiologie 1725 | MDZ bsb11109183, bsb10044803 |
+| Catholic German lands | Aler SJ, Philosophia tripartita | at least 4 (Cologne 1710, 1715, 1724, 1731) | Babenstuber OSB, Philosophia Thomistica Salisburgensis, 2 | Cologne: vol. 2 Physica 1715, vol. 3 De anima 1724 | MDZ bsb10008320, bsb10008321 |
+| British Isles | Rohault, System of Natural Philosophy, with Clarke's notes | 5 (Latin London 1710, 1718; English 1723, 1728-29, 1735) | Keill 5 and 's Gravesande, trans. Desaguliers, 5 (a three-way tie) | London 1723 (1st English) | IA rohaultssystemn00clargoog, rohaultssystemn02clargoog |
+
 c. 1875 (window 1860-1890). Proposed 2026-12-15, first-pass counts (BnF catalogue for France; Europeana records of the Bayerische Staatsbibliothek, the Austrian National Library, the TIB and the Bodleian for the German lands; Internet Archive holdings for Britain); details in `texts.json` and `docs/1875-candidates.md`. Physics courses only; the other fields are counted when their topics are written (clause 14). Two readings are proposed with it: school level (upper classes, baccalauréat and university only) and the German line after 1871 (by the majority confession of the state of printing).
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
