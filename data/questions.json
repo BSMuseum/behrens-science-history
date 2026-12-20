@@ -188,7 +188,8 @@
     "1775-body:common",
     "1675-place-void-time:dispute",
     "1575-matter-form:common",
-    "1875-body:common"
+    "1875-body:common",
+    "1875-elements:common"
    ]
   },
   {
@@ -257,7 +258,9 @@
     "1675-earth:dispute",
     "1675-elements:dispute",
     "1575-matter-form:dispute",
-    "1875-body:common"
+    "1875-body:common",
+    "1875-earth:common",
+    "1875-elements:common"
    ]
   },
   {
@@ -326,7 +329,9 @@
     "1675-elements:dispute",
     "1575-elements-qualities:common",
     "1575-world:common",
-    "1875-air:place"
+    "1875-air:place",
+    "1875-earth:place",
+    "1875-elements:place"
    ]
   },
   {
@@ -354,7 +359,8 @@
     "1675-water:open",
     "1675-elements:dispute",
     "1675-generation:dispute",
-    "1575-elements-qualities:common"
+    "1575-elements-qualities:common",
+    "1875-elements:place"
    ]
   },
   {
@@ -1347,7 +1353,8 @@
     "1775-light:open",
     "1675-water:why",
     "1675-heavens:dispute",
-    "1575-heavens:dispute"
+    "1575-heavens:dispute",
+    "1875-light:common"
    ]
   },
   {
@@ -1713,7 +1720,8 @@
    "drawn_from": [
     "1775-globe:common",
     "1675-water:dispute",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-globe:common"
    ],
    "names": [
     "la: aestus maris",
@@ -1748,7 +1756,8 @@
     "1775-globe:open",
     "1675-earth:common",
     "1575-world:common",
-    "1875-world:common"
+    "1875-world:common",
+    "1875-globe:common"
    ],
    "names": [
     "la: figura telluris",
@@ -1797,7 +1806,8 @@
     "1775-light:dispute",
     "1775-light:why",
     "1675-light:dispute",
-    "1575-outer-senses:dispute"
+    "1575-outer-senses:dispute",
+    "1875-light:common"
    ]
   },
   {
@@ -1818,7 +1828,8 @@
    "drawn_from": [
     "1775-light:common",
     "1675-light:dispute",
-    "1575-outer-senses:dispute"
+    "1575-outer-senses:dispute",
+    "1875-light:common"
    ],
    "names": [
     "la: in instanti",
@@ -1843,7 +1854,8 @@
    "drawn_from": [
     "1775-light:common",
     "1775-light:dispute",
-    "1675-light:common"
+    "1675-light:common",
+    "1875-light:common"
    ]
   },
   {
@@ -1874,7 +1886,8 @@
     "1775-light:open",
     "1675-light:dispute",
     "1675-senses:dispute",
-    "1575-outer-senses:common"
+    "1575-outer-senses:common",
+    "1875-light:common"
    ]
   },
   {
@@ -1893,7 +1906,9 @@
     }
    ],
    "drawn_from": [
-    "1775-light:common"
+    "1775-light:common",
+    "1875-light:common",
+    "1875-sound:common"
    ]
   },
   {
@@ -1920,12 +1935,17 @@
     {
      "code": "motion-of-parts",
      "label": "A vehement internal motion of a body's own parts"
+    },
+    {
+     "code": "combination",
+     "label": "The light and heat given off when bodies combine, as fuel with oxygen; no matter of its own"
     }
    ],
    "drawn_from": [
     "1775-fire:dispute",
     "1775-fire:why",
-    "1675-fire:dispute"
+    "1675-fire:dispute",
+    "1875-fire:common"
    ]
   },
   {
@@ -1985,7 +2005,9 @@
     "1775-fire:dispute",
     "1775-fire:place",
     "1675-fire:dispute",
-    "1575-elements-qualities:common"
+    "1575-elements-qualities:common",
+    "1875-fire:common",
+    "1875-fire:why"
    ]
   },
   {
@@ -1997,11 +2019,16 @@
     {
      "code": "many-ways",
      "label": "By rubbing and striking, fermentation and putrefaction, mixing liquors, the access of air, and gathered sunlight"
+    },
+    {
+     "code": "sun-work-chemistry",
+     "label": "From the sun and the earth's own heat, from mechanical work (friction, striking, compression), and from chemical combination"
     }
    ],
    "drawn_from": [
     "1775-fire:common",
-    "1675-fire:common"
+    "1675-fire:common",
+    "1875-fire:common"
    ]
   },
   {
@@ -2021,11 +2048,16 @@
     {
      "code": "fire-freed",
      "label": "Subtle fire set free from the coarser matter that held it"
+    },
+    {
+     "code": "burning-gas",
+     "label": "A gas or vapour burning, and so raised to a glowing heat"
     }
    ],
    "drawn_from": [
     "1775-fire:common",
-    "1675-fire:dispute"
+    "1675-fire:dispute",
+    "1875-fire:common"
    ]
   },
   {
@@ -2126,7 +2158,8 @@
    "drawn_from": [
     "1775-fire:dispute",
     "1775-air:dispute",
-    "1675-fire:dispute"
+    "1675-fire:dispute",
+    "1875-fire:common"
    ]
   },
   {
@@ -2170,7 +2203,8 @@
     }
    ],
    "drawn_from": [
-    "1775-fire:open"
+    "1775-fire:open",
+    "1875-fire:common"
    ]
   },
   {
@@ -2190,7 +2224,8 @@
    ],
    "drawn_from": [
     "1775-fire:common",
-    "1675-fire:dispute"
+    "1675-fire:dispute",
+    "1875-fire:common"
    ]
   },
   {
@@ -2813,6 +2848,18 @@
     {
      "code": "attraction",
      "label": "One of the kinds of attraction, like gravity and cohesion, with no mechanism offered"
+    },
+    {
+     "code": "two-fluids",
+     "label": "Two electricities or electric fluids, joined and neutral in every body and parted by rubbing or influence (Symmer)"
+    },
+    {
+     "code": "ether-displacement",
+     "label": "A displacement or flow of the ether, of which heat and light are vibrations"
+    },
+    {
+     "code": "molecular-motion",
+     "label": "A vibration or motion of the molecules of bodies, like heat and light"
     }
    ],
    "drawn_from": [
@@ -2820,7 +2867,10 @@
     "1775-electricity:dispute",
     "1775-electricity:why",
     "1775-electricity:open",
-    "1675-magnet:open"
+    "1675-magnet:open",
+    "1875-electricity:common",
+    "1875-electricity:dispute",
+    "1875-electricity:why"
    ]
   },
   {
@@ -2840,7 +2890,8 @@
    ],
    "drawn_from": [
     "1775-electricity:dispute",
-    "1775-electricity:why"
+    "1775-electricity:why",
+    "1875-electricity:common"
    ]
   },
   {
@@ -2888,7 +2939,8 @@
     }
    ],
    "drawn_from": [
-    "1775-electricity:dispute"
+    "1775-electricity:dispute",
+    "1875-electricity:dispute"
    ]
   },
   {
@@ -2920,7 +2972,8 @@
     "1775-meteors:dispute",
     "1775-meteors:why",
     "1675-meteors:common",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-electricity:common"
    ]
   },
   {
@@ -2939,7 +2992,8 @@
     }
    ],
    "drawn_from": [
-    "1775-electricity:common"
+    "1775-electricity:common",
+    "1875-electricity:common"
    ]
   },
   {
@@ -2976,12 +3030,22 @@
     {
      "code": "particle-forces",
      "label": "Attractive and repulsive forces of the particles of iron along aligned axes (Boscovich)"
+    },
+    {
+     "code": "two-fluids",
+     "label": "Two magnetic fluids, austral and boreal, joined in every molecule of a magnetic body and parted within each molecule by magnetising (Coulomb)"
+    },
+    {
+     "code": "electric-currents",
+     "label": "Electric currents circling each molecule of the magnet, which magnetising sets parallel (Ampère)"
     }
    ],
    "drawn_from": [
     "1775-magnet:dispute",
     "1775-magnet:why",
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:dispute",
+    "1875-magnet:why"
    ]
   },
   {
@@ -3017,12 +3081,18 @@
     {
      "code": "magnetic-current",
      "label": "A current of magnetic matter flowing between the earth's poles"
+    },
+    {
+     "code": "earth-currents",
+     "label": "Electric currents that circle the earth from east to west (Ampère)"
     }
    ],
    "drawn_from": [
     "1775-magnet:dispute",
     "1775-magnet:why",
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common",
+    "1875-magnet:dispute"
    ]
   },
   {
@@ -3046,7 +3116,8 @@
    ],
    "drawn_from": [
     "1775-magnet:dispute",
-    "1675-magnet:open"
+    "1675-magnet:open",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3066,11 +3137,16 @@
     {
      "code": "many-bodies",
      "label": "Many bodies besides iron, such as the ashes of plants and burnt blood"
+    },
+    {
+     "code": "all-bodies",
+     "label": "All bodies in some degree: iron, nickel, cobalt and a few others strongly, the rest weakly drawn (magnetic, paramagnetic) or repelled (diamagnetic)"
     }
    ],
    "drawn_from": [
     "1775-magnet:dispute",
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3110,7 +3186,8 @@
    ],
    "drawn_from": [
     "1775-electricity:common",
-    "1775-electricity:open"
+    "1775-electricity:open",
+    "1875-electricity:open"
    ]
   },
   {
@@ -3132,11 +3209,16 @@
     {
      "code": "two-classes",
      "label": "Only some (glass, resins, silk), which do not pass it on; the rest (metals, water, animals) only receive it from others and pass it on"
+    },
+    {
+     "code": "all-bodies",
+     "label": "All bodies, under fit conditions; good conductors only when insulated"
     }
    ],
    "drawn_from": [
     "1775-electricity:common",
-    "1775-electricity:open"
+    "1775-electricity:open",
+    "1875-electricity:common"
    ]
   },
   {
@@ -3205,7 +3287,8 @@
    ],
    "drawn_from": [
     "1775-electricity:open",
-    "1775-meteors:open"
+    "1775-meteors:open",
+    "1875-electricity:dispute"
    ]
   },
   {
@@ -3248,7 +3331,9 @@
    ],
    "drawn_from": [
     "1775-electricity:open",
-    "1775-magnet:open"
+    "1775-magnet:open",
+    "1875-electricity:common",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3267,7 +3352,8 @@
    ],
    "drawn_from": [
     "1775-magnet:common",
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3291,7 +3377,8 @@
    ],
    "drawn_from": [
     "1775-magnet:common",
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3311,7 +3398,8 @@
    ],
    "drawn_from": [
     "1775-magnet:common",
-    "1675-magnet:common"
+    "1675-magnet:common",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3334,7 +3422,8 @@
    ],
    "drawn_from": [
     "1775-magnet:common",
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3358,11 +3447,16 @@
     {
      "code": "of-itself",
      "label": "Of itself, by standing upright long or by lightning"
+    },
+    {
+     "code": "by-current",
+     "label": "By an electric current passed round it"
     }
    ],
    "drawn_from": [
     "1775-magnet:common",
-    "1675-magnet:common"
+    "1675-magnet:common",
+    "1875-magnet:common"
    ]
   },
   {
@@ -3545,7 +3639,8 @@
     "1675-plants:common",
     "1575-causes:common",
     "1575-god-providence:dispute",
-    "1575-meteors:why"
+    "1575-meteors:why",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -3577,7 +3672,8 @@
     "1775-globe:why",
     "1675-water:common",
     "1675-water:dispute",
-    "1575-meteors:dispute"
+    "1575-meteors:dispute",
+    "1875-globe:common"
    ],
    "names": [
     "la: origo fontium",
@@ -3649,13 +3745,27 @@
     {
      "code": "enclosed-exhalation",
      "label": "Windy exhalations or spirits shut in the earth's caverns, seeking a way out"
+    },
+    {
+     "code": "inner-heat",
+     "label": "The heat of the molten interior, the same that drives the volcanoes"
+    },
+    {
+     "code": "crust-shrinking",
+     "label": "The crust shrinking as the earth cools, so that its parts sink and rise"
+    },
+    {
+     "code": "tidal-pull",
+     "label": "Sun and moon drawing the fluid interior against the crust"
     }
    ],
    "drawn_from": [
     "1775-globe:common",
     "1775-globe:dispute",
     "1675-earth:dispute",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-globe:dispute",
+    "1875-globe:why"
    ],
    "names": [
     "la: terrae motus",
@@ -3764,7 +3874,8 @@
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1775-earth:why"
+    "1775-earth:why",
+    "1875-earth:common"
    ]
   },
   {
@@ -3781,10 +3892,15 @@
     {
      "code": "reverse",
      "label": "No; shells are made of the same matter that forms calcareous stones in the earth"
+    },
+    {
+     "code": "weathered-rock",
+     "label": "No: clay comes from the weathering of rock (feldspar)"
     }
    ],
    "drawn_from": [
-    "1775-earth:open"
+    "1775-earth:open",
+    "1875-earth:common"
    ]
   },
   {
@@ -3810,7 +3926,8 @@
    ],
    "drawn_from": [
     "1775-earth:common",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:dispute"
    ]
   },
   {
@@ -3829,10 +3946,15 @@
     {
      "code": "restore-phlogiston",
      "label": "By giving back, from an inflammable body, the phlogiston the fire took away"
+    },
+    {
+     "code": "remove-oxygen",
+     "label": "By taking away the oxygen it took up: heat alone for the noble metals, otherwise a body with a stronger affinity for oxygen, such as charcoal"
     }
    ],
    "drawn_from": [
-    "1775-earth:common"
+    "1775-earth:common",
+    "1875-earth:common"
    ]
   },
   {
@@ -3859,7 +3981,8 @@
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:common"
    ]
   },
   {
@@ -3883,7 +4006,8 @@
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:common"
    ]
   },
   {
@@ -3912,7 +4036,8 @@
     }
    ],
    "drawn_from": [
-    "1775-earth:dispute"
+    "1775-earth:dispute",
+    "1875-earth:common"
    ]
   },
   {
@@ -3952,12 +4077,17 @@
     {
      "code": "particles",
      "label": "Particles differing in size, solidity and figure"
+    },
+    {
+     "code": "element",
+     "label": "Nothing: each metal is an element, a simple body that chemistry cannot decompose"
     }
    ],
    "drawn_from": [
     "1775-earth:dispute",
     "1775-earth:why",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:common"
    ]
   },
   {
@@ -3982,7 +4112,9 @@
    "drawn_from": [
     "1775-earth:dispute",
     "1775-earth:why",
-    "1675-minerals:common"
+    "1675-minerals:common",
+    "1875-earth:dispute",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -4030,12 +4162,22 @@
     {
      "code": "inner-earth-raised",
      "label": "Their first parts are formed deep in the inner earth and carried up by vapours and exhalations into the outer earth, where they make the veins"
+    },
+    {
+     "code": "aqueous-deposit",
+     "label": "Laid down from water: ore filling cracks in the rock (veins), or deposited from solution in sedimentary beds"
+    },
+    {
+     "code": "igneous-injection",
+     "label": "Of igneous origin: the metallic matter was injected into the veins from below, like the granite, porphyry and basalt that fill other veins"
     }
    ],
    "drawn_from": [
     "1775-earth:dispute",
     "1775-earth:why",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:dispute",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -4063,7 +4205,9 @@
    ],
    "drawn_from": [
     "1775-earth:dispute",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:place",
+    "1875-globe:place"
    ]
   },
   {
@@ -4093,7 +4237,8 @@
    "drawn_from": [
     "1775-earth:dispute",
     "1675-causes:dispute",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-elements:place"
    ]
   },
   {
@@ -4204,7 +4349,8 @@
    ],
    "drawn_from": [
     "1775-globe:common",
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-globe:common"
    ],
    "names": [
     "la: conchilia",
@@ -4277,12 +4423,21 @@
     {
      "code": "fiery-airy-watery-earthy",
      "label": "Fiery, airy, watery and earthy (the things dug from the earth)"
+    },
+    {
+     "code": "aerial-aqueous-luminous",
+     "label": "Aerial (winds), aqueous (fog, cloud, rain, dew, snow, hail) and luminous (lightning, rainbow, aurora)"
+    },
+    {
+     "code": "watery-airy-and-luminous",
+     "label": "Two kinds: watery or airy meteors (rain, snow, winds) and luminous meteors (lightning, the rainbow)"
     }
    ],
    "drawn_from": [
     "1775-meteors:common",
     "1675-meteors:place",
-    "1575-meteors:dispute"
+    "1575-meteors:dispute",
+    "1875-meteors:place"
    ]
   },
   {
@@ -4304,7 +4459,8 @@
    ],
    "drawn_from": [
     "1775-meteors:common",
-    "1675-meteors:common"
+    "1675-meteors:common",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4343,7 +4499,8 @@
    "drawn_from": [
     "1775-meteors:common",
     "1675-meteors:dispute",
-    "1575-meteors:dispute"
+    "1575-meteors:dispute",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4365,7 +4522,8 @@
    "drawn_from": [
     "1775-meteors:common",
     "1675-meteors:common",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4469,7 +4627,8 @@
    "drawn_from": [
     "1775-meteors:dispute",
     "1675-meteors:dispute",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4505,7 +4664,8 @@
     "1775-meteors:dispute",
     "1675-meteors:common",
     "1675-meteors:why",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4537,7 +4697,8 @@
    ],
    "drawn_from": [
     "1775-meteors:dispute",
-    "1775-meteors:why"
+    "1775-meteors:why",
+    "1875-meteors:open"
    ]
   },
   {
@@ -4557,7 +4718,8 @@
     }
    ],
    "drawn_from": [
-    "1775-meteors:dispute"
+    "1775-meteors:dispute",
+    "1875-electricity:dispute"
    ]
   },
   {
@@ -4588,7 +4750,8 @@
    ],
    "drawn_from": [
     "1775-meteors:dispute",
-    "1675-meteors:dispute"
+    "1675-meteors:dispute",
+    "1875-electricity:common"
    ]
   },
   {
@@ -4617,7 +4780,8 @@
    ],
    "drawn_from": [
     "1775-meteors:dispute",
-    "1775-meteors:why"
+    "1775-meteors:why",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4639,12 +4803,21 @@
     {
      "code": "inflammable-exhalations",
      "label": "Exhalations from the earth that take fire or shine in the air"
+    },
+    {
+     "code": "meteoric-stones",
+     "label": "Falling stars are stones from space (aerolites), not fires in the air"
+    },
+    {
+     "code": "electric-glow",
+     "label": "Glows such as St Elmo's fire are electricity streaming from points; will-o'-the-wisps may be the same"
     }
    ],
    "drawn_from": [
     "1775-meteors:common",
     "1675-meteors:common",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:place"
    ]
   },
   {
@@ -4702,12 +4875,17 @@
     {
      "code": "reflection-as-rainbow",
      "label": "Light reflected at fixed angles from the vapour under the star, as in the rainbow"
+    },
+    {
+     "code": "ice-crystals",
+     "label": "Light refracted and reflected in ice crystals or needles in the high, cold air"
     }
    ],
    "drawn_from": [
     "1775-meteors:open",
     "1675-meteors:open",
-    "1575-meteors:dispute"
+    "1575-meteors:dispute",
+    "1875-meteors:common"
    ]
   },
   {
@@ -4796,7 +4974,8 @@
     "1775-meteors:common",
     "1775-meteors:open",
     "1675-meteors:dispute",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:common"
    ],
    "names": [
     "la: ventus",
@@ -4827,7 +5006,8 @@
    "drawn_from": [
     "1775-meteors:common",
     "1675-meteors:common",
-    "1575-meteors:dispute"
+    "1575-meteors:dispute",
+    "1875-meteors:common"
    ],
    "names": [
     "la: iris",
@@ -4916,7 +5096,9 @@
    ],
    "drawn_from": [
     "1775-globe:common",
-    "1675-earth:dispute"
+    "1675-earth:dispute",
+    "1875-globe:common",
+    "1875-globe:why"
    ]
   },
   {
@@ -4955,12 +5137,17 @@
     {
      "code": "irregular-parts",
      "label": "The irregular shapes of the earth's parts, which could settle only unevenly"
+    },
+    {
+     "code": "crust-wrinkled",
+     "label": "Wrinkles of the cooling crust that could not follow its shrinking core, like the skin of a drying apple"
     }
    ],
    "drawn_from": [
     "1775-globe:dispute",
     "1675-earth:dispute",
-    "1575-world:common"
+    "1575-world:common",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -4991,7 +5178,8 @@
     }
    ],
    "drawn_from": [
-    "1775-globe:dispute"
+    "1775-globe:dispute",
+    "1875-globe:common"
    ]
   },
   {
@@ -5017,7 +5205,8 @@
    ],
    "drawn_from": [
     "1775-globe:dispute",
-    "1775-globe:why"
+    "1775-globe:why",
+    "1875-globe:common"
    ]
   },
   {
@@ -5091,7 +5280,8 @@
     }
    ],
    "drawn_from": [
-    "1775-globe:dispute"
+    "1775-globe:dispute",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -5165,7 +5355,8 @@
     "1775-globe:dispute",
     "1675-world:common",
     "1575-god-providence:why",
-    "1575-world:dispute"
+    "1575-world:dispute",
+    "1875-globe:common"
    ]
   },
   {
@@ -5189,7 +5380,8 @@
    ],
    "drawn_from": [
     "1775-globe:why",
-    "1675-world:why"
+    "1675-world:why",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -5255,7 +5447,8 @@
    ],
    "drawn_from": [
     "1775-globe:open",
-    "1675-water:open"
+    "1675-water:open",
+    "1875-light:common"
    ]
   },
   {
@@ -5351,7 +5544,8 @@
     }
    ],
    "drawn_from": [
-    "1675-light:common"
+    "1675-light:common",
+    "1875-light:common"
    ]
   },
   {
@@ -7115,10 +7309,20 @@
     {
      "code": "unequal-resistance",
      "label": "The new medium resists more or less, which changes the part of the determination across the surface and not the part along it"
+    },
+    {
+     "code": "slower-in-denser",
+     "label": "Light goes slower in the more refracting medium, and the change of speed bends the waves"
+    },
+    {
+     "code": "denser-attracts",
+     "label": "The denser medium attracts the particles of light and speeds them (the emission theory)"
     }
    ],
    "drawn_from": [
-    "1675-motion:common"
+    "1675-motion:common",
+    "1875-light:common",
+    "1875-light:why"
    ]
   },
   {
@@ -8644,7 +8848,9 @@
    ],
    "drawn_from": [
     "1675-elements:common",
-    "1575-elements-qualities:common"
+    "1575-elements-qualities:common",
+    "1875-earth:common",
+    "1875-elements:common"
    ]
   },
   {
@@ -8695,7 +8901,9 @@
    ],
    "drawn_from": [
     "1675-elements:common",
-    "1675-minerals:why"
+    "1675-minerals:why",
+    "1875-earth:place",
+    "1875-elements:place"
    ]
   },
   {
@@ -8728,7 +8936,8 @@
     }
    ],
    "drawn_from": [
-    "1675-elements:dispute"
+    "1675-elements:dispute",
+    "1875-elements:place"
    ]
   },
   {
@@ -8787,12 +8996,17 @@
     {
      "code": "size-figure-motion",
      "label": "The size, figure and motion of their parts"
+    },
+    {
+     "code": "atomic-weight",
+     "label": "The weight of their atoms (and the properties that go with it)"
     }
    ],
    "drawn_from": [
     "1675-elements:dispute",
     "1675-earth:dispute",
-    "1575-elements-qualities:dispute"
+    "1575-elements-qualities:dispute",
+    "1875-elements:common"
    ]
   },
   {
@@ -8967,7 +9181,8 @@
     }
    ],
    "drawn_from": [
-    "1675-fire:dispute"
+    "1675-fire:dispute",
+    "1875-fire:common"
    ]
   },
   {
@@ -9106,7 +9321,8 @@
     }
    ],
    "drawn_from": [
-    "1675-fire:open"
+    "1675-fire:open",
+    "1875-fire:common"
    ]
   },
   {
@@ -9194,11 +9410,16 @@
     {
      "code": "virtually",
      "label": "Not in their forms; only virtually, in their qualities, tempered to a mean (Thomas Aquinas)"
+    },
+    {
+     "code": "atoms-joined",
+     "label": "Yes, as their atoms, unchanged, joined into the molecules of the compound and given back whole when it is decomposed"
     }
    ],
    "drawn_from": [
     "1675-generation:dispute",
-    "1575-generation-mixture:dispute"
+    "1575-generation-mixture:dispute",
+    "1875-elements:common"
    ],
    "parent": "four-elements"
   },
@@ -9220,11 +9441,16 @@
     {
      "code": "least-parts",
      "label": "A joining of their least parts, which keep their own nature, side by side"
+    },
+    {
+     "code": "chemical-combination",
+     "label": "A chemical combination: the bodies join into a new body whose properties differ wholly from theirs, unlike a mere mixture, whose parts keep their properties and can be separated mechanically"
     }
    ],
    "drawn_from": [
     "1675-generation:dispute",
-    "1575-generation-mixture:common"
+    "1575-generation-mixture:common",
+    "1875-elements:common"
    ]
   },
   {
@@ -10388,7 +10614,8 @@
     }
    ],
    "drawn_from": [
-    "1675-magnet:common"
+    "1675-magnet:common",
+    "1875-magnet:common"
    ]
   },
   {
@@ -10412,7 +10639,8 @@
     }
    ],
    "drawn_from": [
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common"
    ]
   },
   {
@@ -10432,10 +10660,15 @@
     {
      "code": "spirits-fail",
      "label": "Crushing or age, by which its spirits fail"
+    },
+    {
+     "code": "heat",
+     "label": "Heat: warming weakens it, and red heat destroys it"
     }
    ],
    "drawn_from": [
-    "1675-magnet:dispute"
+    "1675-magnet:dispute",
+    "1875-magnet:common"
    ]
   },
   {
@@ -10457,11 +10690,20 @@
     {
      "code": "lost-agitation",
      "label": "The vapours lose their motion, and their particles come together into drops or ice"
+    },
+    {
+     "code": "expansion-cooling",
+     "label": "Rising air comes under less pressure, expands, and is cooled by its expansion"
+    },
+    {
+     "code": "mixing-currents",
+     "label": "Moist warm air mixes with colder air and cannot hold its vapour"
     }
    ],
    "drawn_from": [
     "1675-meteors:dispute",
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:common"
    ]
   },
   {
@@ -10491,11 +10733,16 @@
     {
      "code": "squeezed-exhalation",
      "label": "A dry exhalation squeezed out of a thickening cloud strikes against the clouds (Aristotle)"
+    },
+    {
+     "code": "air-shaken",
+     "label": "The lightning's passage suddenly expands and shakes the air: the crack of the electric spark on a large scale"
     }
    ],
    "drawn_from": [
     "1675-meteors:dispute",
-    "1575-meteors:dispute"
+    "1575-meteors:dispute",
+    "1875-meteors:common"
    ]
   },
   {
@@ -10635,10 +10882,15 @@
     {
      "code": "fusible-ductile",
      "label": "They melt in the fire and can be drawn out or forged under the hammer"
+    },
+    {
+     "code": "lustre-conduction",
+     "label": "Metallic lustre, opacity and weight, and good conduction of heat and electricity (with no sharp line against the non-metals)"
     }
    ],
    "drawn_from": [
-    "1675-minerals:common"
+    "1675-minerals:common",
+    "1875-earth:common"
    ]
   },
   {
@@ -10667,7 +10919,9 @@
     }
    ],
    "drawn_from": [
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:place",
+    "1875-elements:place"
    ]
   },
   {
@@ -10846,10 +11100,15 @@
     {
      "code": "created-mineral",
      "label": "A middle mineral created in the earth and waters at the beginning, whose virtue keeps and multiplies itself"
+    },
+    {
+     "code": "acid-base",
+     "label": "The compound of an acid and a base, in which a metal takes the place of the acid's hydrogen"
     }
    ],
    "drawn_from": [
-    "1675-minerals:dispute"
+    "1675-minerals:dispute",
+    "1875-earth:common"
    ]
   },
   {
@@ -11884,7 +12143,8 @@
     }
    ],
    "drawn_from": [
-    "1675-senses:common"
+    "1675-senses:common",
+    "1875-light:common"
    ]
   },
   {
@@ -11922,7 +12182,8 @@
     }
    ],
    "drawn_from": [
-    "1675-senses:common"
+    "1675-senses:common",
+    "1875-sound:common"
    ]
   },
   {
@@ -11942,7 +12203,8 @@
    ],
    "drawn_from": [
     "1675-senses:common",
-    "1575-outer-senses:common"
+    "1575-outer-senses:common",
+    "1875-sound:common"
    ]
   },
   {
@@ -12172,7 +12434,8 @@
    ],
    "drawn_from": [
     "1675-senses:dispute",
-    "1575-outer-senses:dispute"
+    "1575-outer-senses:dispute",
+    "1875-sound:common"
    ]
   },
   {
@@ -12188,7 +12451,8 @@
     }
    ],
    "drawn_from": [
-    "1675-senses:dispute"
+    "1675-senses:dispute",
+    "1875-sound:common"
    ]
   },
   {
@@ -12261,7 +12525,8 @@
     }
    ],
    "drawn_from": [
-    "1675-senses:open"
+    "1675-senses:open",
+    "1875-sound:dispute"
    ]
   },
   {
@@ -12386,12 +12651,17 @@
     {
      "code": "elemental",
      "label": "The heat of the elements, of one species with fire's, which the soul moves as its instrument"
+    },
+    {
+     "code": "oxidation",
+     "label": "A slow burning: the oxidation of the body's substance by the oxygen breathed in"
     }
    ],
    "drawn_from": [
     "1675-soul:dispute",
     "1675-body:dispute",
-    "1575-soul-vegetative:dispute"
+    "1575-soul-vegetative:dispute",
+    "1875-fire:common"
    ]
   },
   {
@@ -12965,12 +13235,17 @@
     {
      "code": "endless",
      "label": "No"
+    },
+    {
+     "code": "heat-death",
+     "label": "Physical phenomena will end when all energy has become heat spread evenly through matter"
     }
    ],
    "drawn_from": [
     "1675-world:dispute",
     "1575-god-providence:why",
-    "1575-world:dispute"
+    "1575-world:dispute",
+    "1875-energy:dispute"
    ]
   },
   {
@@ -12995,7 +13270,9 @@
    "drawn_from": [
     "1675-world:dispute",
     "1575-matter-form:common",
-    "1875-body:dispute"
+    "1875-body:dispute",
+    "1875-elements:common",
+    "1875-energy:dispute"
    ]
   },
   {
@@ -13040,10 +13317,15 @@
     {
      "code": "stages-of-perfection",
      "label": "As stages in the perfecting of the whole"
+    },
+    {
+     "code": "long-periods",
+     "label": "Long periods of time, beyond measure, matching the geological periods"
     }
    ],
    "drawn_from": [
-    "1675-world:open"
+    "1675-world:open",
+    "1875-globe:dispute"
    ],
    "parent": "world-beginning"
   },
@@ -14385,10 +14667,23 @@
     {
      "code": "hemmed-by-heat",
      "label": "Neither the heavens' motion nor the sun's rays thrown back from the earth reach it, and the heat above and below gathers and strengthens its cold"
+    },
+    {
+     "code": "warmed-from-below",
+     "label": "The air is warmed chiefly by the ground, so it is colder the farther from it"
+    },
+    {
+     "code": "thin-air-absorbs-less",
+     "label": "Thinner air absorbs less of the sun's heat"
+    },
+    {
+     "code": "rising-air-expands",
+     "label": "Air rising from the ground expands and loses its heat"
     }
    ],
    "drawn_from": [
-    "1575-meteors:common"
+    "1575-meteors:common",
+    "1875-meteors:common"
    ]
   },
   {
@@ -14568,7 +14863,8 @@
     }
    ],
    "drawn_from": [
-    "1575-outer-senses:dispute"
+    "1575-outer-senses:dispute",
+    "1875-sound:common"
    ]
   },
   {
@@ -15801,7 +16097,8 @@
     }
    ],
    "drawn_from": [
-    "1875-body:dispute"
+    "1875-body:dispute",
+    "1875-elements:dispute"
    ]
   },
   {
@@ -15854,7 +16151,8 @@
     }
    ],
    "drawn_from": [
-    "1875-gravity:dispute"
+    "1875-gravity:dispute",
+    "1875-fire:place"
    ]
   },
   {
@@ -15926,7 +16224,8 @@
     }
    ],
    "drawn_from": [
-    "1875-water:common"
+    "1875-water:common",
+    "1875-elements:common"
    ]
   },
   {
@@ -16056,10 +16355,19 @@
     {
      "code": "unknown",
      "label": "Not known"
+    },
+    {
+     "code": "meteor-fall",
+     "label": "Kept up by meteoric stones falling on the sun"
+    },
+    {
+     "code": "contraction",
+     "label": "Kept up by the continuing contraction of the sun's mass"
     }
    ],
    "drawn_from": [
-    "1875-world:dispute"
+    "1875-world:dispute",
+    "1875-energy:dispute"
    ]
   },
   {
@@ -16107,7 +16415,8 @@
     }
    ],
    "drawn_from": [
-    "1875-world:dispute"
+    "1875-world:dispute",
+    "1875-globe:dispute"
    ]
   },
   {
@@ -16181,6 +16490,1218 @@
    ],
    "drawn_from": [
     "1875-world:open"
+   ]
+  },
+  {
+   "id": "earths-nature",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "earth-kinds",
+   "wording": "What are the earths (lime, magnesia, alumina and the like)?",
+   "names": [
+    "de: Erden, alkalische Erden",
+    "en: earths, alkaline earths",
+    "fr: terres, terres alcalines"
+   ],
+   "answers": [
+    {
+     "code": "metal-oxides",
+     "label": "Oxides of metals, as Davy showed in 1807: not simple bodies"
+    }
+   ],
+   "drawn_from": [
+    "1875-earth:common"
+   ]
+  },
+  {
+   "id": "elements-decomposable",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "element-definition",
+   "wording": "May the bodies now counted as elements yet prove to be compounds?",
+   "names": [
+    "en: elementary bodies",
+    "de: einfache Stoffe",
+    "fr: corps simples"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: some may be split by stronger means, as Davy split the alkalis"
+    },
+    {
+     "code": "no",
+     "label": "No: the elements are truly simple"
+    }
+   ],
+   "drawn_from": [
+    "1875-earth:dispute",
+    "1875-earth:open",
+    "1875-elements:dispute"
+   ]
+  },
+  {
+   "id": "electric-law",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "note": "Can arise only after Coulomb's torsion balance (c. 1785).",
+   "wording": "How does the attraction or repulsion of electrified bodies change with their distance?",
+   "names": [
+    "en: Coulomb's laws",
+    "fr: lois de Coulomb",
+    "de: Coulomb'sches Gesetz",
+    "en: torsion balance"
+   ],
+   "answers": [
+    {
+     "code": "inverse-square",
+     "label": "Inversely as the square of the distance (and directly as the product of the quantities)"
+    }
+   ],
+   "drawn_from": [
+    "1875-electricity:common"
+   ]
+  },
+  {
+   "id": "galvanic-cause",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "note": "Can arise only after Galvani and Volta (1790s).",
+   "wording": "Where does the electricity of the galvanic pile come from?",
+   "names": [
+    "en: galvanism",
+    "en: voltaic pile",
+    "fr: pile de Volta",
+    "de: Berührungselektricität",
+    "de: Contacttheorie",
+    "de: chemische Theorie"
+   ],
+   "answers": [
+    {
+     "code": "metal-contact",
+     "label": "From the mere contact of two different metals (Volta)"
+    },
+    {
+     "code": "contact-with-liquid",
+     "label": "From the contact of the metals with the liquid, the more strongly the more the liquid attacks the metal"
+    },
+    {
+     "code": "chemical-action",
+     "label": "From the chemical action of the liquid on the metals"
+    }
+   ],
+   "drawn_from": [
+    "1875-electricity:dispute",
+    "1875-electricity:open"
+   ]
+  },
+  {
+   "id": "combination-cause",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "What makes bodies combine chemically?",
+   "names": [
+    "de: chemische Verwandtschaft",
+    "de: Affinität",
+    "fr: affinité",
+    "en: chemical affinity"
+   ],
+   "answers": [
+    {
+     "code": "affinity",
+     "label": "A force of chemical affinity between the bodies, acting only at the closest range and in different degrees"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "combining-proportions",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Do bodies combine with one another in any proportion, or only in fixed proportions by weight?",
+   "names": [
+    "de: Gesetz der bestimmten Verhältnisse",
+    "de: Verbindungsgewicht",
+    "en: law of definite proportions",
+    "en: law of multiple proportions",
+    "fr: proportions définies"
+   ],
+   "answers": [
+    {
+     "code": "fixed-and-multiple",
+     "label": "Only in fixed proportions by weight, and where two bodies form several compounds, in simple multiples"
+    },
+    {
+     "code": "any",
+     "label": "In any proportion"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "gas-volumes",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "matter-principles",
+   "wording": "Do equal volumes of different gases, at the same pressure and temperature, hold equal numbers of particles?",
+   "names": [
+    "de: gleiche Volumina gleich viel Molecüle",
+    "en: Avogadro's law",
+    "fr: loi d'Avogadro"
+   ],
+   "answers": [
+    {
+     "code": "equal-numbers",
+     "label": "Yes: equally many molecules, from which the relative weights of the molecules and atoms are found"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "equal-atoms",
+     "label": "For the simple gases, equally many atoms in equal volumes (Ampère's form), from which the atomic weights are the densities"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:dispute"
+   ]
+  },
+  {
+   "id": "combining-capacity",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Does each element have a fixed capacity to bind a certain number of others?",
+   "names": [
+    "de: Werthigkeit",
+    "de: Aequivalenz",
+    "en: valence",
+    "en: atomicity",
+    "fr: atomicité"
+   ],
+   "answers": [
+    {
+     "code": "valence",
+     "label": "Yes: each atom binds a fixed number of hydrogen atoms or their equivalent (one to four), its valence"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:common"
+   ]
+  },
+  {
+   "id": "combining-weights-atomic",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "matter-principles",
+   "wording": "Are the numbers by which the elements combine the relative weights of their atoms, or only proportions found by experiment?",
+   "names": [
+    "fr: équivalents",
+    "fr: poids atomiques",
+    "de: Verbindungsgewicht",
+    "de: Atomgewicht",
+    "en: combining weight",
+    "en: atomic weight"
+   ],
+   "answers": [
+    {
+     "code": "atomic-weights",
+     "label": "The relative weights of the atoms, and formulas are written in atoms"
+    },
+    {
+     "code": "equivalents",
+     "label": "Only equivalents, the proportions found by experiment, kept free of any hypothesis on atoms"
+    }
+   ],
+   "drawn_from": [
+    "1875-elements:dispute"
+   ]
+  },
+  {
+   "id": "work-measure",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "How is the work a force does reckoned?",
+   "names": [
+    "en: work",
+    "en: foot-pound",
+    "de: mechanische Arbeit",
+    "de: Arbeitsgröße",
+    "fr: travail mécanique",
+    "fr: kilogrammètre"
+   ],
+   "answers": [
+    {
+     "code": "force-times-path",
+     "label": "By the force times the distance its point of application moves in its direction, without regard to the time (the kilogrammetre, the foot-pound)"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:common"
+   ]
+  },
+  {
+   "id": "energy-conserved",
+   "theme": "method",
+   "status": "persistent",
+   "note": "Distinct from motion-conserved (Descartes's quantity of motion) and force-measure.",
+   "wording": "Does the whole store of energy, or living force, in the world stay the same through all changes?",
+   "names": [
+    "en: conservation of energy",
+    "de: Erhaltung der Kraft",
+    "de: Erhaltung der lebendigen Kraft",
+    "fr: conservation de l'énergie"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: what disappears in one form appears in another in an equivalent amount, and the total of a closed system, or of the universe, is constant"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:common"
+   ]
+  },
+  {
+   "id": "heat-work-ratio",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Is there a fixed ratio between work spent and heat produced, and between heat used up and work done?",
+   "names": [
+    "en: mechanical equivalent of heat",
+    "en: Joule's equivalent",
+    "de: mechanisches Wärmeäquivalent",
+    "fr: équivalent mécanique de la chaleur"
+   ],
+   "answers": [
+    {
+     "code": "fixed-ratio",
+     "label": "Yes: work and heat turn into each other in a constant ratio, about 424 to 425 kilogrammetres, or 772 foot-pounds Fahrenheit, to the unit of heat"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:common"
+   ]
+  },
+  {
+   "id": "heat-engine",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "note": "The second code is Carnot's 1824 account, for earlier snapshots.",
+   "wording": "What becomes of the heat that drives a steam engine or other heat engine?",
+   "names": [
+    "en: heat engine",
+    "de: Dampfmaschine",
+    "fr: machine à vapeur"
+   ],
+   "answers": [
+    {
+     "code": "part-turned-to-work",
+     "label": "Part of it disappears as heat and becomes the work the engine does; less heat comes out than went in"
+    },
+    {
+     "code": "passes-through",
+     "label": "It all passes through and comes out undiminished; the work comes from its fall in temperature"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:common"
+   ]
+  },
+  {
+   "id": "equivalence-priority",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "note": "Can arise only after 1842.",
+   "wording": "Who first established that work and heat are equivalent?",
+   "names": [
+    "en: mechanical equivalent of heat",
+    "de: Mayer",
+    "fr: Joule"
+   ],
+   "answers": [
+    {
+     "code": "mayer-first",
+     "label": "Mayer stated it first (1842); Joule's experiments established it"
+    },
+    {
+     "code": "joule",
+     "label": "Joule"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:dispute"
+   ]
+  },
+  {
+   "id": "potential-energy",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "Besides the energy of moving bodies, is there a store of energy that bodies have by their position or state?",
+   "names": [
+    "en: potential energy",
+    "en: energy of position",
+    "fr: énergie potentielle",
+    "fr: force de tension",
+    "de: Werkinhalt"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: a raised weight, a bent spring, powder, or the arrangement of a body's molecules hold energy that can become motion"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:dispute"
+   ]
+  },
+  {
+   "id": "machine-gain",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "Can a machine gain anything, or is what is gained in force lost in path or time?",
+   "names": [
+    "en: golden rule of mechanics",
+    "de: goldene Regel der Mechanik",
+    "fr: ce qu'on gagne en force on le perd en vitesse"
+   ],
+   "answers": [
+    {
+     "code": "lost-in-path",
+     "label": "What is gained in force is lost in path or time, in every machine"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:dispute"
+   ]
+  },
+  {
+   "id": "perpetual-motion",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "Is a perpetual motion possible?",
+   "names": [
+    "la: perpetuum mobile",
+    "fr: mouvement perpétuel",
+    "en: perpetual motion"
+   ],
+   "answers": [
+    {
+     "code": "only-without-resistance",
+     "label": "In theory a body such as a pendulum would move for ever; friction and the resistance of the medium stop every real one"
+    },
+    {
+     "code": "impossible",
+     "label": "No machine can keep moving, still less do work, without a supply from outside"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:dispute"
+   ]
+  },
+  {
+   "id": "energy-dissipation",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "note": "Can arise only after 1852.",
+   "wording": "Is the world's useful energy running down into evenly spread heat?",
+   "names": [
+    "en: dissipation of energy",
+    "de: Zerstreuung der Energie",
+    "fr: dégradation de l'énergie"
+   ],
+   "answers": [
+    {
+     "code": "toward-uniform-heat",
+     "label": "Yes: all energy tends to turn into heat, which tends to spread evenly, and heat cannot be turned back without loss"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:dispute"
+   ]
+  },
+  {
+   "id": "muscle-work-source",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Where does the work of an animal's muscles come from?",
+   "names": [
+    "en: animal heat",
+    "de: Muskelarbeit",
+    "fr: chaleur animale"
+   ],
+   "answers": [
+    {
+     "code": "food-oxidation",
+     "label": "From the oxidation of food in the body: part of the heat or motion it sets free becomes the work of the muscles"
+    }
+   ],
+   "drawn_from": [
+    "1875-energy:dispute"
+   ]
+  },
+  {
+   "id": "agents-unity",
+   "theme": "method",
+   "status": "persistent",
+   "parent": "forces-unity",
+   "wording": "Are heat, light, electricity and magnetism, leaving gravity aside, at bottom one agent or one kind of motion?",
+   "names": [
+    "fr: modes d'une même cause",
+    "de: mechanische Natur der Elektricität",
+    "en: correlation of the physical forces",
+    "en: forms of energy"
+   ],
+   "answers": [
+    {
+     "code": "one-agent",
+     "label": "Yes: modes of one cause, one motion or one energy, turning into one another"
+    },
+    {
+     "code": "distinct",
+     "label": "No: distinct agents or fluids"
+    }
+   ],
+   "coding": "For texts that unify the imponderable agents (often through the mechanical theory of heat or the conservation of energy) without saying whether gravity is among them. A text that includes gravity is coded on forces-unity.",
+   "drawn_from": [
+    "1875-energy:dispute",
+    "1875-fire:place",
+    "1875-magnet:why"
+   ]
+  },
+  {
+   "id": "latent-heat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "note": "Can arise only after Black's latent heat (c. 1760).",
+   "wording": "When a body melts or boils, what becomes of the heat it takes in without growing warmer?",
+   "names": [
+    "fr: chaleur latente",
+    "de: gebundene Wärme",
+    "de: latente Wärme",
+    "de: Schmelzwärme",
+    "en: latent heat"
+   ],
+   "answers": [
+    {
+     "code": "internal-work",
+     "label": "It is spent as work, moving the molecules apart against their attraction"
+    },
+    {
+     "code": "bound-caloric",
+     "label": "It stays in the body, bound and hidden, as heat-matter"
+    }
+   ],
+   "drawn_from": [
+    "1875-fire:common"
+   ]
+  },
+  {
+   "id": "radiant-heat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Is the heat a hot body sends out through empty space the same kind of thing as light?",
+   "names": [
+    "fr: chaleur rayonnante",
+    "fr: rayons calorifiques",
+    "de: strahlende Wärme",
+    "de: dunkle Wärmestrahlen",
+    "en: radiant heat"
+   ],
+   "answers": [
+    {
+     "code": "same-kind",
+     "label": "Yes: both are waves in the ether, differing only in wavelength and in their effect on the eye"
+    },
+    {
+     "code": "distinct",
+     "label": "No: the sun sends rays of heat distinct from its rays of light, which can be separated from them"
+    }
+   ],
+   "drawn_from": [
+    "1875-fire:dispute"
+   ]
+  },
+  {
+   "id": "absolute-zero",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Is there a lowest possible temperature, at which a body would have no heat at all?",
+   "names": [
+    "de: absoluter Nullpunkt",
+    "en: absolute zero"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: about 273° below the melting point of ice, where the motion of the molecules would cease"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-fire:open"
+   ]
+  },
+  {
+   "id": "chemical-heat",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "heat-sources",
+   "wording": "Why does chemical combination give out heat?",
+   "answers": [
+    {
+     "code": "atom-impacts",
+     "label": "The motion of the combining atoms is stopped as they meet, as a falling body grows warm when it strikes"
+    }
+   ],
+   "drawn_from": [
+    "1875-fire:open"
+   ]
+  },
+  {
+   "id": "geology-change-rate",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Were the past changes of the earth's crust brought about by the causes still at work, acting slowly, or by sudden revolutions of a force no longer seen?",
+   "names": [
+    "en: uniformity, present causes",
+    "de: allmähliche Entwicklung",
+    "fr: causes actuelles, révolutions du globe"
+   ],
+   "answers": [
+    {
+     "code": "present-causes",
+     "label": "By the causes still at work (rain, rivers, sea, volcanoes, slow rising and sinking), acting through long ages"
+    },
+    {
+     "code": "revolutions",
+     "label": "By sudden revolutions, with forces greater than any now acting"
+    },
+    {
+     "code": "both",
+     "label": "By both: the present causes, and sudden upheavals at several ages"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute"
+   ]
+  },
+  {
+   "id": "species-succession",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Were the living things of each geological period destroyed all at once and replaced by a new set?",
+   "names": [
+    "en: succession of life",
+    "de: Aufeinanderfolge der Pflanzen- und Thierwelt",
+    "fr: renouvellement des espèces"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: species died out and new ones came in little by little, some passing from one period to the next"
+    },
+    {
+     "code": "yes",
+     "label": "Yes: each revolution destroyed the living world and a new one followed"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:common"
+   ]
+  },
+  {
+   "id": "species-origin",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How did the new species of each period come to be?",
+   "names": [
+    "en: origin of species",
+    "de: Entstehung der Arten, Artbegriff",
+    "fr: origine des espèces"
+   ],
+   "answers": [
+    {
+     "code": "successive-creations",
+     "label": "By successive creations, each higher in the scale of beings"
+    },
+    {
+     "code": "descent",
+     "label": "By descent with change from earlier species"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute",
+    "1875-globe:open"
+   ]
+  },
+  {
+   "id": "erratic-blocks",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What carried the erratic blocks far from the rock they came from?",
+   "names": [
+    "en: erratic blocks, boulders, drift",
+    "de: erratische Blöcke, Findlinge",
+    "fr: blocs erratiques"
+   ],
+   "answers": [
+    {
+     "code": "water-currents",
+     "label": "Strong currents of water"
+    },
+    {
+     "code": "ice",
+     "label": "Ice: glaciers, or icebergs dropping them on a sea floor later raised"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute"
+   ]
+  },
+  {
+   "id": "coal-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "What is coal made from?",
+   "names": [
+    "en: coal, coal measures",
+    "de: Steinkohle",
+    "fr: houille"
+   ],
+   "answers": [
+    {
+     "code": "land-plants",
+     "label": "Land plants that grew where the coal lies or near it, changed as peat is"
+    },
+    {
+     "code": "sea-weed",
+     "label": "Sea-weed"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:common"
+   ]
+  },
+  {
+   "id": "man-antiquity",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Did man live alongside the extinct animals of the diluvial age?",
+   "names": [
+    "en: antiquity of man",
+    "de: Alter des Menschengeschlechts",
+    "fr: homme fossile"
+   ],
+   "answers": [
+    {
+     "code": "with-extinct-animals",
+     "label": "Yes: human remains and tools lie with the bones of the mammoth and other extinct animals"
+    },
+    {
+     "code": "later",
+     "label": "No: man came after the extinct animals"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:common"
+   ]
+  },
+  {
+   "id": "granite-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Were granite and the other unstratified rocks formed from a melt or laid down from water?",
+   "names": [
+    "en: igneous rocks, Plutonism and Neptunism",
+    "de: Eruptivgesteine, Plutonismus, Neptunismus",
+    "fr: roches ignées, plutoniques"
+   ],
+   "answers": [
+    {
+     "code": "from-melt",
+     "label": "From a melt: igneous or plutonic rocks, come from the molten interior"
+    },
+    {
+     "code": "from-water",
+     "label": "From water: crystallised or laid down from solution"
+    }
+   ],
+   "drawn_from": [
+    "1875-globe:dispute"
+   ]
+  },
+  {
+   "id": "light-water-speed",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "parent": "light-nature",
+   "wording": "Does light go faster or slower in water than in air?",
+   "names": [
+    "en: velocity of light",
+    "de: Geschwindigkeit des Lichtes",
+    "fr: vitesse de la lumière"
+   ],
+   "answers": [
+    {
+     "code": "slower",
+     "label": "Slower in water, as Foucault measured"
+    },
+    {
+     "code": "faster",
+     "label": "Faster in water, as the emission theory requires"
+    }
+   ],
+   "drawn_from": [
+    "1875-light:common"
+   ]
+  },
+  {
+   "id": "aether-evidence",
+   "theme": "light-and-fire",
+   "status": "local",
+   "parent": "heavens-medium",
+   "wording": "Is there evidence for the luminiferous aether apart from the phenomena of light it explains?",
+   "names": [
+    "en: luminiferous ether",
+    "de: Aether",
+    "fr: éther"
+   ],
+   "answers": [
+    {
+     "code": "assumed",
+     "label": "No independent evidence: it is assumed because it connects and explains the phenomena"
+    },
+    {
+     "code": "encke-comet",
+     "label": "Yes: the retardation of Encke's comet"
+    }
+   ],
+   "drawn_from": [
+    "1875-light:open"
+   ]
+  },
+  {
+   "id": "light-transverse",
+   "theme": "light-and-fire",
+   "status": "local",
+   "parent": "light-nature",
+   "wording": "Do the vibrations of light go along the ray, as in sound, or across it?",
+   "names": [
+    "en: transversal vibrations",
+    "de: Transversalschwingungen"
+   ],
+   "answers": [
+    {
+     "code": "across",
+     "label": "Across the ray, as polarisation shows"
+    },
+    {
+     "code": "along",
+     "label": "Along the ray, as in sound"
+    }
+   ],
+   "drawn_from": [
+    "1875-light:common"
+   ]
+  },
+  {
+   "id": "polarisation-plane",
+   "theme": "light-and-fire",
+   "status": "local",
+   "parent": "light-transverse",
+   "wording": "In polarised light, does the aether vibrate in the plane of polarisation or across it?",
+   "names": [
+    "en: plane of polarisation",
+    "de: Polarisationsebene"
+   ],
+   "answers": [
+    {
+     "code": "in-plane",
+     "label": "In the plane of polarisation"
+    },
+    {
+     "code": "across-plane",
+     "label": "Perpendicular to the plane of polarisation (Fresnel)"
+    }
+   ],
+   "drawn_from": [
+    "1875-light:dispute"
+   ]
+  },
+  {
+   "id": "spectrum-rays",
+   "theme": "light-and-fire",
+   "status": "persistent",
+   "wording": "Are the luminous, heating and chemical rays of the spectrum one kind of ray differing in refrangibility, or distinct kinds?",
+   "names": [
+    "en: actinic rays",
+    "fr: rayons calorifiques",
+    "fr: rayons chimiques",
+    "de: chemische Strahlen",
+    "de: Wärmestrahlen"
+   ],
+   "answers": [
+    {
+     "code": "one-kind",
+     "label": "One kind: they differ only in refrangibility, that is in wave length"
+    },
+    {
+     "code": "three-kinds",
+     "label": "Three distinct orders of rays, luminous, heating and chemical"
+    }
+   ],
+   "drawn_from": [
+    "1875-light:dispute"
+   ]
+  },
+  {
+   "id": "dark-lines",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "What makes the dark lines in the spectrum of the sun?",
+   "names": [
+    "en: Fraunhofer's lines",
+    "de: Frauenhofer'sche Linien",
+    "fr: raies du spectre",
+    "en: telluric lines"
+   ],
+   "answers": [
+    {
+     "code": "solar-atmosphere",
+     "label": "The sun's own glowing atmosphere, which absorbs the rays its vapours emit"
+    },
+    {
+     "code": "solar-and-terrestrial",
+     "label": "Mostly the sun's atmosphere, some of them the earth's"
+    }
+   ],
+   "drawn_from": [
+    "1875-light:common"
+   ]
+  },
+  {
+   "id": "variation-cause",
+   "theme": "electricity-and-magnet",
+   "status": "local",
+   "parent": "magnet-variation",
+   "wording": "What makes the needle's declination change, through the day and over the years?",
+   "names": [
+    "en: diurnal variation",
+    "en: secular variation",
+    "de: tägliche Variationen",
+    "fr: variations diurnes"
+   ],
+   "answers": [
+    {
+     "code": "unknown",
+     "label": "Unknown"
+    },
+    {
+     "code": "sun-heat",
+     "label": "The sun's heat, which weakens the earth's magnetism unequally as it warms one part of the earth after another"
+    }
+   ],
+   "drawn_from": [
+    "1875-magnet:open"
+   ]
+  },
+  {
+   "id": "cloud-particles",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "cloud-nature",
+   "wording": "Are the particles of fog and cloud hollow vesicles or solid droplets?",
+   "names": [
+    "de: Dunstbläschen",
+    "en: vesicles, vesicular vapour",
+    "fr: vésicules"
+   ],
+   "answers": [
+    {
+     "code": "vesicles",
+     "label": "Hollow vesicles, little bubbles of water filled with air (Saussure)"
+    },
+    {
+     "code": "droplets",
+     "label": "Solid droplets of water, too small to fall, held up by rising air"
+    }
+   ],
+   "drawn_from": [
+    "1875-meteors:dispute"
+   ]
+  },
+  {
+   "id": "trade-winds-cause",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "winds-cause",
+   "wording": "Why do the trade winds blow from the north-east and the south-east?",
+   "names": [
+    "de: Passatwinde",
+    "en: trade winds",
+    "fr: vents alizés"
+   ],
+   "answers": [
+    {
+     "code": "heat-and-rotation",
+     "label": "Air heated at the equator rises, colder air flows in from the poles, and the earth's rotation turns it westward (Halley, Hadley)"
+    }
+   ],
+   "drawn_from": [
+    "1875-meteors:common"
+   ]
+  },
+  {
+   "id": "barometer-weather",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "weather-signs",
+   "wording": "Does the barometer foretell the weather?",
+   "names": [
+    "de: Wetterglas",
+    "en: weather glass",
+    "fr: baromètre, beau temps, pluie"
+   ],
+   "answers": [
+    {
+     "code": "general-guide",
+     "label": "As a general guide: high for fair, low for rain or wind, and its rise or fall more than its height, though pressure and weather are not strictly bound together"
+    },
+    {
+     "code": "no",
+     "label": "No: it measures only the weight of the air"
+    }
+   ],
+   "drawn_from": [
+    "1875-meteors:common"
+   ]
+  },
+  {
+   "id": "sound-vacuum",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Can sound pass through a space empty of air?",
+   "names": [
+    "en: sound in vacuo",
+    "de: Schall im luftleeren Raume",
+    "fr: le son dans le vide"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: sound needs a ponderable medium, and the bell under an exhausted receiver falls silent"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:common"
+   ]
+  },
+  {
+   "id": "sound-speed-same",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Do all sounds, loud and soft, high and low, travel at the same speed?",
+   "names": [
+    "en: velocity of sound",
+    "de: Fortpflanzungsgeschwindigkeit des Schalles",
+    "fr: vitesse du son"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: every sound crosses the same distance in the same time"
+    },
+    {
+     "code": "violent-faster",
+     "label": "Ordinary sounds do, but very violent sounds, such as an explosion, travel faster"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:dispute"
+   ]
+  },
+  {
+   "id": "sound-speed-heat",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Why is the speed of sound in air greater than the reckoning from the air's elasticity and density alone gives?",
+   "names": [
+    "en: Laplace's correction",
+    "de: Wärmeentwicklung bei der Verdichtung",
+    "fr: correction de Laplace"
+   ],
+   "answers": [
+    {
+     "code": "heat-of-compression",
+     "label": "The heat set free in each compressed part of the wave raises its elasticity, so the sound goes faster than Newton's formula gives"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:common"
+   ]
+  },
+  {
+   "id": "sound-in-water",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Does sound travel through water and solid bodies?",
+   "names": [
+    "en: sound in liquids and solids",
+    "de: Schall in Flüssigkeiten und festen Körpern",
+    "fr: propagation du son dans les liquides et les solides"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, and faster than through air"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:common"
+   ]
+  },
+  {
+   "id": "sound-interference",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Can two sounds together make silence?",
+   "names": [
+    "en: interference of sound",
+    "de: Interferenz des Schalles",
+    "fr: interférence des ondes sonores"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: where the condensation of one wave meets the rarefaction of the other they destroy each other"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:common"
+   ]
+  },
+  {
+   "id": "timbre-cause",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "What makes the same note sound different on two instruments?",
+   "names": [
+    "en: quality, timbre",
+    "de: Klangfarbe",
+    "fr: timbre"
+   ],
+   "answers": [
+    {
+     "code": "overtones",
+     "label": "The higher partial tones that sound with the fundamental, differing in number and strength"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:common"
+   ]
+  },
+  {
+   "id": "consonance-cause",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Why do some pairs of notes sound well together and others not?",
+   "names": [
+    "en: consonance and dissonance",
+    "de: Consonanz und Dissonanz",
+    "fr: accords consonants"
+   ],
+   "answers": [
+    {
+     "code": "simple-ratios",
+     "label": "Because their numbers of vibrations stand in simple ratios"
+    },
+    {
+     "code": "coinciding-vibrations",
+     "label": "Because their vibrations often coincide, and the more often the purer the consonance"
+    },
+    {
+     "code": "few-beats",
+     "label": "Because they and their overtones make no beats, or too few or too many to be harsh"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:dispute"
+   ]
+  },
+  {
+   "id": "sound-doppler",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Does a sounding body moving towards or away from the hearer change the pitch heard?",
+   "names": [
+    "en: Doppler's principle",
+    "de: Doppler'sches Princip",
+    "fr: principe de Doppler"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: higher as it approaches, lower as it recedes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:common"
+   ]
+  },
+  {
+   "id": "hearing-fibres",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "How does the ear tell one pitch from another?",
+   "names": [
+    "en: Corti's organ",
+    "de: Corti'sche Fasern",
+    "fr: organe de Corti"
+   ],
+   "answers": [
+    {
+     "code": "tuned-fibres",
+     "label": "Fibres in the inner ear, each tuned to its own note, are set vibrating by that note alone"
+    }
+   ],
+   "drawn_from": [
+    "1875-sound:open"
    ]
   }
  ]
