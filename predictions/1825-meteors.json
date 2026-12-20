@@ -1,0 +1,656 @@
+{
+ "entry": "1825-meteors",
+ "made": {
+  "date": "2026-12-19",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md (claiming, predictions)",
+  "data/questions.json (meteor questions)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1875-meteors.json, claims/1775-meteors.json and proposals/1875-meteors.json (question ids and codes)",
+  "PR 123 and 124 descriptions (Playfair has no optics or electricity)",
+  "predictions/1825-earth.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional physics courses, although only Fischer and Playfair are read now.",
+ "predictions": [
+  {
+   "question": "rainbow",
+   "text": "De",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.9,
+   "why": "Newton's account of the bow in drops is standard in every optics or meteorology chapter by 1825"
+  },
+  {
+   "question": "snow-nature",
+   "text": "De",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour frozen in crystals"
+  },
+  {
+   "question": "rain-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles run together into drops too heavy to float"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "De",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "a cloud is a fog seen from below"
+  },
+  {
+   "question": "dew-falls",
+   "text": "De",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.7,
+   "why": "Wells's Essay on Dew (1814) made dew form on bodies cooled by radiation; Playfair (Edinburgh) and Fischer may cite it or keep the older account"
+  },
+  {
+   "question": "meteor-slime",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "long dropped"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "prodigies dropped; meteoric stones may appear instead"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "De",
+   "stance": "holds",
+   "answer": "heat-and-motion",
+   "p": 0.45,
+   "why": "evaporation by heat, with Dalton's independent vapour atmosphere"
+  },
+  {
+   "question": "rainbow",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.9,
+   "why": "Newton's account of the bow in drops is standard in every optics or meteorology chapter by 1825"
+  },
+  {
+   "question": "snow-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour frozen in crystals"
+  },
+  {
+   "question": "rain-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles run together into drops too heavy to float"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "a cloud is a fog seen from below"
+  },
+  {
+   "question": "dew-falls",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.7,
+   "why": "Wells's Essay on Dew (1814) made dew form on bodies cooled by radiation; Playfair (Edinburgh) and Fischer may cite it or keep the older account"
+  },
+  {
+   "question": "meteor-slime",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "long dropped"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "prodigies dropped; meteoric stones may appear instead"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "heat-and-motion",
+   "p": 0.45,
+   "why": "evaporation by heat, with Dalton's independent vapour atmosphere"
+  },
+  {
+   "question": "rainbow",
+   "text": "F",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.9,
+   "why": "Newton's account of the bow in drops is standard in every optics or meteorology chapter by 1825"
+  },
+  {
+   "question": "snow-nature",
+   "text": "F",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour frozen in crystals"
+  },
+  {
+   "question": "rain-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles run together into drops too heavy to float"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "F",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "a cloud is a fog seen from below"
+  },
+  {
+   "question": "dew-falls",
+   "text": "F",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.55,
+   "why": "Wells's Essay on Dew (1814) made dew form on bodies cooled by radiation; Playfair (Edinburgh) and Fischer may cite it or keep the older account"
+  },
+  {
+   "question": "meteor-slime",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "long dropped"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "prodigies dropped; meteoric stones may appear instead"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "F",
+   "stance": "holds",
+   "answer": "heat-and-motion",
+   "p": 0.45,
+   "why": "evaporation by heat, with Dalton's independent vapour atmosphere"
+  },
+  {
+   "question": "rainbow",
+   "text": "P",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.9,
+   "why": "Newton's account of the bow in drops is standard in every optics or meteorology chapter by 1825"
+  },
+  {
+   "question": "snow-nature",
+   "text": "P",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "snow as vapour frozen in crystals"
+  },
+  {
+   "question": "rain-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "drops-join",
+   "p": 0.6,
+   "why": "cloud particles run together into drops too heavy to float"
+  },
+  {
+   "question": "cloud-nature",
+   "text": "P",
+   "stance": "holds",
+   "answer": "raised-fog",
+   "p": 0.75,
+   "why": "a cloud is a fog seen from below"
+  },
+  {
+   "question": "dew-falls",
+   "text": "P",
+   "stance": "holds",
+   "answer": "forms-in-place",
+   "p": 0.55,
+   "why": "Wells's Essay on Dew (1814) made dew form on bodies cooled by radiation; Playfair (Edinburgh) and Fischer may cite it or keep the older account"
+  },
+  {
+   "question": "meteor-slime",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "long dropped"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "prodigies dropped; meteoric stones may appear instead"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "P",
+   "stance": "holds",
+   "answer": "heat-and-motion",
+   "p": 0.45,
+   "why": "evaporation by heat, with Dalton's independent vapour atmosphere"
+  },
+  {
+   "question": "lightning",
+   "text": "De",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.95,
+   "why": "Franklin's identity of lightning and electricity is in every course"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "De",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.9,
+   "why": "conductors with points"
+  },
+  {
+   "question": "thunder-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "air-shaken",
+   "p": 0.6,
+   "why": "the noise of the spark on a large scale"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.55,
+   "why": "the northern light as electric light in thin air, often tied to magnetism"
+  },
+  {
+   "question": "hail-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "electric",
+   "p": 0.4,
+   "why": "Volta's electric theory of hail (1806) was current"
+  },
+  {
+   "question": "winds-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.8,
+   "why": "unequal warming of the air"
+  },
+  {
+   "question": "trade-winds-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "heat-and-rotation",
+   "p": 0.75,
+   "why": "Hadley's account"
+  },
+  {
+   "question": "barometer-weather",
+   "text": "De",
+   "stance": "holds",
+   "answer": "general-guide",
+   "p": 0.65,
+   "why": "the barometer as a rough guide to weather"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "De",
+   "stance": "holds",
+   "answer": "meteoric-stones",
+   "p": 0.5,
+   "why": "Chladni and the l'Aigle fall (1803) made meteoric stones accepted"
+  },
+  {
+   "question": "cloud-particles",
+   "text": "De",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.6,
+   "why": "Saussure's vesicular vapour"
+  },
+  {
+   "question": "lightning",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.95,
+   "why": "Franklin's identity of lightning and electricity is in every course"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.9,
+   "why": "conductors with points"
+  },
+  {
+   "question": "thunder-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "air-shaken",
+   "p": 0.6,
+   "why": "the noise of the spark on a large scale"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.55,
+   "why": "the northern light as electric light in thin air, often tied to magnetism"
+  },
+  {
+   "question": "hail-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "electric",
+   "p": 0.4,
+   "why": "Volta's electric theory of hail (1806) was current"
+  },
+  {
+   "question": "winds-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.8,
+   "why": "unequal warming of the air"
+  },
+  {
+   "question": "trade-winds-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "heat-and-rotation",
+   "p": 0.75,
+   "why": "Hadley's account"
+  },
+  {
+   "question": "barometer-weather",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "general-guide",
+   "p": 0.65,
+   "why": "the barometer as a rough guide to weather"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "meteoric-stones",
+   "p": 0.5,
+   "why": "Chladni and the l'Aigle fall (1803) made meteoric stones accepted"
+  },
+  {
+   "question": "cloud-particles",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.6,
+   "why": "Saussure's vesicular vapour"
+  },
+  {
+   "question": "lightning",
+   "text": "F",
+   "stance": "holds",
+   "answer": "electricity",
+   "p": 0.9,
+   "why": "in the electricity section"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "F",
+   "stance": "holds",
+   "answer": "pointed-rods",
+   "p": 0.8,
+   "why": "in the electricity section"
+  },
+  {
+   "question": "thunder-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "the noise may not be explained"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "physical earth-description left out (preface)"
+  },
+  {
+   "question": "hail-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "meteorology outside the course"
+  },
+  {
+   "question": "winds-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.5,
+   "why": "a remark in the gases section on warmed air rising"
+  },
+  {
+   "question": "trade-winds-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "physical earth-description left out"
+  },
+  {
+   "question": "barometer-weather",
+   "text": "F",
+   "stance": "holds",
+   "answer": "general-guide",
+   "p": 0.55,
+   "why": "in the barometer chapter"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "left to astronomy or earth-description"
+  },
+  {
+   "question": "cloud-particles",
+   "text": "F",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.5,
+   "why": "German texts kept Saussure's vesicles"
+  },
+  {
+   "question": "waterspout-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "meteorology left out"
+  },
+  {
+   "question": "halo-cause",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "perhaps a remark in the light section"
+  },
+  {
+   "question": "meteors-electric",
+   "text": "F",
+   "stance": "holds",
+   "answer": "thunderstorms",
+   "p": 0.5,
+   "why": "atmospheric electricity in the electricity section"
+  },
+  {
+   "question": "lightning",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "Playfair's printed volumes have no electricity (found in PR 124)"
+  },
+  {
+   "question": "lightning-protection",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "no electricity"
+  },
+  {
+   "question": "thunder-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "no electricity; sound section may mention thunder's echo"
+  },
+  {
+   "question": "aurora-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "no electricity or magnetism"
+  },
+  {
+   "question": "hail-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "frozen-drops",
+   "p": 0.4,
+   "why": "pneumatics on rain may mention hail"
+  },
+  {
+   "question": "winds-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.8,
+   "why": "pneumatics: wind from unequal heat"
+  },
+  {
+   "question": "trade-winds-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "heat-and-rotation",
+   "p": 0.75,
+   "why": "Hadley's account, a British standard"
+  },
+  {
+   "question": "barometer-weather",
+   "text": "P",
+   "stance": "holds",
+   "answer": "general-guide",
+   "p": 0.6,
+   "why": "pneumatics on the barometer"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "perhaps in astronomy as shooting stars, but probably not"
+  },
+  {
+   "question": "cloud-particles",
+   "text": "P",
+   "stance": "holds",
+   "answer": "vesicles",
+   "p": 0.4,
+   "why": "Hutton and Saussure"
+  },
+  {
+   "question": "cloud-condensation",
+   "text": "P",
+   "stance": "holds",
+   "answer": "mixing-currents",
+   "p": 0.6,
+   "why": "Hutton's theory of rain: mixed saturated airs deposit water"
+  },
+  {
+   "question": "middle-region-cold",
+   "text": "P",
+   "stance": "holds",
+   "answer": "warmed-from-below",
+   "p": 0.5,
+   "why": "Leslie and Playfair: air warmed from the ground, colder above"
+  },
+  {
+   "question": "waterspout-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "perhaps under whirlwinds"
+  },
+  {
+   "question": "halo-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "no optics in the printed volumes (PR 123)"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Fischer has no section of its own on meteorology; what he says on dew, rain and lightning is scattered through heat, gases, electricity and light",
+   "p": 0.75
+  },
+  {
+   "text": "Playfair's pneumatics treats the moisture of the air, wind and rain as a section of its own",
+   "p": 0.8
+  },
+  {
+   "text": "Playfair gives Hutton's theory of rain (mixing of airs at different heats)",
+   "p": 0.6
+  },
+  {
+   "text": "Neither text explains meteors as exhalations of the earth",
+   "p": 0.9
+  },
+  {
+   "text": "Fischer names hygrometers (Saussure's hair or de Luc's whalebone) in the vapour chapter",
+   "p": 0.7
+  }
+ ]
+}
