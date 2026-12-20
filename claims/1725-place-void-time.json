@@ -1,0 +1,1200 @@
+{
+  "schema": "hos-claims/1",
+  "entry": {
+    "id": "1725-place-void-time",
+    "snapshot": "1725",
+    "topic": "place-void-time",
+    "title": "Divisibility, place, void and time",
+    "site": {
+      "page": "c-1725",
+      "view": "#place-void-time"
+    },
+    "published": null,
+    "encoded": {
+      "date": "2026-12-20",
+      "by": "GPT-6 (ChatGPT)",
+      "from": "reading the assigned passages in the two uploaded primary-source scans; the other two regional courses are deferred"
+    },
+    "verification": {
+      "status": "unverified",
+      "by": null,
+      "date": null
+    },
+    "rests_on": {
+      "date": "2026-12-20",
+      "by": "GPT-6 (ChatGPT)"
+    },
+    "coverage": "Provisional first pass from two of the four selected 1725 courses: Pourchot, Institutiones philosophicae (Lyon 1733), Physics I, sect. IV, ch. I (pp. 251-260), ch. IV (p. 268), and ch. V (pp. 269-270); and Rohault, System of Natural Philosophy (London 1723), Part I, ch. VIII-IX (pp. 27-37) and ch. XII (pp. 57-78). The pages cited were read from the uploaded page images. Wolff and Aler have not yet been read; their positions are coded not_found, not inferred. The earlier unrelated passages and front matter of these two books had already been inspected for the previous topic before this topic's predictions were written; that limitation is disclosed in the prediction file. Clarke's notes are distinguished from Rohault's main text where their separate contribution is identifiable.",
+    "built_with": "GPT-6 (ChatGPT)",
+    "quote_check": {
+      "date": "2026-12-20",
+      "by": "GPT-6 (ChatGPT) (same session; not independent)",
+      "result": "Every quotation in this file was transcribed from the page image in the supplied scan. Translations from Latin and readings of English are in the same session; no independent second reader has checked them."
+    }
+  },
+  "texts": {
+    "Po": {
+      "text": "pourchot-institutiones-1733",
+      "parts": "Edme Pourchot, Institutiones philosophicae, 4th ed. (Lyon, 1733): Physics, Part I, sect. IV, ch. I, De Magnitudine & Divisibilitate Corporis naturalis, pp. 251-260; ch. IV, De Tempore, p. 268; ch. V, De Loco, pp. 269-270. Supplied scan b30408064; page images inspected."
+    },
+    "W": {
+      "text": "wolff-physik-1725",
+      "parts": "Not yet read. Snapshot assignment: Physik I.1 (the essence and nature of bodies), to be checked."
+    },
+    "A": {
+      "text": "aler-physica-1715",
+      "parts": "Not yet read. Snapshot assignment: Physica universalis, tract. III, disp. III-IV (the infinite; place, void and time), to be checked."
+    },
+    "RC": {
+      "text": "rohault-clarke-1723",
+      "parts": "Jacques Rohault, System of Natural Philosophy, trans. John Clarke, illustrated with Samuel Clarke's notes (London, 1723), Part I, ch. VIII, pp. 27-30; ch. IX, pp. 31-37; ch. XII, pp. 57-78. Supplied scan b30535529_0001; page images inspected. The Newtonian/Clarke additions are not attributed to Rohault unless distinguished as such."
+    }
+  },
+  "placement": [
+    {
+      "text": "Po",
+      "where": "Physics, Part I, sect. IV, on the simple properties of natural body: ch. I treats magnitude and divisibility; ch. IV treats time; ch. V treats place. These subjects follow the account of the principles and nature of natural bodies and precede the treatment of motion.",
+      "cites": [
+        {
+          "page": "251",
+          "url": "https://archive.org/details/b30408064/page/n277/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV"
+        },
+        {
+          "page": "268",
+          "url": "https://archive.org/details/b30408064/page/n294/mode/1up",
+          "read_from": "image",
+          "section": "ch. IV"
+        },
+        {
+          "page": "269",
+          "url": "https://archive.org/details/b30408064/page/n295/mode/1up",
+          "read_from": "image",
+          "section": "ch. V"
+        }
+      ]
+    },
+    {
+      "text": "RC",
+      "where": "Part I, ch. VIII draws corollaries from the Cartesian essence of matter (vacuum, place and the indefinite world); ch. IX treats divisibility; ch. XII, after the chapters on motion, treats motions attributed to the fear of a vacuum, including pumps, siphons, bellows and respiration.",
+      "cites": [
+        {
+          "page": "27",
+          "url": "https://archive.org/details/b30535529_0001/page/n69/mode/1up",
+          "read_from": "image",
+          "section": "ch. VIII"
+        },
+        {
+          "page": "31",
+          "url": "https://archive.org/details/b30535529_0001/page/n73/mode/1up",
+          "read_from": "image",
+          "section": "ch. IX"
+        },
+        {
+          "page": "57",
+          "url": "https://archive.org/details/b30535529_0001/page/n99/mode/1up",
+          "read_from": "image",
+          "section": "ch. XII"
+        },
+        {
+          "page": "78",
+          "url": "https://archive.org/details/b30535529_0001/page/n120/mode/1up",
+          "read_from": "image",
+          "section": "ch. XII"
+        }
+      ]
+    },
+    {
+      "text": "W",
+      "where": "Not read. The snapshot assigns Physik I.1; the companion works are not included in this first pass."
+    },
+    {
+      "text": "A",
+      "where": "Not read. The snapshot assigns Physica universalis, tract. III, disputations III-IV."
+    }
+  ],
+  "claims": [
+    {
+      "id": "1725-place-void-time-001",
+      "question": "divisibility",
+      "text": "Po",
+      "stance": "holds",
+      "part": "common",
+      "statement": "Matter is divisible indefinitely (in indefinitum), but Pourchot distinguishes this from division in infinitum: human reason cannot assign a final limit, yet that does not establish an actually infinite division.",
+      "answer": "without-end",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "distinguishes finite, infinite and indefinite"
+        },
+        {
+          "kind": "refutation",
+          "detail": "answers Epicurean arguments for atoms and Peripatetic objections"
+        }
+      ],
+      "cites": [
+        {
+          "page": "251",
+          "url": "https://archive.org/details/b30408064/page/n277/mode/1up",
+          "read_from": "image",
+          "section": "Physica I, sect. IV, ch. I"
+        },
+        {
+          "page": "260",
+          "url": "https://archive.org/details/b30408064/page/n286/mode/1up",
+          "read_from": "image",
+          "section": "propositio: Materia in indefinitum divisibilis est dicenda"
+        }
+      ],
+      "quote": {
+        "lang": "la",
+        "orig": "Materia in indefinitum divisibilis est dicenda",
+        "from_image": true,
+        "tr": "Matter must be said to be divisible indefinitely."
+      },
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "matter-and-form",
+          "kind": "premise",
+          "detail": "the natural body is treated as an extended substance whose magnitude can be divided",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-002",
+      "question": "divisibility",
+      "text": "RC",
+      "stance": "holds",
+      "part": "common",
+      "statement": "Matter is divisible without end: any portion of extension can be divided at any point that can be assigned, and a finite number of parts cannot be set as its ultimate limit.",
+      "answer": "without-end",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "mathematics",
+          "detail": "geometrical arguments from indefinitely assignable points and the incommensurable side and diagonal of a square"
+        }
+      ],
+      "cites": [
+        {
+          "page": "31",
+          "url": "https://archive.org/details/b30535529_0001/page/n73/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        },
+        {
+          "page": "32",
+          "url": "https://archive.org/details/b30535529_0001/page/n74/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        },
+        {
+          "page": "33",
+          "url": "https://archive.org/details/b30535529_0001/page/n75/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "it is divisible in all the Points that can be assigned",
+        "from_image": true
+      },
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "extension-alone",
+          "kind": "premise",
+          "detail": "matter is extension, so the divisibility of extension is the divisibility of matter",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-003",
+      "question": "divisibility",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-004",
+      "question": "divisibility",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-005",
+      "question": "indivisibles-real",
+      "text": "Po",
+      "stance": "rejects",
+      "part": "dispute",
+      "statement": "The natural continuum is not composed of real, unextended physical points or atoms. A mathematical point may be conceived as a limit, but it does not compose an extended body; physical division concerns extended parts.",
+      "answer": "no",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "mathematics",
+          "detail": "distinguishes mathematical or virtual points from physical parts"
+        },
+        {
+          "kind": "refutation",
+          "detail": "denies that a physical continuum is made by adding unextended points"
+        }
+      ],
+      "cites": [
+        {
+          "page": "253",
+          "url": "https://archive.org/details/b30408064/page/n279/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV, ch. I"
+        },
+        {
+          "page": "255",
+          "url": "https://archive.org/details/b30408064/page/n281/mode/1up",
+          "read_from": "image",
+          "section": "arguments on Zenonian points"
+        },
+        {
+          "page": "257",
+          "url": "https://archive.org/details/b30408064/page/n283/mode/1up",
+          "read_from": "image",
+          "section": "response to Peripatetic arguments"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-006",
+      "question": "indivisibles-real",
+      "text": "RC",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "Rohault argues for indefinite divisibility and against indivisible atoms, but the assigned pages do not directly ask whether real indivisibles bound or join a continuum."
+    },
+    {
+      "id": "1725-place-void-time-007",
+      "question": "indivisibles-real",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-008",
+      "question": "indivisibles-real",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-009",
+      "question": "actual-infinite",
+      "text": "Po",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Matter is indefinitely, not demonstrably infinitely, divisible. Pourchot says the issue is whether division can be continued without a limit known to us, not whether an actually infinite division has been produced.",
+      "answer": "indefinite",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "distinguishes what has no known limit from what is infinite in act"
+        }
+      ],
+      "cites": [
+        {
+          "page": "260",
+          "url": "https://archive.org/details/b30408064/page/n286/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV, ch. I, distinction of finitum, infinitum and indefinitum"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-010",
+      "question": "actual-infinite",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "The world and matter are indefinite: however far their bounds are set, extension can still be imagined beyond them. Rohault does not claim that the human mind comprehends an actually infinite magnitude.",
+      "answer": "indefinite",
+      "confidence": {
+        "level": "asserted"
+      },
+      "cites": [
+        {
+          "page": "30",
+          "url": "https://archive.org/details/b30535529_0001/page/n72/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        },
+        {
+          "page": "37",
+          "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "it is impossible for us to imagine Extension to be still beyond",
+        "from_image": true
+      },
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "extension-alone",
+          "kind": "premise",
+          "detail": "extension and matter are one and the same",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-011",
+      "question": "actual-infinite",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-012",
+      "question": "actual-infinite",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-013",
+      "question": "void",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The assigned chapters on magnitude, time and place do not directly ask whether a vacuum exists in nature."
+    },
+    {
+      "id": "1725-place-void-time-014",
+      "question": "void",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "A vacuum, understood as space wholly without matter, cannot exist: extension and matter are the same, so a space without matter would be a contradiction.",
+      "answer": "none",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "a space without matter contradicts the identification of extension and matter"
+        }
+      ],
+      "cites": [
+        {
+          "page": "27",
+          "url": "https://archive.org/details/b30535529_0001/page/n69/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "what the Philosophers call a Vacuum cannot possibly be",
+        "from_image": true
+      },
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "extension-alone",
+          "kind": "premise",
+          "detail": "the essence of body is extension",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-015",
+      "question": "void",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-016",
+      "question": "void",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-017",
+      "question": "penetration",
+      "text": "Po",
+      "stance": "holds",
+      "part": "common",
+      "statement": "A natural body is solid and impenetrable: Pourchot lists solidity and impenetrability among the simple properties that follow from the nature of extended substance.",
+      "answer": "never",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "impenetrability is listed among the primary affections of extended substance"
+        }
+      ],
+      "cites": [
+        {
+          "page": "251",
+          "url": "https://archive.org/details/b30408064/page/n277/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV, ch. I"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-018",
+      "question": "penetration",
+      "text": "RC",
+      "stance": "holds",
+      "part": "common",
+      "statement": "Matter is impenetrable as well as extended; the whole world consists of solid, impenetrable bodies.",
+      "answer": "never",
+      "confidence": {
+        "level": "asserted"
+      },
+      "cites": [
+        {
+          "page": "27",
+          "url": "https://archive.org/details/b30535529_0001/page/n69/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "impenetrable Solidity",
+        "from_image": true
+      },
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "extension-alone",
+          "kind": "premise",
+          "detail": "impenetrability follows from matter's essence as extension",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-019",
+      "question": "penetration",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-020",
+      "question": "penetration",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-021",
+      "question": "pores-filled",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The assigned sections do not explain the filling of pores or apparently empty spaces within bodies."
+    },
+    {
+      "id": "1725-place-void-time-022",
+      "question": "pores-filled",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "The pores and apparent gaps in bodies are filled by a subtler matter. Rohault explains rarefaction by subtle matter entering and spreading the parts of a body, not by empty space appearing within it.",
+      "answer": "subtler-matter",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "analogy",
+          "detail": "the air in the eyes of bread and imperceptible matter entering a body"
+        }
+      ],
+      "cites": [
+        {
+          "page": "29",
+          "url": "https://archive.org/details/b30535529_0001/page/n71/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "some very subtile Matter has entered into its Pores",
+        "from_image": true
+      }
+    },
+    {
+      "id": "1725-place-void-time-023",
+      "question": "pores-filled",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-024",
+      "question": "pores-filled",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-025",
+      "question": "place-nature",
+      "text": "Po",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Pourchot distinguishes the internal space occupied by a body from its proper external place. The latter is the concave surface of the surrounding body; considered physically it moves with that surrounding body, though it can be treated as immovable in a mathematical description.",
+      "answer": "surrounding-surface",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "authority",
+          "detail": "discusses Aristotle's definition of place as the boundary of the containing body"
+        },
+        {
+          "kind": "other",
+          "detail": "separates proper external place from common place and from mathematical consideration"
+        }
+      ],
+      "cites": [
+        {
+          "page": "269",
+          "url": "https://archive.org/details/b30408064/page/n295/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV, ch. V, de loco"
+        },
+        {
+          "page": "270",
+          "url": "https://archive.org/details/b30408064/page/n296/mode/1up",
+          "read_from": "image",
+          "section": "propositions I-II"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-026",
+      "question": "place-nature",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Rohault distinguishes internal place, the space a body occupies and which is not different from the body itself, from external place, the surface of the bodies surrounding it; a change of place is a change of external place.",
+      "answer": "own-extension",
+      "confidence": {
+        "level": "asserted"
+      },
+      "cites": [
+        {
+          "page": "28",
+          "url": "https://archive.org/details/b30535529_0001/page/n70/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "the internal Place, or the Space which any Body possesses, does not at all differ from the Body itself",
+        "from_image": true
+      },
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "extension-alone",
+          "kind": "premise",
+          "detail": "the space a body occupies is its own extension",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-027",
+      "question": "place-nature",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-028",
+      "question": "place-nature",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-029",
+      "question": "beyond-world",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The assigned sections on magnitude, time and place do not discuss space beyond the world."
+    },
+    {
+      "id": "1725-place-void-time-030",
+      "question": "beyond-world",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "The world is indefinite: however great a distance is assigned to its bounds, we can imagine extension still beyond; there cannot be several worlds because the extension of this world leaves no other space.",
+      "answer": "matter",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "extension is matter, so extension beyond any imagined boundary is matter"
+        }
+      ],
+      "cites": [
+        {
+          "page": "30",
+          "url": "https://archive.org/details/b30535529_0001/page/n72/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        }
+      ],
+      "rests_on": [
+        {
+          "question": "body-nature",
+          "answer": "extension-alone",
+          "kind": "premise",
+          "detail": "extension and matter are the same thing",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-031",
+      "question": "beyond-world",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-032",
+      "question": "beyond-world",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-033",
+      "question": "void-divine",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The assigned sections do not ask whether God could create an empty space."
+    },
+    {
+      "id": "1725-place-void-time-034",
+      "question": "void-divine",
+      "text": "RC",
+      "stance": "declines",
+      "part": "dispute",
+      "statement": "Rohault declines to determine whether divine omnipotence could annihilate the air in a room and allow no other matter to enter; he says this is not a question for natural philosophy to settle.",
+      "reasons": [
+        {
+          "kind": "other",
+          "detail": "refuses to set limits to divine power"
+        }
+      ],
+      "cites": [
+        {
+          "page": "28",
+          "url": "https://archive.org/details/b30535529_0001/page/n70/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII, discussion of a room emptied of air"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-035",
+      "question": "void-divine",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "On the supposition that the air were annihilated and no other matter entered, the walls would come together and no space would remain between them.",
+      "answer": "walls-touch",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "a room's extension depends on the matter between its walls"
+        }
+      ],
+      "cites": [
+        {
+          "page": "28",
+          "url": "https://archive.org/details/b30535529_0001/page/n70/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-036",
+      "question": "void-divine",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-037",
+      "question": "void-divine",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-038",
+      "question": "suction-cause",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The assigned sections do not discuss the suction pump or the cause of water rising in a tube."
+    },
+    {
+      "id": "1725-place-void-time-039",
+      "question": "suction-cause",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Water rises in a pump or tube because the weight of the surrounding air presses on the water and supports the column. The limit of the water column, and the change in mercury height with elevation, are evidence against explaining the effect by nature's fear of a void.",
+      "answer": "air-weight",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "experiment",
+          "detail": "the water column is limited; mercury falls at higher elevations"
+        },
+        {
+          "kind": "observation",
+          "detail": "the mercury height varies with the weight of the air and winds"
+        }
+      ],
+      "cites": [
+        {
+          "page": "57",
+          "url": "https://archive.org/details/b30535529_0001/page/n99/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII"
+        },
+        {
+          "page": "61",
+          "url": "https://archive.org/details/b30535529_0001/page/n103/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII"
+        },
+        {
+          "page": "72",
+          "url": "https://archive.org/details/b30535529_0001/page/n114/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII"
+        },
+        {
+          "page": "78",
+          "url": "https://archive.org/details/b30535529_0001/page/n120/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-040",
+      "question": "suction-cause",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-041",
+      "question": "suction-cause",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-042",
+      "question": "time-nature",
+      "text": "Po",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Time is the successive duration of things that have begun and may end; it is real as the duration of enduring things, but is not a separate entity distinct from them.",
+      "answer": "successive-duration",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "metaphysics",
+          "detail": "time exists as the duration of things that endure, not as a separate substance"
+        }
+      ],
+      "cites": [
+        {
+          "page": "268",
+          "url": "https://archive.org/details/b30408064/page/n294/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV, ch. IV, De Tempore"
+        }
+      ],
+      "quote": {
+        "lang": "la",
+        "orig": "Tempus est successiva rerum duratio, quæ initium habuit, finemque habere potest",
+        "from_image": true,
+        "tr": "Time is the successive duration of things that have had a beginning and may have an end."
+      }
+    },
+    {
+      "id": "1725-place-void-time-043",
+      "question": "time-nature",
+      "text": "Po",
+      "stance": "rejects",
+      "part": "dispute",
+      "statement": "Pourchot rejects defining time as the number or measure of motion: motion is more properly used as the measure of time, since both rest and motion are subject to duration.",
+      "answer": "number-of-motion",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "analogy",
+          "detail": "clocks measure duration by motion, while time measures both motion and rest"
+        }
+      ],
+      "cites": [
+        {
+          "page": "268",
+          "url": "https://archive.org/details/b30408064/page/n294/mode/1up",
+          "read_from": "image",
+          "section": "propositio tertia"
+        }
+      ],
+      "quote": {
+        "lang": "la",
+        "orig": "motus est potius mensura temporis, quam tempus mensura motus",
+        "from_image": true,
+        "tr": "motion is rather the measure of time than time the measure of motion"
+      }
+    },
+    {
+      "id": "1725-place-void-time-044",
+      "question": "time-nature",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-045",
+      "question": "time-nature",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-046",
+      "question": "time-nature",
+      "text": "RC",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "Rohault's assigned chapters VIII, IX and XII do not take up the nature or definition of time."
+    },
+    {
+      "id": "1725-place-void-time-047",
+      "question": "time-present",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "Pourchot distinguishes past, present and future in discussing succession, but does not ask whether the present has extent or is only an instant."
+    },
+    {
+      "id": "1725-place-void-time-048",
+      "question": "time-present",
+      "text": "RC",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "Rohault's assigned chapters VIII, IX and XII do not discuss the present instant."
+    },
+    {
+      "id": "1725-place-void-time-049",
+      "question": "time-present",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-050",
+      "question": "time-present",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-051",
+      "question": "time-standard",
+      "text": "Po",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Motion is used to measure time, but no single first movable is required: Pourchot points to ordinary instruments such as sundials and water-clocks, in which a motion marks duration.",
+      "answer": "any-succession",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "observation",
+          "detail": "sundials, water-clocks and other kinds of clocks use motion to measure duration"
+        }
+      ],
+      "cites": [
+        {
+          "page": "268",
+          "url": "https://archive.org/details/b30408064/page/n294/mode/1up",
+          "read_from": "image",
+          "section": "propositio tertia"
+        }
+      ],
+      "rests_on": [
+        {
+          "claim": "1725-place-void-time-042",
+          "kind": "instance",
+          "detail": "the duration of enduring things is what motion measures",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-052",
+      "question": "time-standard",
+      "text": "RC",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "No account of a standard for measuring time occurs in the assigned Rohault passages."
+    },
+    {
+      "id": "1725-place-void-time-053",
+      "question": "time-standard",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-054",
+      "question": "time-standard",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-055",
+      "question": "division-reach",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The assigned Pourchot chapter argues for indefinite divisibility but does not test how far instruments can physically divide a body."
+    },
+    {
+      "id": "1725-place-void-time-056",
+      "question": "division-reach",
+      "text": "RC",
+      "stance": "holds",
+      "part": "open",
+      "statement": "Division reaches far beyond the senses and ordinary imagination: Rohault cites the goldbeaters' leaves and drawn silver wire to show how thin gold can be divided, and argues that the powers of nature exceed men's instruments.",
+      "answer": "beyond-senses",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "experiment",
+          "detail": "goldbeaters' leaves and drawn gold wire"
+        },
+        {
+          "kind": "observation",
+          "detail": "the fineness achieved by Paris goldbeaters and wire-drawers"
+        }
+      ],
+      "cites": [
+        {
+          "page": "34",
+          "url": "https://archive.org/details/b30535529_0001/page/n76/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        },
+        {
+          "page": "35",
+          "url": "https://archive.org/details/b30535529_0001/page/n77/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        },
+        {
+          "page": "36",
+          "url": "https://archive.org/details/b30535529_0001/page/n78/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-057",
+      "question": "division-reach",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-058",
+      "question": "division-reach",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-059",
+      "question": "math-in-physics",
+      "text": "Po",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "A mathematical demonstration about a line, point or geometrical division does not by itself establish that a natural body is physically divided into corresponding parts. Pourchot distinguishes mathematical points and divisions from physical parts and their actual division.",
+      "answer": "no",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "mathematics",
+          "detail": "distinguishes mathematical construction from the physical state of a body"
+        }
+      ],
+      "cites": [
+        {
+          "page": "253",
+          "url": "https://archive.org/details/b30408064/page/n279/mode/1up",
+          "read_from": "image",
+          "section": "sect. IV, ch. I, distinction of mathematical and physical points"
+        },
+        {
+          "page": "254",
+          "url": "https://archive.org/details/b30408064/page/n280/mode/1up",
+          "read_from": "image",
+          "section": "arguments on geometrical demonstrations"
+        },
+        {
+          "page": "258",
+          "url": "https://archive.org/details/b30408064/page/n284/mode/1up",
+          "read_from": "image",
+          "section": "argument from the continuum"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-060",
+      "question": "math-in-physics",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "statement": "Rohault applies geometry to natural extension: demonstrations from indefinitely assignable points and the incommensurable side and diagonal of a square support the indefinite divisibility of matter.",
+      "answer": "yes",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "mathematics",
+          "detail": "geometrical demonstration from the side and diagonal of a square"
+        }
+      ],
+      "cites": [
+        {
+          "page": "32",
+          "url": "https://archive.org/details/b30535529_0001/page/n74/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        },
+        {
+          "page": "33",
+          "url": "https://archive.org/details/b30535529_0001/page/n75/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. IX"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-061",
+      "question": "math-in-physics",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    },
+    {
+      "id": "1725-place-void-time-062",
+      "question": "math-in-physics",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "The assigned source has not yet been read."
+    }
+  ]
+}
