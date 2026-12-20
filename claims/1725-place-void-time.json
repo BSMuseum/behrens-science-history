@@ -47,7 +47,7 @@
     },
     "RC": {
       "text": "rohault-clarke-1723",
-      "parts": "Jacques Rohault, System of Natural Philosophy, trans. John Clarke, illustrated with Samuel Clarke's notes (London, 1723), Part I, ch. VIII, pp. 27-30; ch. IX, pp. 31-37; ch. XII, pp. 57-78. Supplied scan b30535529_0001; page images inspected. The Newtonian/Clarke additions are not attributed to Rohault unless distinguished as such."
+      "parts": "Jacques Rohault, System of Natural Philosophy, trans. John Clarke, illustrated with Samuel Clarke's notes (London, 1723), Part I, ch. VIII, pp. 27-30; ch. IX, pp. 31-37; ch. XII, pp. 57-78; with Clarke's note on ch. X art. 2 (p. 39) and Rohault ch. XI (p. 54) where those passages are cited. Supplied scan b30535529_0001; page images inspected. Samuel Clarke's notes are coded as separate positions of the same text where they differ from Rohault's text, and marked as Clarke's in the statement."
     }
   },
   "placement": [
@@ -396,7 +396,7 @@
       "text": "RC",
       "stance": "holds",
       "part": "dispute",
-      "statement": "A vacuum, understood as space wholly without matter, cannot exist: extension and matter are the same, so a space without matter would be a contradiction.",
+      "statement": "A vacuum, understood as space wholly without matter, cannot exist: extension and matter are the same, so a space without matter would be a contradiction. This is Rohault's text; Samuel Clarke's note on the same page argues the opposite (claim 063).",
       "answer": "none",
       "confidence": {
         "level": "asserted"
@@ -429,6 +429,72 @@
           "basis": "page"
         }
       ]
+    },
+    {
+      "id": "1725-place-void-time-063",
+      "question": "void",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "answer": "collected",
+      "statement": "Samuel Clarke's note, against Rohault: there is a vacuum in nature, and it is by far the greater part of it. The heavenly spaces offer no sensible resistance to comets or to pendulums in exhausted vessels, so they hold no sensible matter; and the essence of matter is not extension but impenetrable solidity, so the world is made of solid bodies moving in a vacuum. This is Clarke's annotation, not Rohault's text.",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "observation",
+          "detail": "comets cross the planetary orbits every way through the heavens without sensible resistance"
+        },
+        {
+          "kind": "experiment",
+          "detail": "pendulums meet no resistance in spaces exhausted of air"
+        },
+        {
+          "kind": "authority",
+          "detail": "Newton's Opticks and Principia on resistance as proportional to the density of a medium"
+        },
+        {
+          "kind": "metaphysics",
+          "detail": "the essence of matter is impenetrable solidity, not extension"
+        }
+      ],
+      "persons": [
+        {
+          "name": "Samuel Clarke",
+          "dates": "1675-1729",
+          "role": "credited"
+        },
+        {
+          "name": "Isaac Newton",
+          "dates": "1643-1727",
+          "role": "followed"
+        },
+        {
+          "name": "René Descartes",
+          "dates": "1596-1650",
+          "role": "opposed"
+        }
+      ],
+      "cites": [
+        {
+          "page": "27",
+          "url": "https://archive.org/details/b30535529_0001/page/n68/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII, Samuel Clarke's note"
+        },
+        {
+          "page": "64",
+          "url": "https://archive.org/details/b30535529_0001/page/n105/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII, Samuel Clarke's note"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "there must not only be a Vacuum in Nature, but that it is the far greatest Part",
+        "from_image": true
+      }
     },
     {
       "id": "1725-place-void-time-015",
@@ -478,22 +544,22 @@
       "text": "RC",
       "stance": "holds",
       "part": "common",
-      "statement": "Matter is impenetrable as well as extended; the whole world consists of solid, impenetrable bodies.",
+      "statement": "Rohault takes the impenetrability of matter as agreed by everyone and derives impulse, the only intelligible way one body moves another, from it (ch. XI, outside the chapters assigned to this topic, which do not state it). The words \"impenetrable Solidity\" on p. 27 are Samuel Clarke's, in a note against Rohault's identification of matter with extension (claim 063).",
       "answer": "never",
       "confidence": {
         "level": "asserted"
       },
       "cites": [
         {
-          "page": "27",
-          "url": "https://archive.org/details/b30535529_0001/page/n68/mode/1up",
+          "page": "54",
+          "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
           "read_from": "image",
-          "section": "Part I, ch. VIII"
+          "section": "Part I, ch. XI"
         }
       ],
       "quote": {
         "lang": "en",
-        "orig": "impenetrable Solidity",
+        "orig": "the Impenetrability of Matter, which all the World agree in",
         "from_image": true
       },
       "rests_on": [
@@ -503,6 +569,12 @@
           "kind": "premise",
           "detail": "impenetrability follows from matter's essence as extension",
           "basis": "page"
+        }
+      ],
+      "reasons": [
+        {
+          "kind": "consensus",
+          "detail": "impenetrability is something \"all the World agree in\""
         }
       ]
     },
@@ -560,6 +632,46 @@
         "orig": "some very subtile Matter has entered into its Pores",
         "from_image": true
       }
+    },
+    {
+      "id": "1725-place-void-time-065",
+      "question": "pores-filled",
+      "text": "RC",
+      "stance": "leans",
+      "part": "dispute",
+      "answer": "nothing",
+      "statement": "Samuel Clarke's note: there is no sensible matter in the hidden pores of bodies. He grants that air or a subtler matter often enters a rarefied body, but denies that this follows from a plenum. Coded leans rather than holds because he excludes only sensible matter. This is Clarke's annotation, not Rohault's text.",
+      "confidence": {
+        "level": "asserted",
+        "printed": "there is no sensible Matter in those Spaces, nor in the occult Pores of the Bodies themselves"
+      },
+      "reasons": [
+        {
+          "kind": "experiment",
+          "detail": "pendulums meet no resistance in exhausted spaces"
+        }
+      ],
+      "persons": [
+        {
+          "name": "Samuel Clarke",
+          "dates": "1675-1729",
+          "role": "credited"
+        }
+      ],
+      "cites": [
+        {
+          "page": "27",
+          "url": "https://archive.org/details/b30535529_0001/page/n68/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII, Samuel Clarke's note"
+        },
+        {
+          "page": "29",
+          "url": "https://archive.org/details/b30535529_0001/page/n70/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII, Samuel Clarke's note"
+        }
+      ]
     },
     {
       "id": "1725-place-void-time-023",
@@ -646,6 +758,50 @@
           "basis": "page"
         }
       ]
+    },
+    {
+      "id": "1725-place-void-time-064",
+      "question": "place-nature",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "answer": "space",
+      "statement": "Samuel Clarke's note denies Rohault's claim that internal place does not differ from the body (\"This indeed is not true\"), adding that it makes no difference to explaining the phenomena, and refers to his notes on ch. X for the true definition of place. There a body's absolute place and motion are taken with respect to the parts of infinite and immovable space. This is Clarke's annotation, not Rohault's text.",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "refutation",
+          "detail": "internal place is not the same as the body"
+        }
+      ],
+      "persons": [
+        {
+          "name": "Samuel Clarke",
+          "dates": "1675-1729",
+          "role": "credited"
+        }
+      ],
+      "cites": [
+        {
+          "page": "28",
+          "url": "https://archive.org/details/b30535529_0001/page/n69/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. VIII, Samuel Clarke's note"
+        },
+        {
+          "page": "39",
+          "url": "https://archive.org/details/b30535529_0001/page/n80/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. X, Samuel Clarke's note"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "This indeed is not true",
+        "from_image": true
+      }
     },
     {
       "id": "1725-place-void-time-027",
@@ -867,12 +1023,124 @@
       "statement": "The assigned source has not yet been read."
     },
     {
+      "id": "1725-place-void-time-066",
+      "question": "tube-top",
+      "text": "Po",
+      "stance": "not_taken_up",
+      "part": "dispute",
+      "statement": "The chapters assigned to this topic (sect. IV, ch. I, IV-V) do not treat the Torricellian tube; Pourchot's ch. XIV on motions ascribed to the fear of a vacuum is assigned to the motion entry."
+    },
+    {
+      "id": "1725-place-void-time-067",
+      "question": "tube-top",
+      "text": "RC",
+      "stance": "holds",
+      "part": "dispute",
+      "answer": "subtle-matter",
+      "statement": "The part of a mercury tube above about twenty-seven and a half inches is filled with subtle matter, not a vacuum: objects behind it are still seen through it, it rarefies near a fire, and it is not common air, since the mercury falls all at once with nothing rising through it. Rohault thinks the subtle matter passes through the pores of the glass rather than the mercury.",
+      "confidence": {
+        "level": "asserted"
+      },
+      "reasons": [
+        {
+          "kind": "observation",
+          "detail": "visible objects behind the tube still affect the eye, which a vacuum would prevent"
+        },
+        {
+          "kind": "experiment",
+          "detail": "the space rarefies when the tube is held near a fire; with no air left in, the mercury falls at once and nothing rises"
+        }
+      ],
+      "cites": [
+        {
+          "page": "64",
+          "url": "https://archive.org/details/b30535529_0001/page/n105/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII"
+        },
+        {
+          "page": "65",
+          "url": "https://archive.org/details/b30535529_0001/page/n106/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "there is no Vacuum in the Top of the Tube",
+        "from_image": true
+      },
+      "rests_on": [
+        {
+          "claim": "1725-place-void-time-014",
+          "kind": "premise",
+          "detail": "there is no vacuum in nature, so the space the mercury leaves must be filled",
+          "basis": "page"
+        }
+      ]
+    },
+    {
+      "id": "1725-place-void-time-068",
+      "question": "tube-top",
+      "text": "RC",
+      "stance": "leans",
+      "part": "dispute",
+      "answer": "nothing",
+      "statement": "Samuel Clarke's note, against Rohault: the tube's transparency does not show that the space is full, since light can pass through an entirely void space and could not pass through a quite full one. He allows that some finer matter, or a little air slipped under the mercury, may be there, but says the space is very far from full. Coded leans because of that allowance. This is Clarke's annotation, not Rohault's text.",
+      "confidence": {
+        "level": "asserted",
+        "printed": "the Space is very far from being full"
+      },
+      "reasons": [
+        {
+          "kind": "refutation",
+          "detail": "transparency does not prove fullness; Rohault's 'Nothing has no properties' does not show that space void of matter is nothing"
+        }
+      ],
+      "persons": [
+        {
+          "name": "Samuel Clarke",
+          "dates": "1675-1729",
+          "role": "credited"
+        }
+      ],
+      "cites": [
+        {
+          "page": "64",
+          "url": "https://archive.org/details/b30535529_0001/page/n105/mode/1up",
+          "read_from": "image",
+          "section": "Part I, ch. XII, Samuel Clarke's note"
+        }
+      ],
+      "quote": {
+        "lang": "en",
+        "orig": "the Space is very far from being full",
+        "from_image": true
+      }
+    },
+    {
+      "id": "1725-place-void-time-069",
+      "question": "tube-top",
+      "text": "W",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "Wolff's course has not yet been read for this entry."
+    },
+    {
+      "id": "1725-place-void-time-070",
+      "question": "tube-top",
+      "text": "A",
+      "stance": "not_found",
+      "part": "dispute",
+      "statement": "Aler's course has not yet been read for this entry."
+    },
+    {
       "id": "1725-place-void-time-042",
       "question": "time-nature",
       "text": "Po",
       "stance": "holds",
       "part": "dispute",
-      "statement": "Time is the successive duration of things that have begun and may end; it is real as the duration of enduring things, but is not a separate entity distinct from them.",
+      "statement": "Time is the successive duration of each thing that has had a beginning and can have an end; it is real as the duration of enduring things, but is not a separate entity distinct from them.",
       "answer": "successive-duration",
       "confidence": {
         "level": "asserted"
@@ -893,9 +1161,9 @@
       ],
       "quote": {
         "lang": "la",
-        "orig": "Tempus est successiva rerum duratio, quæ initium habuit, finemque habere potest",
+        "orig": "Tempus autem (nam ab eo initium facimus) est successiva rei cujusque duratio, quæ initium habuit, finemque habere potest",
         "from_image": true,
-        "tr": "Time is the successive duration of things that have had a beginning and may have an end."
+        "tr": "Time (for we begin with it) is the successive duration of each thing, which has had a beginning and can have an end."
       }
     },
     {
