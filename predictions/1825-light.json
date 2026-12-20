@@ -1,0 +1,431 @@
+{
+ "entry": "1825-light",
+ "made": {
+  "date": "2026-12-18",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "claims/README.md (section headings, stances)",
+  "data/questions.json (light and fire questions)",
+  "proposals/1875-light.json (question ids and codes only)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-light.json and claims/1875-light.json (question ids only)",
+  "claims/1825-world.json, 1825-fire.json, 1825-body.json (question ids and stances only, PRs 116-122)",
+  "predictions/1825-fire.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts. fire-light-same, radiant-heat, heavens-medium and moon-light for F and P were coded in the fire and world entries (PRs 119, 122) and are not predicted again. Playfair's contents (snapshots.json) list no optics, so his predictions are mostly not_taken_up.",
+ "predictions": [
+  {
+   "question": "light-time",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Roemer's eclipses of Jupiter's satellites and Bradley's aberration, about eight minutes from the sun"
+  },
+  {
+   "question": "light-straight",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "rays, shadows and the camera obscura"
+  },
+  {
+   "question": "reflection-angle",
+   "text": "De",
+   "stance": "holds",
+   "answer": "equal",
+   "p": 0.93,
+   "why": "the law of reflection stated first in catoptrics"
+  },
+  {
+   "question": "colours",
+   "text": "De",
+   "stance": "holds",
+   "answer": "parts-of-light",
+   "p": 0.8,
+   "why": "Newton's prism: white light made of rays of different refrangibility"
+  },
+  {
+   "question": "retina-image",
+   "text": "De",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.65,
+   "why": "the eye described as a camera obscura with the picture on the retina"
+  },
+  {
+   "question": "cold-light",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "phosphori, glow-worms and rotten wood shine without heat"
+  },
+  {
+   "question": "light-time",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Roemer's eclipses of Jupiter's satellites and Bradley's aberration, about eight minutes from the sun"
+  },
+  {
+   "question": "light-straight",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "rays, shadows and the camera obscura"
+  },
+  {
+   "question": "reflection-angle",
+   "text": "F",
+   "stance": "holds",
+   "answer": "equal",
+   "p": 0.93,
+   "why": "the law of reflection stated first in catoptrics"
+  },
+  {
+   "question": "colours",
+   "text": "F",
+   "stance": "holds",
+   "answer": "parts-of-light",
+   "p": 0.8,
+   "why": "Newton's prism: white light made of rays of different refrangibility"
+  },
+  {
+   "question": "retina-image",
+   "text": "F",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.65,
+   "why": "the eye described as a camera obscura with the picture on the retina"
+  },
+  {
+   "question": "cold-light",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "phosphori, glow-worms and rotten wood shine without heat"
+  },
+  {
+   "question": "light-time",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Roemer's eclipses of Jupiter's satellites and Bradley's aberration, about eight minutes from the sun"
+  },
+  {
+   "question": "light-straight",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "rays, shadows and the camera obscura"
+  },
+  {
+   "question": "reflection-angle",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "equal",
+   "p": 0.93,
+   "why": "the law of reflection stated first in catoptrics"
+  },
+  {
+   "question": "colours",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "parts-of-light",
+   "p": 0.8,
+   "why": "Newton's prism: white light made of rays of different refrangibility"
+  },
+  {
+   "question": "retina-image",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.65,
+   "why": "the eye described as a camera obscura with the picture on the retina"
+  },
+  {
+   "question": "cold-light",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "phosphori, glow-worms and rotten wood shine without heat"
+  },
+  {
+   "question": "light-nature",
+   "text": "De",
+   "stance": "undecided",
+   "p": 0.4,
+   "why": "Paris 1825, Fresnel's waves against Biot's and Laplace's emission; a textbook may lay out both"
+  },
+  {
+   "question": "light-nature",
+   "text": "De",
+   "stance": "holds",
+   "answer": "emission",
+   "p": 0.4,
+   "why": "Biot's Précis and the Laplace school were still dominant in the textbooks"
+  },
+  {
+   "question": "light-nature",
+   "text": "F",
+   "stance": "leans",
+   "answer": "emission",
+   "p": 0.5,
+   "why": "Fischer writes of a Lichtstoff among the imponderables, Newton's view with Euler's reported"
+  },
+  {
+   "question": "light-nature",
+   "text": "F",
+   "stance": "reports",
+   "answer": "aether-vibration",
+   "p": 0.6,
+   "why": "Euler's and Huygens' vibration theory reported as the alternative"
+  },
+  {
+   "question": "light-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "emission",
+   "p": 0.45,
+   "why": "Wärme and Licht among the imponderable matters of Part II"
+  },
+  {
+   "question": "light-nature",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "no optics in the Outlines; astronomy may mention light only in passing"
+  },
+  {
+   "question": "light-time",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "aberration and the velocity of light in the astronomy volume"
+  },
+  {
+   "question": "light-straight",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "no optics volume"
+  },
+  {
+   "question": "colours",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "no optics volume"
+  },
+  {
+   "question": "reflection-angle",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "no optics volume"
+  },
+  {
+   "question": "refraction-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "denser-attracts",
+   "p": 0.55,
+   "why": "the Newtonian attraction of the denser medium on the light-matter"
+  },
+  {
+   "question": "refraction-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "denser-attracts",
+   "p": 0.45,
+   "why": "Laplace's explanation; Fresnel's may be added"
+  },
+  {
+   "question": "refraction-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "denser-attracts",
+   "p": 0.45,
+   "why": "emission account"
+  },
+  {
+   "question": "refraction-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "atmospheric refraction in astronomy described by its effect, not its cause"
+  },
+  {
+   "question": "light-water-speed",
+   "text": "F",
+   "stance": "holds",
+   "answer": "faster",
+   "p": 0.35,
+   "why": "follows from the attraction account, if stated"
+  },
+  {
+   "question": "light-water-speed",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "the question became an experiment only after 1838"
+  },
+  {
+   "question": "light-transverse",
+   "text": "De",
+   "stance": "holds",
+   "answer": "across",
+   "p": 0.35,
+   "why": "Fresnel and Arago on polarised light interfering"
+  },
+  {
+   "question": "light-transverse",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "Berlin course; transverse waves still new"
+  },
+  {
+   "question": "light-transverse",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  },
+  {
+   "question": "polarisation-plane",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "a wave-theory question"
+  },
+  {
+   "question": "spectrum-rays",
+   "text": "F",
+   "stance": "holds",
+   "answer": "three-kinds",
+   "p": 0.45,
+   "why": "Herschel's heating rays beyond the red and Ritter's chemical rays beyond the violet"
+  },
+  {
+   "question": "spectrum-rays",
+   "text": "De",
+   "stance": "holds",
+   "answer": "three-kinds",
+   "p": 0.45,
+   "why": "same"
+  },
+  {
+   "question": "dark-lines",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Fraunhofer's lines perhaps named but given no cause"
+  },
+  {
+   "question": "dark-lines",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "same"
+  },
+  {
+   "question": "light-sound",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.45,
+   "why": "the comparison belongs to the wave theory, which Fischer may only report"
+  },
+  {
+   "question": "light-sound",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.35,
+   "why": "Fresnel's analogy with sound"
+  },
+  {
+   "question": "vision-reception",
+   "text": "F",
+   "stance": "holds",
+   "answer": "reception",
+   "p": 0.5,
+   "why": "the eye receives rays; no visual rays sent out"
+  },
+  {
+   "question": "sea-light",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "natural history, not optics"
+  },
+  {
+   "question": "sky-blue",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "meteorological optics, maybe left out"
+  },
+  {
+   "question": "colours-apparent",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "the old division of true and apparent colours has gone"
+  },
+  {
+   "question": "light-act-transparent",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "scholastic question gone"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Playfair's Outlines has no section on light, and his column holds only passing statements from the astronomy volume (aberration, the velocity of light, atmospheric refraction)",
+   "p": 0.85
+  },
+  {
+   "text": "Fischer gives the law of refraction as a constant ratio of the sines",
+   "p": 0.9
+  },
+  {
+   "text": "Fischer describes the polarisation of light (Malus) as a property needing explanation",
+   "p": 0.65
+  },
+  {
+   "text": "Fischer describes double refraction in Iceland spar",
+   "p": 0.75
+  },
+  {
+   "text": "Fischer names Fraunhofer's dark lines in the solar spectrum",
+   "p": 0.4
+  },
+  {
+   "text": "Fischer describes the eye and the telescope and microscope in the light section",
+   "p": 0.8
+  },
+  {
+   "text": "Fischer treats the inflection or diffraction of light, or Newton's rings, as needing the theory of fits or of interference",
+   "p": 0.55
+  }
+ ]
+}
