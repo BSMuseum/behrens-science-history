@@ -1,0 +1,97 @@
+{
+ "questions": [
+  {
+   "id": "fluid-resistance",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "How does the resistance of a fluid to a body moving through it depend on the speed?",
+   "names": [
+    "de: Widerstand der Flüssigkeiten",
+    "en: resistance of fluids",
+    "fr: résistance des fluides"
+   ],
+   "answers": [
+    {
+     "code": "square-of-speed",
+     "label": "As the square of the speed (with the surface and the fluid's density), as Newton taught"
+    },
+    {
+     "code": "square-and-simple",
+     "label": "Mainly as the square of the speed, with a smaller part, from the fluid's cohesion or viscosity, as the speed simply"
+    },
+    {
+     "code": "no-sure-law",
+     "label": "No sure law is known: the square of the speed fits only middling speeds"
+    }
+   ],
+   "drawn_from": [
+    "1825-water:dispute"
+   ]
+  },
+  {
+   "id": "capillary-theory-settled",
+   "theme": "air-and-water",
+   "status": "local",
+   "parent": "capillary-rise",
+   "wording": "Has the mathematical theory of capillary action (Clairaut's and Laplace's) been settled?",
+   "names": [
+    "de: Theorie der Capillarität",
+    "en: theory of capillary action",
+    "fr: théorie de l'action capillaire"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: Laplace's theory does all that can be asked of a strict theory"
+    },
+    {
+     "code": "not-demonstrated",
+     "label": "No: it explains the facts but lacks the demonstrative evidence of an experiment only one theory can explain"
+    }
+   ],
+   "drawn_from": [
+    "1825-water:dispute"
+   ]
+  }
+ ],
+ "answers": {},
+ "drawn_from": {
+  "water-compressible": [
+   "1825-water:dispute"
+  ],
+  "fluid-pressure": [
+   "1825-water:common"
+  ],
+  "buoyancy": [
+   "1825-water:common"
+  ],
+  "capillary-rise": [
+   "1825-water:common"
+  ],
+  "capillary-height": [
+   "1825-water:common"
+  ],
+  "efflux-speed": [
+   "1825-water:common"
+  ],
+  "water-qualities": [
+   "1825-water:common"
+  ],
+  "water-purity": [
+   "1825-water:common"
+  ],
+  "water-composition": [
+   "1825-water:common"
+  ],
+  "springs-origin": [
+   "1825-water:common"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "No new offsets. Fischer vol. 1 (canvas = page + 40) held again on the images at pp. 224, 225, 236, 240, 247, 249, 253, 278, 291 and 303; Playfair vol. 1 (/page/n = page + 13, IA PDF page = page + 14) on the images at pp. 168, 171, 172, 184, 188, 190, 193, 194 and 208.",
+ "snapshot": "1825 topic water: status 'published <merge date>', with a note that Despretz and Baumgartner are not yet read. Depends on PR 115 (the 1825 plan) being merged first.",
+ "home": "In entries/1825/home.html, change the water row's pill to a 'Read the entry' link to #water, and the status line to count this topic among those written, from two of the four texts.",
+ "page_title": "Water and Other Fluids c. 1825",
+ "cites": "",
+ "notes": "Fifth 1825 entry, from Fischer and Playfair only (Bruce, 2026-12-18: 'Start on the texts you have access to'; 'Keep going'). Two new questions: fluid-resistance (persistent) and capillary-theory-settled (local, under capillary-rise). Cross-topic rests_on are placeholders on topics in open pull requests, not on this branch: Fischer fluid-pressure on action-reaction/yes (1825-motion, PR 117); Fischer and Playfair efflux-speed on fall-acceleration/uniformly-with-time (1825-gravity, PR 118); Fischer and Playfair capillary-rise on cohesion/attraction (1825-body, PR 116). Replace them with those entries' claim ids once all are on main."
+}
