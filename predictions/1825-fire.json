@@ -1,0 +1,533 @@
+{
+ "entry": "1825-fire",
+ "made": {
+  "date": "2026-12-18",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "data/questions.json (heat and fire questions)",
+  "proposals/1875-fire.json and proposals/1875-energy.json (question ids only)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-fire.json and claims/1875-fire.json (question ids and stances only)",
+  "proposals/1825-body.json (PR 116, imponderable-matters wording)",
+  "predictions/1825-air.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts. fluidity and air-heat for F and P were coded in the body and air entries (PRs 116, 121) and are not predicted again.",
+ "predictions": [
+  {
+   "question": "heat-expands",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion by heat as the first effect, with water below 4 degrees as the noted exception"
+  },
+  {
+   "question": "heat-measure",
+   "text": "De",
+   "stance": "holds",
+   "answer": "thermometer",
+   "p": 0.97,
+   "why": "mercury and air thermometers, the Réaumur, centigrade and Fahrenheit scales"
+  },
+  {
+   "question": "latent-heat",
+   "text": "De",
+   "stance": "holds",
+   "answer": "bound-caloric",
+   "p": 0.75,
+   "why": "Black's latent heat, caloric made latent or combined in melting and boiling"
+  },
+  {
+   "question": "heat-sources",
+   "text": "De",
+   "stance": "holds",
+   "answer": "many-ways",
+   "p": 0.7,
+   "why": "the sun, friction and percussion, chemical combination, electricity"
+  },
+  {
+   "question": "cold-nature",
+   "text": "De",
+   "stance": "holds",
+   "answer": "privation-of-heat",
+   "p": 0.75,
+   "why": "cold only a lesser degree of heat; Pictet's mirrors explained without a matter of cold"
+  },
+  {
+   "question": "heat-expands",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion by heat as the first effect, with water below 4 degrees as the noted exception"
+  },
+  {
+   "question": "heat-measure",
+   "text": "F",
+   "stance": "holds",
+   "answer": "thermometer",
+   "p": 0.97,
+   "why": "mercury and air thermometers, the Réaumur, centigrade and Fahrenheit scales"
+  },
+  {
+   "question": "latent-heat",
+   "text": "F",
+   "stance": "holds",
+   "answer": "bound-caloric",
+   "p": 0.75,
+   "why": "Black's latent heat, caloric made latent or combined in melting and boiling"
+  },
+  {
+   "question": "heat-sources",
+   "text": "F",
+   "stance": "holds",
+   "answer": "many-ways",
+   "p": 0.7,
+   "why": "the sun, friction and percussion, chemical combination, electricity"
+  },
+  {
+   "question": "cold-nature",
+   "text": "F",
+   "stance": "holds",
+   "answer": "privation-of-heat",
+   "p": 0.75,
+   "why": "cold only a lesser degree of heat; Pictet's mirrors explained without a matter of cold"
+  },
+  {
+   "question": "heat-expands",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion by heat as the first effect, with water below 4 degrees as the noted exception"
+  },
+  {
+   "question": "heat-measure",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "thermometer",
+   "p": 0.97,
+   "why": "mercury and air thermometers, the Réaumur, centigrade and Fahrenheit scales"
+  },
+  {
+   "question": "latent-heat",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "bound-caloric",
+   "p": 0.75,
+   "why": "Black's latent heat, caloric made latent or combined in melting and boiling"
+  },
+  {
+   "question": "heat-sources",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "many-ways",
+   "p": 0.7,
+   "why": "the sun, friction and percussion, chemical combination, electricity"
+  },
+  {
+   "question": "cold-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "privation-of-heat",
+   "p": 0.75,
+   "why": "cold only a lesser degree of heat; Pictet's mirrors explained without a matter of cold"
+  },
+  {
+   "question": "heat-expands",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "expansion by heat as the first effect, with water below 4 degrees as the noted exception"
+  },
+  {
+   "question": "heat-measure",
+   "text": "P",
+   "stance": "holds",
+   "answer": "thermometer",
+   "p": 0.97,
+   "why": "mercury and air thermometers, the Réaumur, centigrade and Fahrenheit scales"
+  },
+  {
+   "question": "latent-heat",
+   "text": "P",
+   "stance": "holds",
+   "answer": "bound-caloric",
+   "p": 0.75,
+   "why": "Black's latent heat, caloric made latent or combined in melting and boiling"
+  },
+  {
+   "question": "heat-sources",
+   "text": "P",
+   "stance": "holds",
+   "answer": "many-ways",
+   "p": 0.7,
+   "why": "the sun, friction and percussion, chemical combination, electricity"
+  },
+  {
+   "question": "cold-nature",
+   "text": "P",
+   "stance": "holds",
+   "answer": "privation-of-heat",
+   "p": 0.75,
+   "why": "cold only a lesser degree of heat; Pictet's mirrors explained without a matter of cold"
+  },
+  {
+   "question": "heat-nature",
+   "text": "De",
+   "stance": "holds",
+   "answer": "matter-of-fire",
+   "p": 0.75,
+   "why": "French caloric of Laplace and Lavoisier, with Rumford's friction noted"
+  },
+  {
+   "question": "heat-nature",
+   "text": "F",
+   "stance": "holds",
+   "answer": "matter-of-fire",
+   "p": 0.6,
+   "why": "Wärmestoff as an expansive imponderable; the body entry rested fluidity on it"
+  },
+  {
+   "question": "heat-nature",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "matter-of-fire",
+   "p": 0.55,
+   "why": "Wärme among the imponderable matters (Part II)"
+  },
+  {
+   "question": "heat-nature",
+   "text": "P",
+   "stance": "leans",
+   "answer": "matter-of-fire",
+   "p": 0.45,
+   "why": "Playfair writes of caloric but may keep the question open after Rumford and Davy"
+  },
+  {
+   "question": "heat-nature",
+   "text": "De",
+   "stance": "rejects",
+   "answer": "motion-of-parts",
+   "p": 0.45,
+   "why": "vibration hypothesis reported and set aside"
+  },
+  {
+   "question": "heat-nature",
+   "text": "F",
+   "stance": "rejects",
+   "answer": "motion-of-parts",
+   "p": 0.4,
+   "why": "same"
+  },
+  {
+   "question": "heat-nature",
+   "text": "P",
+   "stance": "undecided",
+   "p": 0.3,
+   "why": "Edinburgh caution about hypotheses; may give both"
+  },
+  {
+   "question": "fire-nature-known",
+   "text": "F",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.5,
+   "why": "the nature of heat said to be not yet settled, in Fischer's cautious manner"
+  },
+  {
+   "question": "fire-nature-known",
+   "text": "P",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.55,
+   "why": "same, after Rumford"
+  },
+  {
+   "question": "fire-nature-known",
+   "text": "De",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.45,
+   "why": "same"
+  },
+  {
+   "question": "fire-weight",
+   "text": "De",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "caloric imponderable; Rumford's and Fordyce's weighings"
+  },
+  {
+   "question": "fire-weight",
+   "text": "F",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "heat adds no weight that a balance can show"
+  },
+  {
+   "question": "fire-weight",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "imponderable"
+  },
+  {
+   "question": "fire-weight",
+   "text": "P",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.5,
+   "why": "same, if raised"
+  },
+  {
+   "question": "radiant-heat",
+   "text": "De",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.5,
+   "why": "Herschel's invisible heating rays; Leslie's radiation; heat rays held distinct from light"
+  },
+  {
+   "question": "radiant-heat",
+   "text": "F",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.45,
+   "why": "same"
+  },
+  {
+   "question": "radiant-heat",
+   "text": "P",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.4,
+   "why": "Leslie's experiments in Edinburgh; may not decide"
+  },
+  {
+   "question": "radiant-heat",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.45,
+   "why": "same"
+  },
+  {
+   "question": "fire-light-same",
+   "text": "F",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.5,
+   "why": "Wärmestoff and Lichtstoff treated as distinct imponderables"
+  },
+  {
+   "question": "fire-light-same",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "light treated in optics, not in the heat chapter"
+  },
+  {
+   "question": "fire-light-same",
+   "text": "De",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.45,
+   "why": "distinct sections and distinct agents"
+  },
+  {
+   "question": "absolute-zero",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "Irvine's and Crawford's estimates may be reported; not a doctrine"
+  },
+  {
+   "question": "absolute-zero",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  },
+  {
+   "question": "absolute-zero",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "Irvine was Black's pupil; Playfair may report the estimate"
+  },
+  {
+   "question": "absolute-zero",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  },
+  {
+   "question": "flame-nature",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "combustion left to chemistry"
+  },
+  {
+   "question": "flame-nature",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  },
+  {
+   "question": "flame-air",
+   "text": "F",
+   "stance": "holds",
+   "answer": "air-feeds",
+   "p": 0.5,
+   "why": "oxygen needed for burning, said in passing; the air entry left flame-air to this topic"
+  },
+  {
+   "question": "flame-air",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "combustion is chemistry"
+  },
+  {
+   "question": "flame-air",
+   "text": "De",
+   "stance": "holds",
+   "answer": "air-feeds",
+   "p": 0.45,
+   "why": "oxygen, said in passing"
+  },
+  {
+   "question": "calx-weight",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "chemistry"
+  },
+  {
+   "question": "calx-weight",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "chemistry"
+  },
+  {
+   "question": "fire-nature",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "fire as combustion is chemistry; heat is the physical topic"
+  },
+  {
+   "question": "fire-nature",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "same"
+  },
+  {
+   "question": "vital-heat",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "animal heat belongs to physiology"
+  },
+  {
+   "question": "vital-heat",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same; possibly Crawford's theory reported"
+  },
+  {
+   "question": "chemical-heat",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "heat of combination noted as a source, cause not given beyond caloric set free"
+  },
+  {
+   "question": "chemical-heat",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  },
+  {
+   "question": "agents-unity",
+   "text": "F",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.4,
+   "why": "heat, light, electricity and magnetism as several imponderables"
+  },
+  {
+   "question": "agents-unity",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "Playfair's course stops before electricity and magnetism"
+  },
+  {
+   "question": "agents-unity",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.4,
+   "why": "Part II lists four imponderables"
+  },
+  {
+   "question": "agents-unity",
+   "text": "De",
+   "stance": "holds",
+   "answer": "distinct",
+   "p": 0.4,
+   "why": "separate fluids"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Both read texts treat specific heat (capacity for heat) as a property in which bodies differ, which has no question id yet",
+   "p": 0.85
+  },
+  {
+   "text": "Both read texts treat the conduction of heat, with metals as good conductors and wool, down or air as bad",
+   "p": 0.8
+  },
+  {
+   "text": "Both read texts describe Pictet's experiment with two concave mirrors",
+   "p": 0.55
+  },
+  {
+   "text": "At least one read text names Rumford's boring of cannon as an argument against caloric",
+   "p": 0.65
+  },
+  {
+   "text": "Both read texts give the anomalous expansion of water near its freezing point",
+   "p": 0.6
+  },
+  {
+   "text": "At least one read text describes the steam engine in the heat section",
+   "p": 0.45
+  },
+  {
+   "text": "Fischer gives Gay-Lussac's or Dalton's equal expansion of all gases by heat",
+   "p": 0.6
+  }
+ ]
+}
