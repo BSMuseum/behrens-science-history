@@ -23,7 +23,7 @@ Start every session from a fresh clone of `main`. Nothing from an earlier sessio
 
 A session told to work on the project takes the next topic as follows, so that two sessions, Bruce's tabs or volunteers', never write the same one. The claim is an open pull request, because a pull request shows on this repository whether its branch is here or in a fork.
 
-1. The snapshot in progress is 1675, then 1575. Within it, go down the `topics` list in `data/snapshots.json` in order.
+1. The snapshot in progress is 1725. (1675, 1575 and 1775 are finished; 1875 and 1825 are being finished by the merge pass and named sessions, not by claiming.) Within it, go down the `topics` list in `data/snapshots.json` in order.
 2. Take the first topic whose status is "planned", which has no file `entries/<snapshot>/<topic>.html` on `main`, and which has no open pull request from a branch named `entry/<snapshot>-<topic>` (`gh api 'repos/BSMuseum/behrens-science-history/pulls?state=open&per_page=100' --jq '.[].head.ref'`).
 3. Claim it before reading anything: create the branch from `main` (in this repository if you can push to it, otherwise in your fork), commit nothing but an empty commit (`git commit --allow-empty -m "Claim <snapshot>-<topic>"`), push it, and open a **draft** pull request to `main` titled `Claim <snapshot>-<topic>`.
 4. Then list the open pull requests again. If another open pull request with a lower number has a branch of the same name, that one holds the topic: close yours, delete its branch, and go back to step 2.
