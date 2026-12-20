@@ -1,0 +1,452 @@
+{
+ "entry": "1825-magnet",
+ "made": {
+  "date": "2026-12-19",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md (claiming, predictions)",
+  "data/questions.json (magnet questions)",
+  "proposals/1875-magnet.json (question ids and codes only)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-magnet.json and claims/1875-magnet.json (question ids only)",
+  "predictions/1825-electricity.json (format)",
+  "the electricity entry's working notes (Playfair has no electricity)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts.",
+ "predictions": [
+  {
+   "question": "magnet-poles",
+   "text": "De",
+   "stance": "holds",
+   "answer": "like-repel-unlike-attract",
+   "p": 0.95,
+   "why": "the law of the poles is the opening of every magnetism chapter"
+  },
+  {
+   "question": "magnet-direction",
+   "text": "De",
+   "stance": "holds",
+   "answer": "earth-a-magnet",
+   "p": 0.8,
+   "why": "the earth acts as a great magnet with poles near the geographic ones"
+  },
+  {
+   "question": "magnet-dip",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "the dipping needle is standard"
+  },
+  {
+   "question": "magnet-variation",
+   "text": "De",
+   "stance": "holds",
+   "answer": "varies",
+   "p": 0.95,
+   "why": "declination differs by place and changes over time"
+  },
+  {
+   "question": "magnet-law",
+   "text": "De",
+   "stance": "holds",
+   "answer": "inverse-square",
+   "p": 0.8,
+   "why": "Coulomb's torsion balance measurements"
+  },
+  {
+   "question": "magnet-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "two-fluids",
+   "p": 0.55,
+   "why": "Coulomb's two magnetic fluids confined to the molecules, the standard French and German account"
+  },
+  {
+   "question": "magnet-through-bodies",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "the force passes through glass, wood and all bodies but iron"
+  },
+  {
+   "question": "artificial-magnets",
+   "text": "De",
+   "stance": "holds",
+   "answer": "by-touch",
+   "p": 0.9,
+   "why": "single and double touch, Canton, Michell, Aepinus"
+  },
+  {
+   "question": "magnet-attracts",
+   "text": "De",
+   "stance": "holds",
+   "answer": "iron-and-ferrous",
+   "p": 0.5,
+   "why": "iron, nickel and cobalt; before Faraday's diamagnetism"
+  },
+  {
+   "question": "magnet-iron-kin",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the lodestone is an ore of iron"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "De",
+   "stance": "holds",
+   "answer": "akin",
+   "p": 0.65,
+   "why": "Oersted 1820 and Ampere"
+  },
+  {
+   "question": "magnet-loss",
+   "text": "De",
+   "stance": "holds",
+   "answer": "heat",
+   "p": 0.6,
+   "why": "red heat destroys magnetism"
+  },
+  {
+   "question": "magnet-hindered",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "the garlic story long dropped"
+  },
+  {
+   "question": "magnet-uses",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "the weapon-salve long dropped"
+  },
+  {
+   "question": "variation-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "unknown",
+   "p": 0.45,
+   "why": "the changes of the declination described, cause left open"
+  },
+  {
+   "question": "magnet-poles",
+   "text": "F",
+   "stance": "holds",
+   "answer": "like-repel-unlike-attract",
+   "p": 0.95,
+   "why": "the law of the poles is the opening of every magnetism chapter"
+  },
+  {
+   "question": "magnet-direction",
+   "text": "F",
+   "stance": "holds",
+   "answer": "earth-a-magnet",
+   "p": 0.8,
+   "why": "the earth acts as a great magnet with poles near the geographic ones"
+  },
+  {
+   "question": "magnet-dip",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "the dipping needle is standard"
+  },
+  {
+   "question": "magnet-variation",
+   "text": "F",
+   "stance": "holds",
+   "answer": "varies",
+   "p": 0.95,
+   "why": "declination differs by place and changes over time"
+  },
+  {
+   "question": "magnet-law",
+   "text": "F",
+   "stance": "holds",
+   "answer": "inverse-square",
+   "p": 0.8,
+   "why": "Coulomb's torsion balance measurements"
+  },
+  {
+   "question": "magnet-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "two-fluids",
+   "p": 0.55,
+   "why": "Coulomb's two magnetic fluids confined to the molecules, the standard French and German account"
+  },
+  {
+   "question": "magnet-through-bodies",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "the force passes through glass, wood and all bodies but iron"
+  },
+  {
+   "question": "artificial-magnets",
+   "text": "F",
+   "stance": "holds",
+   "answer": "by-touch",
+   "p": 0.9,
+   "why": "single and double touch, Canton, Michell, Aepinus"
+  },
+  {
+   "question": "magnet-attracts",
+   "text": "F",
+   "stance": "holds",
+   "answer": "iron-and-ferrous",
+   "p": 0.5,
+   "why": "iron, nickel and cobalt; before Faraday's diamagnetism"
+  },
+  {
+   "question": "magnet-iron-kin",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the lodestone is an ore of iron"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "F",
+   "stance": "holds",
+   "answer": "akin",
+   "p": 0.65,
+   "why": "Oersted 1820 and Ampere"
+  },
+  {
+   "question": "magnet-loss",
+   "text": "F",
+   "stance": "holds",
+   "answer": "heat",
+   "p": 0.6,
+   "why": "red heat destroys magnetism"
+  },
+  {
+   "question": "magnet-hindered",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "the garlic story long dropped"
+  },
+  {
+   "question": "magnet-uses",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "the weapon-salve long dropped"
+  },
+  {
+   "question": "variation-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "unknown",
+   "p": 0.45,
+   "why": "the changes of the declination described, cause left open"
+  },
+  {
+   "question": "magnet-poles",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "like-repel-unlike-attract",
+   "p": 0.95,
+   "why": "the law of the poles is the opening of every magnetism chapter"
+  },
+  {
+   "question": "magnet-direction",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "earth-a-magnet",
+   "p": 0.8,
+   "why": "the earth acts as a great magnet with poles near the geographic ones"
+  },
+  {
+   "question": "magnet-dip",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "the dipping needle is standard"
+  },
+  {
+   "question": "magnet-variation",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "varies",
+   "p": 0.95,
+   "why": "declination differs by place and changes over time"
+  },
+  {
+   "question": "magnet-law",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "inverse-square",
+   "p": 0.8,
+   "why": "Coulomb's torsion balance measurements"
+  },
+  {
+   "question": "magnet-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "two-fluids",
+   "p": 0.55,
+   "why": "Coulomb's two magnetic fluids confined to the molecules, the standard French and German account"
+  },
+  {
+   "question": "magnet-through-bodies",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "the force passes through glass, wood and all bodies but iron"
+  },
+  {
+   "question": "artificial-magnets",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "by-touch",
+   "p": 0.9,
+   "why": "single and double touch, Canton, Michell, Aepinus"
+  },
+  {
+   "question": "magnet-attracts",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "iron-and-ferrous",
+   "p": 0.5,
+   "why": "iron, nickel and cobalt; before Faraday's diamagnetism"
+  },
+  {
+   "question": "magnet-iron-kin",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the lodestone is an ore of iron"
+  },
+  {
+   "question": "electric-magnetic-kin",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "akin",
+   "p": 0.65,
+   "why": "Oersted 1820 and Ampere"
+  },
+  {
+   "question": "magnet-loss",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "heat",
+   "p": 0.6,
+   "why": "red heat destroys magnetism"
+  },
+  {
+   "question": "magnet-hindered",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "the garlic story long dropped"
+  },
+  {
+   "question": "magnet-uses",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "the weapon-salve long dropped"
+  },
+  {
+   "question": "variation-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "unknown",
+   "p": 0.45,
+   "why": "the changes of the declination described, cause left open"
+  },
+  {
+   "question": "artificial-magnets",
+   "text": "F",
+   "stance": "holds",
+   "answer": "by-current",
+   "p": 0.45,
+   "why": "Arago and Davy magnetised needles by the current in 1820"
+  },
+  {
+   "question": "magnet-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "electric-currents",
+   "p": 0.3,
+   "why": "Vienna course might adopt Ampere's currents by 1824"
+  },
+  {
+   "question": "magnet-poles",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Playfair's printed Outlines have no section on magnetism (contents in snapshots.json)"
+  },
+  {
+   "question": "magnet-direction",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Playfair's printed Outlines have no section on magnetism (contents in snapshots.json)"
+  },
+  {
+   "question": "magnet-dip",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Playfair's printed Outlines have no section on magnetism (contents in snapshots.json)"
+  },
+  {
+   "question": "magnet-variation",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Playfair's printed Outlines have no section on magnetism (contents in snapshots.json)"
+  },
+  {
+   "question": "magnet-cause",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Playfair's printed Outlines have no section on magnetism (contents in snapshots.json)"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Playfair's printed Outlines have no section on magnetism; his column holds at most passing statements (the compass in navigation or the aurora)",
+   "p": 0.8
+  },
+  {
+   "text": "Fischer's section on the magnetic force describes Oersted's deflection of the needle by the galvanic current",
+   "p": 0.75
+  },
+  {
+   "text": "Fischer gives the two-fluid hypothesis as a supposition for calculation, without asserting the fluids exist",
+   "p": 0.55
+  },
+  {
+   "text": "Fischer gives tables or figures for the declination and dip at Berlin or Paris",
+   "p": 0.5
+  },
+  {
+   "text": "Fischer describes the compound magnet (magazine) and the armature",
+   "p": 0.6
+  }
+ ]
+}
