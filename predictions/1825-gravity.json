@@ -1,0 +1,406 @@
+{
+ "entry": "1825-gravity",
+ "made": {
+  "date": "2026-12-18",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "data/questions.json (gravity questions)",
+  "data/snapshots.json (1825 block, PR 115)",
+  "claims/1775-gravity.json and claims/1875-gravity.json (question ids and stances only)",
+  "claims/1825-body.json (PR 116) and claims/1825-motion.json (PR 117), gravity-related rows only",
+  "predictions/1825-motion.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional texts, although only Fischer and Playfair are read now; Despretz's and Baumgartner's predictions stand for the later reading of those texts. gravity-essential and action-at-distance for F and P were already coded in the body and motion entries, and are not predicted again.",
+ "predictions": [
+  {
+   "question": "fall-acceleration",
+   "text": "De",
+   "stance": "holds",
+   "answer": "uniformly-with-time",
+   "p": 0.95,
+   "why": "Galileo's law of fall, spaces as the squares of the times, in every course"
+  },
+  {
+   "question": "fall-speed-weight",
+   "text": "De",
+   "stance": "holds",
+   "answer": "not-in-vacuum",
+   "p": 0.9,
+   "why": "all bodies fall equally fast in the void (the guinea-and-feather tube); the air makes the difference"
+  },
+  {
+   "question": "weight-matter",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "weight proportional to mass, shown by equal fall or Newton's pendulums"
+  },
+  {
+   "question": "pendulum-period",
+   "text": "De",
+   "stance": "holds",
+   "answer": "length-and-gravity",
+   "p": 0.85,
+   "why": "the period as the square root of length over gravity, with isochronism of small swings"
+  },
+  {
+   "question": "fall-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.8,
+   "why": "heaviness as the earth's share of universal attraction"
+  },
+  {
+   "question": "levity",
+   "text": "De",
+   "stance": "holds",
+   "answer": "all-heavy",
+   "p": 0.75,
+   "why": "rising bodies are pushed up by the denser medium (Archimedes); no absolute lightness"
+  },
+  {
+   "question": "fall-acceleration",
+   "text": "F",
+   "stance": "holds",
+   "answer": "uniformly-with-time",
+   "p": 0.95,
+   "why": "Galileo's law of fall, spaces as the squares of the times, in every course"
+  },
+  {
+   "question": "fall-speed-weight",
+   "text": "F",
+   "stance": "holds",
+   "answer": "not-in-vacuum",
+   "p": 0.9,
+   "why": "all bodies fall equally fast in the void (the guinea-and-feather tube); the air makes the difference"
+  },
+  {
+   "question": "weight-matter",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "weight proportional to mass, shown by equal fall or Newton's pendulums"
+  },
+  {
+   "question": "pendulum-period",
+   "text": "F",
+   "stance": "holds",
+   "answer": "length-and-gravity",
+   "p": 0.85,
+   "why": "the period as the square root of length over gravity, with isochronism of small swings"
+  },
+  {
+   "question": "fall-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.8,
+   "why": "heaviness as the earth's share of universal attraction"
+  },
+  {
+   "question": "levity",
+   "text": "F",
+   "stance": "holds",
+   "answer": "all-heavy",
+   "p": 0.75,
+   "why": "rising bodies are pushed up by the denser medium (Archimedes); no absolute lightness"
+  },
+  {
+   "question": "fall-acceleration",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "uniformly-with-time",
+   "p": 0.95,
+   "why": "Galileo's law of fall, spaces as the squares of the times, in every course"
+  },
+  {
+   "question": "fall-speed-weight",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "not-in-vacuum",
+   "p": 0.9,
+   "why": "all bodies fall equally fast in the void (the guinea-and-feather tube); the air makes the difference"
+  },
+  {
+   "question": "weight-matter",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "weight proportional to mass, shown by equal fall or Newton's pendulums"
+  },
+  {
+   "question": "pendulum-period",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "length-and-gravity",
+   "p": 0.85,
+   "why": "the period as the square root of length over gravity, with isochronism of small swings"
+  },
+  {
+   "question": "fall-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.8,
+   "why": "heaviness as the earth's share of universal attraction"
+  },
+  {
+   "question": "levity",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "all-heavy",
+   "p": 0.75,
+   "why": "rising bodies are pushed up by the denser medium (Archimedes); no absolute lightness"
+  },
+  {
+   "question": "fall-acceleration",
+   "text": "P",
+   "stance": "holds",
+   "answer": "uniformly-with-time",
+   "p": 0.95,
+   "why": "Galileo's law of fall, spaces as the squares of the times, in every course"
+  },
+  {
+   "question": "fall-speed-weight",
+   "text": "P",
+   "stance": "holds",
+   "answer": "not-in-vacuum",
+   "p": 0.9,
+   "why": "all bodies fall equally fast in the void (the guinea-and-feather tube); the air makes the difference"
+  },
+  {
+   "question": "weight-matter",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "weight proportional to mass, shown by equal fall or Newton's pendulums"
+  },
+  {
+   "question": "pendulum-period",
+   "text": "P",
+   "stance": "holds",
+   "answer": "length-and-gravity",
+   "p": 0.85,
+   "why": "the period as the square root of length over gravity, with isochronism of small swings"
+  },
+  {
+   "question": "fall-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "attraction",
+   "p": 0.8,
+   "why": "heaviness as the earth's share of universal attraction"
+  },
+  {
+   "question": "levity",
+   "text": "P",
+   "stance": "holds",
+   "answer": "all-heavy",
+   "p": 0.75,
+   "why": "rising bodies are pushed up by the denser medium (Archimedes); no absolute lightness"
+  },
+  {
+   "question": "gravity-reach",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "the moon test is standard; Despretz may leave astronomy out but mention it"
+  },
+  {
+   "question": "gravity-reach",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "Fischer leaves astronomy out but names universal gravitation"
+  },
+  {
+   "question": "gravity-reach",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "Baumgartner has physical astronomy in Part III"
+  },
+  {
+   "question": "gravity-reach",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "Playfair's physical astronomy rests on it"
+  },
+  {
+   "question": "weight-latitude",
+   "text": "De",
+   "stance": "holds",
+   "answer": "less-at-equator",
+   "p": 0.75,
+   "why": "seconds pendulum shorter at the equator (Richer)"
+  },
+  {
+   "question": "weight-latitude",
+   "text": "F",
+   "stance": "holds",
+   "answer": "less-at-equator",
+   "p": 0.65,
+   "why": "variation of gravity with latitude from pendulum lengths"
+  },
+  {
+   "question": "weight-latitude",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "less-at-equator",
+   "p": 0.7,
+   "why": "same"
+  },
+  {
+   "question": "weight-latitude",
+   "text": "P",
+   "stance": "holds",
+   "answer": "less-at-equator",
+   "p": 0.7,
+   "why": "Playfair worked on the figure of the earth; likely given"
+  },
+  {
+   "question": "weight-latitude-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "rotation",
+   "p": 0.65,
+   "why": "centrifugal force of the earth's rotation, with the flattening"
+  },
+  {
+   "question": "weight-latitude-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "rotation",
+   "p": 0.55,
+   "why": "centrifugal force"
+  },
+  {
+   "question": "weight-latitude-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "rotation",
+   "p": 0.6,
+   "why": "centrifugal force and figure"
+  },
+  {
+   "question": "weight-latitude-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "rotation",
+   "p": 0.6,
+   "why": "centrifugal force, flattening possibly also named"
+  },
+  {
+   "question": "attraction-observed",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.65,
+   "why": "Cavendish's experiment cited in French courses"
+  },
+  {
+   "question": "attraction-observed",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "Cavendish or Maskelyne's Schiehallion"
+  },
+  {
+   "question": "attraction-observed",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "Cavendish"
+  },
+  {
+   "question": "attraction-observed",
+   "text": "P",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.8,
+   "why": "Schiehallion was Scottish (Maskelyne, Hutton, Playfair himself surveyed the hill); Cavendish"
+  },
+  {
+   "question": "explanation-standard",
+   "text": "F",
+   "stance": "holds",
+   "answer": "law-from-phenomena",
+   "p": 0.55,
+   "why": "Fischer's preface: physics gives laws, not hypotheses about causes"
+  },
+  {
+   "question": "explanation-standard",
+   "text": "P",
+   "stance": "holds",
+   "answer": "law-from-phenomena",
+   "p": 0.7,
+   "why": "Playfair's Baconian-Newtonian method"
+  },
+  {
+   "question": "action-at-distance",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "attraction acting across empty space taken as a fact"
+  },
+  {
+   "question": "action-at-distance",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "same; a dynamist Austrian reading also gives yes"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Both read texts state that gravity acts inversely as the square of the distance, naming Newton",
+   "p": 0.85
+  },
+  {
+   "text": "Both read texts give the inclined plane and projectiles (parabolic path) under gravity",
+   "p": 0.7
+  },
+  {
+   "text": "At least one read text gives a numerical value for the fall in the first second (about 15 Paris feet or 16 English feet)",
+   "p": 0.85
+  },
+  {
+   "text": "Neither read text offers a mechanical cause of gravity (an aether or Le Sage's corpuscles) as its own view",
+   "p": 0.8
+  },
+  {
+   "text": "At least one read text says the cause of gravity is unknown",
+   "p": 0.6
+  },
+  {
+   "text": "Fischer treats gravity in his section on solid bodies, after the laws of motion",
+   "p": 0.6
+  },
+  {
+   "text": "Playfair treats the earth's attraction of the moon (the moon test) only in his second volume",
+   "p": 0.6
+  }
+ ]
+}
