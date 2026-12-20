@@ -1,0 +1,1542 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1825-elements",
+  "snapshot": "1825",
+  "topic": "elements",
+  "title": "The chemical elements and atoms",
+  "site": {
+   "page": "c-1825",
+   "view": "#elements"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-20",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), vol. 1 (MDZ bsb10707521, canvas = page + 40): I.II.5 note and I.III.1-14 (pp. 14-21), the chapter on the material variety of bodies; VIII.5 (p. 65), the kinds of attraction; IX.6-7 (pp. 82-83), atoms; XXI.10 and XXI.15 note (pp. 230, 234), water's porosity and chemical equilibrium (Berzelius). Found by searching the MDZ text of both volumes for Verwandtschaft, Affinität, Mischung, Grundstoff, Atom, Berzelius, Dalton, bestimmte Verhältnisse, Gold and Alchemie; vol. 2 (bsb10707522) has no further passage on the topic. Read in the OCR, with the images at pp. 14, 18, 21, 65, 82-83 and 234 (pp. 21, 65 and 234 for the three quotations). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §§17-18 and 22 (pp. 7-9); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich) the conclusion of the physical astronomy (p. 341). Found by searching both volumes' text for chemical, affinity, element, atom, corpuscle, Dalton and proportion; read in the OCR, §22 and §§17-18 from the images (body entry). Not covered: the regions' chemistry texts, which under clause 14(d) may take these cells (see the pull request).",
+  "rests_on": {
+   "date": "2026-12-20",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+  },
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-20",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "All three quotations were transcribed from the page images (Fischer vol. 1 pp. 21, 65, 234); none rests on OCR."
+  }
+ },
+ "texts": {
+  "De": {
+   "text": "despretz-traite-1825",
+   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+  },
+  "F": {
+   "text": "fischer-lehrbuch-1827",
+   "parts": "Vol. 1 ch. III, 'Unendliche Mannigfaltigkeit in der materiellen Beschaffenheit der Körper' (pp. 14-21), with VIII.5 (p. 65), IX.6-7 (pp. 82-83), XXI.10 and 15 (pp. 230, 234); MDZ bsb10707521 (canvas = page + 40)"
+  },
+  "Ba": {
+   "text": "baumgartner-naturlehre-1824",
+   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+  },
+  "P": {
+   "text": "playfair-outlines-1819",
+   "parts": "No section of its own. Vol. 1 §2 (pp. 1-2), §§17-18, 22 (pp. 7-9); vol. 2 p. 341; IA outlinesofnatura01playrich and 02playrich, /page/n = page + 13"
+  }
+ },
+ "placement": [
+  {
+   "text": "F",
+   "where": "A chapter of its own in the first section, on body in general: ch. III, the endless variety in the material nature of bodies, which sets out chemistry's results 'in brief' because a mechanical natural philosophy needs them, though they belong to chemical natural philosophy",
+   "cites": [
+    {
+     "page": "14",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=54",
+     "read_from": "image",
+     "section": "III.1-3"
+    },
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.3"
+    }
+   ]
+  },
+  {
+   "text": "P",
+   "where": "No place: §2 gives to chemistry every action that changes the internal constitution of bodies. The corpuscles appear under cohesion (§22), and chemical affinity once, in the closing list of the powers of nature",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    },
+    {
+     "page": "9",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n22/mode/1up",
+     "read_from": "image",
+     "section": "§22"
+    },
+    {
+     "page": "341",
+     "vol": "2",
+     "url": "https://archive.org/details/outlinesofnatura02playrich/page/n354/mode/1up",
+     "read_from": "ocr",
+     "section": "Physical Astronomy, conclusion"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1825-elements-001",
+   "question": "element-definition",
+   "text": "F",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Almost all bodies are composed of unlike stuffs, their constituents, which can often be split into remoter constituents, as quicksilver oxide into quicksilver and oxygen; but the chemist always comes at last to stuffs he cannot split further, whether they are really simple or he does not yet know the means. Fischer calls them Grundstoffe rather than simple stuffs, to leave their decomposability undecided.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.4"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-002",
+   "question": "element-definition",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's 'elements of body' are the small indivisible corpuscles of which a body may be conceived to be made (§22), not chemical elements; chemistry is left out of the course (§2).",
+   "cites": [
+    {
+     "page": "9",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n22/mode/1up",
+     "read_from": "image",
+     "section": "§22"
+    },
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-003",
+   "question": "element-definition",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-004",
+   "question": "element-definition",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-005",
+   "question": "elements-decomposable",
+   "text": "F",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The list of stuffs the chemists cannot yet split is not small, but small against the endless variety of bodies; it changes almost every year, as new Grundstoffe are discovered and others are split by new treatments, and so is left to the chemical handbooks. Water, held an undecomposable Grundstoff from the earliest times to the new epoch of chemistry, is put together from two stuffs.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    },
+    {
+     "page": "17",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=57",
+     "read_from": "ocr",
+     "section": "III.10"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-001",
+     "kind": "premise",
+     "detail": "the Grundstoffe are named so as to leave their decomposability open",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-006",
+   "question": "elements-decomposable",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-007",
+   "question": "elements-decomposable",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-008",
+   "question": "elements-decomposable",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-009",
+   "question": "mixture-nature",
+   "text": "F",
+   "answer": "chemical-combination",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A salt dissolved in water forms a single wholly homogeneous liquid in which no magnifying glass shows salt particles, and the laws of gravity and of optics forbid supposing them merely finely divided: the salt particles have become fluid themselves and penetrated the water's. This is the great difference between a mixture (Mischung) and a mingling (Gemeng). In every true mixture all properties of the constituents, except absolute weight, are changed in ways that cannot be explained or foretold from those of the constituents; oxyhydrogen gas and water have the same constituents in the same proportion and differ wholly.",
+   "confidence": {
+    "level": "asserted",
+    "printed": "eine ganz allgemeine, und höchst merkwürdige Erfahrung",
+    "translation": "a wholly general and most remarkable experience"
+   },
+   "cites": [
+    {
+     "page": "16",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=56",
+     "read_from": "ocr",
+     "section": "III.6"
+    },
+    {
+     "page": "18",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=58",
+     "read_from": "image",
+     "section": "III.10"
+    },
+    {
+     "page": "19",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=59",
+     "read_from": "ocr",
+     "section": "III.11"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-010",
+   "question": "mixture-nature",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not say what a chemical mixture is.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-011",
+   "question": "mixture-nature",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-012",
+   "question": "mixture-nature",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-013",
+   "question": "elements-in-mixt",
+   "text": "F",
+   "answer": "bound-penetrating",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The constituents remain in the compound in the same weight and can be got out again in the same quantity, but bound: a stuff in a perfect mixture with another is called bound, and then all its own properties often escape perception (oxygen in water), or appear only weakened (oxygen in the air, better called weakly bound). Its own properties can be known only when it is set free. Without real penetration of the stuffs no true homogeneity of matter is thinkable.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "17",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=57",
+     "read_from": "ocr",
+     "section": "III.10"
+    },
+    {
+     "page": "18",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=58",
+     "read_from": "image",
+     "section": "III.10"
+    },
+    {
+     "page": "19",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=59",
+     "read_from": "ocr",
+     "section": "III.12"
+    },
+    {
+     "page": "20",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=60",
+     "read_from": "ocr",
+     "section": "III.12"
+    },
+    {
+     "page": "21",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=61",
+     "read_from": "image",
+     "section": "III.14"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-009",
+     "kind": "premise",
+     "detail": "a true mixture is a mutual penetration of the stuffs",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-elements-029",
+     "kind": "premise",
+     "detail": "weighing shows the constituents' weight unchanged in the compound",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-014",
+   "question": "elements-in-mixt",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-015",
+   "question": "elements-in-mixt",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-016",
+   "question": "elements-in-mixt",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-017",
+   "question": "combination-cause",
+   "text": "F",
+   "answer": "affinity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A perfect mixture of two stuffs is without doubt the result of an attraction, a tendency to combine or rather to penetrate one another, called the affinity or Verwandtschaft of the stuffs. It is regarded as a fundamental force that strives at every contact of two unlike bodies to mix them, but is very often hindered by opposing forces, above all the cohesion of solid bodies; hence the law of chemistry, with few exceptions, that bodies act on one another only when fluid. Affinity is the attraction of unlike parts at contact, cohesion that of like parts; adhesion is weakened cohesion or affinity. The nature and ground of these attractions are wholly hidden.",
+   "confidence": {
+    "level": "certain",
+    "printed": "ohne Zweifel",
+    "translation": "without doubt"
+   },
+   "cites": [
+    {
+     "page": "21",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=61",
+     "read_from": "image",
+     "section": "III.14"
+    },
+    {
+     "page": "65",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=105",
+     "read_from": "image",
+     "section": "VIII.5"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Wenn eine vollkommene Mischung zweier Stoffe entsteht, so ist dieses ohne Zweifel die Folge einer Anziehung, einer Neigung sich zu verbinden, oder vielmehr zu durchdringen; denn ohne wirkliche Durchdringung ist keine wahre Gleichartigkeit der Materie denkbar. Man nennt diese Anziehung die Affinität, oder Verwandschaft der Stoffe, und sieht sie als eine Grundkraft an, die zwar bei jeder Berührung zweier ungleichartigen Körper eine Mischung derselben zu bewirken strebt, aber an ihrer wirklichen Hervorbringung sehr oft durch entgegenwirkende Kräfte gehindert wird.",
+    "from_image": true,
+    "translation": "When a perfect mixture of two stuffs arises, it is without doubt the result of an attraction, a tendency to combine, or rather to penetrate one another; for without real penetration no true homogeneity of matter is thinkable. This attraction is called the affinity, or relationship, of the stuffs, and is regarded as a fundamental force which strives at every contact of two unlike bodies to bring about their mixture, but is very often hindered from actually producing it by opposing forces."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-elements-009",
+     "kind": "premise",
+     "detail": "the attraction is a tendency to penetrate, since a true mixture is a penetration",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-018",
+   "question": "combination-cause",
+   "text": "P",
+   "answer": "affinity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Chemical affinity is named, beside impulse, cohesion, elasticity, crystallization, heat, light, magnetism, electricity and galvanism, as one of the different laws that seem to regulate the phenomena of the material world; the course says nothing more about it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "341",
+     "vol": "2",
+     "url": "https://archive.org/details/outlinesofnatura02playrich/page/n354/mode/1up",
+     "read_from": "ocr",
+     "section": "Physical Astronomy, conclusion"
+    },
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-019",
+   "question": "combination-cause",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-020",
+   "question": "combination-cause",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-021",
+   "question": "combining-proportions",
+   "text": "F",
+   "answer": "fixed-and-multiple",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The laws of chemical equilibrium are still for the most part very obscure, though much has lately been discovered, above all by Berzelius in Stockholm: most chemical compounds arise only in quite definite quantitative proportions of their constituents, which cannot be fixed a priori; and bringing the constituents together in the right proportions is not enough without further conditions. Water takes a definite quantity of oxygen and hydrogen, one quart of oxygen gas to two of hydrogen. Fischer says nothing of multiple proportions; the code's second clause is not in the text (see the pull request).",
+   "confidence": {
+    "level": "asserted",
+    "printed": "die meisten chemischen Verbindungen",
+    "translation": "most chemical compounds"
+   },
+   "persons": [
+    {
+     "name": "Jöns Jacob Berzelius",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "234",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=274",
+     "read_from": "image",
+     "section": "XXI.15 note"
+    },
+    {
+     "page": "17",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=57",
+     "read_from": "ocr",
+     "section": "III.9-10"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die Gesetze, von denen ein chemisches Gleichgewicht abhängt, sind größtentheils noch sehr dunkel, wenn auch neuerlich manches merkwürdige, besonders von Berzelius in Stockholm darüber entdeckt ist. So entstehen die meisten chemischen Verbindungen, nur bei ganz bestimmten quantitativen Verhältnissen der Bestandtheile, die sich aber nicht a priori bestimmen lassen.",
+    "from_image": true,
+    "translation": "The laws on which a chemical equilibrium depends are for the most part still very obscure, although lately much that is remarkable has been discovered about them, above all by Berzelius in Stockholm. Thus most chemical compounds arise only at quite definite quantitative proportions of the constituents, which however cannot be determined a priori."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-elements-025",
+     "kind": "instance",
+     "detail": "water takes a definite quantity of oxygen and hydrogen",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-022",
+   "question": "combining-proportions",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-023",
+   "question": "combining-proportions",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-024",
+   "question": "combining-proportions",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-025",
+   "question": "water-composition",
+   "text": "F",
+   "answer": "hydrogen-and-oxygen",
+   "stance": "holds",
+   "part": "common",
+   "statement": "One quart of oxygen gas and two of hydrogen gas mix into oxyhydrogen gas; an electric spark in a sealed globe turns it into water. Water, held from the earliest times an undecomposable Grundstoff, is thus put together from two stuffs unlike each other and unlike water, and the chemist can separate the same definite quantity of oxygen and hydrogen from water again.",
+   "confidence": {
+    "level": "asserted",
+    "printed": "auf eine so unzweideutige Art",
+    "translation": "in so unambiguous a way"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the synthesis of water in a sealed globe by the electric spark"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=57",
+     "read_from": "ocr",
+     "section": "III.9-10"
+    },
+    {
+     "page": "18",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=58",
+     "read_from": "image",
+     "section": "III.10"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-026",
+   "question": "water-composition",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's course does not say what water is made of.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-027",
+   "question": "water-composition",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-028",
+   "question": "water-composition",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-029",
+   "question": "matter-conserved",
+   "text": "F",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Weighing the constituents before the experiment, after their mixture to oxyhydrogen gas and after their change into water shows that absolute weight does not change at all, so that weighable matter neither arises nor is destroyed, a fact confirmed without exception in every chemical experiment.",
+   "confidence": {
+    "level": "certain",
+    "printed": "ohne alle Ausnahme",
+    "translation": "without any exception"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "weighing in the sealed globe before and after"
+    }
+   ],
+   "cites": [
+    {
+     "page": "18",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=58",
+     "read_from": "image",
+     "section": "III.10"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-030",
+   "question": "matter-conserved",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not ask whether weighable matter is conserved in chemical change.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-031",
+   "question": "matter-conserved",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-032",
+   "question": "matter-conserved",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-033",
+   "question": "elements-distinguished",
+   "text": "F",
+   "answer": "size-figure-motion",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "The old way of making the material variety of bodies intelligible, by supposing that their smallest parts are of one material nature and differ only in size, shape, position and distance, is neither satisfying nor provable. Experience leads instead to a number of simple but essentially different Grundstoffe; Fischer gives no account of what makes them differ.",
+   "confidence": {
+    "level": "asserted",
+    "printed": "weder genugthuend, noch erweislich",
+    "translation": "neither satisfying nor provable"
+   },
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "experience is the only sure guide, and its results belong to chemistry"
+    }
+   ],
+   "cites": [
+    {
+     "page": "14",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=54",
+     "read_from": "image",
+     "section": "III.2-3"
+    },
+    {
+     "page": "20",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=60",
+     "read_from": "ocr",
+     "section": "III.13"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-034",
+   "question": "elements-distinguished",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not say what makes one element differ from another.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-035",
+   "question": "elements-distinguished",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-036",
+   "question": "elements-distinguished",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-037",
+   "question": "atoms-established",
+   "text": "F",
+   "answer": "hypothesis",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The assumption of atoms is not needed to explain crystallization, since a regular structure is intelligible in a continuous matter whose every geometrical point has the properties given to atoms; Haüy's elementary molecules, atoms of the unlike stuffs of a mineral, are an assumption neither needed nor provable. Inferences from the atomistic way of picturing things rest on a foundation unsure in itself. Atoms may still be pictured as small bodies, a symbolic representation.",
+   "confidence": {
+    "level": "asserted",
+    "printed": "weder nöthig, noch erweislich",
+    "translation": "neither necessary nor provable"
+   },
+   "persons": [
+    {
+     "name": "René-Just Haüy",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "82",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=122",
+     "read_from": "image",
+     "section": "IX.6-7"
+    },
+    {
+     "page": "83",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=123",
+     "read_from": "image",
+     "section": "IX.7"
+    },
+    {
+     "page": "230",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=270",
+     "read_from": "ocr",
+     "section": "XXI.10"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-038",
+   "question": "atoms-established",
+   "text": "P",
+   "answer": "hypothesis",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A body may be conceived as an assemblage of small indivisible particles or corpuscles, adhering with forces greater as their distance is less; these corpuscles are called the elements of body. The atoms are offered as a conception, without proof.",
+   "confidence": {
+    "level": "possible",
+    "printed": "We may conceive"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n22/mode/1up",
+     "read_from": "image",
+     "section": "§22"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-039",
+   "question": "atoms-established",
+   "text": "De",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-040",
+   "question": "atoms-established",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-041",
+   "question": "matter-principles",
+   "text": "F",
+   "answer": "chemical-elements",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The old view that the smallest parts of all bodies are of one matter, differing in size, shape, position and distance, is neither satisfying nor provable; experience leads to a certain number of simple but essentially different perceptible Grundstoffe, in whose manifold composition the material difference of bodies is to be sought, though imperceptible matters (heat-matter, light-matter, electric matter) play a very important part, so that every body must be taken to be composed of perceptible and imperceptible constituents.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "14",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=54",
+     "read_from": "image",
+     "section": "III.2-3"
+    },
+    {
+     "page": "20",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=60",
+     "read_from": "ocr",
+     "section": "III.13"
+    },
+    {
+     "page": "21",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=61",
+     "read_from": "image",
+     "section": "III.13"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-069",
+     "kind": "premise",
+     "detail": "imperceptible matters (heat, light, electricity) are part of every body's make-up",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-042",
+   "question": "matter-principles",
+   "text": "P",
+   "answer": "atoms",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "A body may be conceived as an assemblage of small indivisible particles or corpuscles, adhering with forces that are greater as their distance is less; these corpuscles are called the elements of body.",
+   "confidence": {
+    "level": "possible",
+    "printed": "We may conceive"
+   },
+   "cites": [
+    {
+     "page": "9",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n22/mode/1up",
+     "read_from": "image",
+     "section": "§22"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-043",
+   "question": "matter-principles",
+   "text": "De",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-044",
+   "question": "matter-principles",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-045",
+   "question": "divisibility",
+   "text": "F",
+   "answer": "not-for-physics",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Geometrical divisibility, which goes with extension, is unbounded; whether physical divisibility is unbounded, or how far it goes, we do not know. Haüy's claim that the nuclei of crystals are physically divisible into simpler shapes lacks all proof from experience.",
+   "confidence": {
+    "level": "asserted",
+    "printed": "wissen wir nicht",
+    "translation": "we do not know"
+   },
+   "cites": [
+    {
+     "page": "8",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=48",
+     "read_from": "image",
+     "section": "I.3"
+    },
+    {
+     "page": "82",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=122",
+     "read_from": "image",
+     "section": "IX.6"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-046",
+   "question": "divisibility",
+   "text": "P",
+   "answer": "without-end",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Body, being extended, is divisible without limit, supposing the instruments of division are mathematical lines or points; actual division, whose parts must be finite, must be limited.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "7",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n20/mode/1up",
+     "read_from": "image",
+     "section": "§17"
+    },
+    {
+     "page": "8",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n21/mode/1up",
+     "read_from": "image",
+     "section": "§§17-18"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-047",
+   "question": "divisibility",
+   "text": "De",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-048",
+   "question": "divisibility",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-049",
+   "question": "forces-unity",
+   "text": "F",
+   "stance": "undecided",
+   "between": [
+    "one-force",
+    "distinct"
+   ],
+   "part": "dispute",
+   "statement": "The nature and ground of the attraction behind cohesion and adhesion are wholly hidden. It is thinkable but not proven that it is one with gravitation, and as many reasons can be given for this hypothesis as against it; so long as the identity of these forces is not beyond doubt, the rules of logic require gravitation (attraction at a distance), cohesion (attraction of like parts at contact) and affinity (attraction of unlike parts at contact) to be kept apart.",
+   "confidence": {
+    "level": "doubtful",
+    "printed": "Es ist denkbar, aber nicht erwiesen",
+    "translation": "It is thinkable, but not proven"
+   },
+   "cites": [
+    {
+     "page": "65",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=105",
+     "read_from": "image",
+     "section": "VIII.5"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Das Wesen und der Grund dieser Anziehung sind uns übrigens völlig verborgen. Es ist denkbar, aber nicht erwiesen, daß sie mit der Gravitation (Cap. VI. §. 9. u. f.) einerlei sei, und es lassen sich eben so viele Gründe für als gegen diese Hypothese aufstellen. So lange daher die Einerleiheit dieser Kräfte nicht außer Zweifel gesetzt ist, gebieten die Regeln der Logik, Gravitation (Anziehung in der Ferne), Cohäsion (Anziehung gleichartiger Theile bei der Berührung) und Affinität (Anziehung ungleichartiger Theile bei der Berührung, Cap. III. 13.) von einander zu unterscheiden.",
+    "from_image": true,
+    "translation": "The nature and ground of this attraction are, moreover, wholly hidden from us. It is thinkable, but not proven, that it is one and the same with gravitation, and just as many reasons can be put forward for this hypothesis as against it. So long, therefore, as the identity of these forces is not placed beyond doubt, the rules of logic require that gravitation (attraction at a distance), cohesion (attraction of like parts at contact) and affinity (attraction of unlike parts at contact) be distinguished from one another."
+   }
+  },
+  {
+   "id": "1825-elements-050",
+   "question": "forces-unity",
+   "text": "P",
+   "answer": "one-force",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Since so many different laws seem to regulate impulse, cohesion, elasticity, chemical affinity, crystallization, heat, light, magnetism, electricity and galvanism, a principle more general than any of them, connecting all of them with gravitation, appears highly probable; its discovery may be reserved for a future age.",
+   "confidence": {
+    "level": "probable",
+    "printed": "appears highly probable"
+   },
+   "cites": [
+    {
+     "page": "341",
+     "vol": "2",
+     "url": "https://archive.org/details/outlinesofnatura02playrich/page/n354/mode/1up",
+     "read_from": "ocr",
+     "section": "Physical Astronomy, conclusion"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-051",
+   "question": "forces-unity",
+   "text": "De",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-052",
+   "question": "forces-unity",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-053",
+   "question": "chemistry-use",
+   "text": "F",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "place",
+   "statement": "Although what experience teaches of the material difference of bodies belongs to chemical natural philosophy, a right view of natural phenomena needs the results of chemical research set out briefly in the course, which Fischer does in his third chapter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "14",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=54",
+     "read_from": "image",
+     "section": "III.3"
+    },
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.3"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-054",
+   "question": "chemistry-use",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "place",
+   "statement": "Playfair divides the sciences by whether bodies' internal constitution is changed (chemistry) or not (natural philosophy), and the same cause, such as heat, may pass from one to the other; he does not say what chemistry teaches natural philosophy.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-055",
+   "question": "chemistry-use",
+   "text": "De",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-056",
+   "question": "chemistry-use",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-057",
+   "question": "four-elements",
+   "text": "F",
+   "answer": "no",
+   "stance": "holds",
+   "part": "place",
+   "statement": "In Aristotle's so-called four elements, earth, water, air and fire, lies a mistaken but recognizable reference to the three states of aggregation of matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "14",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=54",
+     "read_from": "image",
+     "section": "II.5 note"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-058",
+   "question": "four-elements",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "place",
+   "statement": "Playfair's course does not mention the four elements.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-059",
+   "question": "four-elements",
+   "text": "De",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-060",
+   "question": "four-elements",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "place",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-061",
+   "question": "gas-volumes",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Fischer gives one quart of oxygen to two of hydrogen for water (III.9) but does not ask whether equal volumes of gases hold equal numbers of particles; Avogadro and Ampère are not named.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-062",
+   "question": "gas-volumes",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-063",
+   "question": "gas-volumes",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-064",
+   "question": "gas-volumes",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-065",
+   "question": "combining-capacity",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-066",
+   "question": "combining-capacity",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-067",
+   "question": "combining-capacity",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-068",
+   "question": "combining-capacity",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-069",
+   "question": "combining-weights-atomic",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Fischer credits Berzelius with the definite proportions of compounds (XXI.15) but gives no combining weights and no atomic weights; he holds atoms a symbolic picture.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-070",
+   "question": "combining-weights-atomic",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-071",
+   "question": "combining-weights-atomic",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-072",
+   "question": "combining-weights-atomic",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-073",
+   "question": "chemical-principles",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "The chemists' salt, sulphur and mercury are not mentioned.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-074",
+   "question": "chemical-principles",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-075",
+   "question": "chemical-principles",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-076",
+   "question": "chemical-principles",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-077",
+   "question": "element-change",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised; the text of both volumes was searched for Gold, Alchemie, Verwandlung and Grundstoff.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-078",
+   "question": "element-change",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-079",
+   "question": "element-change",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-080",
+   "question": "element-change",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-081",
+   "question": "metal-transmutation",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised; the text of both volumes was searched for Gold, Alchemie and Verwandlung.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-082",
+   "question": "metal-transmutation",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-083",
+   "question": "metal-transmutation",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-084",
+   "question": "metal-transmutation",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-085",
+   "question": "gold-making",
+   "text": "F",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised; the text of both volumes was searched for Gold and Alchemie.",
+   "cites": [
+    {
+     "page": "15",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
+     "read_from": "ocr",
+     "section": "III.5"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-086",
+   "question": "gold-making",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Playfair's Outlines leave chemistry out: the action of bodies that changes their internal constitution belongs to chemistry, the rest to natural philosophy (§2); his two volumes do not raise the question.",
+   "cites": [
+    {
+     "page": "2",
+     "vol": "1",
+     "url": "https://archive.org/details/outlinesofnatura01playrich/page/n15/mode/1up",
+     "read_from": "ocr",
+     "section": "§2"
+    }
+   ]
+  },
+  {
+   "id": "1825-elements-087",
+   "question": "gold-making",
+   "text": "De",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+  },
+  {
+   "id": "1825-elements-088",
+   "question": "gold-making",
+   "text": "Ba",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+  }
+ ]
+}
