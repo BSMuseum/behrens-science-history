@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Fischer vol. 2 (3rd ed., Berlin 1826; MDZ bsb10707522, canvas = page + 8): Section VII, 'of the magnetic force', chs. XLI-XLIII (pp. 83-120), read whole in the MDZ OCR, with the images at pp. 88 and 119. Playfair vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Advertisement (p. vii) and §35 (p. 15); vol. 2 (1816) p. 19 (Astronomy §27) and p. 341 (the closing scholium), found by searching both volumes' text for magnet, compass, loadstone and needle. Also found and not coded: vol. 1 §177 (magnetism probably acts, like gravity, with equal intensity on bodies at rest and in motion). Not covered: Fischer's mathematical treatment of the needle's oscillations (XLIII.5), read only for what it says of the earth's force.",
+  "coverage": "Fischer vol. 2 (3rd ed., Berlin 1826; MDZ bsb10707522, canvas = page + 8): Section VII, 'of the magnetic force', chs. XLI-XLIII (pp. 83-120), read whole in the MDZ OCR, with the images at pp. 88 and 119. Playfair vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Advertisement (p. vii) and §35 (p. 15); vol. 2 (1816) p. 19 (Astronomy §27) and p. 341 (the closing scholium), found by searching both volumes' text for magnet, compass, loadstone and needle. Also found and not coded: vol. 1 §177 (magnetism probably acts, like gravity, with equal intensity on bodies at rest and in motion). Not covered: Fischer's mathematical treatment of the needle's oscillations (XLIII.5), read only for what it says of the earth's force. Despretz, Traité élémentaire de physique, 1st ed. (Paris 1825; ONB 109B27EC, canvas = page + 16), read from the library's machine-read text (2026-12-22): magnetism pp. 427-430, 433-434, 438, 441, 443-448 and p. 449 (Ørsted); not read: pp. 431-432, 435-437, 439-440, 442 (Coulomb's methods, magnetising, armatures, distribution) and the rest of the electro-dynamic division. Baumgartner, Die Naturlehre, 1st ed., part 2 (Vienna 1824; ONB 103BA429, canvas = page + 28), same way: §§475-479 (p. 245), §546 (p. 279) and the contents pp. XXI-XXII; the rest of Section IV (pp. 243-279) was not read, and six of his claims rest on section titles in the contents.",
   "rests_on": {
    "date": "2026-12-19",
    "by": "Claude Opus 5.5 (with the entry, from the cited pages)",
@@ -36,7 +36,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "Magnetism (§§376-387, pp. 427-448), read whole; the electro-dynamic phenomena, p. 449 and contents p. 757; ONB 109B27EC, canvas = page + 16"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -44,7 +44,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part 2, Section IV (magnetism), §§469-546: §§475-479 (p. 245), §546 (p. 279), and contents pp. XXI-XXII; ONB 103BA429, canvas = page + 28"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -52,6 +52,30 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "Magnetism is the fifth of Despretz's six divisions, after electricity and before the electro-dynamic phenomena, in one chapter: the general properties, Coulomb's law, the methods of magnetising, the distribution of magnetism, the declination and the compass, the dip, the intensity of the earth's action, and the action of magnets on all bodies. Ørsted's discovery and the magnetising of iron by currents open the next division",
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://viewer.onb.ac.at/109B27EC/443",
+     "read_from": "ocr",
+     "section": "§376"
+    },
+    {
+     "page": "449",
+     "url": "https://viewer.onb.ac.at/109B27EC/465",
+     "read_from": "ocr",
+     "section": "§388"
+    },
+    {
+     "page": "757",
+     "url": "https://viewer.onb.ac.at/109B27EC/773",
+     "read_from": "ocr",
+     "section": "contents"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "Section VII, 'of the magnetic force', the last but one section, between electricity and light, in three chapters: the general properties of the magnet; the declination and dip needles; the earth's magnetism, the strength of the magnetic force and its connection with electricity and heat. Electromagnetism and Seebeck's thermomagnetism come here, not under electricity",
@@ -76,6 +100,26 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707522?page=111",
      "read_from": "ocr",
      "section": "XLIII title"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "Section IV of part 2, the last of the imponderables, after electricity, in five chapters: the general phenomena and magnetising (§§469-492), a closer look at the magnetic force (§§493-508), the earth's magnetism with its declination and dip (§§509-523), and the relation of magnetism to electricity, with electromagnetism and the currents excited by heat (§§524-546)",
+   "cites": [
+    {
+     "page": "XXI",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/27",
+     "read_from": "ocr",
+     "section": "contents"
+    },
+    {
+     "page": "XXII",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/28",
+     "read_from": "ocr",
+     "section": "contents"
     }
    ]
   },
@@ -188,9 +232,27 @@
    "id": "1825-magnet-004",
    "question": "magnet-attracts",
    "text": "De",
-   "stance": "not_found",
+   "answer": "iron-nickel-cobalt",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The magnet is a mineral that attracts iron, cobalt and nickel; nearly all ores of iron oxide in which the oxygen is not at its maximum are natural magnets. Iron, steel, nickel and cobalt are the only metals known to take a strong and lasting magnetic state.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://viewer.onb.ac.at/109B27EC/443",
+     "read_from": "ocr",
+     "section": "§376"
+    },
+    {
+     "page": "448",
+     "url": "https://viewer.onb.ac.at/109B27EC/464",
+     "read_from": "ocr",
+     "section": "§387"
+    }
+   ]
   },
   {
    "id": "1825-magnet-005",
@@ -198,7 +260,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Baumgartner's opening paragraphs on the magnet (§§469-474) were not read."
   },
   {
    "id": "1825-magnet-006",
@@ -275,17 +337,48 @@
    "id": "1825-magnet-008",
    "question": "magnet-poles",
    "text": "De",
-   "stance": "not_found",
+   "answer": "like-repel-unlike-attract",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The filings cling most at two opposite points, the poles. Ends of needles that turn to the same pole of the globe carry the same magnetism and repel each other; ends with different magnetisms attract.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://viewer.onb.ac.at/109B27EC/443",
+     "read_from": "ocr",
+     "section": "§377"
+    },
+    {
+     "page": "428",
+     "url": "https://viewer.onb.ac.at/109B27EC/444",
+     "read_from": "ocr",
+     "section": "§377"
+    }
+   ]
   },
   {
    "id": "1825-magnet-009",
    "question": "magnet-poles",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "like-repel-unlike-attract",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Like poles repel and unlike attract, so that the two kinds are called hostile and friendly poles; the likeness to electricity cannot escape any attentive observer. Repulsion, not attraction, is the sure test whether a body has magnetic force.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "245",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/273",
+     "read_from": "ocr",
+     "section": "§§475-477"
+    }
+   ]
   },
   {
    "id": "1825-magnet-010",
@@ -364,17 +457,48 @@
    "id": "1825-magnet-012",
    "question": "magnet-dip",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "A steel needle hung by its centre of gravity rests level until it is magnetised; then it tilts, its boreal end below the horizon in our hemisphere and the reverse in the southern. The dip also changes in one place (Paris 69°51' in 1798, 68°35' in 1818), though less than the declination, and is level along a magnetic equator inclined about 12° to the earth's.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "445",
+     "url": "https://viewer.onb.ac.at/109B27EC/461",
+     "read_from": "ocr",
+     "section": "§385"
+    },
+    {
+     "page": "446",
+     "url": "https://viewer.onb.ac.at/109B27EC/462",
+     "read_from": "ocr",
+     "section": "§385"
+    }
+   ]
   },
   {
    "id": "1825-magnet-013",
    "question": "magnet-dip",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The chapter on the earth's magnetism treats the dip of the needle, computed from its oscillations, its increase with the latitude of the place and its variations (read from the section titles only).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "XXII",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/28",
+     "read_from": "ocr",
+     "section": "contents, §§517, 521-522"
+    }
+   ]
   },
   {
    "id": "1825-magnet-014",
@@ -465,17 +589,60 @@
    "id": "1825-magnet-016",
    "question": "magnet-variation",
    "text": "De",
-   "stance": "not_found",
+   "answer": "varies",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "A free needle sets near the meridian, and the angle, the declination, is now about 22° at Paris and differs from place to place. It also changes with time: 11°30' east in 1580, nil in 1653, then westward to 22°26' in 1818, and Arago's observations suggest it is now decreasing. There is a daily variation, largest from spring to summer, and sudden disturbances with the aurora, earthquakes and lightning.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "François Arago",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://viewer.onb.ac.at/109B27EC/444",
+     "read_from": "ocr",
+     "section": "§377"
+    },
+    {
+     "page": "443",
+     "url": "https://viewer.onb.ac.at/109B27EC/459",
+     "read_from": "ocr",
+     "section": "§384"
+    },
+    {
+     "page": "444",
+     "url": "https://viewer.onb.ac.at/109B27EC/460",
+     "read_from": "ocr",
+     "section": "§384"
+    }
+   ]
   },
   {
    "id": "1825-magnet-017",
    "question": "magnet-variation",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "varies",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The same chapter gives the laws of magnetic declination, its daily variations and the variations of the earth's magnetic force (read from the section titles only).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "XXII",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/28",
+     "read_from": "ocr",
+     "section": "contents, §§515, 518-519"
+    }
+   ]
   },
   {
    "id": "1825-magnet-018",
@@ -619,17 +786,48 @@
    "id": "1825-magnet-022",
    "question": "artificial-magnets",
    "text": "De",
-   "stance": "not_found",
+   "answer": "by-touch",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Contact with a magnet gives iron or steel some magnetism; drawing a magnet along the bar always in the same direction (the single touch) gives more, and two magnets drawn from the middle to the ends (the double touch) more still. He gives the methods as results of experience only.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://viewer.onb.ac.at/109B27EC/449",
+     "read_from": "ocr",
+     "section": "§379"
+    },
+    {
+     "page": "434",
+     "url": "https://viewer.onb.ac.at/109B27EC/450",
+     "read_from": "ocr",
+     "section": "§§379-380"
+    }
+   ]
   },
   {
    "id": "1825-magnet-023",
    "question": "artificial-magnets",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "by-touch",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Iron is magnetised by stroking, with the single, double and circular touch, and Steinhäuser's method makes strong magnets easily (read from the section titles only).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "XXI",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/27",
+     "read_from": "ocr",
+     "section": "contents, §§482-487"
+    }
+   ]
   },
   {
    "id": "1825-magnet-024",
@@ -704,9 +902,27 @@
    "id": "1825-magnet-026",
    "question": "magnet-direction",
    "text": "De",
-   "stance": "not_found",
+   "answer": "earth-a-magnet",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "A magnet free in the horizontal plane always takes a direction near the meridian, and the action of the globe is altogether like that of a magnet: the needle returns to its magnetic meridian and turns the same pole to the same point of the globe. The names boreal and austral for the two magnetisms are drawn from this.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://viewer.onb.ac.at/109B27EC/444",
+     "read_from": "ocr",
+     "section": "§377"
+    },
+    {
+     "page": "429",
+     "url": "https://viewer.onb.ac.at/109B27EC/445",
+     "read_from": "ocr",
+     "section": "§377"
+    }
+   ]
   },
   {
    "id": "1825-magnet-027",
@@ -714,7 +930,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The chapter on the earth's magnetism (§§509-523) was read only in its section titles, which do not say what the earth is."
   },
   {
    "id": "1825-magnet-028",
@@ -837,17 +1053,54 @@
    "id": "1825-magnet-031",
    "question": "magnet-cause",
    "text": "De",
-   "stance": "not_found",
+   "answer": "two-fluids",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He gives no theory of the magnet in the pages read (the methods of magnetising are given as results of experience only), but speaks throughout of two magnetisms, boreal and austral, which a pole of a magnet attracts and repels within an iron bar, and calls the law of their action the same as that of the electric actions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://viewer.onb.ac.at/109B27EC/445",
+     "read_from": "ocr",
+     "section": "§377"
+    },
+    {
+     "page": "434",
+     "url": "https://viewer.onb.ac.at/109B27EC/450",
+     "read_from": "ocr",
+     "section": "§379"
+    }
+   ]
   },
   {
    "id": "1825-magnet-032",
    "question": "magnet-cause",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "unknown",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "All these phenomena do not yet suffice to clear up the nature of the magnetic principle. Ampère explains the magnetic phenomena with much success by supposing a magnet to be a body circled by electric currents at right angles to its axis, but while magnets are made by currents and no trace of a current can be shown in a magnet, this is only an ingenious hypothesis. A magnetic fluid is, more than any other imponderable, a mere plaything of the physicist's understanding, since magnetic phenomena show no trace of a direct action on our senses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "André-Marie Ampère",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "279",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/307",
+     "read_from": "ocr",
+     "section": "§546"
+    }
+   ]
   },
   {
    "id": "1825-magnet-033",
@@ -954,9 +1207,23 @@
    "id": "1825-magnet-035",
    "question": "magnet-direction",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The magnetism chapter compares the globe's action to a magnet's and measures its declination, dip and intensity, but gives no cause for the earth's magnetism.",
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://viewer.onb.ac.at/109B27EC/444",
+     "read_from": "ocr",
+     "section": "§377"
+    },
+    {
+     "page": "447",
+     "url": "https://viewer.onb.ac.at/109B27EC/463",
+     "read_from": "ocr",
+     "section": "§386"
+    }
+   ]
   },
   {
    "id": "1825-magnet-036",
@@ -964,7 +1231,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "why",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "His hypotheses on the cause of the dip and declination (§523) were not read."
   },
   {
    "id": "1825-magnet-037",
@@ -1035,9 +1302,33 @@
    "id": "1825-magnet-039",
    "question": "magnet-law",
    "text": "De",
-   "stance": "not_found",
+   "answer": "inverse-square",
+   "stance": "holds",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Physicists had sought the law in vain until Coulomb showed that it is the same as that of the electric actions. With his torsion balance and long needles the repulsive forces are sensibly inversely as the squares of the distances, and like trials with unlike poles give the same.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Charles-Augustin Coulomb",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "430",
+     "url": "https://viewer.onb.ac.at/109B27EC/446",
+     "read_from": "ocr",
+     "section": "§378"
+    },
+    {
+     "page": "433",
+     "url": "https://viewer.onb.ac.at/109B27EC/449",
+     "read_from": "ocr",
+     "section": "§378"
+    }
+   ]
   },
   {
    "id": "1825-magnet-040",
@@ -1045,7 +1336,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "His section on the laws of magnetic attraction and repulsion (§500) was not read."
   },
   {
    "id": "1825-magnet-041",
@@ -1111,17 +1402,42 @@
    "id": "1825-magnet-043",
    "question": "magnet-through-bodies",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The magnetic virtue acts equally through all substances, conductors of electricity or not: glass and resin do not intercept it. Insulation is not needed to keep it, and contact with other bodies takes nothing from a magnet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://viewer.onb.ac.at/109B27EC/443",
+     "read_from": "ocr",
+     "section": "§377"
+    }
+   ]
   },
   {
    "id": "1825-magnet-044",
    "question": "magnet-through-bodies",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The magnetic force acts through all bodies, iron excepted (read from the section title only).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "XXI",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/27",
+     "read_from": "ocr",
+     "section": "contents, §499"
+    }
+   ]
   },
   {
    "id": "1825-magnet-045",
@@ -1165,9 +1481,27 @@
    "id": "1825-magnet-047",
    "question": "magnet-loss",
    "text": "De",
-   "stance": "not_found",
+   "answer": "heat",
+   "stance": "holds",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Soft iron returns to its natural state after a while, while hard-tempered steel keeps its virtue very long. At a white heat magnetised bars lose all their virtue and are not even acted on by magnets.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://viewer.onb.ac.at/109B27EC/445",
+     "read_from": "ocr",
+     "section": "§377"
+    },
+    {
+     "page": "430",
+     "url": "https://viewer.onb.ac.at/109B27EC/446",
+     "read_from": "ocr",
+     "section": "§377"
+    }
+   ]
   },
   {
    "id": "1825-magnet-048",
@@ -1175,7 +1509,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The sections on magnetising and on the connection of the force with the state of the iron (§§482-503) were read only in their titles."
   },
   {
    "id": "1825-magnet-049",
@@ -1226,9 +1560,27 @@
    "id": "1825-magnet-051",
    "question": "magnet-iron-kin",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Natural magnets are ores of iron oxide not fully oxidised; iron, steel (iron with a few hundredths of carbon), nickel and cobalt are the magnetic metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://viewer.onb.ac.at/109B27EC/443",
+     "read_from": "ocr",
+     "section": "§376"
+    },
+    {
+     "page": "429",
+     "url": "https://viewer.onb.ac.at/109B27EC/445",
+     "read_from": "ocr",
+     "section": "§377"
+    }
+   ]
   },
   {
    "id": "1825-magnet-052",
@@ -1236,7 +1588,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "His opening paragraphs on natural magnets (§§469-474) were not read."
   },
   {
    "id": "1825-magnet-053",
@@ -1356,17 +1708,61 @@
    "id": "1825-magnet-055",
    "question": "electric-magnetic-kin",
    "text": "De",
-   "stance": "not_found",
+   "answer": "akin",
+   "stance": "holds",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The electro-dynamic phenomena follow the magnet as a chapter of their own, opening with Ørsted's discovery of 1819 that the voltaic current acts on a magnetic needle; the contents list the magnetising of iron by currents and the action of the earth on voltaic conductors.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Hans Christian Ørsted",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "449",
+     "url": "https://viewer.onb.ac.at/109B27EC/465",
+     "read_from": "ocr",
+     "section": "§388"
+    },
+    {
+     "page": "757",
+     "url": "https://viewer.onb.ac.at/109B27EC/773",
+     "read_from": "ocr",
+     "section": "contents"
+    }
+   ]
   },
   {
    "id": "1825-magnet-056",
    "question": "electric-magnetic-kin",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "akin",
+   "stance": "holds",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "He notes the likeness of magnetic to electric attraction and induction, and holds that the same conclusions about the nature of the principle may be drawn as for electricity. A chapter on the relation of magnetism to electricity follows: a wire joining the poles of a pile deflects the needle, is a magnet with countless poles, and magnetises iron.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "245",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/273",
+     "read_from": "ocr",
+     "section": "§§475, 479"
+    },
+    {
+     "page": "XXII",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/28",
+     "read_from": "ocr",
+     "section": "contents, §§524-537"
+    }
+   ]
   },
   {
    "id": "1825-magnet-057",
@@ -1450,15 +1846,31 @@
    "text": "De",
    "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz's electro-dynamic chapter (pp. 449 ff.) was read only at its opening, for Ørsted's discovery; the question was not found in the pages read."
   },
   {
    "id": "1825-magnet-060",
    "question": "agents-unity",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "undecided",
+   "between": [
+    "one-agent",
+    "distinct"
+   ],
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The phenomena do not even let us decide whether electric and magnetic phenomena are mere modifications of one principle, or whether each kind rests on a principle of its own.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "279",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/307",
+     "read_from": "ocr",
+     "section": "§546"
+    }
+   ]
   },
   {
    "id": "1825-magnet-061",
@@ -1536,15 +1948,38 @@
    "text": "De",
    "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz's electro-dynamic chapter (pp. 449 ff.) was read only at its opening, for Ørsted's discovery; the question was not found in the pages read."
   },
   {
    "id": "1825-magnet-064",
    "question": "thermomagnetism",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "electric-current",
+   "stance": "holds",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Heat excites an electric current at the junction of two metals, and even in a single metal; he gives the direction of the current, what its strength depends on, and Ørsted's and Fourier's experiments (read from the section titles only).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Hans Christian Ørsted",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Fourier",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "XXII",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/28",
+     "read_from": "ocr",
+     "section": "contents, §§540-544"
+    }
+   ]
   },
   {
    "id": "1825-magnet-065",
@@ -1623,9 +2058,23 @@
    "id": "1825-magnet-067",
    "question": "variation-cause",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He records the secular, daily and sudden changes of declination and dip without assigning a cause.",
+   "cites": [
+    {
+     "page": "443",
+     "url": "https://viewer.onb.ac.at/109B27EC/459",
+     "read_from": "ocr",
+     "section": "§384"
+    },
+    {
+     "page": "444",
+     "url": "https://viewer.onb.ac.at/109B27EC/460",
+     "read_from": "ocr",
+     "section": "§384"
+    }
+   ]
   },
   {
    "id": "1825-magnet-068",
@@ -1633,7 +2082,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "His hypotheses on the dip and declination (§523) were not read."
   },
   {
    "id": "1825-magnet-069",
@@ -1673,9 +2122,17 @@
    "id": "1825-magnet-071",
    "question": "magnet-hindered",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He does not raise garlic or the diamond; he says only that contact with other substances takes nothing from a magnet.",
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://viewer.onb.ac.at/109B27EC/443",
+     "read_from": "ocr",
+     "section": "§377"
+    }
+   ]
   },
   {
    "id": "1825-magnet-072",
@@ -1683,7 +2140,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The magnetism section was not read far enough to say whether he raises it."
   },
   {
    "id": "1825-magnet-073",
@@ -1723,9 +2180,9 @@
    "id": "1825-magnet-075",
    "question": "magnet-uses",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz's magnetism chapter gives the compass and no other use, and does not raise the question."
   },
   {
    "id": "1825-magnet-076",
@@ -1733,7 +2190,63 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The magnetism section was not read far enough to say whether he raises it."
+  },
+  {
+   "id": "1825-magnet-077",
+   "question": "magnet-attracts",
+   "text": "De",
+   "stance": "undecided",
+   "between": [
+    "iron-nickel-cobalt",
+    "all-bodies"
+   ],
+   "part": "common",
+   "statement": "Coulomb found that fine needles of every substance, hung between the poles of two strong magnets, always set along the poles and oscillate faster there. Whether all substances can take the magnetic virtue or the effect is due to particles of iron or the other magnetic metals, the state of science does not yet allow us to decide.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Charles-Augustin Coulomb",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "448",
+     "url": "https://viewer.onb.ac.at/109B27EC/464",
+     "read_from": "ocr",
+     "section": "§387"
+    }
+   ]
+  },
+  {
+   "id": "1825-magnet-078",
+   "question": "magnet-cause",
+   "text": "Ba",
+   "answer": "electric-currents",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Ampère explains the magnetic phenomena with much success by supposing a magnet to be a body circled by electric currents at right angles to its axis; Baumgartner ranks it only as an ingenious hypothesis until a current can be shown in a magnet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "André-Marie Ampère",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "279",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/307",
+     "read_from": "ocr",
+     "section": "§546"
+    }
+   ]
   }
  ]
 }
