@@ -13,14 +13,14 @@
   "encoded": {
    "date": "2026-12-18",
    "by": "Claude Opus 5.5",
-   "from": "new reading, with the entry"
+   "from": "new reading, with the entry; Despretz and Baumgartner added 2026-12-22"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "Two of the four regional texts read; Despretz (France) and Baumgartner (Catholic German lands) not yet read, since their first editions (Paris 1825, Vienna 1824) could not be opened from the workspace; Bruce is looking for scans, and their claims are not_found until then. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section III, on heat, chs. XVII-XX (pp. 155-222), read whole from the MDZ text layer, with the images at pp. 156, 191, 196, 216, 217 and 218. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Aerostatics, Sect. I, Of Heat, §§313-335 (pp. 223-242), read whole from the IA text, with the images at pp. 223, 224, 229, 232, 233, 234, 240, 241 and 242; §34 (p. 14) and Pneumatics §§393-396 (pp. 291-292) read for the questions coded. Not covered: the heat of gases and steam (air topic), the steam engine (Playfair §§355-360), the temperature of the globe and climate (globe and meteors topics), Fischer's tables of expansions and melting points beyond the questions coded.",
+  "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): Division II, de la chaleur, pp. 53-54, 63-66 and 90, and from the last division the sources of heat, flame and animal heat, pp. 712, 715-716, 722 and 729, with the table of contents (pp. 754-755, 761-762); the expansions (p. 67), the capacities and radiation chapters (pp. 160-205) and the combustion and respiration pages (pp. 736-749) were not read, the library's text service failing or the session's credit running short. Baumgartner, Die Naturlehre (Vienna 1824), part 2 (ONB 103BA429, canvas = page + 28): Section II, von der Wärme, §§280-356 (pp. 149-189), read at pp. 149-150, 158-159, 162, 179-181, 183-184 and 186-189 with the table of contents (pp. XIII-XVI); part 1 (ONB 103BA410, canvas = page + 34) for the expansions (p. 132; contents p. XV). Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section III, on heat, chs. XVII-XX (pp. 155-222), read whole from the MDZ text layer, with the images at pp. 156, 191, 196, 216, 217 and 218. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Aerostatics, Sect. I, Of Heat, §§313-335 (pp. 223-242), read whole from the IA text, with the images at pp. 223, 224, 229, 232, 233, 234, 240, 241 and 242; §34 (p. 14) and Pneumatics §§393-396 (pp. 291-292) read for the questions coded. Not covered: the heat of gases and steam (air topic), the steam engine (Playfair §§355-360), the temperature of the globe and climate (globe and meteors topics), Fischer's tables of expansions and melting points beyond the questions coded.",
   "rests_on": {
    "date": "2026-12-18",
    "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "Division II (de la chaleur), pp. 53-54, 63-66, 90; sources of heat, flame and animal heat, pp. 712, 715-716, 722, 729; table of contents pp. 754-755, 761-762; ONB 109B27EC, canvas = page + 16"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -43,7 +43,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part 2, Section II (von der Wärme), §§280-356 (pp. 149-189), ONB 103BA429, canvas = page + 28; part 1, p. 132 and contents p. XV, ONB 103BA410, canvas = page + 34"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -51,6 +51,30 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "Division II of six, on heat, gases, vapours and hygrometry, opening with caloric and the thermometer, then the expansions, changes of state, vapours, hygrometry, capacities, cooling, dew and conduction; the sources of heat, flame and animal heat come at the end of the last division, after meteorology and the temperatures of the globe",
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "ocr",
+     "section": "De la chaleur"
+    },
+    {
+     "page": "712",
+     "url": "https://viewer.onb.ac.at/109B27EC/728",
+     "read_from": "ocr",
+     "section": "Sources de chaleur"
+    },
+    {
+     "page": "754",
+     "url": "https://viewer.onb.ac.at/109B27EC/770",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "Section III of eight, 'of heat', after the solids (with acoustics) and before the liquids, in four chapters: heat in general and its expanding force with thermometers and pyrometers; changes of the state of aggregation, with bound and free heat; the spreading of heat and specific heat; the raising of heat and cold, with a closer account of heat-matter. Burning is touched only as the strongest means of heating, its theory being left to chemistry",
@@ -72,6 +96,33 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=253",
      "read_from": "ocr",
      "section": "XX.3"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "Section II of part 2 (the imponderables), after light and before electricity, in four chapters: the measure of heat in bodies (specific heat and the binding of heat); the laws of warming and cooling (conduction and radiation); the relation of light and heat (glowing, burning, flame, the sun's heat); and a theoretical view of heat. The effects of heat on volume and state were treated in part 1",
+   "cites": [
+    {
+     "page": "149",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/177",
+     "read_from": "ocr",
+     "section": "§280"
+    },
+    {
+     "page": "XIII",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/19",
+     "read_from": "ocr",
+     "section": "Inhaltsanzeige"
+    },
+    {
+     "page": "186",
+     "vol": "2",
+     "url": "https://viewer.onb.ac.at/103BA429/214",
+     "read_from": "ocr",
+     "section": "§353"
     }
    ]
   },
@@ -110,7 +161,7 @@
    "text": "F",
    "answer": "matter-of-fire",
    "stance": "leans",
-   "part": "common",
+   "part": "dispute",
    "statement": "The cause of heat escapes all the senses. Some mechanical natural philosophers take it for an inner trembling of the smallest particles of bodies; the chemists unanimously assume a matter of its own, heat-matter (Wärmestoff, caloricum). Fischer uses the word at first only as a convenient way of picturing, then finds that the binding and freeing of heat when bodies melt, boil and freeze, though it does not decide absolutely for a material heat-matter, makes it highly probable; his whole account of heat hangs on this one hypothetical notion of a self-standing but imperceptible matter, which he takes to be a being of quite another kind than all perceptible matter.",
    "confidence": {
     "level": "probable",
@@ -173,7 +224,7 @@
    "question": "heat-nature",
    "text": "F",
    "stance": "reports",
-   "part": "common",
+   "part": "dispute",
    "statement": "Fischer reports that some mechanical natural philosophers incline to take heat for an inner trembling of the smallest particles of bodies, and does not argue against them.",
    "confidence": {
     "level": "asserted"
@@ -199,7 +250,7 @@
    "text": "P",
    "answer": "matter-of-fire",
    "stance": "leans",
-   "part": "common",
+   "part": "dispute",
    "statement": "Heat or caloric 'may be regarded' as a substance that penetrates and expands all bodies and gives us the sensations of heat and cold, though it is never found on its own, only as a property of body. Most of the facts of heat 'may be explained on the hypothesis' that caloric is an elastic fluid of its own kind, whose particles repel one another and are attracted, in different degrees, by the particles of all other bodies.",
    "confidence": {
     "level": "possible",
@@ -237,17 +288,120 @@
    "id": "1825-fire-004",
    "question": "heat-nature",
    "text": "De",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "answer": "matter-of-fire",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "The cause of heat is unknown; it was long called fire or the matter of heat, and since the reform of chemical language caloric. Caloric is so subtle that every attempt to establish its materiality has failed, and eminent physicists hold instead that heat is only the effect of an internal motion of the molecules; the two hypotheses divide physicists today. He adopts the material one because it is the more convenient for explaining the facts and picturing them: caloric is a very subtle fluid that enters all bodies, swells them as it accumulates and escapes from them as rays. Later, the heat of percussion seems to him to favour the vibrations of the ether.",
+   "confidence": {
+    "level": "doubtful",
+    "printed": "l'existence du calorique comme substance est encore incertaine",
+    "translation": "the existence of caloric as a substance is still uncertain"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "the material hypothesis is the more convenient for explaining and picturing the facts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "715",
+     "url": "https://viewer.onb.ac.at/109B27EC/731",
+     "read_from": "ocr",
+     "section": "§757"
+    }
+   ]
   },
   {
    "id": "1825-fire-005",
    "question": "heat-nature",
    "text": "Ba",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "motion-of-parts",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Almost everyone explains the phenomena of heat by a heat-matter, a very fine expansible fluid attracted by bodies, and he sets out how that account runs. But a hypothesis that invents a matter and equips it at will is admissible only if everything follows from it unforced, and with heat-matter this is not the case: it cannot explain radiation at all temperatures, heat crossing empty space, the continuous heat of Rumford's rubbing and of metals glowing by electricity, or the relation of heat to light. Comparing heat with light, one can hardly avoid the conjecture that their causes differ only in degree, and that heat, like light, consists in vibrations of bodies and of the ether, as Davy and Rumford held, with longer waves than light's. The future, probably not far off, will confirm or banish the conjecture; meanwhile talk of quantities and transfer of heat is only a figurative way of speaking of an unknown being.",
+   "confidence": {
+    "level": "possible",
+    "printed": "Vermuthung",
+    "translation": "conjecture"
+   },
+   "persons": [
+    {
+     "name": "Humphry Davy",
+     "role": "cited"
+    },
+    {
+     "name": "Benjamin Thompson, Count Rumford",
+     "role": "cited"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "radiation, heat through a vacuum, Rumford's friction and the light-heat relation are not explained by heat-matter"
+    },
+    {
+     "kind": "analogy",
+     "detail": "heat obeys the same laws as light: straight-line propagation, refraction, reflection, absorption, polarisation"
+    }
+   ],
+   "cites": [
+    {
+     "page": "150",
+     "url": "https://viewer.onb.ac.at/103BA429/178",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§281"
+    },
+    {
+     "page": "186",
+     "url": "https://viewer.onb.ac.at/103BA429/214",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§353"
+    },
+    {
+     "page": "187",
+     "url": "https://viewer.onb.ac.at/103BA429/215",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§354"
+    },
+    {
+     "page": "188",
+     "url": "https://viewer.onb.ac.at/103BA429/216",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§§354-355"
+    },
+    {
+     "page": "189",
+     "url": "https://viewer.onb.ac.at/103BA429/217",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§356"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-037",
+     "kind": "premise",
+     "detail": "heat obeys the same laws as light, so both may be vibrations (§355)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-fire-006",
@@ -320,17 +474,62 @@
    "id": "1825-fire-008",
    "question": "fire-nature-known",
    "text": "De",
-   "stance": "not_found",
+   "answer": "no",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The existence of caloric as a substance is still uncertain, and physicists are divided between it and an internal motion of the molecules; he takes caloric as the more convenient hypothesis and promises to discuss the two later.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "§57"
+    }
+   ]
   },
   {
    "id": "1825-fire-009",
    "question": "fire-nature-known",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "no",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The laws of heat can be learned by observation without insight into the nature of the heat principle; the physicist should keep that nature in view without losing himself in speculation, and words like quantity of heat are only figurative names for the affections of an unknown being. Whether heat is a vibration the future must decide.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "149",
+     "url": "https://viewer.onb.ac.at/103BA429/177",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§281"
+    },
+    {
+     "page": "150",
+     "url": "https://viewer.onb.ac.at/103BA429/178",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§281"
+    },
+    {
+     "page": "189",
+     "url": "https://viewer.onb.ac.at/103BA429/217",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§356"
+    }
+   ]
   },
   {
    "id": "1825-fire-010",
@@ -452,17 +651,82 @@
    "id": "1825-fire-012",
    "question": "heat-expands",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Caloric enters all bodies and in general increases their volume as it accumulates; the expansions of gases, liquids and solids each have a chapter, the gases expanding with remarkable regularity and all by the same amount, and the density of water has its maximum.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "68",
+     "url": "https://viewer.onb.ac.at/109B27EC/84",
+     "read_from": "ocr",
+     "section": "Dilatation des gaz"
+    },
+    {
+     "page": "754",
+     "url": "https://viewer.onb.ac.at/109B27EC/770",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    },
+    {
+     "page": "755",
+     "url": "https://viewer.onb.ac.at/109B27EC/771",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-027",
+     "kind": "premise",
+     "detail": "heat spread through all bodies pushes their parts apart (p. 53)",
+     "basis": "entry"
+    }
+   ]
   },
   {
    "id": "1825-fire-013",
    "question": "heat-expands",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The chief effects of heat are to change the state of aggregation and the volume of bodies; the first part measures the expansion of solids by pyrometers, of liquids and of the gases, which all expand uniformly and equally between 0 and 100 degrees.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "149",
+     "url": "https://viewer.onb.ac.at/103BA429/177",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§280"
+    },
+    {
+     "page": "132",
+     "url": "https://viewer.onb.ac.at/103BA410/166",
+     "read_from": "ocr",
+     "vol": "1",
+     "section": "§225"
+    },
+    {
+     "page": "XV",
+     "url": "https://viewer.onb.ac.at/103BA410/21",
+     "read_from": "ocr",
+     "vol": "1",
+     "section": "Inhaltsanzeige, §§143-145"
+    }
+   ]
   },
   {
    "id": "1825-fire-014",
@@ -600,17 +864,54 @@
    "id": "1825-fire-016",
    "question": "heat-measure",
    "text": "De",
-   "stance": "not_found",
+   "answer": "thermometer",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Thermometers measure the temperature of bodies; the invention, from the end of the sixteenth century, is given to Galileo or to Drebbel, whose air thermometer he describes before the mercury thermometer and the differential thermometer.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "§58"
+    },
+    {
+     "page": "63",
+     "url": "https://viewer.onb.ac.at/109B27EC/79",
+     "read_from": "ocr",
+     "section": "Thermomètre différentiel"
+    }
+   ]
   },
   {
    "id": "1825-fire-017",
    "question": "heat-measure",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "thermometer",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Two bodies that do not change temperature on contact have the same temperature, and the temperature is best given by the expansion of a fluid, above all air: temperatures are as the degrees of the air thermometer, as the first part showed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "150",
+     "url": "https://viewer.onb.ac.at/103BA429/178",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§282"
+    }
+   ]
   },
   {
    "id": "1825-fire-018",
@@ -758,17 +1059,78 @@
    "id": "1825-fire-020",
    "question": "latent-heat",
    "text": "De",
-   "stance": "not_found",
+   "answer": "bound-caloric",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Black showed in 1757 that a solid, at the moment it becomes liquid, absorbs a considerable quantity of heat without its temperature rising, and gives it back when it becomes solid again. Heat absorbed in a change of state that does not raise the temperature is called latent.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Joseph Black",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "90",
+     "url": "https://viewer.onb.ac.at/109B27EC/106",
+     "read_from": "ocr",
+     "section": "§74"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-004",
+     "kind": "instance",
+     "detail": "latent heat as caloric absorbed and given back",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-fire-021",
    "question": "latent-heat",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "bound-caloric",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Heat is bound and freed when the state of aggregation changes because the capacity changes with it: the capacity of ice is smaller than that of water, and that of water smaller than that of steam. In the heat-matter account he reports, the matter's expansive force at last equals the cohesion and the body melts; he himself calls such talk figurative.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "159",
+     "url": "https://viewer.onb.ac.at/103BA429/187",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§297"
+    },
+    {
+     "page": "187",
+     "url": "https://viewer.onb.ac.at/103BA429/215",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§353"
+    },
+    {
+     "page": "150",
+     "url": "https://viewer.onb.ac.at/103BA429/178",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§281"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-025",
+     "kind": "premise",
+     "detail": "binding and freeing of heat follow from the change of capacity (§297)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-fire-022",
@@ -901,17 +1263,56 @@
    "id": "1825-fire-024",
    "question": "heat-capacity",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The capacities of bodies for heat have a chapter of their own, with the method of mixtures, the method of cooling and the capacity of the gases.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "754",
+     "url": "https://viewer.onb.ac.at/109B27EC/770",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    }
+   ]
   },
   {
    "id": "1825-fire-025",
    "question": "heat-capacity",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "No means is known to determine the absolute quantity of heat in a body, only how many times more one holds than another, or how much must be added to raise it by a given number of degrees; the unit is the heat that melts a pound of ice. Specific heats are found with the calorimeter of Lavoisier and Laplace and by mixtures, and a change of capacity explains the heat of chemical mixtures.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "150",
+     "url": "https://viewer.onb.ac.at/103BA429/178",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§§283-284"
+    },
+    {
+     "page": "XIII",
+     "url": "https://viewer.onb.ac.at/103BA429/19",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "Inhaltsanzeige"
+    },
+    {
+     "page": "158",
+     "url": "https://viewer.onb.ac.at/103BA429/186",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§296"
+    }
+   ]
   },
   {
    "id": "1825-fire-026",
@@ -1016,17 +1417,78 @@
    "id": "1825-fire-028",
    "question": "heat-sources",
    "text": "De",
-   "stance": "not_found",
+   "answer": "sun-work-chemistry",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The chief source of heat is the sun; the others are percussion (the fire syringe, Montgolfier's cannon heated more by one discharge than by glowing coals), friction (Rumford's borer, Davy's rubbed ice), change of state, electricity and chemical combination, which is a powerful source.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Benjamin Thompson, Count Rumford",
+     "role": "cited"
+    },
+    {
+     "name": "Humphry Davy",
+     "role": "cited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "712",
+     "url": "https://viewer.onb.ac.at/109B27EC/728",
+     "read_from": "ocr",
+     "section": "§756"
+    },
+    {
+     "page": "715",
+     "url": "https://viewer.onb.ac.at/109B27EC/731",
+     "read_from": "ocr",
+     "section": "§§757-758"
+    },
+    {
+     "page": "716",
+     "url": "https://viewer.onb.ac.at/109B27EC/732",
+     "read_from": "ocr",
+     "section": "§§758-761"
+    }
+   ]
   },
   {
    "id": "1825-fire-029",
    "question": "heat-sources",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "sun-work-chemistry",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Heat is raised by compressing air (the fire syringe) and by striking, pushing or rubbing solids, by chemical mixture and burning, and by the sun's rays in proportion as bodies absorb them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "158",
+     "url": "https://viewer.onb.ac.at/103BA429/186",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§§295-296"
+    },
+    {
+     "page": "179",
+     "url": "https://viewer.onb.ac.at/103BA429/207",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§339"
+    },
+    {
+     "page": "183",
+     "url": "https://viewer.onb.ac.at/103BA429/211",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§349"
+    }
+   ]
   },
   {
    "id": "1825-fire-030",
@@ -1121,17 +1583,61 @@
    "id": "1825-fire-032",
    "question": "cold-nature",
    "text": "De",
-   "stance": "not_found",
+   "answer": "privation-of-heat",
+   "stance": "leans",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Temperature is the tendency of a body's caloric to escape into the bodies around it, and exchanges of caloric bring bodies to one temperature; cold is produced by melting, by freezing mixtures, by evaporation and by expansion, each a matter of heat taken up.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "754",
+     "url": "https://viewer.onb.ac.at/109B27EC/770",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    },
+    {
+     "page": "762",
+     "url": "https://viewer.onb.ac.at/109B27EC/778",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    }
+   ]
   },
   {
    "id": "1825-fire-033",
    "question": "cold-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "privation-of-heat",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "In the heat-matter account he sets out, the inflow of heat into a sentient body causes the sensation of warmth and its outflow the sensation of cold; freezing mixtures make cold by increasing the capacity, as compression makes heat by lessening it.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "158",
+     "url": "https://viewer.onb.ac.at/103BA429/186",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§296"
+    },
+    {
+     "page": "186",
+     "url": "https://viewer.onb.ac.at/103BA429/214",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§353"
+    }
+   ]
   },
   {
    "id": "1825-fire-034",
@@ -1139,7 +1645,7 @@
    "text": "F",
    "answer": "distinct",
    "stance": "leans",
-   "part": "common",
+   "part": "dispute",
    "statement": "Besides conduction and carriage by moving air, heat spreads through the air by radiation (Scheele, Pictet): in straight lines, seemingly instantly, without warming the air, reflected by metals like light and swallowed by glass. Herschel's experiments, confirmed by others, seem to prove that the sun sends invisible heat rays distinct from its light; if so they resemble radiant heat, which may itself come only from light strengthening the force of heat-matter. The way the sun spreads its heat is so like radiant heat that one can hardly doubt they are the same.",
    "confidence": {
     "level": "possible",
@@ -1197,7 +1703,7 @@
    "text": "P",
    "answer": "distinct",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "statement": "Heat escapes from bodies heated above a certain temperature by radiation, in straight lines through the air, reflected by metal mirrors like light and, from a luminous source, refracted; Herschel separated the caloric from the light of the sun's rays and showed that their foci differ. Leslie found that rough surfaces radiate more than polished ones. On the caloric hypothesis radiation is probably carried by undulations in the caloric fluid.",
    "confidence": {
     "level": "asserted"
@@ -1255,17 +1761,82 @@
    "id": "1825-fire-036",
    "question": "radiant-heat",
    "text": "De",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "answer": "distinct",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Caloric escapes from bodies continually as rays; radiant heat travels through a vacuum, is reflected like light by concave mirrors, falls off as the square of the distance and passes through transparent bodies, the dark heat of fires hardly through glass (Delaroche). The sun's calorific rays cross all space to warm every body. He treats the heat rays as caloric and does not identify them with light in the pages read.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "§57"
+    },
+    {
+     "page": "63",
+     "url": "https://viewer.onb.ac.at/109B27EC/79",
+     "read_from": "ocr",
+     "section": "§61"
+    },
+    {
+     "page": "64",
+     "url": "https://viewer.onb.ac.at/109B27EC/80",
+     "read_from": "ocr",
+     "section": "§61"
+    },
+    {
+     "page": "712",
+     "url": "https://viewer.onb.ac.at/109B27EC/728",
+     "read_from": "ocr",
+     "section": "§756"
+    }
+   ]
   },
   {
    "id": "1825-fire-037",
    "question": "radiant-heat",
    "text": "Ba",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "same-kind",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Heat and light exist together and pass into one another; what is only heat for us may already act as light for other beings, as a string's vibrations are seen by one and heard by another; both go in straight lines through empty space with immense speed and are refracted, reflected, absorbed and polarised. So their objective causes probably differ only in degree, heat coming from vibrations of longer waves than light's: hence the heat of the spectrum falls from red to violet, and a heated body glows first red, then white. Herschel's dark heating rays he reports as Herschel's assumption.",
+   "confidence": {
+    "level": "possible",
+    "printed": "die Vermuthung zu wagen",
+    "translation": "to venture the conjecture"
+   },
+   "persons": [
+    {
+     "name": "William Herschel",
+     "role": "cited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "184",
+     "url": "https://viewer.onb.ac.at/103BA429/212",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§351"
+    },
+    {
+     "page": "188",
+     "url": "https://viewer.onb.ac.at/103BA429/216",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§355"
+    },
+    {
+     "page": "189",
+     "url": "https://viewer.onb.ac.at/103BA429/217",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§§355-356"
+    }
+   ]
   },
   {
    "id": "1825-fire-038",
@@ -1330,17 +1901,17 @@
    "id": "1825-fire-040",
    "question": "fire-light-same",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He gives the properties of radiant heat side by side with light's (reflection by mirrors, the square of the distance) but does not ask whether heat and light are one matter in the pages read."
   },
   {
    "id": "1825-fire-041",
    "question": "fire-light-same",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "He does not ask whether fire and light are one matter: his conjecture is that heat and light are vibrations differing only in degree, coded under radiant-heat."
   },
   {
    "id": "1825-fire-042",
@@ -1386,17 +1957,55 @@
    "id": "1825-fire-044",
    "question": "fire-nature",
    "text": "De",
-   "stance": "not_found",
+   "answer": "combination",
+   "stance": "leans",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Burning is combination with oxygen, which can go on at many temperatures: phosphorus and iron combine with oxygen even at the temperature of ice, and hydrogen burns at a dark heat. Chemical combinations in general give off heat and often light.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "716",
+     "url": "https://viewer.onb.ac.at/109B27EC/732",
+     "read_from": "ocr",
+     "section": "§761"
+    },
+    {
+     "page": "722",
+     "url": "https://viewer.onb.ac.at/109B27EC/738",
+     "read_from": "ocr",
+     "section": "Combustion"
+    }
+   ]
   },
   {
    "id": "1825-fire-045",
    "question": "fire-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "combination",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Combustible bodies, unlike the incombustible, decompose oxygen gas at a certain temperature, take up the oxygen and so change their chemical nature, giving off heat as they burn; the origin of this heat is not yet sufficiently shown, but part of it certainly comes from the oxygen gas, which loses its gaseous state as it combines, since more air or pure oxygen makes the heat far greater.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://viewer.onb.ac.at/103BA429/207",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§§338-339"
+    },
+    {
+     "page": "181",
+     "url": "https://viewer.onb.ac.at/103BA429/209",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§343"
+    }
+   ]
   },
   {
    "id": "1825-fire-046",
@@ -1430,17 +2039,61 @@
    "id": "1825-fire-048",
    "question": "flame-nature",
    "text": "De",
-   "stance": "not_found",
+   "answer": "burning-gas",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Flame is a gas in combustion; only gases and volatile bodies burn with a flame, which is hotter at its outer surface than at its centre and brighter when solid matter is in it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Humphry Davy",
+     "role": "cited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "722",
+     "url": "https://viewer.onb.ac.at/109B27EC/738",
+     "read_from": "ocr",
+     "section": "§763"
+    }
+   ]
   },
   {
    "id": "1825-fire-049",
    "question": "flame-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "burning-gas",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Some bodies burn with a glow, others with a flame, because only the latter hold volatile parts: flame is nothing other than a luminous expansible body produced from the burning body by the heat. A wire gauze cools the luminous parts below the heat burning needs, the principle of Davy's safety lamp.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Humphry Davy",
+     "role": "cited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "180",
+     "url": "https://viewer.onb.ac.at/103BA429/208",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§341"
+    },
+    {
+     "page": "181",
+     "url": "https://viewer.onb.ac.at/103BA429/209",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§344"
+    }
+   ]
   },
   {
    "id": "1825-fire-050",
@@ -1488,17 +2141,42 @@
    "id": "1825-fire-052",
    "question": "flame-air",
    "text": "De",
-   "stance": "not_found",
+   "answer": "air-feeds",
+   "stance": "leans",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Burning is the combination of the combustible with oxygen; the flame is gas in combustion. The pages read on flame do not set out the part of the air separately.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "722",
+     "url": "https://viewer.onb.ac.at/109B27EC/738",
+     "read_from": "ocr",
+     "section": "§763"
+    }
+   ]
   },
   {
    "id": "1825-fire-053",
    "question": "flame-air",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "air-feeds",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Burning is stopped by shutting off the oxygen gas, which halts the further production of heat: hence putting out fires with water, clay coatings, or sulphur and sealing in a chimney fire. Bellows and blowpipes raise the heat by bringing more air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "181",
+     "url": "https://viewer.onb.ac.at/103BA429/209",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§§342-343"
+    }
+   ]
   },
   {
    "id": "1825-fire-054",
@@ -1579,17 +2257,33 @@
    "id": "1825-fire-056",
    "question": "absolute-zero",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "No point of absolute cold is reckoned in the pages read."
   },
   {
    "id": "1825-fire-057",
    "question": "absolute-zero",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "He says no means is known to determine the absolute quantity of heat in a body, and reckons no point where a body would have none; in the heat-matter account he reports, heat-matter is present even in bodies of the lowest temperature.",
+   "cites": [
+    {
+     "page": "150",
+     "url": "https://viewer.onb.ac.at/103BA429/178",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§283"
+    },
+    {
+     "page": "186",
+     "url": "https://viewer.onb.ac.at/103BA429/214",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§353"
+    }
+   ]
   },
   {
    "id": "1825-fire-058",
@@ -1632,17 +2326,17 @@
    "id": "1825-fire-060",
    "question": "agents-unity",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Whether heat, light, electricity and magnetism are one agent is not asked in the pages read; electricity is named only as one more source of heat."
   },
   {
    "id": "1825-fire-061",
    "question": "agents-unity",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "He ventures that heat and light differ only in degree but does not bring electricity or magnetism into the conjecture."
   },
   {
    "id": "1825-fire-062",
@@ -1751,17 +2445,57 @@
    "id": "1825-fire-064",
    "question": "sun-rays-heat",
    "text": "De",
-   "stance": "not_found",
+   "answer": "bring-heat",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The sun is the chief source of heat: it fills the universe with its heat, and the calorific rays that come from it cross all space and warm every body; a part of the globe is the warmer the better placed it is to receive the sun's heat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "712",
+     "url": "https://viewer.onb.ac.at/109B27EC/728",
+     "read_from": "ocr",
+     "section": "§756"
+    }
+   ]
   },
   {
    "id": "1825-fire-065",
    "question": "sun-rays-heat",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "light-raises-heat",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "As mere heating produces light, so light produces heat: the sun's rays warm bodies in proportion as they absorb them, as a blackened thermometer, coloured cloths on snow and nested glass covers show. On his conjecture heat and light are vibrations differing in degree, so the sun need send no heat-matter.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://viewer.onb.ac.at/103BA429/211",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§349"
+    },
+    {
+     "page": "189",
+     "url": "https://viewer.onb.ac.at/103BA429/217",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§356"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-037",
+     "kind": "premise",
+     "detail": "light and heat differ only in degree, so light absorbed becomes heat",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-fire-066",
@@ -1870,17 +2604,81 @@
    "id": "1825-fire-068",
    "question": "friction-heat",
    "text": "De",
-   "stance": "not_found",
+   "answer": "vibration",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Heat released in the shock of bodies, above all Montgolfier's cannon, heated more by one discharge than by glowing coals left in it ten times as long, seems more favourable to the hypothesis that heat results from vibrations of the ether than to the one that makes it a matter; Rumford's borer, whose bronze powder kept the specific heat of the bronze, is not easily explained in the ordinary theory of caloric, and Davy's ice melted by rubbing supports the same conclusion.",
+   "confidence": {
+    "level": "possible",
+    "printed": "paraît plus favorable",
+    "translation": "seems more favourable"
+   },
+   "persons": [
+    {
+     "name": "Benjamin Thompson, Count Rumford",
+     "role": "cited"
+    },
+    {
+     "name": "Humphry Davy",
+     "role": "cited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "715",
+     "url": "https://viewer.onb.ac.at/109B27EC/731",
+     "read_from": "ocr",
+     "section": "§§757-758"
+    },
+    {
+     "page": "716",
+     "url": "https://viewer.onb.ac.at/109B27EC/732",
+     "read_from": "ocr",
+     "section": "§758"
+    }
+   ]
   },
   {
    "id": "1825-fire-069",
    "question": "friction-heat",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "heat-squeezed",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The strong heating of solids when they are struck, pushed or rubbed lessens their volume and so confirms that compression makes heat by lessening the capacity; a barely sensible loss of volume heats them much because their capacity falls far more than a gas's. In his chapter on theory, though, Rumford's continuous heat from rubbing is one of the facts heat-matter cannot explain.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Benjamin Thompson, Count Rumford",
+     "role": "cited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "158",
+     "url": "https://viewer.onb.ac.at/103BA429/186",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§295"
+    },
+    {
+     "page": "188",
+     "url": "https://viewer.onb.ac.at/103BA429/216",
+     "read_from": "ocr",
+     "vol": "2",
+     "section": "§354"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-025",
+     "kind": "premise",
+     "detail": "heat raised by a fall of capacity (§§295-296)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-fire-070",
@@ -1902,17 +2700,17 @@
    "id": "1825-fire-072",
    "question": "fire-weight",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He says every attempt to establish the materiality of caloric has failed, but does not ask whether it has weight."
   },
   {
    "id": "1825-fire-073",
    "question": "fire-weight",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not asked in the pages read."
   },
   {
    "id": "1825-fire-074",
@@ -1934,17 +2732,35 @@
    "id": "1825-fire-076",
    "question": "vital-heat",
    "text": "De",
-   "stance": "not_found",
+   "answer": "oxidation",
+   "stance": "leans",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Warm-blooded animals keep a nearly constant temperature, unlike inanimate bodies, because they hold within them a cause that reproduces heat; the chapter on the sources of animal heat goes on to the heat given off in the combustion of carbon and hydrogen, to respiration, and to the ratio of the heat due to respiration to all the heat an animal gives off.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "729",
+     "url": "https://viewer.onb.ac.at/109B27EC/745",
+     "read_from": "ocr",
+     "section": "§766"
+    },
+    {
+     "page": "762",
+     "url": "https://viewer.onb.ac.at/109B27EC/778",
+     "read_from": "ocr",
+     "section": "Table des matières"
+    }
+   ]
   },
   {
    "id": "1825-fire-077",
    "question": "vital-heat",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not asked in the pages read; animal heat has no section in the heat chapters."
   },
   {
    "id": "1825-fire-078",
@@ -1966,17 +2782,17 @@
    "id": "1825-fire-080",
    "question": "calx-weight",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not asked in the pages read; chemistry is left out of the course."
   },
   {
    "id": "1825-fire-081",
    "question": "calx-weight",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not asked in the pages read; combustibles are said to take up oxygen, without the weight of the calx."
   }
  ]
 }
