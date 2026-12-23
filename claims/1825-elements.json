@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), vol. 1 (MDZ bsb10707521, canvas = page + 40): I.II.5 note and I.III.1-14 (pp. 14-21), the chapter on the material variety of bodies; VIII.5 (p. 65), the kinds of attraction; IX.6-7 (pp. 82-83), atoms; XXI.10 and XXI.15 note (pp. 230, 234), water's porosity and chemical equilibrium (Berzelius). Found by searching the MDZ text of both volumes for Verwandtschaft, Affinität, Mischung, Grundstoff, Atom, Berzelius, Dalton, bestimmte Verhältnisse, Gold and Alchemie; vol. 2 (bsb10707522) has no further passage on the topic. Read in the OCR, with the images at pp. 14, 18, 21, 65, 82-83 and 234 (pp. 21, 65 and 234 for the three quotations). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §§17-18 and 22 (pp. 7-9); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich) the conclusion of the physical astronomy (p. 341). Found by searching both volumes' text for chemical, affinity, element, atom, corpuscle, Dalton and proportion; read in the OCR, §22 and §§17-18 from the images (body entry). Not covered: the regions' chemistry texts, which under clause 14(d) may take these cells (see the pull request).",
+  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), vol. 1 (MDZ bsb10707521, canvas = page + 40): I.II.5 note and I.III.1-14 (pp. 14-21), the chapter on the material variety of bodies; VIII.5 (p. 65), the kinds of attraction; IX.6-7 (pp. 82-83), atoms; XXI.10 and XXI.15 note (pp. 230, 234), water's porosity and chemical equilibrium (Berzelius). Found by searching the MDZ text of both volumes for Verwandtschaft, Affinität, Mischung, Grundstoff, Atom, Berzelius, Dalton, bestimmte Verhältnisse, Gold and Alchemie; vol. 2 (bsb10707522) has no further passage on the topic. Read in the OCR, with the images at pp. 14, 18, 21, 65, 82-83 and 234 (pp. 21, 65 and 234 for the three quotations). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §§17-18 and 22 (pp. 7-9); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich) the conclusion of the physical astronomy (p. 341). Found by searching both volumes' text for chemical, affinity, element, atom, corpuscle, Dalton and proportion; read in the OCR, §22 and §§17-18 from the images (body entry). Not covered: the regions' chemistry texts, which under clause 14(d) may take these cells (see the pull request). Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): no chemistry (preface); pp. 167-168 (§150, Dulong and Petit) and 716-717 (§761, chemical combination as a source of heat) read in the ONB OCR for this entry; pp. 411-413 (§369, the pile's chemical effects) from the earth and water entries; the library's text searched for affinité, atomes, proportions, combinent and alchimistes. Baumgartner, Die Naturlehre (Vienna 1824), part 1 (ONB 103BA410, canvas = page + 34), §§41-51: pp. 29-32 read in the ONB OCR for this entry, p. 28 (§42) from the earth entry (it failed to load here); p. 22 (§32), pp. 13-15 (§§21-23), p. 7 (§11) and p. 122 (§213) from the body, gravity and water entries. Despretz and Baumgartner added 2026-12-23.",
   "rests_on": {
    "date": "2026-12-20",
    "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "No chemistry: the preface leaves its notions out. Passages: Dulong and Petit's law §150 (pp. 167-168), the pile's chemical effects §369 (pp. 411-413, read for the earth and water entries) and chemical combination among the sources of heat §761 (pp. 716-717); the library's text searched for affinité, atomes, proportions, combinent and alchimistes; ONB 109B27EC, canvas = page + 16"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -43,7 +43,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part 1, the chemical difference of bodies, §§41-51 (pp. 28-33): §§42-44 (pp. 28-29, p. 28 read for the earth entry), §§44-50 (pp. 29-32) read for this entry; with §34 (p. 23), §32 (p. 22), §21 (pp. 13-14), §11 (p. 7) and §213 (p. 122) from the body, gravity and water entries; ONB 103BA410, canvas = page + 34"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -51,6 +51,36 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "No place: the preface leaves the notions of chemistry out of the course. Chemistry comes up only in passing, in Dulong and Petit's law on specific heats, in the pile's chemical effects and among the sources of heat",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "167",
+     "url": "https://viewer.onb.ac.at/109B27EC/183",
+     "read_from": "ocr",
+     "section": "§150"
+    },
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "716",
+     "url": "https://viewer.onb.ac.at/109B27EC/732",
+     "read_from": "ocr",
+     "section": "§761"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "A chapter of its own in the first section, on body in general: ch. III, the endless variety in the material nature of bodies, which sets out chemistry's results 'in brief' because a mechanical natural philosophy needs them, though they belong to chemical natural philosophy",
@@ -68,6 +98,26 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=55",
      "read_from": "ocr",
      "section": "III.3"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "In part 1, a short chapter on the chemical difference of bodies, beside their state of aggregation, as their inner difference: elements, chemical mixture and its affinity, fixed proportions, atomic weights and chemical separation (§§41-51)",
+   "cites": [
+    {
+     "page": "23",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/57",
+     "read_from": "ocr",
+     "section": "§34"
+    },
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§§42-44"
     }
    ]
   },
@@ -149,17 +199,49 @@
    "id": "1825-elements-003",
    "question": "element-definition",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); what an element is is not said in the pages read, which name simple bodies only in passing (Dulong and Petit's law, §150; the pile's chemical effects, §369).",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "167",
+     "url": "https://viewer.onb.ac.at/109B27EC/183",
+     "read_from": "ocr",
+     "section": "§150"
+    }
+   ]
   },
   {
    "id": "1825-elements-004",
    "question": "element-definition",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "statement": "Since the constituents of compound bodies cannot be compound without end, chemically simple bodies or elements must underlie them. Chemistry takes as elements, properly Grundstoffe, the stuffs it cannot decompose at its present standpoint, without claiming they cannot be decomposed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§42"
+    }
+   ]
   },
   {
    "id": "1825-elements-005",
@@ -218,17 +300,37 @@
    "id": "1825-elements-007",
    "question": "elements-decomposable",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "He says there is no compound whose elements the pile cannot separate, but not whether the bodies now counted as simple may prove compound.",
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-elements-008",
    "question": "elements-decomposable",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "yes",
+   "stance": "holds",
+   "statement": "Chemistry has too often found that stuffs it held simple were split by means discovered later, and so has learned to give the word element a more modest sense than the ancients, who meant only stuffs absolutely indecomposable. Some hold chlorine and iodine compound, on grounds not to be dismissed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§§42-43"
+    }
+   ]
   },
   {
    "id": "1825-elements-009",
@@ -288,17 +390,59 @@
    "id": "1825-elements-011",
    "question": "mixture-nature",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); he speaks of chemical combinations only as a source of heat and light (§761) and does not say what a combination is.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "716",
+     "url": "https://viewer.onb.ac.at/109B27EC/732",
+     "read_from": "ocr",
+     "section": "§761"
+    }
+   ]
   },
   {
    "id": "1825-elements-012",
    "question": "mixture-nature",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "holds",
+   "answer": "chemical-combination",
+   "statement": "Chemical mixture is the union of unlike bodies into a homogeneous whole. It produces a new stuff that keeps more or less of its constituents' properties but always differs from them, in its inner nature and in its state, colour, shape and volume: two airs, muriatic acid air and ammonia gas, give solid sal ammoniac; colourless sulphuric acid and red quicksilver oxide give white quicksilver vitriol. A mixture in which none of the constituents' essential properties can be recognised, like gypsum, is called neutral.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§44"
+    },
+    {
+     "page": "30",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§§46-47"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-020",
+     "kind": "premise",
+     "detail": "chemical mixture comes about by the inner principle called affinity",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-elements-013",
@@ -384,17 +528,52 @@
    "id": "1825-elements-015",
    "question": "elements-in-mixt",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the pages read do not say how the elements are present in a compound.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-016",
    "question": "elements-in-mixt",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "leans",
+   "answer": "atoms-joined",
+   "statement": "Without being an absolute atomist one can picture the course of combinations in fixed proportions: the smallest parts of bodies, which may be formed dynamically, hang together with gaps between them, part under the action of chemical affinity and join again in a new order, but none of these particles can itself be divided by any force known to us. Separation by heat, the electric current or a separating agent gives the constituents back.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "32",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§§49-50"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-040",
+     "kind": "premise",
+     "detail": "the smallest parts may be formed dynamically; one need not be an absolute atomist",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-elements-020",
+     "kind": "same-agent",
+     "detail": "the particles part and rejoin under the action of chemical affinity",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-elements-017",
@@ -472,17 +651,55 @@
    "id": "1825-elements-019",
    "question": "combination-cause",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "leans",
+   "answer": "affinity",
+   "statement": "In the sources of heat: chemical combinations always give off heat and often light, and the state of the bodies and their mutual affinity sometimes suffice to bring about their combination at ordinary temperature, as when finely divided potassium, antimony and bismuth take fire in chlorine gas. He does not say more about affinity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "716",
+     "url": "https://viewer.onb.ac.at/109B27EC/732",
+     "read_from": "ocr",
+     "section": "§761"
+    },
+    {
+     "page": "717",
+     "url": "https://viewer.onb.ac.at/109B27EC/733",
+     "read_from": "ocr",
+     "section": "§761"
+    }
+   ]
   },
   {
    "id": "1825-elements-020",
    "question": "combination-cause",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "holds",
+   "answer": "affinity",
+   "statement": "The inner principle by which chemical mixtures and separations come about is called chemical relationship, chemical attraction or affinity. Its essence is wholly unknown, despite the light the science of electricity has shed on it, but one may assume with reason that it belongs to every material part of bodies that combine and so grows with the mass; Berthollet calls the product of its strength and the mass the chemical mass. Not all bodies combine (glass and water do not); one of them must be fluid, since cohesion and too small a surface of contact stand in the way of affinity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§44"
+    },
+    {
+     "page": "30",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§§44-45"
+    }
+   ]
   },
   {
    "id": "1825-elements-021",
@@ -555,17 +772,59 @@
    "id": "1825-elements-023",
    "question": "combining-proportions",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the pages read give the proportion of hydrogen to oxygen in water (twice the volume) but not a law of fixed proportions.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "412",
+     "url": "https://viewer.onb.ac.at/109B27EC/428",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-elements-024",
    "question": "combining-proportions",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "holds",
+   "answer": "fixed-and-multiple",
+   "statement": "Stuffs that neutralise one another do so only in certain constant proportions: 0.66 parts baryta and 0.34 parts sulphuric acid always give heavy spar. Where two bodies give neutral compounds in several proportions, these can almost always be expressed in inorganic bodies by 1:1, 1:2, 1:3, 1:4, 2:3, seldom 3:4, as Gay-Lussac first found for gases; and the quantities of different bases that neutralise a given quantity of one acid keep the same ratios with another acid. He also allows a second kind of combination, in all proportions, with a much smaller affinity. On these laws rests stoichiometry, founded by Wenzel and Richter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "30",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§47"
+    },
+    {
+     "page": "31",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/65",
+     "read_from": "ocr",
+     "section": "§§47-48"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-020",
+     "kind": "premise",
+     "detail": "combination in fixed proportions is thought to need a much greater affinity",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-elements-025",
@@ -624,17 +883,65 @@
    "id": "1825-elements-027",
    "question": "water-composition",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "holds",
+   "statement": "The pile can separate the elements of every compound, and its first use in chemistry, by Carlisle and Nicholson, was the decomposition of water: with platinum wires dipped in water, oxygen rises at the positive wire and hydrogen at the negative, twice as much hydrogen as oxygen by volume, which is the proportion of these gases in water. Iron wires take up the oxygen and give hydrogen only.",
+   "answer": "hydrogen-and-oxygen",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Anthony Carlisle",
+     "role": "credited"
+    },
+    {
+     "name": "William Nicholson",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    },
+    {
+     "name": "Louis Jacques Thénard",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "412",
+     "url": "https://viewer.onb.ac.at/109B27EC/428",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-elements-028",
    "question": "water-composition",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "holds",
+   "statement": "Hydrogen gas is obtained by decomposing water, most easily by pouring dilute sulphuric acid on iron or zinc, and in its pure state by leading steam through a red-hot iron tube. Mixed with oxygen gas in the right proportion, two volumes of hydrogen to one of oxygen, and fired, the whole burns at once with a loud bang, and the product is water.",
+   "answer": "hydrogen-and-oxygen",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "122",
+     "url": "https://viewer.onb.ac.at/103BA410/156",
+     "read_from": "ocr",
+     "section": "§213"
+    }
+   ]
   },
   {
    "id": "1825-elements-029",
@@ -686,17 +993,41 @@
    "id": "1825-elements-031",
    "question": "matter-conserved",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "The preface leaves the notions of chemistry out of the course, and the pages read do not say whether matter is conserved.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-032",
    "question": "matter-conserved",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "His chemistry (§§41-51) says that a compound differs from its constituents in volume and every other property and that separation gives them back, but not whether the weight or quantity of matter stays the same.",
+   "cites": [
+    {
+     "page": "30",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§46"
+    },
+    {
+     "page": "32",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§50"
+    }
+   ]
   },
   {
    "id": "1825-elements-033",
@@ -755,17 +1086,47 @@
    "id": "1825-elements-035",
    "question": "elements-distinguished",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); he gives each simple body the weight of its atom (Dulong and Petit, §150) but does not say what makes one element differ from another.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "167",
+     "url": "https://viewer.onb.ac.at/109B27EC/183",
+     "read_from": "ocr",
+     "section": "§150"
+    }
+   ]
   },
   {
    "id": "1825-elements-036",
    "question": "elements-distinguished",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "He lists the undecomposed stuffs and gives atomic weights (oxygen 1, zinc 4.032), but does not say what makes one element differ from another.",
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    },
+    {
+     "page": "32",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§48"
+    }
+   ]
   },
   {
    "id": "1825-elements-037",
@@ -836,17 +1197,79 @@
    "id": "1825-elements-039",
    "question": "atoms-established",
    "text": "De",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "He speaks of 'the weight of its atom' for each simple body in reporting Dulong and Petit's law, as elsewhere of molecules, as a matter of course, without raising whether atoms are established or a hypothesis.",
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://viewer.onb.ac.at/109B27EC/183",
+     "read_from": "ocr",
+     "section": "§150"
+    },
+    {
+     "page": "168",
+     "url": "https://viewer.onb.ac.at/109B27EC/184",
+     "read_from": "ocr",
+     "section": "§150"
+    }
+   ]
   },
   {
    "id": "1825-elements-040",
    "question": "atoms-established",
    "text": "Ba",
-   "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "hypothesis",
+   "stance": "holds",
+   "statement": "Atomists and dynamists both rest on mere hypotheses; the atomists' is the less satisfying, since it explains matter by material things endowed with qualities, while the dynamists', which derives all appearances from the fundamental forces, seems simpler. He follows Kant.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "simplicity and the laws of thought"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Immanuel Kant",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "13",
+     "url": "https://viewer.onb.ac.at/103BA410/47",
+     "read_from": "ocr",
+     "section": "§21"
+    },
+    {
+     "page": "14",
+     "url": "https://viewer.onb.ac.at/103BA410/48",
+     "read_from": "image",
+     "section": "§21"
+    },
+    {
+     "page": "15",
+     "url": "https://viewer.onb.ac.at/103BA410/49",
+     "read_from": "ocr",
+     "section": "§23"
+    },
+    {
+     "page": "32",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§49"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Eigentlich sind die Voraussetzungen beider bloße Hypothesen, nur ist die der Atomisten weniger genügend, indem sie zur Erklärung der Natur der Materie materielle Dinge voraussetzt, ihnen allerlei Qualitäten beilegt und dem Forschungsgeiste eine willkürliche Grenze setzt.",
+    "from_image": true,
+    "translation": "Properly, the assumptions of both are mere hypotheses, only that of the atomists is less satisfying, since to explain the nature of matter it presupposes material things, attributes all sorts of qualities to them and sets an arbitrary limit to the spirit of inquiry."
+   }
   },
   {
    "id": "1825-elements-041",
@@ -917,17 +1340,55 @@
    "id": "1825-elements-043",
    "question": "matter-principles",
    "text": "De",
-   "stance": "not_found",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the pages read name no first principles of bodies beyond their molecules and the simple bodies that chemistry and the pile handle.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-elements-044",
    "question": "matter-principles",
    "text": "Ba",
-   "stance": "not_found",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "chemical-elements",
+   "stance": "holds",
+   "statement": "Compound bodies rest on chemically simple bodies, the stuffs chemistry has not yet decomposed, and he lists them; their smallest parts may be formed dynamically, but none can be divided further by any force known.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    },
+    {
+     "page": "32",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§49"
+    }
+   ]
   },
   {
    "id": "1825-elements-045",
@@ -991,17 +1452,49 @@
    "id": "1825-elements-047",
    "question": "divisibility",
    "text": "De",
-   "stance": "not_found",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "He shows how far division reaches by experience, but does not say whether it goes on without end.",
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://viewer.onb.ac.at/109B27EC/21",
+     "read_from": "ocr",
+     "section": "Div. I, Divisibilité"
+    }
+   ]
   },
   {
    "id": "1825-elements-048",
    "question": "divisibility",
    "text": "Ba",
-   "stance": "not_found",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "not-for-physics",
+   "stance": "holds",
+   "statement": "Whether division goes on without end, or how far it goes at all, cannot be settled by experience.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "experience cannot reach the question"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://viewer.onb.ac.at/103BA410/56",
+     "read_from": "image",
+     "section": "§32"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Ob die Theilbarkeit ins Unendliche gehe, oder überhaupt, wie weit sie gehe, läßt sich auf dem Wege der Erfahrung nicht ausmachen",
+    "from_image": true,
+    "translation": "Whether divisibility goes on to infinity, or in general how far it goes, cannot be settled by way of experience"
+   }
   },
   {
    "id": "1825-elements-049",
@@ -1061,17 +1554,36 @@
    "id": "1825-elements-051",
    "question": "forces-unity",
    "text": "De",
-   "stance": "not_found",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Whether gravity and the other powers are at bottom one is not raised in the pages read.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§7"
+    }
+   ]
   },
   {
    "id": "1825-elements-052",
    "question": "forces-unity",
    "text": "Ba",
-   "stance": "not_found",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "undecided",
+   "statement": "The phenomena are too manifold to derive, for now, from a single source, so a special force is assumed for each series (gravity, adhesion); yet since every phenomenon is an approach or a separation, attraction and repulsion are justly taken as the fundamental forces and all others as derived from them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "7",
+     "url": "https://viewer.onb.ac.at/103BA410/41",
+     "read_from": "ocr",
+     "section": "§11"
+    }
+   ]
   },
   {
    "id": "1825-elements-053",
@@ -1122,17 +1634,53 @@
    "id": "1825-elements-055",
    "question": "chemistry-use",
    "text": "De",
-   "stance": "not_found",
    "part": "place",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "answer": "yes",
+   "stance": "holds",
+   "statement": "Though he leaves chemistry out, he calls the pile the source of the finest discoveries: with it the nature of the earths and oxides was unveiled, and there is no compound whose elements it cannot part. Davy's decomposition of the alkalis 'singularly' advanced chemistry.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "413",
+     "url": "https://viewer.onb.ac.at/109B27EC/429",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-elements-056",
    "question": "chemistry-use",
    "text": "Ba",
-   "stance": "not_found",
    "part": "place",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "answer": "yes",
+   "stance": "holds",
+   "statement": "Whether a body is compound, and of which elements, is taught by chemical mixture and separation; he gives the chemical make-up of bodies a chapter of his natural philosophy, beside their state of aggregation, as the inner difference of bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://viewer.onb.ac.at/103BA410/57",
+     "read_from": "ocr",
+     "section": "§34"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§44"
+    }
+   ]
   },
   {
    "id": "1825-elements-057",
@@ -1176,17 +1724,34 @@
    "id": "1825-elements-059",
    "question": "four-elements",
    "text": "De",
-   "stance": "not_found",
    "part": "place",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the four elements are not mentioned in the pages read.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-060",
    "question": "four-elements",
    "text": "Ba",
-   "stance": "not_found",
    "part": "place",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised: he contrasts the modern sense of element only with the ancients', for whom elements were stuffs absolutely indecomposable, without naming earth, water, air and fire.",
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§42"
+    }
+   ]
   },
   {
    "id": "1825-elements-061",
@@ -1226,17 +1791,26 @@
    "id": "1825-elements-063",
    "question": "gas-volumes",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in the pages read; the library's text has no passage on combining volumes found by the searches made."
   },
   {
    "id": "1825-elements-064",
    "question": "gas-volumes",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "He notes Gay-Lussac's finding that gases combine in simple ratios, but says nothing of how many particles equal volumes hold.",
+   "cites": [
+    {
+     "page": "31",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/65",
+     "read_from": "ocr",
+     "section": "§47"
+    }
+   ]
   },
   {
    "id": "1825-elements-065",
@@ -1276,17 +1850,26 @@
    "id": "1825-elements-067",
    "question": "combining-capacity",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in the pages read."
   },
   {
    "id": "1825-elements-068",
    "question": "combining-capacity",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in his chemistry (§§41-51).",
+   "cites": [
+    {
+     "page": "31",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/65",
+     "read_from": "ocr",
+     "section": "§§47-48"
+    }
+   ]
   },
   {
    "id": "1825-elements-069",
@@ -1326,17 +1909,69 @@
    "id": "1825-elements-071",
    "question": "combining-weights-atomic",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "leans",
+   "answer": "atomic-weights",
+   "statement": "Reporting Dulong and Petit, he says that the specific heat of a simple body multiplied by the weight of its atom gives a constant number, so that the capacities of simple bodies for heat are inversely as the weights of their atoms, and the gases measured by Delaroche and Bérard fit the law fairly well. He takes the atoms' weights as known numbers and does not say how they are found or whether they are more than combining proportions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://viewer.onb.ac.at/109B27EC/183",
+     "read_from": "ocr",
+     "section": "§150"
+    },
+    {
+     "page": "168",
+     "url": "https://viewer.onb.ac.at/109B27EC/184",
+     "read_from": "ocr",
+     "section": "§150"
+    }
+   ]
   },
   {
    "id": "1825-elements-072",
    "question": "combining-weights-atomic",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "leans",
+   "answer": "atomic-weights",
+   "statement": "Atomists suppose that in combining, atoms join as a+b, a+2b and so on, so that the smallest numbers expressing the first compound can be taken as the atomic weights themselves: after Berzelius, zinc's first oxide holds 24.8 parts oxygen to 100 zinc, so with oxygen 1, zinc is 4.032. Knowing these atomic weights leads to many fine laws of nature. The facts much favour the atomistic view, but one need not be an absolute adherent of it to think the combinations through.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "31",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/65",
+     "read_from": "ocr",
+     "section": "§48"
+    },
+    {
+     "page": "32",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§§48-49"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-024",
+     "kind": "premise",
+     "detail": "the atomic weights are the smallest numbers of the first compound in fixed proportions",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-elements-040",
+     "kind": "premise",
+     "detail": "the numbers are atomic weights on the atomists' supposition, which he treats as a hypothesis",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-elements-073",
@@ -1376,17 +2011,34 @@
    "id": "1825-elements-075",
    "question": "chemical-principles",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); salt, sulphur and mercury are not mentioned in the pages read.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-076",
    "question": "chemical-principles",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in his chemistry (§§41-51), which lists the undecomposed stuffs of the new chemistry.",
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    }
+   ]
   },
   {
    "id": "1825-elements-077",
@@ -1426,17 +2078,34 @@
    "id": "1825-elements-079",
    "question": "element-change",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the question is not raised in the pages read.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-080",
    "question": "element-change",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in his chapter on the chemical make-up of bodies (part 1, §§41-51, pp. 28-33).",
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§§42-43"
+    }
+   ]
   },
   {
    "id": "1825-elements-081",
@@ -1476,17 +2145,34 @@
    "id": "1825-elements-083",
    "question": "metal-transmutation",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the question is not raised in the pages read, and the library's text has no 'alchimistes'.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-084",
    "question": "metal-transmutation",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in his chapter on the chemical make-up of bodies (part 1, §§41-51, pp. 28-33).",
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    }
+   ]
   },
   {
    "id": "1825-elements-085",
@@ -1526,17 +2212,34 @@
    "id": "1825-elements-087",
    "question": "gold-making",
    "text": "De",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Despretz leaves the notions of chemistry out of his course (preface); the question is not raised in the pages read.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-elements-088",
    "question": "gold-making",
    "text": "Ba",
-   "stance": "not_found",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "statement": "Not raised in his chapter on the chemical make-up of bodies (part 1, §§41-51, pp. 28-33).",
+   "cites": [
+    {
+     "page": "29",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    }
+   ]
   }
  ]
 }
