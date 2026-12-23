@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which leaves chemistry out but sets out its results briefly: vol. 1 (MDZ bsb10707521, canvas = page + 40) I.II.2-5 and I.III.1-13 (pp. 12-21), the table of specific gravities VII.7 (pp. 56-57), the freezing of quicksilver (pp. 165, 173), lime and its carbonic acid XVIII (pp. 180-181), the oxyhydrogen flame XX (p. 215), oxygen and azote XXVII.3-4 (pp. 311-312); vol. 2 (bsb10707522, canvas = page + 8) XXXVI.8 (pp. 6-8, Davy's decomposition of the alkalis and earths). Found by searching both volumes' MDZ text for Metall, Erde, Kalkerde, Kieselerde, Platin, Quecksilber, Oxyd, Salz, Davy, phlogist, Alchem and Gold; read in the OCR, with the images at vol. 1 p. 311 and vol. 2 p. 8 for the two quotations (pp. 14 and 18 were viewed for the body entry). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §22 (p. 9), §315-316 (pp. 225-226), the climate of Siberia (p. 301); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich, /page/n = page + 13 assumed) §§308-309 (pp. 305-306), found by searching both volumes' text for metal, earth, mercury, platina, calx, oxide, phlogiston, salt, alkali, Davy, mineral and chemistry; read in the OCR. Not covered: the regions' chemistry and mineralogy texts, which under clause 14(d) may take these cells (see the pull request).",
+  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which leaves chemistry out but sets out its results briefly: vol. 1 (MDZ bsb10707521, canvas = page + 40) I.II.2-5 and I.III.1-13 (pp. 12-21), the table of specific gravities VII.7 (pp. 56-57), the freezing of quicksilver (pp. 165, 173), lime and its carbonic acid XVIII (pp. 180-181), the oxyhydrogen flame XX (p. 215), oxygen and azote XXVII.3-4 (pp. 311-312); vol. 2 (bsb10707522, canvas = page + 8) XXXVI.8 (pp. 6-8, Davy's decomposition of the alkalis and earths). Found by searching both volumes' MDZ text for Metall, Erde, Kalkerde, Kieselerde, Platin, Quecksilber, Oxyd, Salz, Davy, phlogist, Alchem and Gold; read in the OCR, with the images at vol. 1 p. 311 and vol. 2 p. 8 for the two quotations (pp. 14 and 18 were viewed for the body entry). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §22 (p. 9), §315-316 (pp. 225-226), the climate of Siberia (p. 301); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich, /page/n = page + 13 assumed) §§308-309 (pp. 305-306), found by searching both volumes' text for metal, earth, mercury, platina, calx, oxide, phlogiston, salt, alkali, Davy, mineral and chemistry; read in the OCR. Despretz, Traité élémentaire de physique, 1st ed. (Paris 1825; ONB 109B27EC, canvas = page + 16), which leaves chemistry out (preface), read from the library's machine-read text (2026-12-23): the table of melting points (§78, pp. 92-93) and the chemical effects of the pile (§369, pp. 411-415), found by searching the volume for platine; the pile's chemical effects after p. 415 not read. Baumgartner, Die Naturlehre, 1st ed., part 1 (Vienna 1824; ONB 103BA410, canvas = page + 34), same way: §34 (p. 23) and ch. 2 B, the chemical make-up of bodies, §§41-51 (pp. 28-33), read whole; his heat section and physical geography were not read for this entry, and the library's search service did not answer for this volume. Not covered: the regions' chemistry and mineralogy texts, which under clause 14(d) may take these cells (see the pull request).",
   "rests_on": {
    "date": "2026-12-19",
    "by": "Claude Opus 5.5 (with the entry, from the cited pages)",
@@ -36,7 +36,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "Division I table of melting points (§78, pp. 92-93); chemical effects of the pile (§369, pp. 411-415); ONB 109B27EC, canvas = page + 16"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -44,7 +44,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part 1, Section I, ch. 2 B, the chemical make-up of bodies (§§41-51, pp. 28-33), with §34 (p. 23); ONB 103BA410, canvas = page + 34"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -52,6 +52,24 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "No section of its own: the preface leaves chemistry out. The earths, oxides and salts come in under electricity, in the chemical effects of the pile, and the metals and earths in the table of melting points under heat",
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "93",
+     "url": "https://viewer.onb.ac.at/109B27EC/109",
+     "read_from": "ocr",
+     "section": "§78"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "No section of its own: the course is a mechanical natural philosophy and sends chemistry to the chemical handbooks, but sets out chemistry's results briefly in the first section, on body in general (ch. III, the material variety of bodies), and returns to the metals and their oxides under oxygen gas (ch. XXVII) and to Davy's alkali metals under electricity (ch. XXXVI)",
@@ -83,6 +101,24 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707522?page=16",
      "read_from": "image",
      "section": "XXXVI.8 note"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "A section of its own in part 1, on body in general: the second chapter, on the differences of bodies, treats their state of aggregation (A) and their chemical make-up (B): mixed and compound bodies, elements, chemical mixture and affinity, fixed proportions and the atomic weights, and chemical separation",
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://viewer.onb.ac.at/103BA410/57",
+     "read_from": "ocr",
+     "section": "§34"
+    },
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§41"
     }
    ]
   },
@@ -157,17 +193,35 @@
    "id": "1825-earth-003",
    "question": "element-definition",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-004",
    "question": "element-definition",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "simple-first-body",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Since the constituents of compound bodies cannot be compound without end, chemically simple bodies or elements must underlie them. Chemistry takes as elements, properly Grundstoffe, the stuffs it cannot decompose at its present standpoint, without claiming they cannot be decomposed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§42"
+    }
+   ]
   },
   {
    "id": "1825-earth-005",
@@ -246,17 +300,37 @@
    "id": "1825-earth-007",
    "question": "elements-decomposable",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz says that there is no compound substance whose elements a pile cannot separate, but not whether the bodies now counted as simple may prove compound.",
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-008",
    "question": "elements-decomposable",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Chemistry has too often found that stuffs it held simple were split by means discovered later, and so has learned to give the word element a more modest sense than the ancients, who meant only stuffs absolutely indecomposable. Some hold chlorine and iodine compound, on grounds not to be dismissed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§§42-43"
+    }
+   ]
   },
   {
    "id": "1825-earth-009",
@@ -326,17 +400,53 @@
    "id": "1825-earth-011",
    "question": "earths-nature",
    "text": "De",
-   "stance": "not_found",
+   "answer": "metal-oxides",
+   "stance": "leans",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "With the Voltaic pile 'the nature of the earths and of the oxides' has been unveiled. Davy's pile parted potash and soda into oxygen, at the positive wire, and a shining metal at the negative, and Davy and Seebeck showed the make-up of the other alkalis the same way. The pages read do not spell out the earths' own make-up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "413",
+     "url": "https://viewer.onb.ac.at/109B27EC/429",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "414",
+     "url": "https://viewer.onb.ac.at/109B27EC/430",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-012",
    "question": "earths-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "metal-oxides",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Among the undecomposed stuffs he counts the metals, both those known in common life and those that form the bases of the earths and alkalis. He does not say in these pages what the bases are joined with.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    }
+   ]
   },
   {
    "id": "1825-earth-013",
@@ -401,17 +511,65 @@
    "id": "1825-earth-015",
    "question": "earth-kinds",
    "text": "De",
-   "stance": "not_found",
+   "answer": "several",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He speaks of the earths in the plural, and his table of melting points names lime, silica and dry baryta separately, among the bodies that resist the forge and melt only in the oxyhydrogen blowpipe.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "93",
+     "url": "https://viewer.onb.ac.at/109B27EC/109",
+     "read_from": "ocr",
+     "section": "§78"
+    },
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-016",
    "question": "earth-kinds",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "several",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The metals that form the bases of 'the earths' are in his list of undecomposed stuffs; lime (in gypsum), baryta (in heavy spar) and alumina (parted from alum by baryta) appear separately in his examples.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    },
+    {
+     "page": "30",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§47"
+    },
+    {
+     "page": "31",
+     "url": "https://viewer.onb.ac.at/103BA410/65",
+     "read_from": "ocr",
+     "section": "§47"
+    },
+    {
+     "page": "33",
+     "url": "https://viewer.onb.ac.at/103BA410/67",
+     "read_from": "ocr",
+     "section": "§51"
+    }
+   ]
   },
   {
    "id": "1825-earth-017",
@@ -476,17 +634,43 @@
    "id": "1825-earth-019",
    "question": "metal-composition",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz does not say what the metals are made of; he only tabulates their melting points and reports metals got from oxides and alkalis by the pile.",
+   "cites": [
+    {
+     "page": "93",
+     "url": "https://viewer.onb.ac.at/109B27EC/109",
+     "read_from": "ocr",
+     "section": "§78"
+    },
+    {
+     "page": "415",
+     "url": "https://viewer.onb.ac.at/109B27EC/431",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-020",
    "question": "metal-composition",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "element",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The metals, the common ones and those at the base of the earths and alkalis, are in his list of stuffs not yet decomposed, beside oxygen, hydrogen, nitrogen, carbon, sulphur, selenium, phosphorus, chlorine, iodine, boron and fluorine.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    }
+   ]
   },
   {
    "id": "1825-earth-021",
@@ -552,17 +736,49 @@
    "id": "1825-earth-023",
    "question": "calx-reduction",
    "text": "De",
-   "stance": "not_found",
+   "answer": "remove-oxygen",
+   "stance": "leans",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The current of the pile separates the elements of free oxides; Berzelius and Hisinger parted even metallic oxides with it, oxygen going to the positive wire and the metals to the negative, and Davy got potassium and sodium from potash and soda the same way. He does not discuss reduction by fire or charcoal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "413",
+     "url": "https://viewer.onb.ac.at/109B27EC/429",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "415",
+     "url": "https://viewer.onb.ac.at/109B27EC/431",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-024",
    "question": "calx-reduction",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Baumgartner names quicksilver oxide and gives Berzelius's proportions for the first compound of oxygen with zinc, but does not say how an oxide is made metal again.",
+   "cites": [
+    {
+     "page": "30",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§46"
+    },
+    {
+     "page": "32",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§48"
+    }
+   ]
   },
   {
    "id": "1825-earth-025",
@@ -613,17 +829,53 @@
    "id": "1825-earth-027",
    "question": "salt-nature",
    "text": "De",
-   "stance": "not_found",
+   "answer": "acid-and-base",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pile decomposes salts: in sulphate of potash the sulphuric acid gathers at the positive wire and the potash at the negative, until 'all the salt is decomposed'; oxygen and the acids go to the positive side, the alkalis and metals to the negative.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "415",
+     "url": "https://viewer.onb.ac.at/109B27EC/431",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-028",
    "question": "salt-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "acid-and-base",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "A compound in which none of its constituents' properties can be recognised is called neutral, as gypsum, of sulphuric acid and lime; acids and bases neutralise each other only in fixed proportions (0.66 baryta and 0.34 sulphuric acid give heavy spar). He does not use the word salt for the class in these pages.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "30",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§47"
+    },
+    {
+     "page": "31",
+     "url": "https://viewer.onb.ac.at/103BA410/65",
+     "read_from": "ocr",
+     "section": "§47"
+    }
+   ]
   },
   {
    "id": "1825-earth-029",
@@ -692,9 +944,21 @@
    "id": "1825-earth-031",
    "question": "quicksilver-solid",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Mercury heads his table of the melting points of the principal substances, ahead of ice; its figure is to be read on the page image.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "92",
+     "url": "https://viewer.onb.ac.at/109B27EC/108",
+     "read_from": "ocr",
+     "section": "§78"
+    }
+   ]
   },
   {
    "id": "1825-earth-032",
@@ -702,7 +966,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not found in the pages read: Baumgartner's chapter on the chemical make-up of bodies (part 1, §§41-51) does not raise it, and the rest of his course was not searched for it (the library's search service did not answer)."
   },
   {
    "id": "1825-earth-033",
@@ -753,17 +1017,33 @@
    "id": "1825-earth-035",
    "question": "quicksilver-metal",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Mercury stands in the table of melting points beside phosphorus, sulphur and the metals, without being classed.",
+   "cites": [
+    {
+     "page": "92",
+     "url": "https://viewer.onb.ac.at/109B27EC/108",
+     "read_from": "ocr",
+     "section": "§78"
+    }
+   ]
   },
   {
    "id": "1825-earth-036",
    "question": "quicksilver-metal",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Quicksilver appears only as red quicksilver oxide, which with sulphuric acid gives white quicksilver vitriol; it is not classed.",
+   "cites": [
+    {
+     "page": "30",
+     "url": "https://viewer.onb.ac.at/103BA410/64",
+     "read_from": "ocr",
+     "section": "§46"
+    }
+   ]
   },
   {
    "id": "1825-earth-037",
@@ -810,9 +1090,17 @@
    "id": "1825-earth-039",
    "question": "platina",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Platina appears in his tables of expansion and of melting points, as one of the metals that resist the forge and melt only in the oxyhydrogen blowpipe; what kind of body it is is not discussed.",
+   "cites": [
+    {
+     "page": "93",
+     "url": "https://viewer.onb.ac.at/109B27EC/109",
+     "read_from": "ocr",
+     "section": "§78"
+    }
+   ]
   },
   {
    "id": "1825-earth-040",
@@ -820,7 +1108,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not found in the pages read: Baumgartner's chapter on the chemical make-up of bodies (part 1, §§41-51) does not raise it, and the rest of his course was not searched for it (the library's search service did not answer)."
   },
   {
    "id": "1825-earth-041",
@@ -860,9 +1148,27 @@
    "id": "1825-earth-043",
    "question": "metals-fire",
    "text": "De",
-   "stance": "not_found",
+   "answer": "graded",
+   "stance": "leans",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "His table of melting points ranks the metals by the heat they need, from tin, bismuth and lead, through silver, copper and gold, iron and nickel at the highest forge heats, to palladium, platina, rhodium, osmium and iridium, which only the oxyhydrogen blowpipe melts. He draws no line between perfect and imperfect metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "92",
+     "url": "https://viewer.onb.ac.at/109B27EC/108",
+     "read_from": "ocr",
+     "section": "§78"
+    },
+    {
+     "page": "93",
+     "url": "https://viewer.onb.ac.at/109B27EC/109",
+     "read_from": "ocr",
+     "section": "§78"
+    }
+   ]
   },
   {
    "id": "1825-earth-044",
@@ -870,7 +1176,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not found in the pages read: Baumgartner's chapter on the chemical make-up of bodies (part 1, §§41-51) does not raise it, and the rest of his course was not searched for it (the library's search service did not answer)."
   },
   {
    "id": "1825-earth-045",
@@ -932,17 +1238,41 @@
    "id": "1825-earth-047",
    "question": "matter-principles",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out and does not say what bodies are ultimately made of (as in the 1825 body entry)."
   },
   {
    "id": "1825-earth-048",
    "question": "matter-principles",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "chemical-elements",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Compound bodies rest on chemically simple bodies, the stuffs chemistry has not yet decomposed, and he lists them; their smallest parts may be formed dynamically, but none can be divided further by any force known.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    },
+    {
+     "page": "32",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§49"
+    }
+   ]
   },
   {
    "id": "1825-earth-049",
@@ -994,9 +1324,9 @@
    "id": "1825-earth-051",
    "question": "metals-origin",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-052",
@@ -1004,7 +1334,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not found in the pages read: Baumgartner's physical geography (part 3) was not read for this entry."
   },
   {
    "id": "1825-earth-053",
@@ -1064,9 +1394,9 @@
    "id": "1825-earth-055",
    "question": "minerals-forming",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-056",
@@ -1074,7 +1404,7 @@
    "text": "Ba",
    "stance": "not_found",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not found in the pages read: Baumgartner's physical geography (part 3) was not read for this entry."
   },
   {
    "id": "1825-earth-057",
@@ -1132,17 +1462,53 @@
    "id": "1825-earth-059",
    "question": "chemistry-use",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "place",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Though he leaves chemistry out, he calls the pile the source of the finest discoveries: with it the nature of the earths and oxides was unveiled, and there is no compound whose elements it cannot part. Davy's decomposition of the alkalis 'singularly' advanced chemistry.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "413",
+     "url": "https://viewer.onb.ac.at/109B27EC/429",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-earth-060",
    "question": "chemistry-use",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "place",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Whether a body is compound, and of which elements, is taught by chemical mixture and separation; he gives the chemical make-up of bodies a chapter of his natural philosophy, beside their state of aggregation, as the inner difference of bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://viewer.onb.ac.at/103BA410/57",
+     "read_from": "ocr",
+     "section": "§34"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§44"
+    }
+   ]
   },
   {
    "id": "1825-earth-061",
@@ -1186,17 +1552,25 @@
    "id": "1825-earth-063",
    "question": "four-elements",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "place",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-064",
    "question": "four-elements",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "place",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not raised: he contrasts the modern sense of element only with the ancients' absolutely indecomposable stuffs, without naming earth, water, air and fire.",
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§42"
+    }
+   ]
   },
   {
    "id": "1825-earth-065",
@@ -1236,17 +1610,17 @@
    "id": "1825-earth-067",
    "question": "divining-rod",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-068",
    "question": "divining-rod",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not raised in Baumgartner's chapter on the chemical make-up of bodies (part 1, §§41-51, pp. 28-33)."
   },
   {
    "id": "1825-earth-069",
@@ -1286,17 +1660,17 @@
    "id": "1825-earth-071",
    "question": "gold-making",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-072",
    "question": "gold-making",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not raised in Baumgartner's chapter on the chemical make-up of bodies (part 1, §§41-51, pp. 28-33)."
   },
   {
    "id": "1825-earth-073",
@@ -1336,17 +1710,17 @@
    "id": "1825-earth-075",
    "question": "element-change",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz leaves chemistry out (preface); the question is not raised in the pages read for this entry (fusion table, pp. 92-93; chemical effects of the pile, pp. 411-415) or in the parts read for the other 1825 topics."
   },
   {
    "id": "1825-earth-076",
    "question": "element-change",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not raised in Baumgartner's chapter on the chemical make-up of bodies (part 1, §§41-51, pp. 28-33)."
   }
  ]
 }
