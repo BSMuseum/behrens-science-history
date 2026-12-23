@@ -53,7 +53,8 @@ entries/       the prose of each entry as an HTML fragment, entries/<snapshot>/<
 site/          front page, title-page images, the year-page template, style and router, and
                pages.json (each year page's entry order and tab titles)
 proposals/     changes to the registries proposed by entry branches, waiting to be folded in
-tools/         check_claims.py, build_site.py, fold_proposals.py, cites.py (citation helpers)
+tools/         check_claims.py, build_site.py, fold_proposals.py, cites.py (citation helpers),
+               verify_setup.py, verify_packet.py, score_verification.py (the verification pass)
 docs/          charter, plans, method tests
 ```
 
