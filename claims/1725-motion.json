@@ -1,1936 +1,2784 @@
 {
-  "schema": "hos-claims/1",
-  "entry": {
-    "id": "1725-motion",
-    "snapshot": "1725",
-    "topic": "motion",
-    "title": "Motion and its communication",
-    "site": {
-      "page": "c-1725",
-      "view": "#motion"
-    },
-    "published": null,
-    "encoded": {
-      "date": "2026-12-20",
-      "by": "GPT-6 (ChatGPT)",
-      "from": "reading the assigned passages in the supplied Pourchot and Rohault-Clarke page-image scans; the two German regional texts are deferred"
-    },
-    "verification": {
-      "status": "unverified",
-      "by": null,
-      "date": null
-    },
-    "rests_on": {
-      "date": "2026-12-20",
-      "by": "GPT-6 (ChatGPT)"
-    },
-    "coverage": "Provisional first pass from two of the four selected 1725 courses. Pourchot, Institutiones philosophicae (Lyon 1733): Physics I, sect. IV, ch. III (motion and rest), ch. VI-IX (motion's principal affections, cause, reflection, collision), ch. XII (machines and statics), and ch. XIV (motions attributed to fear of a vacuum), printed pp. 263-286, 294-298 and 303-309. Rohault, System of Natural Philosophy, trans. John Clarke with Samuel Clarke's notes (London 1723): Part I, ch. X-XI and XIII-XV, printed pp. 38-56 and 78-96. The cited pages were inspected as original page images. Wolff and Aler have not yet been supplied or read; their positions are coded not_found, not inferred. Other chapters and front matter of the same two volumes had been inspected for the preceding staged topics before this topic's predictions were written; that limitation is disclosed in predictions/1725-motion.json. Rohault's main text and Samuel Clarke's annotations are distinguished where they express separate positions.",
-    "built_with": "GPT-6 (ChatGPT)",
-    "quote_check": {
-      "date": "2026-12-20",
-      "by": "GPT-6 (ChatGPT) (same session; not independent)",
-      "result": "Quotations were transcribed from the page images. Latin translations are by this session. Samuel Clarke's notes are identified separately from Rohault's main text. No independent second reader has checked the transcriptions or translations."
-    }
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1725-motion",
+  "snapshot": "1725",
+  "topic": "motion",
+  "title": "Motion and its communication",
+  "site": {
+   "page": "c-1725",
+   "view": "#motion"
   },
-  "texts": {
-    "Po": {
-      "text": "pourchot-institutiones-1733",
-      "parts": "Edme Pourchot, Institutiones philosophicae, 4th ed. (Lyon 1733): Physics I, sect. IV, ch. III, De Motu & Quiete, pp. 263-267; ch. VI, De praecipuis Motus affectionibus, pp. 271-274; ch. VII-IX, on the true cause, reflection/elasticity, and communication of motion in collisions, pp. 274-286; ch. XII, mechanics and statics, pp. 294-298; ch. XIV, motions attributed to fear of a vacuum, pp. 303-309. Supplied scan b30408064; page images inspected."
-    },
-    "W": {
-      "text": "wolff-physik-1725",
-      "parts": "Not yet read; the snapshot assigns Physik I, with the precise section to be checked."
-    },
-    "A": {
-      "text": "aler-physica-1715",
-      "parts": "Not yet read; the snapshot assigns Physica universalis, tract. III, disputation I."
-    },
-    "RC": {
-      "text": "rohault-clarke-1723",
-      "parts": "Jacques Rohault, System of Natural Philosophy, trans. John Clarke, with Samuel Clarke's notes (London 1723): Part I, ch. X-XI, pp. 38-56; ch. XIII-XV, pp. 78-96. Chapter XII, on movements ascribed to fear of a vacuum, belongs to the preceding place/void topic and is not repeated here. Supplied scan b30535529_0001; page images inspected."
-    }
+  "published": null,
+  "encoded": {
+   "date": "2026-12-23",
+   "by": "GPT-6 (ChatGPT), Pourchot and Rohault-Clarke, 2026-12-20; Claude Opus 5.6, Wolff and Aler, 2026-12-23",
+   "from": "reading the assigned passages in the scans"
   },
-  "placement": [
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "rests_on": {
+   "date": "2026-12-23",
+   "by": "GPT-6 (ChatGPT), Pourchot and Rohault-Clarke; Claude Opus 5.6, Wolff and Aler"
+  },
+  "coverage": "All four 1725 courses. Pourchot, Physics I, sect. IV, ch. III, VI-IX, XII and XIV (pp. 263-286, 294-298, 303-309), and Rohault-Clarke, Part I, ch. X-XI and XIII-XV (pp. 38-56, 78-96), read by GPT-6 from uploaded page images; Wolff, Physik I.1 (pp. 1-64) with I.2 §40, and Aler, tract. III, disp. I (pp. 657-670), with the headed passages elsewhere in his general physics listed under 'texts', read by Claude from the MDZ scans in the machine-read text, with every page marked 'image' checked on the page image and the rest marked 'ocr'. Not covered: Wolff's rules of motion and impact, which are in his Metaphysik and Versuche; Aler on the acceleration of falling bodies and on heavy and light, which belong to gravity. Rohault's main text and Samuel Clarke's annotations are distinguished where they differ.",
+  "built_with": "GPT-6 (ChatGPT); Claude Opus 5.6",
+  "quote_check": {
+   "date": "2026-12-23",
+   "by": "each compiler for its own texts (not independent)",
+   "result": "Every quotation was transcribed from the page image by the session that read the text: GPT-6 for Pourchot and Rohault-Clarke, Claude Opus 5.6 for Wolff and Aler. No second reader has checked them."
+  }
+ },
+ "texts": {
+  "Po": {
+   "text": "pourchot-institutiones-1733",
+   "parts": "Edme Pourchot, Institutiones philosophicae, 4th ed. (Lyon 1733): Physics I, sect. IV, ch. III, De Motu & Quiete, pp. 263-267; ch. VI, De praecipuis Motus affectionibus, pp. 271-274; ch. VII-IX, on the true cause, reflection/elasticity, and communication of motion in collisions, pp. 274-286; ch. XII, mechanics and statics, pp. 294-298; ch. XIV, motions attributed to fear of a vacuum, pp. 303-309. Supplied scan b30408064; page images inspected."
+  },
+  "W": {
+   "text": "wolff-physik-1725",
+   "parts": "Part I, ch. 1, Von dem Wesen und der Natur der Cörper, pp. 1-64 (§§1-34), read whole, chiefly §§8-15 on motion, force and matter; ch. 2 §40, pp. 71-72, on impact. MDZ bsb11109183, canvas = page + 36. The rules of motion are in his Metaphysik (§§663-682) and Versuche, vol. III, to which he refers; they were not read."
+  },
+  "A": {
+   "text": "aler-physica-1715",
+   "parts": "Physica universalis, tract. III, disp. I, De Motu, pp. 657-670, read whole; with tract. III, disp. II, ch. II, pp. 699-700 (pauses in motion) and disp. IV, ch. I § V, pp. 777-778 (motion in a full world); tract. II, disp. IV, ch. IV § II, pp. 535-537 and 543-544 (action at a distance), ch. V § VI, pp. 564-567 (reaction) and disp. V, ch. I, pp. 570-571 (God's concurrence); tract. I, disp. V, ch. I § III, pp. 368-370 (natural and violent). MDZ bsb10008320, canvas = page + 12."
+  },
+  "RC": {
+   "text": "rohault-clarke-1723",
+   "parts": "Jacques Rohault, System of Natural Philosophy, trans. John Clarke, with Samuel Clarke's notes (London 1723): Part I, ch. X-XI, pp. 38-56; ch. XIII-XV, pp. 78-96. Chapter XII, on movements ascribed to fear of a vacuum, belongs to the preceding place/void topic and is not repeated here. Supplied scan b30535529_0001; page images inspected."
+  }
+ },
+ "placement": [
+  {
+   "text": "Po",
+   "where": "Physics, Part I, sect. IV: ch. III defines motion and rest; ch. VI treats quantity, determination, reflection and refraction; ch. VII treats the true efficient and conserving cause; ch. VIII treats elasticity and reflection; ch. IX sets out collision and communication rules; ch. XII applies motion and force to machines and statics; ch. XIV revisits movements attributed to the fear of a vacuum.",
+   "cites": [
     {
-      "text": "Po",
-      "where": "Physics, Part I, sect. IV: ch. III defines motion and rest; ch. VI treats quantity, determination, reflection and refraction; ch. VII treats the true efficient and conserving cause; ch. VIII treats elasticity and reflection; ch. IX sets out collision and communication rules; ch. XII applies motion and force to machines and statics; ch. XIV revisits movements attributed to the fear of a vacuum.",
-      "cites": [
-        {
-          "page": "263",
-          "url": "https://archive.org/details/b30408064/page/n288/mode/1up",
-          "read_from": "image",
-          "section": "ch. III"
-        },
-        {
-          "page": "271",
-          "url": "https://archive.org/details/b30408064/page/n296/mode/1up",
-          "read_from": "image",
-          "section": "ch. VI"
-        },
-        {
-          "page": "275",
-          "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
-          "read_from": "image",
-          "section": "ch. VII"
-        },
-        {
-          "page": "278",
-          "url": "https://archive.org/details/b30408064/page/n303/mode/1up",
-          "read_from": "image",
-          "section": "ch. VIII"
-        },
-        {
-          "page": "282",
-          "url": "https://archive.org/details/b30408064/page/n307/mode/1up",
-          "read_from": "image",
-          "section": "ch. IX"
-        },
-        {
-          "page": "294",
-          "url": "https://archive.org/details/b30408064/page/n319/mode/1up",
-          "read_from": "image",
-          "section": "ch. XII"
-        },
-        {
-          "page": "303",
-          "url": "https://archive.org/details/b30408064/page/n328/mode/1up",
-          "read_from": "image",
-          "section": "ch. XIV"
-        },
-        {
-          "page": "297",
-          "url": "https://archive.org/details/b30408064/page/n322/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. XII, mechanics"
-        }
-      ]
+     "page": "263",
+     "url": "https://archive.org/details/b30408064/page/n288/mode/1up",
+     "read_from": "image",
+     "section": "ch. III"
     },
     {
-      "text": "RC",
-      "where": "Part I: ch. X treats motion and rest; ch. XI treats persistence, cessation, collision and communication; ch. XIII treats determination; ch. XIV treats composition of motions and determinations; ch. XV treats reflection and refraction. The intervening ch. XII, on the fear of a vacuum, is treated under the preceding place/void topic.",
-      "cites": [
-        {
-          "page": "38",
-          "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
-          "read_from": "image",
-          "section": "ch. X"
-        },
-        {
-          "page": "47",
-          "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
-          "read_from": "image",
-          "section": "ch. XI"
-        },
-        {
-          "page": "78",
-          "url": "https://archive.org/details/b30535529_0001/page/n119/mode/1up",
-          "read_from": "image",
-          "section": "ch. XIII"
-        },
-        {
-          "page": "82",
-          "url": "https://archive.org/details/b30535529_0001/page/n123/mode/1up",
-          "read_from": "image",
-          "section": "ch. XIV"
-        },
-        {
-          "page": "90",
-          "url": "https://archive.org/details/b30535529_0001/page/n131/mode/1up",
-          "read_from": "image",
-          "section": "ch. XV"
-        },
-        {
-          "page": "87",
-          "url": "https://archive.org/details/b30535529_0001/page/n128/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XIV, machines"
-        }
-      ]
+     "page": "271",
+     "url": "https://archive.org/details/b30408064/page/n296/mode/1up",
+     "read_from": "image",
+     "section": "ch. VI"
     },
     {
-      "text": "W",
-      "where": "Not read. The 1725 snapshot assigns Wolff's Physik I; the scan has not yet been supplied."
+     "page": "275",
+     "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
+     "read_from": "image",
+     "section": "ch. VII"
     },
     {
-      "text": "A",
-      "where": "Not read. The 1725 snapshot assigns Aler, Physica universalis, tract. III, disp. I; the scan has not yet been supplied."
+     "page": "278",
+     "url": "https://archive.org/details/b30408064/page/n303/mode/1up",
+     "read_from": "image",
+     "section": "ch. VIII"
+    },
+    {
+     "page": "282",
+     "url": "https://archive.org/details/b30408064/page/n307/mode/1up",
+     "read_from": "image",
+     "section": "ch. IX"
+    },
+    {
+     "page": "294",
+     "url": "https://archive.org/details/b30408064/page/n319/mode/1up",
+     "read_from": "image",
+     "section": "ch. XII"
+    },
+    {
+     "page": "303",
+     "url": "https://archive.org/details/b30408064/page/n328/mode/1up",
+     "read_from": "image",
+     "section": "ch. XIV"
+    },
+    {
+     "page": "297",
+     "url": "https://archive.org/details/b30408064/page/n322/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. XII, mechanics"
     }
-  ],
-  "claims": [
+   ]
+  },
+  {
+   "text": "RC",
+   "where": "Part I: ch. X treats motion and rest; ch. XI treats persistence, cessation, collision and communication; ch. XIII treats determination; ch. XIV treats composition of motions and determinations; ch. XV treats reflection and refraction. The intervening ch. XII, on the fear of a vacuum, is treated under the preceding place/void topic.",
+   "cites": [
     {
-      "id": "1725-motion-001",
-      "question": "motion-definition",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Pourchot gives Aristotle's general definition: motion is the act of a being in potency insofar as it is in potency. He distinguishes motion properly so called, which is successive and passes between real terms, from instantaneous generation and corruption.",
-      "answer": "act-of-potency",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "authority",
-          "detail": "Aristotle, Physics III"
-        },
-        {
-          "kind": "metaphysics",
-          "detail": "distinguishes a successive process from instantaneous change"
-        }
-      ],
-      "cites": [
-        {
-          "page": "263",
-          "url": "https://archive.org/details/b30408064/page/n288/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. III"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "Actus entis in potentia, quatenus in potentia",
-        "from_image": true,
-        "tr": "The act of a being in potency insofar as it is in potency."
-      }
+     "page": "38",
+     "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
+     "read_from": "image",
+     "section": "ch. X"
     },
     {
-      "id": "1725-motion-002",
-      "question": "motion-definition",
-      "text": "Po",
-      "stance": "reports",
-      "part": "dispute",
-      "statement": "Pourchot reports the Cartesian and other modern definition of local motion as a continuous transfer from one place to another, but retains Aristotle's act-of-potency definition for motion in general.",
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "separates physical translation from mathematical description"
-        }
-      ],
-      "persons": [
-        {
-          "name": "René Descartes",
-          "dates": "1596-1650",
-          "role": "reported"
-        }
-      ],
-      "cites": [
-        {
-          "page": "265",
-          "url": "https://archive.org/details/b30408064/page/n290/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. III"
-        }
-      ],
-      "confidence": {
-        "level": "asserted"
-      }
+     "page": "47",
+     "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "ch. XI"
     },
     {
-      "id": "1725-motion-003",
-      "question": "motion-definition",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
+     "page": "78",
+     "url": "https://archive.org/details/b30535529_0001/page/n119/mode/1up",
+     "read_from": "image",
+     "section": "ch. XIII"
     },
     {
-      "id": "1725-motion-004",
-      "question": "motion-definition",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
+     "page": "82",
+     "url": "https://archive.org/details/b30535529_0001/page/n123/mode/1up",
+     "read_from": "image",
+     "section": "ch. XIV"
     },
     {
-      "id": "1725-motion-005",
-      "question": "motion-definition",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Rohault defines relative proper motion as the successive application of a body to different parts of the bodies that immediately touch it; motion and rest are modes of the body, not separate beings.",
-      "answer": "transfer-from-neighbours",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "motion is a mode of the mobile body, not a separate substance"
-        }
-      ],
-      "cites": [
-        {
-          "page": "38",
-          "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X"
-        },
-        {
-          "page": "42",
-          "url": "https://archive.org/details/b30535529_0001/page/n83/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X"
-        }
-      ],
-      "quote": {
-        "lang": "en",
-        "orig": "the successive Application of a Body to the different Parts of the Bodies which immediately touch it",
-        "from_image": true
-      }
+     "page": "90",
+     "url": "https://archive.org/details/b30535529_0001/page/n131/mode/1up",
+     "read_from": "image",
+     "section": "ch. XV"
     },
     {
-      "id": "1725-motion-006",
-      "question": "motion-kinds",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Pourchot calls local motion, alteration (change in quality), and increase or decrease (change in quantity) motions properly so called. Generation and corruption are instantaneous changes, not motions in the strict sense.",
-      "answer": "three-categories",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "authority",
-          "detail": "follows Aristotle's categories of quantity, quality and place"
-        }
-      ],
-      "cites": [
-        {
-          "page": "263",
-          "url": "https://archive.org/details/b30408064/page/n288/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. III"
-        },
-        {
-          "page": "264",
-          "url": "https://archive.org/details/b30408064/page/n289/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. III"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-007",
-      "question": "motion-kinds",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-008",
-      "question": "motion-kinds",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-009",
-      "question": "motion-kinds",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Rohault's assigned chapters treat local motion alone; his account of motion is a transfer of a body among the bodies immediately touching it, not a general account of alteration or generation.",
-      "answer": "local-only",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "other",
-          "detail": "the assigned chapters concern local motion, impact, reflection and refraction"
-        }
-      ],
-      "cites": [
-        {
-          "page": "38",
-          "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X"
-        },
-        {
-          "page": "90",
-          "url": "https://archive.org/details/b30535529_0001/page/n131/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-010",
-      "question": "mover-other",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "A body does not properly produce motion in itself or in another body. God alone is the true efficient cause; created bodies and minds can occasion motion but do not supply its proper efficient force.",
-      "answer": "yes",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "only God has the power to produce and conserve bodily motion"
-        }
-      ],
-      "persons": [
-        {
-          "name": "René Descartes",
-          "dates": "1596-1650",
-          "role": "opposed"
-        }
-      ],
-      "cites": [
-        {
-          "page": "275",
-          "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "276",
-          "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-011",
-      "question": "mover-other",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-012",
-      "question": "mover-other",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-013",
-      "question": "mover-other",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "A body at rest does not begin to move without an external cause; a moving body changes its state when it meets another body or an obstacle.",
-      "answer": "yes",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "a body continues in its state unless an external cause changes it"
-        }
-      ],
-      "cites": [
-        {
-          "page": "47",
-          "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "48",
-          "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-014",
-      "question": "motion-persistence",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "A body once put in motion continues in that state until an external body obstructs it, but its continued motion is not caused by an impressed quality or by the air pushing it from behind: God continually conserves the motion.",
-      "answer": "god-conserves",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "God conserves motion through successive locations"
-        },
-        {
-          "kind": "refutation",
-          "detail": "rejects the air as the cause that carries a projectile onward"
-        }
-      ],
-      "cites": [
-        {
-          "page": "275",
-          "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "277",
-          "url": "https://archive.org/details/b30408064/page/n302/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "278",
-          "url": "https://archive.org/details/b30408064/page/n303/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "Motus semel corpori impressus in eo semper perseverat, donec ab extrinseca causa ... sistatur",
-        "from_image": true,
-        "tr": "Motion once impressed on a body always persists in it until it is stopped by an external cause."
-      },
-      "rests_on": [
-        {
-          "claim": "1725-motion-044",
-          "kind": "premise",
-          "detail": "The body continues moving because God, the first and proper cause, conserves the motion.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-015",
-      "question": "motion-persistence",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-016",
-      "question": "motion-persistence",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-017",
-      "question": "motion-persistence",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "A body remains in the state in which it once is, whether rest or motion, unless some external cause changes it; a stone therefore continues after it leaves the hand until resistance from other bodies or the air slows or stops it.",
-      "answer": "persists-of-itself",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "nothing tends of itself to its own destruction or change of state"
-        },
-        {
-          "kind": "observation",
-          "detail": "a projectile continues after leaving the hand"
-        }
-      ],
-      "cites": [
-        {
-          "page": "47",
-          "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "48",
-          "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ],
-      "rests_on": [
-        {
-          "claim": "1725-motion-021",
-          "kind": "premise",
-          "detail": "The first law grounds the persistence of a body in its state.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-018",
-      "question": "first-law-grounds",
-      "text": "Po",
-      "stance": "holds",
-      "part": "why",
-      "statement": "The persistence of motion is grounded in God's continual conservation: the same first cause that first impressed motion on bodies continues to conserve it in successive places.",
-      "answer": "divine-constancy",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "God conserves the body and its motion through successive locations"
-        }
-      ],
-      "cites": [
-        {
-          "page": "275",
-          "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "277",
-          "url": "https://archive.org/details/b30408064/page/n302/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-019",
-      "question": "first-law-grounds",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-020",
-      "question": "first-law-grounds",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-021",
-      "question": "first-law-grounds",
-      "text": "RC",
-      "stance": "holds",
-      "part": "why",
-      "statement": "Rohault grounds persistence in the principle that a thing remains in its state unless an external cause changes it, because nothing tends of itself to its own destruction.",
-      "answer": "no-self-destruction",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "nothing tends of itself to its own destruction"
-        }
-      ],
-      "cites": [
-        {
-          "page": "47",
-          "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ],
-      "quote": {
-        "lang": "en",
-        "orig": "all things continue in the State in which they once are, unless some external Cause changes them",
-        "from_image": true
-      }
-    },
-    {
-      "id": "1725-motion-022",
-      "question": "inertia-force",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Pourchot denies that a resting body has an active force or faculty of resistance in the strict sense. What is called its resistance is explained by the distribution and mutual arrangement of its parts, not by an independent active power in matter.",
-      "answer": "passive-property",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "rest is a positive state but does not give matter an active power to move or resist"
-        }
-      ],
-      "cites": [
-        {
-          "page": "266",
-          "url": "https://archive.org/details/b30408064/page/n291/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. III"
-        },
-        {
-          "page": "267",
-          "url": "https://archive.org/details/b30408064/page/n292/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. III"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-023",
-      "question": "inertia-force",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-024",
-      "question": "inertia-force",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-025",
-      "question": "inertia-force",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "In a marginal note, Samuel Clarke calls this the inertia of matter and says bodies resist in proportion to their density, that is, to the quantity of matter they contain. This is Clarke's annotation, not Rohault's main text.",
-      "answer": "real-resistance",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "inertia is associated with resistance proportional to quantity of matter"
-        }
-      ],
-      "persons": [
-        {
-          "name": "Samuel Clarke",
-          "dates": "1675-1729",
-          "role": "credited"
-        }
-      ],
-      "cites": [
-        {
-          "page": "42",
-          "url": "https://archive.org/details/b30535529_0001/page/n83/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X, Samuel Clarke's marginal note"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-026",
-      "question": "motion-transfer",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "A body can occasion another body's motion, as when one body strikes another, but does not properly cause it. God alone produces the motion, applying his power according to the laws he has established; the bodies are occasions or instrumental conditions.",
-      "answer": "god-applies",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "occasional causation; God is the proper efficient cause"
-        }
-      ],
-      "cites": [
-        {
-          "page": "276",
-          "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "283",
-          "url": "https://archive.org/details/b30408064/page/n308/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "Corpus aliquod esse potest alteri corpori causa occasionalis motus",
-        "from_image": true,
-        "tr": "One body can be an occasional cause of motion to another body."
-      },
-      "rests_on": [
-        {
-          "claim": "1725-motion-044",
-          "kind": "premise",
-          "detail": "The body is only an occasional cause; God supplies the actual motion.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-027",
-      "question": "motion-transfer",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-028",
-      "question": "motion-transfer",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-029",
-      "question": "motion-transfer",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Rohault treats impulse or contact as the only intelligible way in which one body moves another; he derives it from the impenetrability of matter and rejects occult attraction or sympathy as explanations.",
-      "answer": "by-contact",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "impulse follows from the impenetrability of matter"
-        },
-        {
-          "kind": "refutation",
-          "detail": "rejects attraction and sympathy as obscure explanations"
-        }
-      ],
-      "cites": [
-        {
-          "page": "54",
-          "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "55",
-          "url": "https://archive.org/details/b30535529_0001/page/n96/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ],
-      "quote": {
-        "lang": "en",
-        "orig": "the only Way that we can conceive clearly, by which one Body moves another",
-        "from_image": true
-      },
-      "rests_on": [
-        {
-          "question": "penetration",
-          "answer": "never",
-          "kind": "premise",
-          "detail": "Rohault explicitly says impulse follows from the impenetrability of matter.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-030",
-      "question": "motion-quantity",
-      "text": "Po",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Pourchot reckons quantity of motion from the amount of matter (or weight) multiplied by its speed: equal masses moving at double speed have double the quantity of motion.",
-      "answer": "mass-times-velocity",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "mathematics",
-          "detail": "compares bodies by mass and velocity; connects the measure to statics"
-        }
-      ],
-      "cites": [
-        {
-          "page": "271",
-          "url": "https://archive.org/details/b30408064/page/n296/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        },
-        {
-          "page": "272",
-          "url": "https://archive.org/details/b30408064/page/n297/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "ex duplici capite, nempe ex mole aut pondere corporis mobilis, & ex motus velocitate",
-        "from_image": true,
-        "tr": "from two heads, namely the mass or weight of the moving body and the speed of its motion"
-      }
-    },
-    {
-      "id": "1725-motion-031",
-      "question": "motion-quantity",
-      "text": "W",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-032",
-      "question": "motion-quantity",
-      "text": "A",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-033",
-      "question": "motion-quantity",
-      "text": "RC",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Rohault measures quantity of motion by the quantity of matter moved and the distance traversed in a given time, equivalent in his reckoning to matter multiplied by speed.",
-      "answer": "mass-times-velocity",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "mathematics",
-          "detail": "relates motion quantity to body size and distance traversed in equal times"
-        }
-      ],
-      "cites": [
-        {
-          "page": "43",
-          "url": "https://archive.org/details/b30535529_0001/page/n84/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X"
-        },
-        {
-          "page": "44",
-          "url": "https://archive.org/details/b30535529_0001/page/n85/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-034",
-      "question": "motion-conserved",
-      "text": "Po",
-      "stance": "not_taken_up",
-      "part": "dispute",
-      "statement": "Pourchot says God conserves the motion impressed on a body and gives rules for communicating motion in collision, but the assigned passages do not clearly state a general conservation law for one fixed total quantity of motion in the whole world."
-    },
-    {
-      "id": "1725-motion-035",
-      "question": "motion-conserved",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-036",
-      "question": "motion-conserved",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-037",
-      "question": "motion-conserved",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Rohault says God conserves in matter neither more nor less than the quantity of motion first impressed at creation; when one body loses motion, another gains it.",
-      "answer": "yes",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "God's conservation of the quantity first given to matter"
-        }
-      ],
-      "cites": [
-        {
-          "page": "47",
-          "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "48",
-          "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-038",
-      "question": "collision",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Pourchot presents the Cartesian laws of communication of motion in collision, but qualifies their application by distinguishing elastic bodies from hard or inelastic ones. He does not treat Descartes's rules as universally applicable without those conditions.",
-      "answer": "cartesian-rules",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "mathematics",
-          "detail": "sets out rules for the communication of motion according to mass, speed and elasticity"
-        }
-      ],
-      "persons": [
-        {
-          "name": "René Descartes",
-          "dates": "1596-1650",
-          "role": "reported"
-        }
-      ],
-      "cites": [
-        {
-          "page": "282",
-          "url": "https://archive.org/details/b30408064/page/n307/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        },
-        {
-          "page": "283",
-          "url": "https://archive.org/details/b30408064/page/n308/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        },
-        {
-          "page": "284",
-          "url": "https://archive.org/details/b30408064/page/n309/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        },
-        {
-          "page": "285",
-          "url": "https://archive.org/details/b30408064/page/n310/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        },
-        {
-          "page": "286",
-          "url": "https://archive.org/details/b30408064/page/n311/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-039",
-      "question": "collision",
-      "text": "Po",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Pourchot treats elasticity as the body's ability to return to its former state after being pressed or bent; this determines whether a collision produces rebound or merely a transfer of motion.",
-      "answer": "hard-together-elastic-apart",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "elasticity is a restoring power associated with the body's parts and subtle matter"
-        }
-      ],
-      "cites": [
-        {
-          "page": "278",
-          "url": "https://archive.org/details/b30408064/page/n303/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VIII"
-        },
-        {
-          "page": "279",
-          "url": "https://archive.org/details/b30408064/page/n304/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VIII"
-        },
-        {
-          "page": "284",
-          "url": "https://archive.org/details/b30408064/page/n309/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-040",
-      "question": "collision",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-041",
-      "question": "collision",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-042",
-      "question": "collision",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Rohault presents Descartes's seven rules for impact between ideal hard bodies, including rules for equal and unequal bodies and for bodies at rest or already moving.",
-      "answer": "cartesian-rules",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "mathematics",
-          "detail": "rules derived from the conservation of motion and the tendency of bodies to remain in their state"
-        }
-      ],
-      "persons": [
-        {
-          "name": "René Descartes",
-          "dates": "1596-1650",
-          "role": "followed"
-        }
-      ],
-      "cites": [
-        {
-          "page": "48",
-          "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "49",
-          "url": "https://archive.org/details/b30535529_0001/page/n90/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "50",
-          "url": "https://archive.org/details/b30535529_0001/page/n91/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "51",
-          "url": "https://archive.org/details/b30535529_0001/page/n92/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-043",
-      "question": "collision",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Samuel Clarke's marginal notes qualify Rohault's idealized rules by distinguishing perfectly hard or inelastic bodies from elastic bodies; the latter rebound, while the former may not rebound in the same way. This qualification belongs to Clarke's notes.",
-      "answer": "hard-together-elastic-apart",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "experiment",
-          "detail": "uses later experimental work on elastic and inelastic impact to qualify Descartes's rules"
-        }
-      ],
-      "persons": [
-        {
-          "name": "Samuel Clarke",
-          "dates": "1675-1729",
-          "role": "credited"
-        }
-      ],
-      "cites": [
-        {
-          "page": "48",
-          "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI, Samuel Clarke's marginal note"
-        },
-        {
-          "page": "51",
-          "url": "https://archive.org/details/b30535529_0001/page/n92/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI, Samuel Clarke's marginal note"
-        },
-        {
-          "page": "52",
-          "url": "https://archive.org/details/b30535529_0001/page/n93/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI, Samuel Clarke's marginal note"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-044",
-      "question": "first-mover",
-      "text": "Po",
-      "stance": "holds",
-      "part": "common",
-      "statement": "God alone is the true and proper efficient cause of all motion; he first impresses motion and continually conserves it, while created bodies only occasion particular motions.",
-      "answer": "god",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "occasionalism: God alone properly produces motion"
-        }
-      ],
-      "cites": [
-        {
-          "page": "274",
-          "url": "https://archive.org/details/b30408064/page/n299/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "275",
-          "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        },
-        {
-          "page": "276",
-          "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VII"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "Deus solus est vera & propria motus omnium causa effectrix",
-        "from_image": true,
-        "tr": "God alone is the true and proper efficient cause of all motion."
-      }
-    },
-    {
-      "id": "1725-motion-045",
-      "question": "first-mover",
-      "text": "W",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-046",
-      "question": "first-mover",
-      "text": "A",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-047",
-      "question": "first-mover",
-      "text": "RC",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Rohault says God is the first mover: in creating matter he impressed a quantity of motion on it and thereafter conserves that motion by ordinary concourse, leaving natural causes to be studied as secondary causes.",
-      "answer": "god",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "God creates matter and impresses the first quantity of motion"
-        }
-      ],
-      "cites": [
-        {
-          "page": "46",
-          "url": "https://archive.org/details/b30535529_0001/page/n87/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. X"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-048",
-      "question": "action-at-distance",
-      "text": "Po",
-      "stance": "not_taken_up",
-      "part": "dispute",
-      "statement": "The assigned chapters explain motion through God's efficient action and bodies as occasions, but do not directly decide the question of bodily action across a distance."
-    },
-    {
-      "id": "1725-motion-049",
-      "question": "action-at-distance",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-050",
-      "question": "action-at-distance",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-051",
-      "question": "action-at-distance",
-      "text": "RC",
-      "stance": "rejects",
-      "part": "dispute",
-      "statement": "Rohault rejects attraction, sympathy and antipathy as obscure explanations: to say that a magnet has an attractive virtue does not explain how one body acts where it is not.",
-      "answer": "yes",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "refutation",
-          "detail": "calls attraction and sympathy obscure names rather than intelligible causes"
-        }
-      ],
-      "cites": [
-        {
-          "page": "54",
-          "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "55",
-          "url": "https://archive.org/details/b30535529_0001/page/n96/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-052",
-      "question": "action-at-distance",
-      "text": "RC",
-      "stance": "reports",
-      "part": "dispute",
-      "statement": "Samuel Clarke's marginal note replies that gravity, magnetism and electricity are observed effects and should not be dismissed as chimeras merely because their causes are not yet known; this is Clarke's view, not Rohault's.",
-      "reasons": [
-        {
-          "kind": "observation",
-          "detail": "gravity, magnetism and electricity are observable phenomena"
-        }
-      ],
-      "persons": [
-        {
-          "name": "Samuel Clarke",
-          "dates": "1675-1729",
-          "role": "credited"
-        }
-      ],
-      "cites": [
-        {
-          "page": "54",
-          "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI, Samuel Clarke's marginal note"
-        },
-        {
-          "page": "55",
-          "url": "https://archive.org/details/b30535529_0001/page/n96/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI, Samuel Clarke's marginal note"
-        }
-      ],
-      "confidence": {
-        "level": "asserted"
-      }
-    },
-    {
-      "id": "1725-motion-053",
-      "question": "motion-line",
-      "text": "Po",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Pourchot adopts the Cartesian law that a body left to itself continues in a straight line; a curved path results when other bodies intervene and change its determination.",
-      "answer": "straight-only",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "a body preserves its state unless another body changes it"
-        }
-      ],
-      "persons": [
-        {
-          "name": "René Descartes",
-          "dates": "1596-1650",
-          "role": "followed"
-        }
-      ],
-      "cites": [
-        {
-          "page": "283",
-          "url": "https://archive.org/details/b30408064/page/n308/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        },
-        {
-          "page": "284",
-          "url": "https://archive.org/details/b30408064/page/n309/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. IX"
-        }
-      ],
-      "rests_on": [
-        {
-          "claim": "1725-motion-014",
-          "kind": "premise",
-          "detail": "The law of straight-line continuation follows from the rule that motion continues unless an external cause changes it.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-054",
-      "question": "motion-line",
-      "text": "W",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-055",
-      "question": "motion-line",
-      "text": "A",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-056",
-      "question": "motion-line",
-      "text": "RC",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Rohault says a moving body's natural tendency is to continue in a straight line; a curved path is forced by the bodies it meets or by a constraint that keeps it at a fixed distance from a centre.",
-      "answer": "straight-only",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "straight motion is the unforced continuation; circular motion requires continual constraint"
-        }
-      ],
-      "cites": [
-        {
-          "page": "79",
-          "url": "https://archive.org/details/b30535529_0001/page/n120/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XIII"
-        },
-        {
-          "page": "80",
-          "url": "https://archive.org/details/b30535529_0001/page/n121/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XIII"
-        }
-      ],
-      "rests_on": [
-        {
-          "claim": "1725-motion-021",
-          "kind": "premise",
-          "detail": "The straight-line tendency is a consequence of the first law of persistence.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-057",
-      "question": "determination",
-      "text": "Po",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Pourchot distinguishes determination, the direction in which a body tends to move, from the quantity of its motion; the direction can change while the quantity remains.",
-      "answer": "yes",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "direction is distinct from quantity of motion"
-        }
-      ],
-      "cites": [
-        {
-          "page": "272",
-          "url": "https://archive.org/details/b30408064/page/n297/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        },
-        {
-          "page": "273",
-          "url": "https://archive.org/details/b30408064/page/n298/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "Determinatio motus, est illius directio in unam potius partem quam in aliam",
-        "from_image": true,
-        "tr": "The determination of motion is its direction toward one part rather than another."
-      }
-    },
-    {
-      "id": "1725-motion-058",
-      "question": "determination",
-      "text": "W",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-059",
-      "question": "determination",
-      "text": "A",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-060",
-      "question": "determination",
-      "text": "RC",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Rohault distinguishes a body's determination, its disposition to move in one direction rather than another, from the quantity of motion; a body can keep its motion while its direction is changed.",
-      "answer": "yes",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "motion's quantity and its determination can change independently"
-        }
-      ],
-      "cites": [
-        {
-          "page": "78",
-          "url": "https://archive.org/details/b30535529_0001/page/n119/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XIII"
-        },
-        {
-          "page": "79",
-          "url": "https://archive.org/details/b30535529_0001/page/n120/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XIII"
-        }
-      ],
-      "rests_on": [
-        {
-          "claim": "1725-motion-005",
-          "kind": "premise",
-          "detail": "Direction is a distinct mode of the body's transfer from one neighbourhood to another.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-061",
-      "question": "reflection-rest",
-      "text": "Po",
-      "stance": "not_taken_up",
-      "part": "dispute",
-      "statement": "Pourchot explains reflection through elasticity and the changed determination of a moving body, but the assigned pages do not directly ask whether the body pauses for an instant at the point of rebound."
-    },
-    {
-      "id": "1725-motion-062",
-      "question": "reflection-rest",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-063",
-      "question": "reflection-rest",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-064",
-      "question": "reflection-rest",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Rohault denies that a body pauses at the point of reflection: reflected motion is the continuation of direct motion with a changed determination, not a new motion after an instant of rest.",
-      "answer": "no",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "a body that came to rest would have no cause to begin moving again"
-        }
-      ],
-      "cites": [
-        {
-          "page": "81",
-          "url": "https://archive.org/details/b30535529_0001/page/n122/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XIII"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-065",
-      "question": "reflection-angle",
-      "text": "Po",
-      "stance": "holds",
-      "part": "common",
-      "statement": "For an ideal hard and smooth surface, Pourchot accepts equality between the angle of incidence and the angle of reflection, while noting that roughness, texture and elasticity can alter the observed result.",
-      "answer": "equal",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "mathematics",
-          "detail": "the ideal rule follows from the resolved components of determination"
-        },
-        {
-          "kind": "observation",
-          "detail": "roughness and the body's elasticity can disturb the ideal equality"
-        }
-      ],
-      "cites": [
-        {
-          "page": "272",
-          "url": "https://archive.org/details/b30408064/page/n297/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        },
-        {
-          "page": "273",
-          "url": "https://archive.org/details/b30408064/page/n298/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        }
-      ],
-      "rests_on": [
-        {
-          "claim": "1725-motion-057",
-          "kind": "premise",
-          "detail": "Reflection changes determination, while the components of the motion quantity are resolved geometrically.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-066",
-      "question": "reflection-angle",
-      "text": "W",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-067",
-      "question": "reflection-angle",
-      "text": "A",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-068",
-      "question": "reflection-angle",
-      "text": "RC",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Rohault's ideal construction gives equal angles of incidence and reflection for a hard, immovable surface when the body preserves its speed.",
-      "answer": "equal",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "mathematics",
-          "detail": "geometrical construction from the components of determination"
-        }
-      ],
-      "cites": [
-        {
-          "page": "90",
-          "url": "https://archive.org/details/b30535529_0001/page/n131/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV"
-        },
-        {
-          "page": "91",
-          "url": "https://archive.org/details/b30535529_0001/page/n132/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV"
-        },
-        {
-          "page": "92",
-          "url": "https://archive.org/details/b30535529_0001/page/n133/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-069",
-      "question": "reflection-angle",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "Clarke's marginal note qualifies the equality rule by distinguishing bodies with and without elasticity: the ideal equality is not a universal rule for every real collision.",
-      "answer": "equal-if-speed-kept",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "observation",
-          "detail": "elasticity changes the body's motion at impact"
-        }
-      ],
-      "persons": [
-        {
-          "name": "Samuel Clarke",
-          "dates": "1675-1729",
-          "role": "credited"
-        }
-      ],
-      "cites": [
-        {
-          "page": "91",
-          "url": "https://archive.org/details/b30535529_0001/page/n132/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV, Samuel Clarke's marginal note"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-070",
-      "question": "refraction-cause",
-      "text": "Po",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Pourchot defines refraction as a bending of motion when a body enters a liquid that resists it more or less than the medium it leaves; it turns away from the perpendicular when resistance increases and toward it when resistance decreases.",
-      "answer": "unequal-resistance",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "a body's tendency to preserve its motion is redirected by unequal resistance"
-        }
-      ],
-      "cites": [
-        {
-          "page": "273",
-          "url": "https://archive.org/details/b30408064/page/n298/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        },
-        {
-          "page": "274",
-          "url": "https://archive.org/details/b30408064/page/n299/mode/1up",
-          "read_from": "image",
-          "section": "Physics I, sect. IV, ch. VI"
-        }
-      ],
-      "quote": {
-        "lang": "la",
-        "orig": "refractio ... resistentiam a recta, quam ingreditur, linea deflectit",
-        "from_image": true,
-        "tr": "refraction ... deflects from the straight line according to the resistance of the liquid it enters"
-      }
-    },
-    {
-      "id": "1725-motion-071",
-      "question": "refraction-cause",
-      "text": "W",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-072",
-      "question": "refraction-cause",
-      "text": "A",
-      "stance": "not_found",
-      "part": "common",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-073",
-      "question": "refraction-cause",
-      "text": "RC",
-      "stance": "holds",
-      "part": "common",
-      "statement": "Rohault explains refraction by unequal resistance: on entering a more resistant medium a body turns away from the perpendicular; on entering a less resistant medium it turns toward the perpendicular.",
-      "answer": "unequal-resistance",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "the body preserves its state as far as it can and changes direction where resistance is unequal"
-        }
-      ],
-      "cites": [
-        {
-          "page": "92",
-          "url": "https://archive.org/details/b30535529_0001/page/n133/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV"
-        },
-        {
-          "page": "93",
-          "url": "https://archive.org/details/b30535529_0001/page/n134/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV"
-        },
-        {
-          "page": "94",
-          "url": "https://archive.org/details/b30535529_0001/page/n135/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XV"
-        }
-      ],
-      "rests_on": [
-        {
-          "claim": "1725-motion-021",
-          "kind": "premise",
-          "detail": "Refraction is explained as a body's continued tendency to preserve its state under unequal resistance.",
-          "basis": "page"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-074",
-      "question": "motion-in-plenum",
-      "text": "Po",
-      "stance": "not_taken_up",
-      "part": "dispute",
-      "statement": "The assigned chapter on movements attributed to fear of a vacuum treats the Torricellian and Pascalian experiments and the weight of the air, but does not give a general account of motion in a full world."
-    },
-    {
-      "id": "1725-motion-075",
-      "question": "motion-in-plenum",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-076",
-      "question": "motion-in-plenum",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-077",
-      "question": "motion-in-plenum",
-      "text": "RC",
-      "stance": "holds",
-      "part": "dispute",
-      "statement": "In a full world, a moving body pushes neighbouring bodies; some turn aside into the place it leaves, so that the motion of matter proceeds in a ring rather than through empty space.",
-      "answer": "give-way",
-      "confidence": {
-        "level": "asserted"
-      },
-      "reasons": [
-        {
-          "kind": "metaphysics",
-          "detail": "a plenum requires a circular exchange of place"
-        },
-        {
-          "kind": "refutation",
-          "detail": "this is offered instead of attraction and fear of a vacuum"
-        }
-      ],
-      "cites": [
-        {
-          "page": "53",
-          "url": "https://archive.org/details/b30535529_0001/page/n94/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        },
-        {
-          "page": "54",
-          "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
-          "read_from": "image",
-          "section": "Part I, ch. XI"
-        }
-      ]
-    },
-    {
-      "id": "1725-motion-078",
-      "question": "violent-motion",
-      "text": "Po",
-      "stance": "not_taken_up",
-      "part": "dispute",
-      "statement": "The assigned Pourchot passages classify kinds of motion and discuss causation, but do not explicitly divide motion into natural and violent in the sections read."
-    },
-    {
-      "id": "1725-motion-079",
-      "question": "violent-motion",
-      "text": "W",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-080",
-      "question": "violent-motion",
-      "text": "A",
-      "stance": "not_found",
-      "part": "dispute",
-      "statement": "The assigned source has not yet been read."
-    },
-    {
-      "id": "1725-motion-081",
-      "question": "violent-motion",
-      "text": "RC",
-      "stance": "not_taken_up",
-      "part": "dispute",
-      "statement": "Rohault's assigned chapters treat local motion, persistence, impact, reflection and refraction, but do not divide motions into natural and violent."
+     "page": "87",
+     "url": "https://archive.org/details/b30535529_0001/page/n128/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XIV, machines"
     }
-  ]
+   ]
+  },
+  {
+   "text": "W",
+   "where": "Physik, Part I, ch. 1, on the essence and nature of bodies: that all matter is in motion (§8), in different ways (§9-10), and has a moving force, which is its nature (§11-12). There is no chapter on motion; its rules belong to the Metaphysics and the experiments.",
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=59",
+     "read_from": "image",
+     "section": "§8"
+    },
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=64",
+     "read_from": "image",
+     "section": "§11-12"
+    },
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=65",
+     "read_from": "image",
+     "section": "§12-13"
+    }
+   ]
+  },
+  {
+   "text": "A",
+   "where": "Physica universalis, tract. III, disp. I: motion is the first of the five properties of natural body, before quantity, the infinite, place and time. Four of its five chapters are on motion in general, and the last, two pages long, on local motion.",
+   "cites": [
+    {
+     "page": "657",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=669",
+     "read_from": "ocr",
+     "section": "tract. III"
+    },
+    {
+     "page": "658",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=670",
+     "read_from": "image",
+     "section": "disp. I"
+    },
+    {
+     "page": "669",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=681",
+     "read_from": "image",
+     "section": "ch. V"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1725-motion-001",
+   "question": "motion-definition",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Pourchot gives Aristotle's general definition: motion is the act of a being in potency insofar as it is in potency. He distinguishes motion properly so called, which is successive and passes between real terms, from instantaneous generation and corruption.",
+   "answer": "act-of-potency",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, Physics III"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "distinguishes a successive process from instantaneous change"
+    }
+   ],
+   "cites": [
+    {
+     "page": "263",
+     "url": "https://archive.org/details/b30408064/page/n288/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Actus entis in potentia, quatenus in potentia",
+    "from_image": true,
+    "tr": "The act of a being in potency insofar as it is in potency."
+   }
+  },
+  {
+   "id": "1725-motion-002",
+   "question": "motion-definition",
+   "text": "Po",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Pourchot reports the Cartesian and other modern definition of local motion as a continuous transfer from one place to another, but retains Aristotle's act-of-potency definition for motion in general.",
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "separates physical translation from mathematical description"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "265",
+     "url": "https://archive.org/details/b30408064/page/n290/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. III"
+    }
+   ],
+   "confidence": {
+    "level": "asserted"
+   }
+  },
+  {
+   "id": "1725-motion-003",
+   "question": "motion-definition",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1 uses motion without defining it; it says only that motions differ in speed and in direction (p. 25).",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-004",
+   "question": "motion-definition",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "act-of-potency",
+   "statement": "Of Aristotle's three definitions he takes the first as the most received: motion is the act of what exists in potency, insofar as it is in potency. In itself it is a flow or tending toward a form, successive and continuous.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, Physics III; Simplicius; Thomas"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "658",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=670",
+     "read_from": "image",
+     "section": "tract. III, disp. I, ch. I"
+    },
+    {
+     "page": "659",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=671",
+     "read_from": "image",
+     "section": "ch. I"
+    },
+    {
+     "page": "663",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=675",
+     "read_from": "image",
+     "section": "ch. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Motus est actus existentis in potentiâ, prout in potentiâ est",
+    "tr": "Motion is the act of what exists in potency, insofar as it is in potency",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-005",
+   "question": "motion-definition",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault defines relative proper motion as the successive application of a body to different parts of the bodies that immediately touch it; motion and rest are modes of the body, not separate beings.",
+   "answer": "transfer-from-neighbours",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "motion is a mode of the mobile body, not a separate substance"
+    }
+   ],
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X"
+    },
+    {
+     "page": "42",
+     "url": "https://archive.org/details/b30535529_0001/page/n83/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "the successive Application of a Body to the different Parts of the Bodies which immediately touch it",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-006",
+   "question": "motion-kinds",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Pourchot calls local motion, alteration (change in quality), and increase or decrease (change in quantity) motions properly so called. Generation and corruption are instantaneous changes, not motions in the strict sense.",
+   "answer": "three-categories",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "follows Aristotle's categories of quantity, quality and place"
+    }
+   ],
+   "cites": [
+    {
+     "page": "263",
+     "url": "https://archive.org/details/b30408064/page/n288/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. III"
+    },
+    {
+     "page": "264",
+     "url": "https://archive.org/details/b30408064/page/n289/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-007",
+   "question": "motion-kinds",
+   "text": "W",
+   "stance": "leans",
+   "part": "dispute",
+   "answer": "local-only",
+   "statement": "All changes in bodies come about by motion, and what changes is only the size, shape and place of parts. He offers no motion in quality or substance as a kind apart.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "wheat, flour and paste, flax and paper differ only in the size, shape and place of parts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=64",
+     "read_from": "image",
+     "section": "§11"
+    },
+    {
+     "page": "43",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=79",
+     "read_from": "ocr",
+     "section": "§24"
+    },
+    {
+     "page": "49",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=85",
+     "read_from": "ocr",
+     "section": "§26"
+    },
+    {
+     "page": "64",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=100",
+     "read_from": "image",
+     "section": "§34"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-008",
+   "question": "motion-kinds",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "three-categories",
+   "statement": "There are three kinds of motion: in quantity, in quality and in place; nutrition too is truly one. Generation taken strictly, as the mere gaining of a form, is an instantaneous change and not motion; taken with the alteration that leads to it, it is.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Thomas on Physics III, V and VI"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "663",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=675",
+     "read_from": "image",
+     "section": "disp. I, ch. II"
+    },
+    {
+     "page": "664",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=676",
+     "read_from": "image",
+     "section": "ch. II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Certum est autem, tres esse species motûs",
+    "tr": "It is certain that there are three kinds of motion",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-009",
+   "question": "motion-kinds",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault's assigned chapters treat local motion alone; his account of motion is a transfer of a body among the bodies immediately touching it, not a general account of alteration or generation.",
+   "answer": "local-only",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "the assigned chapters concern local motion, impact, reflection and refraction"
+    }
+   ],
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://archive.org/details/b30535529_0001/page/n79/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X"
+    },
+    {
+     "page": "90",
+     "url": "https://archive.org/details/b30535529_0001/page/n131/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-010",
+   "question": "mover-other",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body does not properly produce motion in itself or in another body. God alone is the true efficient cause; created bodies and minds can occasion motion but do not supply its proper efficient force.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "only God has the power to produce and conserve bodily motion"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "276",
+     "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-011",
+   "question": "mover-other",
+   "text": "W",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "yes",
+   "statement": "A body's speed and its direction are always changed by the motion of another body that touches it, and have their ground there.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "referred to the Metaphysik, §§663-664"
+    }
+   ],
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=65",
+     "read_from": "image",
+     "section": "§13"
+    },
+    {
+     "page": "64",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=100",
+     "read_from": "image",
+     "section": "§34"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "wird allezeit durch die Bewegung eines andern Cörpers geändert/ der ihn berühret",
+    "tr": "is always changed by the motion of another body that touches it",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-012",
+   "question": "mover-other",
+   "text": "A",
+   "stance": "leans",
+   "part": "dispute",
+   "answer": "natural-self-moved",
+   "statement": "Local motion happens at the demand of something in the body moved: its own being, or a quality in it such as the heaviness of a stone, or an impulse pressed on it from outside. He does not here put the question in Aristotle's form.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "669",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=681",
+     "read_from": "image",
+     "section": "disp. I, ch. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "mutatio loci continuo fluxu ad exigentiam alicujus intrinseci",
+    "tr": "a change of place in continuous flow, at the demand of something intrinsic",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-013",
+   "question": "mover-other",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body at rest does not begin to move without an external cause; a moving body changes its state when it meets another body or an obstacle.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a body continues in its state unless an external cause changes it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "48",
+     "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-014",
+   "question": "motion-persistence",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body once put in motion continues in that state until an external body obstructs it, but its continued motion is not caused by an impressed quality or by the air pushing it from behind: God continually conserves the motion.",
+   "answer": "god-conserves",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "God conserves motion through successive locations"
+    },
+    {
+     "kind": "refutation",
+     "detail": "rejects the air as the cause that carries a projectile onward"
+    }
+   ],
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "277",
+     "url": "https://archive.org/details/b30408064/page/n302/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "278",
+     "url": "https://archive.org/details/b30408064/page/n303/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Motus semel corpori impressus in eo semper perseverat, donec ab extrinseca causa ... sistatur",
+    "from_image": true,
+    "tr": "Motion once impressed on a body always persists in it until it is stopped by an external cause."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-motion-044",
+     "kind": "premise",
+     "detail": "The body continues moving because God, the first and proper cause, conserves the motion.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-015",
+   "question": "motion-persistence",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1-2 as read does not take this up; the rules of motion are referred to his Metaphysik and Versuche.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-016",
+   "question": "motion-persistence",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "impressed-impetus",
+   "statement": "The thrower presses on the thing thrown a quality called impulse, at whose demand it is carried from place to place. Some hold the quality lasting, others that each part of it produces the next; he does not choose. In the air an impulse is used up little by little.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "670",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=682",
+     "read_from": "image",
+     "section": "disp. I, ch. V"
+    },
+    {
+     "page": "778",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=790",
+     "read_from": "image",
+     "section": "disp. IV, ch. I § V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Projiciens imprimit projecto qualitatem, quæ vocatur impulsus",
+    "tr": "The thrower impresses on the thing thrown a quality, which is called impulse",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-017",
+   "question": "motion-persistence",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body remains in the state in which it once is, whether rest or motion, unless some external cause changes it; a stone therefore continues after it leaves the hand until resistance from other bodies or the air slows or stops it.",
+   "answer": "persists-of-itself",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "nothing tends of itself to its own destruction or change of state"
+    },
+    {
+     "kind": "observation",
+     "detail": "a projectile continues after leaving the hand"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "48",
+     "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-021",
+     "kind": "premise",
+     "detail": "The first law grounds the persistence of a body in its state.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-018",
+   "question": "first-law-grounds",
+   "text": "Po",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The persistence of motion is grounded in God's continual conservation: the same first cause that first impressed motion on bodies continues to conserve it in successive places.",
+   "answer": "divine-constancy",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "God conserves the body and its motion through successive locations"
+    }
+   ],
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "277",
+     "url": "https://archive.org/details/b30408064/page/n302/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-019",
+   "question": "first-law-grounds",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in Physik I.1. He calls the maxims on which the rules of motion rest laws of nature and refers to the Metaphysik for them (p. 29).",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-020",
+   "question": "first-law-grounds",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Aler has no law that a body keeps its motion of itself, and so gives no ground for one.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-021",
+   "question": "first-law-grounds",
+   "text": "RC",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Rohault grounds persistence in the principle that a thing remains in its state unless an external cause changes it, because nothing tends of itself to its own destruction.",
+   "answer": "no-self-destruction",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "nothing tends of itself to its own destruction"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "all things continue in the State in which they once are, unless some external Cause changes them",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-022",
+   "question": "inertia-force",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Pourchot denies that a resting body has an active force or faculty of resistance in the strict sense. What is called its resistance is explained by the distribution and mutual arrangement of its parts, not by an independent active power in matter.",
+   "answer": "passive-property",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "rest is a positive state but does not give matter an active power to move or resist"
+    }
+   ],
+   "cites": [
+    {
+     "page": "266",
+     "url": "https://archive.org/details/b30408064/page/n291/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. III"
+    },
+    {
+     "page": "267",
+     "url": "https://archive.org/details/b30408064/page/n292/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-023",
+   "question": "inertia-force",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1 gives every body a moving force (p. 28); it does not ask in the pages read about a force of resisting.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-024",
+   "question": "inertia-force",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not asked of motion in general. He says that whatever acts on a body is acted on in return and slowed (pp. 564-565, 700), by a contrary quality or by the body it drives from its place.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-025",
+   "question": "inertia-force",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "In a marginal note, Samuel Clarke calls this the inertia of matter and says bodies resist in proportion to their density, that is, to the quantity of matter they contain. This is Clarke's annotation, not Rohault's main text.",
+   "answer": "real-resistance",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "inertia is associated with resistance proportional to quantity of matter"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Samuel Clarke",
+     "dates": "1675-1729",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "42",
+     "url": "https://archive.org/details/b30535529_0001/page/n83/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X, Samuel Clarke's marginal note"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-026",
+   "question": "motion-transfer",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body can occasion another body's motion, as when one body strikes another, but does not properly cause it. God alone produces the motion, applying his power according to the laws he has established; the bodies are occasions or instrumental conditions.",
+   "answer": "god-applies",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "occasional causation; God is the proper efficient cause"
+    }
+   ],
+   "cites": [
+    {
+     "page": "276",
+     "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "283",
+     "url": "https://archive.org/details/b30408064/page/n308/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Corpus aliquod esse potest alteri corpori causa occasionalis motus",
+    "from_image": true,
+    "tr": "One body can be an occasional cause of motion to another body."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-motion-044",
+     "kind": "premise",
+     "detail": "The body is only an occasional cause; God supplies the actual motion.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-027",
+   "question": "motion-transfer",
+   "text": "W",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "by-contact",
+   "statement": "No body can move another except by striking it, so that the parts that touch are pressed together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "referred to the Metaphysik, §§664-665"
+    }
+   ],
+   "cites": [
+    {
+     "page": "64",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=100",
+     "read_from": "image",
+     "section": "§34"
+    },
+    {
+     "page": "72",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=108",
+     "read_from": "image",
+     "section": "§40"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Nun kan aber kein Cörper den andern bewegen/ als wenn im Anstossen seine Theile/ welche einander berühren/ zusammen gedruckt werden",
+    "tr": "But no body can move another except when, in striking, its parts that touch each other are pressed together",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-028",
+   "question": "motion-transfer",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "impressed-quality",
+   "statement": "To move a body is to produce in it an impetus, at whose demand it changes place. One who throws a stone does not produce the action by which it travels, yet is rightly said to move it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "670",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=682",
+     "read_from": "image",
+     "section": "disp. I, ch. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "ille dicatur rem aliquam movere, qui producit impetum, ad cujus exigentiam ponitur mutatio loci",
+    "tr": "he is said to move a thing who produces the impetus at whose demand the change of place occurs",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-029",
+   "question": "motion-transfer",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault treats impulse or contact as the only intelligible way in which one body moves another; he derives it from the impenetrability of matter and rejects occult attraction or sympathy as explanations.",
+   "answer": "by-contact",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "impulse follows from the impenetrability of matter"
+    },
+    {
+     "kind": "refutation",
+     "detail": "rejects attraction and sympathy as obscure explanations"
+    }
+   ],
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "55",
+     "url": "https://archive.org/details/b30535529_0001/page/n96/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "the only Way that we can conceive clearly, by which one Body moves another",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "penetration",
+     "answer": "never",
+     "kind": "premise",
+     "detail": "Rohault explicitly says impulse follows from the impenetrability of matter.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-030",
+   "question": "motion-quantity",
+   "text": "Po",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Pourchot reckons quantity of motion from the amount of matter (or weight) multiplied by its speed: equal masses moving at double speed have double the quantity of motion.",
+   "answer": "mass-times-velocity",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "compares bodies by mass and velocity; connects the measure to statics"
+    }
+   ],
+   "cites": [
+    {
+     "page": "271",
+     "url": "https://archive.org/details/b30408064/page/n296/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    },
+    {
+     "page": "272",
+     "url": "https://archive.org/details/b30408064/page/n297/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "ex duplici capite, nempe ex mole aut pondere corporis mobilis, & ex motus velocitate",
+    "from_image": true,
+    "tr": "from two heads, namely the mass or weight of the moving body and the speed of its motion"
+   }
+  },
+  {
+   "id": "1725-motion-031",
+   "question": "motion-quantity",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not defined in the pages read. He says that of two bodies moving equally fast the one with more matter of its own has more force (p. 33), and refers to his Versuche.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=69",
+     "read_from": "image",
+     "section": "§15"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-032",
+   "question": "motion-quantity",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Aler defines fast and slow motion by space and time (p. 670) but no quantity of motion.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-033",
+   "question": "motion-quantity",
+   "text": "RC",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault measures quantity of motion by the quantity of matter moved and the distance traversed in a given time, equivalent in his reckoning to matter multiplied by speed.",
+   "answer": "mass-times-velocity",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "relates motion quantity to body size and distance traversed in equal times"
+    }
+   ],
+   "cites": [
+    {
+     "page": "43",
+     "url": "https://archive.org/details/b30535529_0001/page/n84/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X"
+    },
+    {
+     "page": "44",
+     "url": "https://archive.org/details/b30535529_0001/page/n85/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-034",
+   "question": "motion-conserved",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Pourchot says God conserves the motion impressed on a body and gives rules for communicating motion in collision, but the assigned passages do not clearly state a general conservation law for one fixed total quantity of motion in the whole world."
+  },
+  {
+   "id": "1725-motion-035",
+   "question": "motion-conserved",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1-2 as read does not take this up; the rules of motion are referred to his Metaphysik and Versuche.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-036",
+   "question": "motion-conserved",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The disputation on motion does not ask it.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-037",
+   "question": "motion-conserved",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault says God conserves in matter neither more nor less than the quantity of motion first impressed at creation; when one body loses motion, another gains it.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "God's conservation of the quantity first given to matter"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://archive.org/details/b30535529_0001/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "48",
+     "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-038",
+   "question": "collision",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Pourchot presents the Cartesian laws of communication of motion in collision, but qualifies their application by distinguishing elastic bodies from hard or inelastic ones. He does not treat Descartes's rules as universally applicable without those conditions.",
+   "answer": "cartesian-rules",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "sets out rules for the communication of motion according to mass, speed and elasticity"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "282",
+     "url": "https://archive.org/details/b30408064/page/n307/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    },
+    {
+     "page": "283",
+     "url": "https://archive.org/details/b30408064/page/n308/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    },
+    {
+     "page": "284",
+     "url": "https://archive.org/details/b30408064/page/n309/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    },
+    {
+     "page": "285",
+     "url": "https://archive.org/details/b30408064/page/n310/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    },
+    {
+     "page": "286",
+     "url": "https://archive.org/details/b30408064/page/n311/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-039",
+   "question": "collision",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Pourchot treats elasticity as the body's ability to return to its former state after being pressed or bent; this determines whether a collision produces rebound or merely a transfer of motion.",
+   "answer": "hard-together-elastic-apart",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "elasticity is a restoring power associated with the body's parts and subtle matter"
+    }
+   ],
+   "cites": [
+    {
+     "page": "278",
+     "url": "https://archive.org/details/b30408064/page/n303/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VIII"
+    },
+    {
+     "page": "279",
+     "url": "https://archive.org/details/b30408064/page/n304/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VIII"
+    },
+    {
+     "page": "284",
+     "url": "https://archive.org/details/b30408064/page/n309/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-040",
+   "question": "collision",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "No rules of impact in the pages read. A wet wooden ball strikes harder than the same ball dry, since more matter strikes (pp. 31-32); for the rules he refers to his Versuche.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "31",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=67",
+     "read_from": "ocr",
+     "section": "§14"
+    },
+    {
+     "page": "32",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=68",
+     "read_from": "ocr",
+     "section": "§14"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-041",
+   "question": "collision",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Aler gives no rules of impact.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-042",
+   "question": "collision",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault presents Descartes's seven rules for impact between ideal hard bodies, including rules for equal and unequal bodies and for bodies at rest or already moving.",
+   "answer": "cartesian-rules",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "rules derived from the conservation of motion and the tendency of bodies to remain in their state"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "49",
+     "url": "https://archive.org/details/b30535529_0001/page/n90/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "50",
+     "url": "https://archive.org/details/b30535529_0001/page/n91/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "51",
+     "url": "https://archive.org/details/b30535529_0001/page/n92/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-043",
+   "question": "collision",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Samuel Clarke's marginal notes qualify Rohault's idealized rules by distinguishing perfectly hard or inelastic bodies from elastic bodies; the latter rebound, while the former may not rebound in the same way. This qualification belongs to Clarke's notes.",
+   "answer": "hard-together-elastic-apart",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "uses later experimental work on elastic and inelastic impact to qualify Descartes's rules"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Samuel Clarke",
+     "dates": "1675-1729",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://archive.org/details/b30535529_0001/page/n89/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI, Samuel Clarke's marginal note"
+    },
+    {
+     "page": "51",
+     "url": "https://archive.org/details/b30535529_0001/page/n92/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI, Samuel Clarke's marginal note"
+    },
+    {
+     "page": "52",
+     "url": "https://archive.org/details/b30535529_0001/page/n93/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI, Samuel Clarke's marginal note"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-044",
+   "question": "first-mover",
+   "text": "Po",
+   "stance": "holds",
+   "part": "common",
+   "statement": "God alone is the true and proper efficient cause of all motion; he first impresses motion and continually conserves it, while created bodies only occasion particular motions.",
+   "answer": "god",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "occasionalism: God alone properly produces motion"
+    }
+   ],
+   "cites": [
+    {
+     "page": "274",
+     "url": "https://archive.org/details/b30408064/page/n299/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "275",
+     "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "276",
+     "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Deus solus est vera & propria motus omnium causa effectrix",
+    "from_image": true,
+    "tr": "God alone is the true and proper efficient cause of all motion."
+   }
+  },
+  {
+   "id": "1725-motion-045",
+   "question": "first-mover",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Physik I.1 traces each motion to another body and does not go on to a first cause.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-046",
+   "question": "first-mover",
+   "text": "A",
+   "stance": "holds",
+   "part": "common",
+   "answer": "god",
+   "statement": "God is the first cause and acts immediately in every effect of creatures, but as a universal cause working together with them; the creature is a true cause in its own order.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "1 Corinthians: God works all things in us"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "to act alone, without a higher cause, is a perfection no creature can have"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Durandus of Saint-Pourçain",
+     "dates": "c. 1275-1334",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "570",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=582",
+     "read_from": "ocr",
+     "section": "tract. II, disp. V, ch. I"
+    },
+    {
+     "page": "571",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=583",
+     "read_from": "image",
+     "section": "ch. I § I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Causa prima, sive Deus influit immediatè in omnem effectum creaturarum",
+    "tr": "The first cause, or God, acts immediately in every effect of creatures",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-047",
+   "question": "first-mover",
+   "text": "RC",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault says God is the first mover: in creating matter he impressed a quantity of motion on it and thereafter conserves that motion by ordinary concourse, leaving natural causes to be studied as secondary causes.",
+   "answer": "god",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "God creates matter and impresses the first quantity of motion"
+    }
+   ],
+   "cites": [
+    {
+     "page": "46",
+     "url": "https://archive.org/details/b30535529_0001/page/n87/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. X"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-048",
+   "question": "action-at-distance",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The assigned chapters explain motion through God's efficient action and bodies as occasions, but do not directly decide the question of bodily action across a distance."
+  },
+  {
+   "id": "1725-motion-049",
+   "question": "action-at-distance",
+   "text": "W",
+   "stance": "rejects",
+   "part": "common",
+   "answer": "yes",
+   "statement": "No body can change anything in another by its motion unless it strikes it and so touches it; every body depends on those around it that touch it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "64",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=100",
+     "read_from": "image",
+     "section": "§34"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-027",
+     "kind": "premise",
+     "detail": "a body acts on another only by striking it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-050",
+   "question": "action-at-distance",
+   "text": "A",
+   "stance": "holds",
+   "part": "common",
+   "answer": "only-through-medium",
+   "statement": "An agent cannot produce an effect in a distant thing except by acting through the whole medium between. This comes not from the weakness of creatures but from the nature of an efficient cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a light that is blocked nearby does not shine farther off"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "a cause must be joined to the subject of its effect"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Francisco Suárez",
+     "dates": "1548-1617",
+     "role": "reported"
+    },
+    {
+     "name": "John Duns Scotus",
+     "dates": "c. 1266-1308",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "536",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=548",
+     "read_from": "image",
+     "section": "tract. II, disp. IV, ch. IV § II"
+    },
+    {
+     "page": "544",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=556",
+     "read_from": "image",
+     "section": "subsect. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "agens non posse effectum producere in passum distans nisi agendo per totum medium",
+    "tr": "an agent cannot produce an effect in a distant thing except by acting through the whole medium",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "there is no void, and all bodies touch, so that one may act on another",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-051",
+   "question": "action-at-distance",
+   "text": "RC",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "Rohault rejects attraction, sympathy and antipathy as obscure explanations: to say that a magnet has an attractive virtue does not explain how one body acts where it is not.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "calls attraction and sympathy obscure names rather than intelligible causes"
+    }
+   ],
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "55",
+     "url": "https://archive.org/details/b30535529_0001/page/n96/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-052",
+   "question": "action-at-distance",
+   "text": "RC",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Samuel Clarke's marginal note replies that gravity, magnetism and electricity are observed effects and should not be dismissed as chimeras merely because their causes are not yet known; this is Clarke's view, not Rohault's.",
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "gravity, magnetism and electricity are observable phenomena"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Samuel Clarke",
+     "dates": "1675-1729",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI, Samuel Clarke's marginal note"
+    },
+    {
+     "page": "55",
+     "url": "https://archive.org/details/b30535529_0001/page/n96/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI, Samuel Clarke's marginal note"
+    }
+   ],
+   "confidence": {
+    "level": "asserted"
+   }
+  },
+  {
+   "id": "1725-motion-053",
+   "question": "motion-line",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Pourchot adopts the Cartesian law that a body left to itself continues in a straight line; a curved path results when other bodies intervene and change its determination.",
+   "answer": "straight-only",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a body preserves its state unless another body changes it"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "283",
+     "url": "https://archive.org/details/b30408064/page/n308/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    },
+    {
+     "page": "284",
+     "url": "https://archive.org/details/b30408064/page/n309/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. IX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-014",
+     "kind": "premise",
+     "detail": "The law of straight-line continuation follows from the rule that motion continues unless an external cause changes it.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-054",
+   "question": "motion-line",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1-2 as read does not take this up; the rules of motion are referred to his Metaphysik and Versuche.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-055",
+   "question": "motion-line",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "straight-or-circular",
+   "statement": "Local motion is straight or circular. Heavy things go straight down and light things up; motion in a circle is found in wheels and stars.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "670",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=682",
+     "read_from": "image",
+     "section": "disp. I, ch. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Motus directus est, quo gravia moventur deorsum, & levia sursum",
+    "tr": "Direct motion is that by which heavy things move down and light things up",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-056",
+   "question": "motion-line",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault says a moving body's natural tendency is to continue in a straight line; a curved path is forced by the bodies it meets or by a constraint that keeps it at a fixed distance from a centre.",
+   "answer": "straight-only",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "straight motion is the unforced continuation; circular motion requires continual constraint"
+    }
+   ],
+   "cites": [
+    {
+     "page": "79",
+     "url": "https://archive.org/details/b30535529_0001/page/n120/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XIII"
+    },
+    {
+     "page": "80",
+     "url": "https://archive.org/details/b30535529_0001/page/n121/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-021",
+     "kind": "premise",
+     "detail": "The straight-line tendency is a consequence of the first law of persistence.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-057",
+   "question": "determination",
+   "text": "Po",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Pourchot distinguishes determination, the direction in which a body tends to move, from the quantity of its motion; the direction can change while the quantity remains.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "direction is distinct from quantity of motion"
+    }
+   ],
+   "cites": [
+    {
+     "page": "272",
+     "url": "https://archive.org/details/b30408064/page/n297/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    },
+    {
+     "page": "273",
+     "url": "https://archive.org/details/b30408064/page/n298/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Determinatio motus, est illius directio in unam potius partem quam in aliam",
+    "from_image": true,
+    "tr": "The determination of motion is its direction toward one part rather than another."
+   }
+  },
+  {
+   "id": "1725-motion-058",
+   "question": "determination",
+   "text": "W",
+   "stance": "holds",
+   "part": "common",
+   "answer": "yes",
+   "statement": "Motions differ in two ways, in speed and in direction. Parts of one body may move with equal speed in contrary directions and so hold each other in place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=61",
+     "read_from": "image",
+     "section": "§9"
+    },
+    {
+     "page": "26",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=62",
+     "read_from": "image",
+     "section": "§9"
+    },
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=65",
+     "read_from": "image",
+     "section": "§13"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "ist Theils in der Geschwindigkeit/ theils in der Richtung zu suchen",
+    "tr": "is to be sought partly in the speed, partly in the direction",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-motion-059",
+   "question": "determination",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Aler tells motions apart by their end, their mover and the thing moved (pp. 665-666), not by a direction distinct from the motion.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-060",
+   "question": "determination",
+   "text": "RC",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault distinguishes a body's determination, its disposition to move in one direction rather than another, from the quantity of motion; a body can keep its motion while its direction is changed.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "motion's quantity and its determination can change independently"
+    }
+   ],
+   "cites": [
+    {
+     "page": "78",
+     "url": "https://archive.org/details/b30535529_0001/page/n119/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XIII"
+    },
+    {
+     "page": "79",
+     "url": "https://archive.org/details/b30535529_0001/page/n120/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-005",
+     "kind": "premise",
+     "detail": "Direction is a distinct mode of the body's transfer from one neighbourhood to another.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-061",
+   "question": "reflection-rest",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Pourchot explains reflection through elasticity and the changed determination of a moving body, but the assigned pages do not directly ask whether the body pauses for an instant at the point of rebound."
+  },
+  {
+   "id": "1725-motion-062",
+   "question": "reflection-rest",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1-2 as read does not take this up; the rules of motion are referred to his Metaphysik and Versuche.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-063",
+   "question": "reflection-rest",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not asked of the point of rebound in particular. He holds that every motion but the fastest is broken by pauses (p. 699).",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-064",
+   "question": "reflection-rest",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault denies that a body pauses at the point of reflection: reflected motion is the continuation of direct motion with a changed determination, not a new motion after an instant of rest.",
+   "answer": "no",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a body that came to rest would have no cause to begin moving again"
+    }
+   ],
+   "cites": [
+    {
+     "page": "81",
+     "url": "https://archive.org/details/b30535529_0001/page/n122/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XIII"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-065",
+   "question": "reflection-angle",
+   "text": "Po",
+   "stance": "holds",
+   "part": "common",
+   "statement": "For an ideal hard and smooth surface, Pourchot accepts equality between the angle of incidence and the angle of reflection, while noting that roughness, texture and elasticity can alter the observed result.",
+   "answer": "equal",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "the ideal rule follows from the resolved components of determination"
+    },
+    {
+     "kind": "observation",
+     "detail": "roughness and the body's elasticity can disturb the ideal equality"
+    }
+   ],
+   "cites": [
+    {
+     "page": "272",
+     "url": "https://archive.org/details/b30408064/page/n297/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    },
+    {
+     "page": "273",
+     "url": "https://archive.org/details/b30408064/page/n298/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-057",
+     "kind": "premise",
+     "detail": "Reflection changes determination, while the components of the motion quantity are resolved geometrically.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-066",
+   "question": "reflection-angle",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Physik I.1-2 as read does not take this up; the rules of motion are referred to his Metaphysik and Versuche.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-067",
+   "question": "reflection-angle",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Aler defines reflected motion as the return of a thrown body, like a ball from the ground, by the way it came (p. 670), and gives no rule of angles.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-068",
+   "question": "reflection-angle",
+   "text": "RC",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault's ideal construction gives equal angles of incidence and reflection for a hard, immovable surface when the body preserves its speed.",
+   "answer": "equal",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "geometrical construction from the components of determination"
+    }
+   ],
+   "cites": [
+    {
+     "page": "90",
+     "url": "https://archive.org/details/b30535529_0001/page/n131/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV"
+    },
+    {
+     "page": "91",
+     "url": "https://archive.org/details/b30535529_0001/page/n132/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV"
+    },
+    {
+     "page": "92",
+     "url": "https://archive.org/details/b30535529_0001/page/n133/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-069",
+   "question": "reflection-angle",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's marginal note qualifies the equality rule by distinguishing bodies with and without elasticity: the ideal equality is not a universal rule for every real collision.",
+   "answer": "equal-if-speed-kept",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "elasticity changes the body's motion at impact"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Samuel Clarke",
+     "dates": "1675-1729",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "91",
+     "url": "https://archive.org/details/b30535529_0001/page/n132/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV, Samuel Clarke's marginal note"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-070",
+   "question": "refraction-cause",
+   "text": "Po",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Pourchot defines refraction as a bending of motion when a body enters a liquid that resists it more or less than the medium it leaves; it turns away from the perpendicular when resistance increases and toward it when resistance decreases.",
+   "answer": "unequal-resistance",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a body's tendency to preserve its motion is redirected by unequal resistance"
+    }
+   ],
+   "cites": [
+    {
+     "page": "273",
+     "url": "https://archive.org/details/b30408064/page/n298/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    },
+    {
+     "page": "274",
+     "url": "https://archive.org/details/b30408064/page/n299/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VI"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "refractio ... resistentiam a recta, quam ingreditur, linea deflectit",
+    "from_image": true,
+    "tr": "refraction ... deflects from the straight line according to the resistance of the liquid it enters"
+   }
+  },
+  {
+   "id": "1725-motion-071",
+   "question": "refraction-cause",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Physik I.1-2 as read does not take this up; the rules of motion are referred to his Metaphysik and Versuche.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-072",
+   "question": "refraction-cause",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The disputation on motion does not treat refraction.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-073",
+   "question": "refraction-cause",
+   "text": "RC",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault explains refraction by unequal resistance: on entering a more resistant medium a body turns away from the perpendicular; on entering a less resistant medium it turns toward the perpendicular.",
+   "answer": "unequal-resistance",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the body preserves its state as far as it can and changes direction where resistance is unequal"
+    }
+   ],
+   "cites": [
+    {
+     "page": "92",
+     "url": "https://archive.org/details/b30535529_0001/page/n133/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV"
+    },
+    {
+     "page": "93",
+     "url": "https://archive.org/details/b30535529_0001/page/n134/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV"
+    },
+    {
+     "page": "94",
+     "url": "https://archive.org/details/b30535529_0001/page/n135/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-021",
+     "kind": "premise",
+     "detail": "Refraction is explained as a body's continued tendency to preserve its state under unequal resistance.",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-074",
+   "question": "motion-in-plenum",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The assigned chapter on movements attributed to fear of a vacuum treats the Torricellian and Pascalian experiments and the weight of the air, but does not give a general account of motion in a full world."
+  },
+  {
+   "id": "1725-motion-075",
+   "question": "motion-in-plenum",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1 holds that bodies are full and in constant motion but does not ask how a body finds room to move.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-076",
+   "question": "motion-in-plenum",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "rarefied-condensed",
+   "statement": "When a body moves in a full world, part of what lies before it is condensed and part of what lies behind is rarefied; so bodies neither pass into one another nor leave a void. A flea's leap need not move all the air to the moon.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the ancients' argument that motion needs a void"
+    }
+   ],
+   "cites": [
+    {
+     "page": "777",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=789",
+     "read_from": "image",
+     "section": "disp. IV, ch. I § V"
+    },
+    {
+     "page": "778",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=790",
+     "read_from": "image",
+     "section": "§ V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "In illis motibus pars aliqua mobilis condensabitur, & ità impedietur penetratio corporum",
+    "tr": "In those motions some part of the movable will be condensed, and so the penetration of bodies will be prevented",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "there is no void for the body to move into",
+     "basis": "page"
+    },
+    {
+     "question": "penetration",
+     "answer": "not-naturally",
+     "kind": "premise",
+     "detail": "bodies cannot naturally pass into one another",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-077",
+   "question": "motion-in-plenum",
+   "text": "RC",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "In a full world, a moving body pushes neighbouring bodies; some turn aside into the place it leaves, so that the motion of matter proceeds in a ring rather than through empty space.",
+   "answer": "give-way",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a plenum requires a circular exchange of place"
+    },
+    {
+     "kind": "refutation",
+     "detail": "this is offered instead of attraction and fear of a vacuum"
+    }
+   ],
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://archive.org/details/b30535529_0001/page/n94/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    },
+    {
+     "page": "54",
+     "url": "https://archive.org/details/b30535529_0001/page/n95/mode/1up",
+     "read_from": "image",
+     "section": "Part I, ch. XI"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-078",
+   "question": "violent-motion",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The assigned Pourchot passages classify kinds of motion and discuss causation, but do not explicitly divide motion into natural and violent in the sections read."
+  },
+  {
+   "id": "1725-motion-079",
+   "question": "violent-motion",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Physik I.1 calls natural whatever can follow from the motions a body can have (p. 28) and has no violent motion.",
+   "confidence": {
+    "level": "none"
+   }
+  },
+  {
+   "id": "1725-motion-080",
+   "question": "violent-motion",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "yes",
+   "statement": "Violent is what comes from an outside agent while the thing acted on positively resists. Water moved upward suffers violence by its own nature; but as part of the universe it does not, when it rises to keep out a void.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle's definition"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "368",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=380",
+     "read_from": "ocr",
+     "section": "tract. I, disp. V, ch. I § III"
+    },
+    {
+     "page": "369",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=381",
+     "read_from": "image",
+     "section": "§ III"
+    },
+    {
+     "page": "370",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=382",
+     "read_from": "ocr",
+     "section": "§ III"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-081",
+   "question": "violent-motion",
+   "text": "RC",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Rohault's assigned chapters treat local motion, persistence, impact, reflection and refraction, but do not divide motions into natural and violent."
+  },
+  {
+   "id": "1725-motion-082",
+   "question": "matter-always-moving",
+   "text": "W",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "yes",
+   "statement": "All matter is always in motion. In a full space at rest nothing would set bounds to the parts; they would have no size or shape of their own, and nothing undetermined can exist.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "whatever exists singly must be fully determined"
+    }
+   ],
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=56",
+     "read_from": "image",
+     "section": "§5-6"
+    },
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=59",
+     "read_from": "image",
+     "section": "§8"
+    },
+    {
+     "page": "24",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=60",
+     "read_from": "image",
+     "section": "§8"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so kan auch die Materie in einem Cörper nicht in Ruhe seyn/ folgends muß sie sich stets bewegen",
+    "tr": "so the matter in a body cannot be at rest, and must therefore always move",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "since the space of a body is full, only motion can bound its parts",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-083",
+   "question": "moving-force-own",
+   "text": "W",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "yes",
+   "statement": "Everything bodily has a moving force. What varies with speed is not extension or shape but something else, the source of all change in the body; this force is what is meant by the nature of a body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "speed is a limit, and must be the limit of something that subsists"
+    },
+    {
+     "kind": "experiment",
+     "detail": "found in fluids by experiments reported in his Versuche"
+    }
+   ],
+   "cites": [
+    {
+     "page": "27",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=63",
+     "read_from": "ocr",
+     "section": "§11"
+    },
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=64",
+     "read_from": "image",
+     "section": "§11-12"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Und demnach haben wir Ursache in allem/ was cörperlich ist/ eine bewegende Krafft zuzugeben",
+    "tr": "And so we have cause to grant a moving force in everything that is bodily",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-motion-007",
+     "kind": "premise",
+     "detail": "all changes in a body come by motion, so what speed limits is their source",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-084",
+   "question": "moving-force-own",
+   "text": "Po",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "no",
+   "statement": "Neither bodies nor created minds have a power of their own to produce bodily motion; God alone does.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://archive.org/details/b30408064/page/n300/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    },
+    {
+     "page": "276",
+     "url": "https://archive.org/details/b30408064/page/n301/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. IV, ch. VII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-044",
+     "kind": "premise",
+     "detail": "God is the only true efficient cause of motion",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-085",
+   "question": "motion-pauses",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "yes",
+   "statement": "A tortoise is slower than a horse because it stays longer after each point of space. Every motion but the very fastest is broken by little rests: a falling millstone makes them, and the sun.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a running man always has one foot at rest, a horse two"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "a body moving outside a void is slowed by what it drives from its place"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Zeno",
+     "dates": "5th century BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "699",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=711",
+     "read_from": "image",
+     "section": "disp. II, ch. II § VII"
+    },
+    {
+     "page": "700",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=712",
+     "read_from": "image",
+     "section": "§ VII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "omnem autem motum, excepto solo omnium velocissimo, interrumpi morulis",
+    "tr": "that every motion, except only the fastest of all, is interrupted by little pauses",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "continuum-indivisibles",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "in one instant no body can gain more than one point of space, so slower motion must rest between",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-motion-086",
+   "question": "motion-distinct",
+   "text": "A",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "distinct",
+   "statement": "The motion is really distinct from the form it reaches, as a mode from a thing: God could create the heat without the heating.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the form could exist by creation without this action"
+    }
+   ],
+   "cites": [
+    {
+     "page": "663",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=675",
+     "read_from": "image",
+     "section": "disp. I, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-motion-004",
+     "kind": "premise",
+     "detail": "motion is the flow toward the form, and what tends to a thing is not that thing",
+     "basis": "page"
+    }
+   ]
+  }
+ ]
 }
