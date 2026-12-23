@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18). The plan notes that Despretz leaves astronomy out of physics."
+   "parts": "No section on the topic; passing statements p. 6 (§6, inertia, and note), p. 28 (§30, figure of the earth); word searches for comètes, marées, étoiles, planètes, soleil, lune; ONB 109B27EC, canvas = page + 16, machine-read text only"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -43,7 +43,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part III, first division, Astronomy §§1-132 (pp. 1-77), read: §39 (p. 23), §54 (p. 30), §§84-88 (pp. 43-44), §§97-98 (p. 50), §§107-113 (pp. 56-60), §§116-117 (p. 68), §§119-125 (pp. 69-73), §§130-132 (pp. 76-77); tides, second division §258 (p. 163); summaries only for pp. 22, 33, 36, 53, 72; ONB 103BA432, canvas = page + 22, machine-read text only"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -79,6 +79,24 @@
    ]
   },
   {
+   "text": "De",
+   "where": "Outside the book. Despretz's course has no astronomy; the motions of the earth and planets come up only as the example of inertia in the motion in a void (§6 note), and the earth's figure in the gravity chapter (§30).",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    },
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/109B27EC/44",
+     "read_from": "ocr",
+     "section": "§30"
+    }
+   ]
+  },
+  {
    "text": "P",
    "where": "The whole second volume of the course: Astronomy (the phenomena of the heavens, Part I) and Physical Astronomy (Part II), ending the Edinburgh lectures on the principle of universal gravitation",
    "cites": [
@@ -102,6 +120,33 @@
      "url": "https://archive.org/details/outlinesofnatura02playrich/page/n352/mode/1up",
      "read_from": "image",
      "section": "conclusion"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "The first division of Part III, Astronomy (§§1-132, pp. 1-77), the last part of the course, ahead of physical geography, which carries the tides. It runs from the apparent sphere through the sun, time, the moon and planets, the motions of the fixed stars, the earth's rotation and figure, the Copernican system, comets and gravitation, to the fixed stars.",
+   "cites": [
+    {
+     "page": "56",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/78",
+     "read_from": "ocr",
+     "section": "§107"
+    },
+    {
+     "page": "69",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/91",
+     "read_from": "ocr",
+     "section": "§119"
+    },
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§§131-132"
     }
    ]
   }
@@ -446,33 +491,137 @@
    "id": "1825-world-007",
    "question": "world-arrangement",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "In a note to the paragraph on inertia: rest is only an abstraction, for no particle in the universe is at rest; the earth and the planets move round the sun, and the sun itself turns on its axis. There is no section on the subject.",
+   "answer": "copernican",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-008",
    "question": "world-arrangement",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The order of the planets as proven (the planets round the sun, Mercury and Venus inside the earth's orbit) is called the Copernican system, set against the Ptolemaic, where all planets and the sun go round the earth, and the Tychonic. Ptolemy's epicycles lack the unity of nature, each planet needing its own hypothesis; the sun is the point from which the orbits look as simple as the laws of nature usually are.",
+   "answer": "copernican",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Nicolaus Copernicus",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "53",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/75",
+     "read_from": "ocr",
+     "section": "§§102-103"
+    },
+    {
+     "page": "59",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/81",
+     "read_from": "ocr",
+     "section": "§113"
+    },
+    {
+     "page": "60",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/82",
+     "read_from": "ocr",
+     "section": "§113"
+    }
+   ]
   },
   {
    "id": "1825-world-009",
    "question": "earth-motion",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The earth moves round the sun (p. 6, note); its turning is taken for granted in the gravity chapter, where the greater centrifugal force at the equator is one of the two causes of the lesser gravity there. No proof of either motion is given.",
+   "answer": "turns-and-circles-sun",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    },
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/109B27EC/44",
+     "read_from": "ocr",
+     "section": "§30"
+    }
+   ]
   },
   {
    "id": "1825-world-010",
    "question": "earth-motion",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The earth's rotation is first probable (the nearest star would need a speed 6,000 times that of light; the planets and the sun all turn), then certain from mechanics, and proven directly by the eastward deviation of falling bodies; only those not to be convinced at all can still doubt it. Its yearly motion is probable from analogy, the contrary impossible (the earth's central force could not hold the far larger sun, and Kepler's laws hold only if the earth moves like the other planets), and the aberration is the direct proof.",
+   "answer": "turns-and-circles-sun",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "43",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/65",
+     "read_from": "ocr",
+     "section": "§§84-85"
+    },
+    {
+     "page": "44",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/66",
+     "read_from": "ocr",
+     "section": "§86"
+    },
+    {
+     "page": "57",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/79",
+     "read_from": "ocr",
+     "section": "§§109-110"
+    },
+    {
+     "page": "58",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/80",
+     "read_from": "ocr",
+     "section": "§§110-111"
+    },
+    {
+     "page": "59",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/81",
+     "read_from": "ocr",
+     "section": "§112"
+    }
+   ]
   },
   {
    "id": "1825-world-011",
@@ -513,17 +662,45 @@
    "id": "1825-world-012",
    "question": "retrogradation",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-013",
    "question": "retrogradation",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Stations and retrograde motion are described among the remarkable features of the planets' own motion; under the epicycle hypothesis the planet appears to go back along part of its course while its true motion is always forward, and the sun is shown to be the point from which the orbits look simple.",
+   "answer": "apparent",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "36",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/58",
+     "read_from": "ocr",
+     "section": "§69"
+    },
+    {
+     "page": "53",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/75",
+     "read_from": "ocr",
+     "section": "§§101-103"
+    }
+   ]
   },
   {
    "id": "1825-world-014",
@@ -577,8 +754,7 @@
    },
    "rests_on": [
     {
-     "question": "motion-persistence",
-     "answer": "persists-of-itself",
+     "claim": "1825-motion-006",
      "kind": "premise",
      "detail": "the rotation, once given, continues as a consequence of the inertia of matter, needing no new action (§41)",
      "basis": "page"
@@ -606,17 +782,38 @@
    "id": "1825-world-016",
    "question": "daily-motion",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-017",
    "question": "daily-motion",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The daily motion of the heavens follows from the earth's turning: a radius produced to the sky traces a circle in a day, and a star at its end seems to the inhabitant, who does not feel his own motion from west to east, to describe that circle.",
+   "answer": "earth-turning",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "44",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/66",
+     "read_from": "ocr",
+     "section": "§88"
+    }
+   ]
   },
   {
    "id": "1825-world-018",
@@ -703,17 +900,52 @@
    "id": "1825-world-020",
    "question": "orbit-shape",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-021",
    "question": "orbit-shape",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Kepler, one of the greatest men of all times, showed the eccentric circle and uniform motion of Ptolemy and Copernicus insufficient and found that the orbits are ellipses with the sun in a focus, that the areas swept are as the times, and that the squares of the periods are as the cubes of the distances.",
+   "answer": "ellipses",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Johannes Kepler",
+     "role": "credited"
+    },
+    {
+     "name": "Ptolemy",
+     "role": "credited"
+    },
+    {
+     "name": "Nicolaus Copernicus",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "56",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/78",
+     "read_from": "ocr",
+     "section": "§107"
+    }
+   ]
   },
   {
    "id": "1825-world-022",
@@ -784,8 +1016,7 @@
      "basis": "page"
     },
     {
-     "question": "fall-cause",
-     "answer": "attraction",
+     "claim": "1825-gravity-026",
      "kind": "same-agent",
      "detail": "the force on the planets is the same kind of tendency as the fall of bodies at the earth's surface (§237b)",
      "basis": "page"
@@ -844,8 +1075,7 @@
    },
    "rests_on": [
     {
-     "question": "fall-cause",
-     "answer": "attraction",
+     "claim": "1825-gravity-025",
      "kind": "same-agent",
      "detail": "the heavenly bodies are held by universal gravitation, of which terrestrial gravity is a part (VI.9-10)",
      "basis": "page"
@@ -856,17 +1086,52 @@
    "id": "1825-world-024",
    "question": "planet-mover",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-025",
    "question": "planet-mover",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Kepler's laws show that all planets are held in their orbits by an attraction seated in the sun, acting equally on all matter and decreasing as the square of the distance grows; the satellites are held the same way. The moon is drawn toward the earth by its centripetal force and turned aside by its tangential force, and the earth's centripetal force on it is terrestrial gravity.",
+   "answer": "gravity-and-projection",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "69",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/91",
+     "read_from": "ocr",
+     "section": "§119"
+    },
+    {
+     "page": "70",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/92",
+     "read_from": "ocr",
+     "section": "§§119-121"
+    },
+    {
+     "page": "71",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/93",
+     "read_from": "ocr",
+     "section": "§§121-122"
+    }
+   ]
   },
   {
    "id": "1825-world-026",
@@ -932,8 +1197,7 @@
    },
    "rests_on": [
     {
-     "question": "weight-latitude-cause",
-     "answer": "rotation",
+     "claim": "1825-gravity-034",
      "kind": "same-agent",
      "detail": "the rotation that lessens gravity at the equator gives the oblate figure (§§298-301)",
      "basis": "page"
@@ -975,8 +1239,7 @@
    },
    "rests_on": [
     {
-     "question": "weight-latitude-cause",
-     "answer": "rotation",
+     "claim": "1825-gravity-033",
      "kind": "same-agent",
      "detail": "the centrifugal force of rotation explains both the flattening and the lesser gravity at the equator (XIV.4)",
      "basis": "page"
@@ -987,17 +1250,48 @@
    "id": "1825-world-028",
    "question": "earth-figure",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "In the gravity chapter: the increase of gravity from equator to poles is larger than the centrifugal force alone gives, which proves the equatorial diameter larger than the polar (12,753,968 m against 12,712,648 m).",
+   "answer": "flattened-at-poles",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/109B27EC/44",
+     "read_from": "ocr",
+     "section": "§30"
+    }
+   ]
   },
   {
    "id": "1825-world-029",
    "question": "earth-figure",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The degree measurements (France, Lapland, Bengal, Peru, England, Pennsylvania, the Cape, Italy) show the degrees growing with latitude, so the earth is flattened at the poles; Lindenau's mean of all measurements gives the flattening, with which the pendulum value agrees.",
+   "answer": "flattened-at-poles",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Bernhard von Lindenau",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "50",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/72",
+     "read_from": "ocr",
+     "section": "§§97-98"
+    }
+   ]
   },
   {
    "id": "1825-world-030",
@@ -1123,17 +1417,45 @@
    "id": "1825-world-032",
    "question": "system-stability",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-033",
    "question": "system-stability",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The planets' mutual attractions disturb their ellipses, which grow narrower and wider and turn about the sun, but only the major axis stays unchanged; the observations over long times agree with what Newton's law requires. He does not say outright that the system keeps its order for ever.",
+   "answer": "keeps-order",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "72",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/94",
+     "read_from": "ocr",
+     "section": "§§123-124"
+    },
+    {
+     "page": "73",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/95",
+     "read_from": "ocr",
+     "section": "§§124-125"
+    }
+   ]
   },
   {
    "id": "1825-world-034",
@@ -1183,17 +1505,38 @@
    "id": "1825-world-036",
    "question": "fixed-stars",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-037",
    "question": "fixed-stars",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The fixed stars must be luminous bodies like our sun, since they can still be seen at so great a distance; he asks whether these millions of suns are not also surrounded by planets.",
+   "answer": "suns",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§131"
+    }
+   ]
   },
   {
    "id": "1825-world-038",
@@ -1271,17 +1614,38 @@
    "id": "1825-world-040",
    "question": "galaxy-nature",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-041",
    "question": "galaxy-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Asked as a conjecture: perhaps the orbits of the solar systems also lie in a narrow band, and perhaps the Milky Way is that belt.",
+   "answer": "many-stars",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§131"
+    }
+   ]
   },
   {
    "id": "1825-world-042",
@@ -1357,17 +1721,38 @@
    "id": "1825-world-044",
    "question": "nebulae-nature",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-045",
    "question": "nebulae-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Asked as a conjecture: perhaps the nebulous stars are immensely distant Milky Ways.",
+   "answer": "star-systems",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§131"
+    }
+   ]
   },
   {
    "id": "1825-world-046",
@@ -1429,17 +1814,38 @@
    "id": "1825-world-048",
    "question": "moon-light",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-049",
    "question": "moon-light",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The phases show that the moon turns toward us now the whole disc lit by the sun, now part of it, now the unlit side.",
+   "answer": "from-sun",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "30",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/52",
+     "read_from": "ocr",
+     "section": "§54"
+    }
+   ]
   },
   {
    "id": "1825-world-050",
@@ -1502,17 +1908,52 @@
    "id": "1825-world-052",
    "question": "heavens-matter",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-053",
    "question": "heavens-matter",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Phenomena on the most distant heavenly bodies must be judged by the laws shown in earthly bodies, so the sun may be taken for a glowing body; the moon has hills, mountains, plains and valleys like the earth's and perhaps a thin atmosphere; gravitation is the one bond that governs the heavenly bodies' course and the fall of a mote by the same laws.",
+   "answer": "same",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/45",
+     "read_from": "ocr",
+     "section": "§39"
+    },
+    {
+     "page": "33",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/55",
+     "read_from": "ocr",
+     "section": "§§59-60"
+    },
+    {
+     "page": "71",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/93",
+     "read_from": "ocr",
+     "section": "§122"
+    }
+   ]
   },
   {
    "id": "1825-world-054",
@@ -1574,17 +2015,38 @@
    "id": "1825-world-056",
    "question": "heavens-medium",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The planets, moving in the void, keep the velocities first impressed on them; bodies on earth lose theirs to the resistance of the air and other bodies. The velocities of the moon and the earth do not seem to have diminished since astronomical observation began.",
+   "answer": "empty",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-057",
    "question": "heavens-medium",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "No word on what fills the space between the heavenly bodies in the astronomy (the word search of Part III finds no 'Aether').",
+   "cites": [
+    {
+     "page": "70",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/92",
+     "read_from": "ocr",
+     "section": "§119"
+    }
+   ]
   },
   {
    "id": "1825-world-058",
@@ -1675,17 +2137,47 @@
    "id": "1825-world-060",
    "question": "comets-matter",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-061",
    "question": "comets-matter",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "undecided",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Little can be said with certainty of the nature of comets: once taken for mere light phenomena and omens, they are now known to be heavenly bodies outside our atmosphere like the planets, moving in conic sections round the sun (Halley's return of 1759), but nothing more is said of what they are made of or of their relation to the other bodies of the system.",
+   "between": [
+    "glowing-gas",
+    "coarse-matter"
+   ],
+   "persons": [
+    {
+     "name": "Edmond Halley",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "68",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/90",
+     "read_from": "ocr",
+     "section": "§§116-117"
+    }
+   ],
+   "confidence": {
+    "level": "asserted"
+   }
   },
   {
    "id": "1825-world-062",
@@ -1755,8 +2247,7 @@
    },
    "rests_on": [
     {
-     "question": "fall-cause",
-     "answer": "attraction",
+     "claim": "1825-gravity-026",
      "kind": "instance",
      "detail": "the tides are effects to be expected from the principle of gravitation (§337, p. 339)",
      "basis": "page"
@@ -1784,17 +2275,38 @@
    "id": "1825-world-064",
    "question": "tides-cause",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-065",
    "question": "tides-cause",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "In the physical geography: the tides come from the difference of the moon's and sun's attraction on the near and far parts of the earth, which swells the waters into a spheroid; the moon, being nearer, acts more than the sun, tides occur only in wide seas, the rotation gives two a day, high water follows the moon's culmination, and the sun's tide adds to or works against the moon's.",
+   "answer": "moon-attraction",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "163",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/185",
+     "read_from": "ocr",
+     "section": "§258"
+    }
+   ]
   },
   {
    "id": "1825-world-066",
@@ -1874,17 +2386,38 @@
    "id": "1825-world-068",
    "question": "obliquity-change",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-069",
    "question": "obliquity-change",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The earth's orbit has been widening for thousands of years under the planets' action, which makes the moon's speed grow very slightly and the obliquity of the ecliptic decrease for about 4,000 years.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "73",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/95",
+     "read_from": "ocr",
+     "section": "§125"
+    }
+   ]
   },
   {
    "id": "1825-world-070",
@@ -1959,17 +2492,41 @@
    "id": "1825-world-072",
    "question": "final-causes",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-073",
    "question": "final-causes",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "No final causes in the astronomy; it ends on the solar system as a point that vanishes against the whole as human power and knowledge vanish before the omnipotence of Him who created all, and of the comets he says nothing can be said of their further purpose.",
+   "cites": [
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§132"
+    },
+    {
+     "page": "77",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/99",
+     "read_from": "ocr",
+     "section": "§132"
+    }
+   ]
   },
   {
    "id": "1825-world-074",
@@ -2021,17 +2578,34 @@
    "id": "1825-world-076",
    "question": "projectile-origin",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-077",
    "question": "projectile-origin",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The planets' tangential motion is taken as given; its origin is not asked in the pages read.",
+   "cites": [
+    {
+     "page": "70",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/92",
+     "read_from": "ocr",
+     "section": "§119"
+    }
+   ]
   },
   {
    "id": "1825-world-078",
@@ -2093,17 +2667,34 @@
    "id": "1825-world-080",
    "question": "planets-same-direction",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-081",
    "question": "planets-same-direction",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "That all planets move from west to east is stated among the features of their motion; no cause is asked in the pages read.",
+   "cites": [
+    {
+     "page": "36",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/58",
+     "read_from": "ocr",
+     "section": "§69"
+    }
+   ]
   },
   {
    "id": "1825-world-082",
@@ -2186,17 +2777,52 @@
    "id": "1825-world-084",
    "question": "explanation-standard",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "why",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-085",
    "question": "explanation-standard",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "why",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The attraction is concluded from Kepler's laws and tested on the moon, and the Ptolemaic hypothesis is rejected because it lacks the unity of nature; the sun is the point from which the orbits look as simple as the known laws of nature usually are. Gravitation is named as the invisible bond of the bodily world, without a mechanism behind it.",
+   "answer": "law-from-phenomena",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "53",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/75",
+     "read_from": "ocr",
+     "section": "§§102-103"
+    },
+    {
+     "page": "70",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/92",
+     "read_from": "ocr",
+     "section": "§119"
+    },
+    {
+     "page": "71",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/93",
+     "read_from": "ocr",
+     "section": "§122"
+    }
+   ]
   },
   {
    "id": "1825-world-086",
@@ -2280,17 +2906,48 @@
    "id": "1825-world-088",
    "question": "stellar-parallax",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-089",
    "question": "stellar-parallax",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "A parallax of 2 seconds would not have escaped the observers who sought it, so the nearest star is more than 100,000 radii of the earth's orbit away, or with Brandes' value 200,000 to 300,000 times the sun's distance, and in truth farther still.",
+   "answer": "not-observed",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Heinrich Wilhelm Brandes",
+     "role": "credited"
+    },
+    {
+     "name": "William Herschel",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§130"
+    }
+   ]
   },
   {
    "id": "1825-world-090",
@@ -2375,17 +3032,49 @@
    "id": "1825-world-092",
    "question": "sunspots",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-093",
    "question": "sunspots",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "undecided",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Opinions on the spots differ: dark bodies circling the sun (against all probability), bodies thrown out by solar volcanoes, burnt-out places, or openings in the luminous solar atmosphere showing the dark body. He himself takes the sun for a glowing body whose parts glow more or less or are dark. The spots move across the disc in about 25 days 14 hours, so the sun turns.",
+   "between": [
+    "scum",
+    "optical",
+    "absorbing-atmosphere"
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/44",
+     "read_from": "ocr",
+     "section": "§37"
+    },
+    {
+     "page": "23",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/45",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ],
+   "confidence": {
+    "level": "asserted"
+   }
   },
   {
    "id": "1825-world-094",
@@ -2443,17 +3132,34 @@
    "id": "1825-world-096",
    "question": "zodiacal-light",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-097",
    "question": "zodiacal-light",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Not in the astronomy as read; the word search of Part III finds no 'Thierkreislicht'.",
+   "cites": [
+    {
+     "page": "70",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/92",
+     "read_from": "ocr",
+     "section": "§119"
+    }
+   ]
   },
   {
    "id": "1825-world-098",
@@ -2484,17 +3190,45 @@
    "id": "1825-world-100",
    "question": "planet-inhabitants",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-101",
    "question": "planet-inhabitants",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The planets are like the earth in everything, perhaps even in being inhabited by rational beings; he also asks whether the millions of suns are not surrounded by planets to which they send light and warmth.",
+   "answer": "yes",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "43",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/65",
+     "read_from": "ocr",
+     "section": "§84"
+    },
+    {
+     "page": "76",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/98",
+     "read_from": "ocr",
+     "section": "§131"
+    }
+   ]
   },
   {
    "id": "1825-world-102",
@@ -2525,17 +3259,34 @@
    "id": "1825-world-104",
    "question": "scripture-nature",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-105",
    "question": "scripture-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Scripture is not brought into the astronomy; the word search of Part III finds no 'Schöpfer', and the only religious note is the closing one on the Creator's omnipotence.",
+   "cites": [
+    {
+     "page": "70",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/92",
+     "read_from": "ocr",
+     "section": "§119"
+    }
+   ]
   },
   {
    "id": "1825-world-106",
@@ -2566,17 +3317,34 @@
    "id": "1825-world-108",
    "question": "nebular-origin",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-109",
    "question": "nebular-origin",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "No hypothesis on the origin of the solar system; Laplace appears only in the reading list (Mécanique céleste).",
+   "cites": [
+    {
+     "page": "77",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/99",
+     "read_from": "ocr",
+     "section": "reading list"
+    }
+   ]
   },
   {
    "id": "1825-world-110",
@@ -2607,17 +3375,44 @@
    "id": "1825-world-112",
    "question": "rotation-proof",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-113",
    "question": "rotation-proof",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The direct proof of the rotation: the earth's motion extends to the atmosphere, whose upper parts move faster, so a freely falling body deviates a little to the east of the vertical, as Benzenberg's fine experiments show.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Johann Friedrich Benzenberg",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "44",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/66",
+     "read_from": "ocr",
+     "section": "§86"
+    }
+   ]
   },
   {
    "id": "1825-world-114",
@@ -2648,17 +3443,38 @@
    "id": "1825-world-116",
    "question": "sun-nature",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz has no section on the system of the world; the subject comes up only as the example of inertia on p. 6 (the earth and planets moving round the sun in the void). The book's word search finds no 'comètes' or 'marées'; 'étoiles' only in the chapters on light and on snow; the planets only on p. 6 and, as the possible source of meteorites, p. 686.",
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "ocr",
+     "section": "§6 and note"
+    }
+   ]
   },
   {
    "id": "1825-world-117",
    "question": "sun-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Since bodies far off must be judged by the laws shown in earthly ones, the sun may be taken for a glowing body whose parts glow more or less or are dark; a body can glow by inner activity and go on glowing without change of its nature. He reports, without adopting it, the view of a dark body seen through openings in a luminous atmosphere.",
+   "answer": "glowing-core-and-atmosphere",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/45",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ]
   }
  ]
 }
