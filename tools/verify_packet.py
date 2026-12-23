@@ -65,9 +65,9 @@ def leaf_url(item, part, n):
         _meta[item] = json.loads(curl(f"https://archive.org/metadata/{item}") or b"{}")
     m = _meta[item]
     base = [f["name"][:-len("_jp2.zip")] for f in m.get("files", []) if f["name"].endswith("_jp2.zip") and part in f["name"]]
-    if len(base) != 1:
+    if not base:
         return None
-    b = base[0]
+    b = max(base, key=len)                          # the 1771 Britannica has each volume twice; the full title is the full scan
     q = urllib.parse.urlencode({"zip": f"{m['dir']}/{b}_jp2.zip", "file": f"{b}_jp2/{b}_{n:04d}.jp2", "id": item, "scale": 1, "rotate": 0})
     return f"https://{m['server']}/BookReader/BookReaderImages.php?{q}"
 
