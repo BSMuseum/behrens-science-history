@@ -1,0 +1,4384 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1725-light",
+  "snapshot": "1725",
+  "topic": "light",
+  "title": "Light and colours",
+  "site": {
+   "page": "c-1725",
+   "view": "#light"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "One text per region, on what light is, its speed, how it is thrown back and bent, colours, transparency, and bodies that shine in the dark. Every cited page was read on the page image. Samuel Clarke's notes to Rohault are coded as separate positions and marked as his. Aler is read in both volumes of his course: the section on sight in De anima (1724), with two passages of the Physica (1715). Not covered: Wolff's Versuche, to which his chapter refers for its experiments; Pourchot's synopses of catoptrics and dioptrics; Rohault on lenses (I.27 art. 41-47, pp. 214-216) and Clarke's notes there, beyond the machine-read text; the eye and vision, which belong to the entry on the senses; the rainbow, which belongs to meteors, except where it bears on colours.",
+  "rests_on": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 (with the entry, from the cited pages)"
+  },
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-23",
+   "by": "Claude Opus 5.6 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image; none rests on the machine-read text."
+  }
+ },
+ "texts": {
+  "Po": {
+   "text": "pourchot-institutiones-1733",
+   "parts": "Physics I, sect. V, ch. II-IV, De Lumine; De reflexione & refractione Luminis; De Coloribus (pp. 314-322). IA b30408064, /page/n = page + 25."
+  },
+  "W": {
+   "text": "wolff-physik-1725",
+   "parts": "II.2, Von der Sonne, §§121-131 (pp. 178-196). MDZ bsb11109183, canvas = page + 36."
+  },
+  "A": {
+   "text": "aler-physica-1715",
+   "parts": "De anima (vol. 3 of the course, 1724; aler-anima-1724), disp. III, cap. I, § II, De sensu Visûs, nn. 309-317 (pp. 143-145), MDZ bsb10008321, canvas = page + 14; with the Physica (1715), n. 328 B (p. 378) and n. 788 on the rainbow (pp. 847-848), MDZ bsb10008320, canvas = page + 12."
+  },
+  "RC": {
+   "text": "rohault-clarke-1723",
+   "parts": "Vol. 1, I.27, Of Light and Colours, and of Transparency, and Opakeness, with Clarke's notes (pp. 196-233). IA b30535529_0001, /page/n = page + 41."
+  }
+ },
+ "placement": [
+  {
+   "text": "Po",
+   "where": "Physics I, on the body in general: first among the sensible qualities, as if the chief of them all, in the order of the senses.",
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "text": "W",
+   "where": "Part II, on the structure of the world: in the chapter on the sun, as the answer to how the sun can light the earth, before how it can warm it.",
+   "cites": [
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=214",
+     "section": "II.2 §121",
+     "read_from": "image"
+    },
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=230",
+     "section": "II.2 §§129-130",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "text": "A",
+   "where": "In the volume on the soul: light and colour are the object of the sense of sight. The Physica of 1715 has no question on light.",
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "text": "RC",
+   "where": "Part I, on bodies in general, among the sensible qualities: after sound and before the eye and vision, with colours and transparency in the same chapter.",
+   "cites": [
+    {
+     "vol": "1",
+     "page": "196",
+     "url": "https://archive.org/details/b30535529_0001/page/n237/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1725-light-001",
+   "question": "reflection-angle",
+   "text": "Po",
+   "answer": "equal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Light is thrown back as other bodies are, so that the angles of incidence and of reflection are always equal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-033",
+     "kind": "instance",
+     "detail": "as in other bodies",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-002",
+   "question": "reflection-angle",
+   "text": "W",
+   "answer": "equal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Light falling on a flat, smooth surface such as a mirror is thrown back so that the incoming and the rebounding ray make the same angle with it. An elastic ball does the same, as a hard ball in a tennis court or an ivory ball sent against the edge of a table shows.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "his Versuche, part II, § 146"
+    },
+    {
+     "kind": "analogy",
+     "detail": "an elastic ball"
+    }
+   ],
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=219",
+     "section": "II.2 §§122-123",
+     "read_from": "image"
+    },
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=220",
+     "section": "II.2 §§123-124",
+     "read_from": "image"
+    },
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=229",
+     "section": "II.2 §129",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-003",
+   "question": "reflection-angle",
+   "text": "A",
+   "answer": "equal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Reflection is when a ray falling on an opaque body springs back at an angle equal to that of incidence.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=158",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-004",
+   "question": "reflection-angle",
+   "text": "RC",
+   "answer": "equal",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault: the action of light is continued as the little globule would go if it moved alone, so the angle of reflection must equal that of incidence. Gold and steel show it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "light on gold or steel"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "209",
+     "url": "https://archive.org/details/b30535529_0001/page/n250/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "210",
+     "url": "https://archive.org/details/b30535529_0001/page/n251/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "211",
+     "url": "https://archive.org/details/b30535529_0001/page/n252/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-036",
+     "kind": "premise",
+     "detail": "a body in motion alters its determination when another resists it: so likewise light",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-005",
+   "question": "refraction-direction",
+   "text": "Po",
+   "answer": "toward-perpendicular",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Passing from a rarer liquid into a denser, as from air into water or glass, light bends toward the perpendicular; passing the other way, it bends from it. A coin hidden by the rim of a bowl comes into sight when water is poured in. The sines keep one ratio, 4 to 3 for water, or more exactly 250 to 187, and 3 to 2 for glass.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the coin in the bowl; the ray in a glass vessel filled with water"
+    },
+    {
+     "kind": "mathematics",
+     "detail": "the constant ratio of the sines"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed",
+     "note": "the law of sines, Dioptrics II and Meteors VIII"
+    }
+   ],
+   "cites": [
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    },
+    {
+     "page": "318",
+     "url": "https://archive.org/details/b30408064/page/n343/mode/1up",
+     "section": "Physics I, sect. V, ch. III-IV",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-006",
+   "question": "refraction-direction",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The chapter says that light is refracted when it enters a transparent body different from the air, and that the kinds of light are refracted unequally. For the rule it refers to his Versuche.",
+   "cites": [
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=229",
+     "section": "II.2 §129",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-007",
+   "question": "refraction-direction",
+   "text": "A",
+   "answer": "toward-perpendicular",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Light that comes out of one transparent body into a denser one, as from air into glass, is bent, more or less according to its slant. In the dewy cloud of the rainbow the rays are bent toward the perpendicular. Water poured into a vessel shows a coin that the rim had hidden.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the coin in the vessel"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    },
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=158",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    },
+    {
+     "page": "847",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=859",
+     "section": "Physica particularis, tract. II, disp. IV, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-008",
+   "question": "refraction-direction",
+   "text": "RC",
+   "answer": "toward-perpendicular",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault: in a brass box with a crystal bottom a ray of the sun came nearer to the perpendicular once the box was filled with water, and a coin at the bottom of a vessel shows the reverse. Clarke's note: Le Clerc, who has it the other way round, made a surprising mistake, contrary to all experience.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the brass box; the coin"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean Le Clerc",
+     "dates": "1657-1736",
+     "role": "opposed",
+     "note": "in Clarke's note: Physica V.8"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "213",
+     "url": "https://archive.org/details/b30535529_0001/page/n254/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-009",
+   "question": "light-straight",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The chapters say that light spreads in rays and passes the nearly straight pores of transparent bodies, but do not state its straight path as a property."
+  },
+  {
+   "id": "1725-light-010",
+   "question": "light-straight",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not stated in the chapter, which refers to his Versuche for the behaviour of rays."
+  },
+  {
+   "id": "1725-light-011",
+   "question": "light-straight",
+   "text": "A",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The visible likeness, like light, is thrown straight from the object through the transparent, until it meets an opaque body and stops there.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-012",
+   "question": "light-straight",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault: derived light is the tendency of the subtle matter to recede from the centre of the luminous body in a straight line.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-029",
+     "kind": "instance",
+     "detail": "the straight line is part of what derived light is",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-013",
+   "question": "light-straight",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Clarke's note, quoting Newton: light is never known to follow crooked passages, nor to bend into the shadow, as waves of water and sounds do.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "shadows"
+    },
+    {
+     "kind": "refutation",
+     "detail": "a pressure in a fluid would spread behind the obstacle"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "But Light is never known to follow crooked Passages, nor to bend into the Shadow.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-light-014",
+   "question": "white-black",
+   "text": "Po",
+   "answer": "returns-or-swallows",
+   "stance": "holds",
+   "part": "common",
+   "statement": "White comes from a strong vibration of almost all the rays, thrown back by a rough surface, and black from few rays or none. Silver boiled in salt water is rough and white, and loses its whiteness when it is polished. Black marble warms in the sun sooner than white.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "silver roughened and polished; two marbles in the sun; crushed glass"
+    }
+   ],
+   "cites": [
+    {
+     "page": "319",
+     "url": "https://archive.org/details/b30408064/page/n344/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "320",
+     "url": "https://archive.org/details/b30408064/page/n345/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-057",
+     "kind": "instance",
+     "detail": "white and black are the cases where something near the truth can be given",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-015",
+   "question": "white-black",
+   "text": "W",
+   "answer": "returns-or-swallows",
+   "stance": "leans",
+   "part": "common",
+   "statement": "A dark body throws back less light than a bright one, and so grows warmer in the sun.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "dark bodies grow warmer in the sun"
+    }
+   ],
+   "cites": [
+    {
+     "page": "196",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=232",
+     "section": "II.2 §§130-131",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-016",
+   "question": "white-black",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The section names white and black as qualities of cloth and gives no cause for them."
+  },
+  {
+   "id": "1725-light-017",
+   "question": "white-black",
+   "text": "RC",
+   "answer": "returns-or-swallows",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rohault: whiteness is nothing but the roughness of the white body, which throws the light back every way as it received it. Black bodies absorb all the rays, because their parts are fine, broken and easily shaken. So they burn sooner under a lens, and a piece of white marble ought to weigh more than the same bulk of black.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "silver whitened by goldsmiths; the grains of Étampes sand under a microscope; black bodies under a burning glass"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "220",
+     "url": "https://archive.org/details/b30535529_0001/page/n261/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "221",
+     "url": "https://archive.org/details/b30535529_0001/page/n262/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "222",
+     "url": "https://archive.org/details/b30535529_0001/page/n263/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "223",
+     "url": "https://archive.org/details/b30535529_0001/page/n264/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-018",
+   "question": "white-black",
+   "text": "RC",
+   "answer": "returns-or-swallows",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Clarke's note, after Newton: bodies made of the thinnest small plates are black; those of the thickest, or of very different thicknesses, throw back all colours and are white, like the froth of water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks, book II"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30535529_0001/page/n260/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "220",
+     "url": "https://archive.org/details/b30535529_0001/page/n261/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-064",
+     "kind": "instance",
+     "detail": "white is all the coloured rays thrown back together",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-019",
+   "question": "light-nature",
+   "text": "Po",
+   "answer": "medium-pressure",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light in its source is a thin body in quick agitation, which presses and drives the ethereal substance all round it. Light as it spreads is the pressure or agitation of that substance, a motion of tension and not of transport, passed along a row of particles from the sun to the eye.",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur esse constituenda",
+    "translation": "seems to be what it must be placed in"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "light burns when gathered by a lens or a hollow mirror"
+    },
+    {
+     "kind": "explanatory-scope",
+     "detail": "a torch lights a great hall at a point of time"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed",
+     "note": "the second opinion, Principles III.55"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "315",
+     "url": "https://archive.org/details/b30408064/page/n340/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Lux in corpore tenui celeriter agitato, quod suo motu ætheream substantiam circumquaque premit & impellit, videtur esse constituenda.",
+    "from_image": true,
+    "tr": "Light, it seems, must be placed in a thin body quickly agitated, which by its motion presses and drives the ethereal substance all round."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-033",
+     "kind": "premise",
+     "detail": "what has bulk and undergoes all that a moved body undergoes is a body in motion",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-091",
+     "kind": "premise",
+     "detail": "bodies whose parts are so agitated give light",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-020",
+   "question": "light-nature",
+   "text": "Po",
+   "answer": "emission",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Democritus, Epicurus and Gassendi make light an outflow of substance from the shining body. No such outflow could burst out in such plenty, or so quickly, as to spread through an immense space almost in a moment.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the plenty and the speed"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Epicurus",
+     "dates": "341-270 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Pierre Gassendi",
+     "dates": "1592-1655",
+     "role": "opposed",
+     "note": "Physics, sect. I, book VI, ch. 11"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-038",
+     "kind": "premise",
+     "detail": "light crosses immense spaces almost in a moment",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-021",
+   "question": "light-nature",
+   "text": "Po",
+   "answer": "quality-of-luminous",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "The common schoolmen, with the Arabs and the Galenists, take light for an accidental entity in the body. It may be called a quality of the body it is in, since it is what makes the body shining, transparent or lit. But a bare quality could not be carried so fast over so long a way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the speed over a long interval"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-038",
+     "kind": "premise",
+     "detail": "a quality could not be carried so fast",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-022",
+   "question": "light-act-transparent",
+   "text": "Po",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "The schoolmen rely, as they think, on the authority of Aristotle, who defines light as the act of the transparent in so far as it is transparent.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported",
+     "note": "On the Soul II.7"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-023",
+   "question": "light-nature",
+   "text": "W",
+   "answer": "medium-pressure",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light is brought to us by a motion in a matter that reaches from the sun to us, the heavenly air (Himmels-Lufft). The sun's flame, in quick motion, strikes it. Its parts are little elastic globes of equal size that touch, and pass the blow along as a row of hard, springy balls does, while none of them leaves its place.",
+   "confidence": {
+    "level": "certain",
+    "printed": "so muß es",
+    "translation": "so it must be"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a row of elastic balls"
+    },
+    {
+     "kind": "refutation",
+     "detail": "it cannot be an outflow"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Christiaan Huygens",
+     "dates": "1629-1695",
+     "role": "followed",
+     "note": "Traité de la lumière, ch. 1"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed",
+     "note": "the globes are round, as he assumed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "180",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=216",
+     "section": "II.2 §121",
+     "read_from": "image"
+    },
+    {
+     "page": "181",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=217",
+     "section": "II.2 §§121-122",
+     "read_from": "image"
+    },
+    {
+     "page": "182",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=218",
+     "section": "II.2 §122",
+     "read_from": "image"
+    },
+    {
+     "page": "183",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=219",
+     "section": "II.2 §§122-123",
+     "read_from": "image"
+    },
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=220",
+     "section": "II.2 §§123-124",
+     "read_from": "image"
+    },
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=227",
+     "section": "II.2 §§128-129",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-024",
+     "kind": "premise",
+     "detail": "since it is not brought by an outflow, it must be by a motion in a matter",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-034",
+     "kind": "premise",
+     "detail": "light can be made denser, moves from place to place and rebounds",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-024",
+   "question": "light-nature",
+   "text": "W",
+   "answer": "emission",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Light cannot be a matter that flows out of the sun, even if it goes no faster than Rømer says. It is gone as soon as a shutter is closed or the moon covers the sun, when what was on its way should still arrive. And an outflow grows denser far off the longer it lasts, but light has its full degree everywhere at once.",
+   "confidence": {
+    "level": "certain",
+    "printed": "so kan es doch keine Materie seyn",
+    "translation": "it still cannot be a matter"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a closed shutter; total eclipses"
+    }
+   ],
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=215",
+     "section": "II.2 §121",
+     "read_from": "image"
+    },
+    {
+     "page": "180",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=216",
+     "section": "II.2 §121",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so kan es doch keine Materie seyn/ die aus der Sonne ausfließt",
+    "from_image": true,
+    "tr": "it still cannot be a matter that flows out of the sun"
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-039",
+     "kind": "premise",
+     "detail": "light goes too fast, on any account",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-025",
+   "question": "light-act-transparent",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The chapter does not mention Aristotle's definition."
+  },
+  {
+   "id": "1725-light-026",
+   "question": "light-nature",
+   "text": "A",
+   "answer": "quality",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light is a quality and not a substance. It is what makes the air or water actually transparent, and it is the form of a shining body as whiteness is the act of a white one.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Ex his patet",
+    "translation": "From this it is plain"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, On the Soul II, text 69"
+    },
+    {
+     "kind": "observation",
+     "detail": "light perishes in an instant when the shining body is taken away"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Lux, sive lumen est actus perspicui, secundùm quod est perspicuum.",
+    "from_image": true,
+    "tr": "Light is the act of the transparent, in so far as it is transparent."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-028",
+     "kind": "premise",
+     "detail": "from this it is plain that light is a quality",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-040",
+     "kind": "premise",
+     "detail": "it spreads and perishes in an instant",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-045",
+     "kind": "premise",
+     "detail": "one ray passes through another",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-027",
+   "question": "light-nature",
+   "text": "A",
+   "answer": "medium-pressure",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Others, with Descartes, want light to be a body. It is an accident of a body and not a body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-045",
+     "kind": "premise",
+     "detail": "rays pass through bodies and through one another",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-040",
+     "kind": "premise",
+     "detail": "it spreads in an instant",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-028",
+   "question": "light-act-transparent",
+   "text": "A",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Air or water is sometimes able to be transparent and sometimes actually so. That by which it becomes so is called light.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed",
+     "note": "On the Soul II, text 69"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-029",
+   "question": "light-nature",
+   "text": "RC",
+   "answer": "medium-pressure",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: original light is a certain motion of the parts of luminous bodies, by which they push every way the subtle matter that fills the pores of transparent bodies. Derived light is the tendency of this matter to recede from them.",
+   "confidence": {
+    "level": "probable",
+    "printed": "I doubt not but that this Opinion will be esteemed a Conjecture only"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "if all the properties of light can be deduced from it, the conjecture will be received for certain"
+    },
+    {
+     "kind": "observation",
+     "detail": "a blow on the eye makes us see light"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "200",
+     "url": "https://archive.org/details/b30535529_0001/page/n241/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "203",
+     "url": "https://archive.org/details/b30535529_0001/page/n244/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "204",
+     "url": "https://archive.org/details/b30535529_0001/page/n245/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-098",
+     "kind": "premise",
+     "detail": "light need be no more than the power to raise the sensation, as the needle has only figure and hardness",
+     "basis": "page"
+    },
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "the subtle matter was proved before, from the motions ascribed to the fear of a vacuum",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-030",
+   "question": "light-act-transparent",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Rohault: there is no reason to be fully satisfied with Aristotle's opinion. It leaves us at a loss what transparent and luminous bodies are, and how the one brings the other's power into act.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed",
+     "note": "On the Soul II.7"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "199",
+     "url": "https://archive.org/details/b30535529_0001/page/n240/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-031",
+   "question": "light-nature",
+   "text": "RC",
+   "answer": "emission",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: light is very small particles shaken off by the luminous body, sent out every way with very great force, and driven off by a repulsion once they are beyond the reach of its attraction.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Rays of Light therefore must be small Corpuscles"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "202",
+     "url": "https://archive.org/details/b30535529_0001/page/n243/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "204",
+     "url": "https://archive.org/details/b30535529_0001/page/n245/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "but by sending forth small Particles which are the very Light it self",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-042",
+     "kind": "premise",
+     "detail": "if light were only pressure it would spread in a moment, which it does not",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-013",
+     "kind": "premise",
+     "detail": "corpuscles go straight on, a pressure would not",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-032",
+   "question": "light-nature",
+   "text": "RC",
+   "answer": "medium-pressure",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Clarke's note: a pressure in a fluid would be passed on in a moment, and would bend and spread into the shadow. The matter that Descartes imagined in the pores of transparent bodies is fictitious.",
+   "confidence": {
+    "level": "certain",
+    "printed": "for there is no such Thing"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "water waves and sounds bend round obstacles"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "204",
+     "url": "https://archive.org/details/b30535529_0001/page/n245/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "210",
+     "url": "https://archive.org/details/b30535529_0001/page/n251/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-042",
+     "kind": "premise",
+     "detail": "light is certainly not propagated in a moment",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-013",
+     "kind": "premise",
+     "detail": "light does not bend into the shadow",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-033",
+   "question": "light-mechanics",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light has bulk of its own, for it cannot pass through opaque bodies. It undergoes all that a moved body undergoes, is thrown back and bent, and that by the natural laws of motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "reflection in a mirror, refraction in glass and water"
+    }
+   ],
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-034",
+   "question": "light-mechanics",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light belongs among bodily things, since burning glasses can make it denser. It moves from place to place and rebounds from what it strikes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "burning glasses and mirrors"
+    }
+   ],
+   "cites": [
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=214",
+     "section": "II.2 §121",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-035",
+   "question": "light-mechanics",
+   "text": "A",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light enters bodies, and one ray of it even passes through another. So it is an accident of a body and not a body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-045",
+     "kind": "premise",
+     "detail": "as is plain in crossed rays",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-036",
+   "question": "light-mechanics",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: a body in motion alters its determination when it meets one that resists it, and light does so likewise.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a body in motion"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "209",
+     "url": "https://archive.org/details/b30535529_0001/page/n250/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-037",
+   "question": "light-mechanics",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: light is a real body. Its rays are the smallest bodies we know, and in proportion to their matter are attracted more than 1,000,000,000,000,000 times as strongly as bodies are drawn to the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "from the speed of light and the bending of a ray in refraction"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "202",
+     "url": "https://archive.org/details/b30535529_0001/page/n243/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "207",
+     "url": "https://archive.org/details/b30535529_0001/page/n248/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-042",
+     "kind": "premise",
+     "detail": "the reckoning supposes seven or eight minutes from the sun",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-038",
+   "question": "light-time",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "It must be granted that light takes some time, since it is a motion, or at least a pressure, of many parts in a long row. At small distances the time can hardly be perceived, but at greater ones it can. By Rømer's observations the eclipses of Jupiter's moons come seven or eight minutes early when the earth is near Jupiter, and as much late when it is far.",
+   "confidence": {
+    "level": "certain",
+    "printed": "admittere necesse est",
+    "translation": "it is necessary to admit"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the eclipses of Jupiter's satellites"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Ole Rømer",
+     "dates": "1644-1710",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-019",
+     "kind": "premise",
+     "detail": "where a pressure of many parts in a long row comes in, there must be time",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-039",
+   "question": "light-time",
+   "text": "W",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "When the moon uncovers the sun we see its light in the same instant, so over that distance no time can be noticed. Rømer claims to have found that light needs some time, 22 minutes for twice the distance of the sun, and Newton makes it seven or eight. Descartes, had he weighed the distance of the stars, would have had still more reason to say that light needs none. Wolff speaks throughout of its speed, and of almost no time.",
+   "confidence": {
+    "level": "doubtful",
+    "printed": "Nun will zwar Römer … gefunden haben",
+    "translation": "Now Rømer indeed claims to have found"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "eclipses of the sun; the satellites of Jupiter"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Ole Rømer",
+     "dates": "1644-1710",
+     "role": "reported",
+     "note": "from Huygens, Traité de la lumière"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "reported",
+     "note": "Opticks II.3, prop. 11"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    },
+    {
+     "name": "Jacques Cassini",
+     "dates": "1677-1756",
+     "role": "followed",
+     "note": "the distance of the fixed stars, Mémoires for 1717"
+    }
+   ],
+   "cites": [
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=214",
+     "section": "II.2 §121",
+     "read_from": "image"
+    },
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=215",
+     "section": "II.2 §121",
+     "read_from": "image"
+    },
+    {
+     "page": "181",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=217",
+     "section": "II.2 §§121-122",
+     "read_from": "image"
+    },
+    {
+     "page": "182",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=218",
+     "section": "II.2 §122",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-040",
+   "question": "light-time",
+   "text": "A",
+   "answer": "instantaneous",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light spreads in an instant, and in an instant it perishes when the shining body is taken away.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-041",
+   "question": "light-time",
+   "text": "RC",
+   "answer": "instantaneous",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: since derived light is not an actual motion but only a tendency, luminous bodies must affect our senses in a moment however far away they are. The matter is like a very long stick: one end cannot be pushed without the other.",
+   "confidence": {
+    "level": "certain",
+    "printed": "it necessarily follows"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a long stick; water in a tube"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "207",
+     "url": "https://archive.org/details/b30535529_0001/page/n248/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "208",
+     "url": "https://archive.org/details/b30535529_0001/page/n249/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "the Matter which is pushed, being extended every way without Interruption, like a very long Stick",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-029",
+     "kind": "premise",
+     "detail": "because light is a tendency and not an actual motion",
+     "basis": "page"
+    },
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "the world is full of matter, so no ray can bend like a thread",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-042",
+   "question": "light-time",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: it appears now from Jupiter's satellites that light is not propagated in a moment. It takes about seven minutes from the sun to the earth, which is about 50,000,000 miles.",
+   "confidence": {
+    "level": "certain",
+    "printed": "which it certainly is not"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the eclipses of Jupiter's satellites, by many eminent astronomers"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "207",
+     "url": "https://archive.org/details/b30535529_0001/page/n248/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-043",
+   "question": "rays-cross",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1725-light-044",
+   "question": "rays-cross",
+   "text": "W",
+   "answer": "motions-cross",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Through a pinhole in a sheet of paper we see a wide view clearly, so much light from many things goes through it unmixed. One and the same little globe must therefore pass on several motions at once. Two balls shot at the two ends of a row spring back together, so even opposite motions go through the same ball.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Es muß demnach",
+    "translation": "It must therefore"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the pinhole; two balls shot at a row of balls"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Christiaan Huygens",
+     "dates": "1629-1695",
+     "role": "followed",
+     "note": "Traité de la lumière, ch. 1"
+    }
+   ],
+   "cites": [
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=220",
+     "section": "II.2 §§123-124",
+     "read_from": "image"
+    },
+    {
+     "page": "185",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=221",
+     "section": "II.2 §124",
+     "read_from": "image"
+    },
+    {
+     "page": "186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=222",
+     "section": "II.2 §124",
+     "read_from": "image"
+    },
+    {
+     "page": "187",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=223",
+     "section": "II.2 §§124-125",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-023",
+     "kind": "premise",
+     "detail": "light is carried by the motion of little elastic globes",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-045",
+   "question": "rays-cross",
+   "text": "A",
+   "answer": "not-a-body",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "One ray of light passes through another, as is plain in rays that cross. So light is an accident and not a body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "crossed rays"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-046",
+   "question": "rays-cross",
+   "text": "RC",
+   "answer": "motions-cross",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: the light from everything outside comes through one small hole into a dark room and paints it on a white cloth. The pores of the air are many. But what takes the difficulty away is that light is a tendency or pressure and not so much an actual motion, and any number of such actions can pass through one point.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the dark room"
+    },
+    {
+     "kind": "analogy",
+     "detail": "weights pushing on a straight rod"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "230",
+     "url": "https://archive.org/details/b30535529_0001/page/n271/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "231",
+     "url": "https://archive.org/details/b30535529_0001/page/n272/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-029",
+     "kind": "premise",
+     "detail": "light consists in a tendency to motion, or a pressure",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-047",
+   "question": "reflection-agent",
+   "text": "Po",
+   "answer": "solid-parts",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light is thrown back like other bodies by striking a hard, opaque mass.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-048",
+   "question": "reflection-agent",
+   "text": "W",
+   "answer": "solid-parts",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The little globes of the heavenly air rebound from a mirror as an elastic ball does from a wall.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the ball in the tennis court and the ivory ball on the table"
+    }
+   ],
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=219",
+     "section": "II.2 §§122-123",
+     "read_from": "image"
+    },
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=220",
+     "section": "II.2 §§123-124",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-023",
+     "kind": "same-agent",
+     "detail": "the same elastic globes that carry light",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-049",
+   "question": "reflection-agent",
+   "text": "A",
+   "answer": "nature-of-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "No other cause can be given why light and visible likenesses can be thrown back and bent than that this is their nature, which God gave them for the sake of sight.",
+   "confidence": {
+    "level": "certain",
+    "printed": "alia dari non potest",
+    "translation": "no other can be given"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "for the sake of sight"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-054",
+     "kind": "same-agent",
+     "detail": "one cause for both",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-050",
+   "question": "reflection-agent",
+   "text": "RC",
+   "answer": "solid-parts",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: light is turned back where it meets the solid parts of bodies. That is why every transparent body throws back some light, and more the more slantingly it falls.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "209",
+     "url": "https://archive.org/details/b30535529_0001/page/n250/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "211",
+     "url": "https://archive.org/details/b30535529_0001/page/n252/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "212",
+     "url": "https://archive.org/details/b30535529_0001/page/n253/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-051",
+   "question": "reflection-agent",
+   "text": "RC",
+   "answer": "force-before-contact",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: rays are thrown back by a power spread over the whole surface of a body, which acts on them without immediate contact. Polished glass is still rough beside a ray of light. A thin plate throws back one colour and lets another through at the same spot. And light leaving glass at a slant is thrown back even into a vacuum, where there is nothing to strike.",
+   "confidence": {
+    "level": "certain",
+    "printed": "has demonstrated by many Arguments"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "prisms, soap bubbles, two glasses pressed together"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed",
+     "note": "the subtle matter behind the glass"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "209",
+     "url": "https://archive.org/details/b30535529_0001/page/n250/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "210",
+     "url": "https://archive.org/details/b30535529_0001/page/n251/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "211",
+     "url": "https://archive.org/details/b30535529_0001/page/n252/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-052",
+   "question": "refraction-cause",
+   "text": "Po",
+   "answer": "unequal-resistance",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light bends on meeting a denser body. The reason is the one given earlier for the refraction of any motion: the new medium resists more or less.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "317",
+     "url": "https://archive.org/details/b30408064/page/n342/mode/1up",
+     "section": "Physics I, sect. V, ch. II-III",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-033",
+     "kind": "instance",
+     "detail": "the reason is to be taken from what was said of the refraction of motion",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-053",
+   "question": "refraction-cause",
+   "text": "W",
+   "stance": "declines",
+   "part": "dispute",
+   "statement": "Huygens has derived the reflection and refraction of light from the kind of motion it is. Since nobody can follow this who is untrained in geometry, Wolff says no more about it.",
+   "persons": [
+    {
+     "name": "Christiaan Huygens",
+     "dates": "1629-1695",
+     "role": "followed",
+     "note": "Traité de la lumière, ch. 2-3"
+    }
+   ],
+   "cites": [
+    {
+     "page": "188",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=224",
+     "section": "II.2 §§125-127",
+     "read_from": "image"
+    },
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=225",
+     "section": "II.2 §§127-128",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Allein weil man dieses nicht wohl begreiffen kan/ woferne man in der Geometrie unerfahren; so habe ich auch nichts weiter davon anführen wollen.",
+    "from_image": true,
+    "tr": "But because one cannot well understand this without experience in geometry, I have not wished to say any more about it."
+   }
+  },
+  {
+   "id": "1725-light-054",
+   "question": "refraction-cause",
+   "text": "A",
+   "answer": "nature-of-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "No other cause can be given than that this is the nature of light and of visible likenesses, which God, the author of nature, gave them for the sake of sight.",
+   "confidence": {
+    "level": "certain",
+    "printed": "alia dari non potest",
+    "translation": "no other can be given"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "for the sake of sight"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Causa autem, quare lux & species visibiles ità reflecti, & refringi possint, alia dari non potest, quàm quòd iste sit genius lucis, & visualium specierum, quem Deus, Author naturæ, gratiâ visionis illis communicavit.",
+    "from_image": true,
+    "tr": "But no other cause can be given why light and visible likenesses can be so reflected and refracted than that this is the genius of light and of visible likenesses, which God, the author of nature, imparted to them for the sake of sight."
+   }
+  },
+  {
+   "id": "1725-light-055",
+   "question": "refraction-cause",
+   "text": "RC",
+   "answer": "unequal-resistance",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: one body gives light an easier passage than another. The passages are ready made, so light loses less of its motion where the parts are harder to shift, as a bowl runs more easily on hard ground than on grass. So it goes more easily through water and glass than through air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a bowl on hard ground and on grass"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "212",
+     "url": "https://archive.org/details/b30535529_0001/page/n253/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "213",
+     "url": "https://archive.org/details/b30535529_0001/page/n254/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-036",
+     "kind": "instance",
+     "detail": "refracted agreeably to what was said before of refraction",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-056",
+   "question": "refraction-cause",
+   "text": "RC",
+   "answer": "denser-attracts",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: rays are bent without contact, by the same power that sends them out and throws them back. It is nearly as the density of the body, greater in oily and sulphurous bodies, and bends even the rays that pass near the edge of a knife.",
+   "confidence": {
+    "level": "certain",
+    "printed": "as may be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "total reflection, thin plates, rays passing the edges of knives"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "212",
+     "url": "https://archive.org/details/b30535529_0001/page/n253/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-051",
+     "kind": "same-agent",
+     "detail": "by that very same power by which they are emitted or reflected",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-057",
+   "question": "colours",
+   "text": "Po",
+   "answer": "modified-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "All colours seem well enough placed in the varied vibration of the rays that strike the eye, more of them or fewer, stronger or weaker, quicker or slower. Descartes's turning globules show great ingenuity but do not fit experience: how could many people in different places all see the same red cloth?",
+   "confidence": {
+    "level": "probable",
+    "printed": "non malè constitui videntur",
+    "translation": "seem not badly placed"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "sound, which is a trembling of the air"
+    },
+    {
+     "kind": "refutation",
+     "detail": "against Descartes's straight and circular motion"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "followed",
+     "note": "Entretiens sur la métaphysique, XII"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed",
+     "note": "Meteors VIII"
+    },
+    {
+     "name": "Jacques Rohault",
+     "dates": "1618-1672",
+     "role": "opposed",
+     "note": "Physics I.27"
+    }
+   ],
+   "cites": [
+    {
+     "page": "319",
+     "url": "https://archive.org/details/b30408064/page/n344/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "320",
+     "url": "https://archive.org/details/b30408064/page/n345/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-096",
+     "kind": "premise",
+     "detail": "nature works always in the same way",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-019",
+     "kind": "premise",
+     "detail": "light is the pressure of the ethereal substance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-058",
+   "question": "colours",
+   "text": "Po",
+   "answer": "qualities-of-bodies",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Even fixed colours are not entities in the bodies. There is nothing in coloured bodies but the texture, order and place of their parts, which send light to our eyes in different ways. Chemistry shows it: clear liquors mixed together turn yellow, white or black at once, and turn back again.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "sublimate of mercury with oil of tartar; ink of galls and vitriol cleared by spirit of vitriol"
+    }
+   ],
+   "cites": [
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "322",
+     "url": "https://archive.org/details/b30408064/page/n347/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Nihil quippe extat in corporibus coloratis, præter eam partium texturam, ordinem, & situm",
+    "from_image": true,
+    "tr": "For there is nothing in coloured bodies except that texture, order and place of the parts"
+   }
+  },
+  {
+   "id": "1725-light-059",
+   "question": "colours",
+   "text": "Po",
+   "answer": "parts-of-light",
+   "stance": "reports",
+   "part": "dispute",
+   "statement": "Isaac Newton, an Englishman of great name among the mathematicians, maintains from careful experiments that light is made of rays of different kinds, some bent more than others, each keeping its own colour. If his system is accepted for some colours, others must still come from mixing them.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "320",
+     "url": "https://archive.org/details/b30408064/page/n345/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-060",
+   "question": "colours",
+   "text": "W",
+   "answer": "parts-of-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Sunlight is made up of red, yellow, green, blue and purple light, each of them unchangeable. A body that looks red throws back only red light, or more of it than of the rest. Light enters the small transparent parts of bodies, is parted there by refraction, and one kind comes out where another goes in.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Daß dieses so und nicht anders geschehen müsse",
+    "translation": "That this must happen so and not otherwise"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "his Versuche, part II, §§ 159-170; the tincture of nephritic wood"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=227",
+     "section": "II.2 §§128-129",
+     "read_from": "image"
+    },
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=228",
+     "section": "II.2 §129",
+     "read_from": "image"
+    },
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=229",
+     "section": "II.2 §129",
+     "read_from": "image"
+    },
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=230",
+     "section": "II.2 §§129-130",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "in dem Cörper nichts anders anzutreffen ist/ warum er vielmehr diese als eine andere Farbe hat/ als weil die Theile in seiner Fläche diese oder eine andere Figur und Lage haben",
+    "from_image": true,
+    "tr": "nothing else is to be found in the body why it has this colour rather than another, except that the parts in its surface have this or another figure and position"
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-066",
+     "kind": "premise",
+     "detail": "since sunlight is made of kinds of light each of which is unchangeable",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-061",
+   "question": "colours",
+   "text": "A",
+   "answer": "qualities-of-bodies",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Many colours are permanent, true and really distinct from light. As the light fades, red looks just as red, though it is less clearly seen. If colour were light there would be none inside gold or marble, where light never comes. And cloth dyed black stays black, however the light falls and wherever you stand.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestum videtur",
+    "translation": "it seems manifest"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "red in failing light; dyed cloth"
+    },
+    {
+     "kind": "consensus",
+     "detail": "Suárez, the Coimbra commentators, Toledo and others"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Francisco Suárez",
+     "dates": "1548-1617",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Compton Carleton",
+     "dates": "1591-1666",
+     "role": "followed",
+     "note": "thinks the first argument the strongest"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-c. 348 BC",
+     "role": "opposed",
+     "note": "all colours are light"
+    }
+   ],
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=158",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-084",
+     "kind": "premise",
+     "detail": "inside gold and marble there is colour where no light comes",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-062",
+   "question": "colours",
+   "text": "A",
+   "answer": "modified-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Some colours are nothing but light. Light shaded and changed by something opaque turns into colours, as sunlight does in a cloud and flame when soot is mixed with it.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Illud interim certum est",
+    "translation": "This meanwhile is certain"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the rainbow, the glass prism, sooty flame"
+    }
+   ],
+   "cites": [
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=159",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    },
+    {
+     "page": "847",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=859",
+     "section": "Physica particularis, tract. II, disp. IV, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-063",
+   "question": "colours",
+   "text": "RC",
+   "answer": "modified-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: a coloured body does nothing but give light some modification it did not have before. Since light is a motion of little globules, colours are the ways that motion can be changed.",
+   "confidence": {
+    "level": "certain",
+    "printed": "it is easy to conclude"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "coloured bodies are not seen in the dark"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "218",
+     "url": "https://archive.org/details/b30535529_0001/page/n259/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30535529_0001/page/n260/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-029",
+     "kind": "premise",
+     "detail": "since light is nothing else but a motion or disposition of the globules",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-064",
+   "question": "colours",
+   "text": "RC",
+   "answer": "parts-of-light",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: rays are made of particles that differ from one another, and a refracting surface splits them into red, yellow, green, blue and violet. Their colours are no accidental changes but inborn, original and necessary properties. Bodies are coloured because their small transparent plates throw back one kind more than the rest.",
+   "confidence": {
+    "level": "certain",
+    "printed": "it appears at first Sight"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the prism, given in fourteen numbered phenomena"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed",
+     "note": "the turning of the globules"
+    },
+    {
+     "name": "Robert Hooke",
+     "dates": "1635-1703",
+     "role": "opposed",
+     "note": "the obliquity of the pulses, Micrographia, obs. 9"
+    },
+    {
+     "name": "Isaac Barrow",
+     "dates": "1630-1677",
+     "role": "opposed",
+     "note": "light thick, rare or slower moved, Lecture 12"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "218",
+     "url": "https://archive.org/details/b30535529_0001/page/n259/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30535529_0001/page/n260/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "220",
+     "url": "https://archive.org/details/b30535529_0001/page/n261/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "224",
+     "url": "https://archive.org/details/b30535529_0001/page/n265/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "225",
+     "url": "https://archive.org/details/b30535529_0001/page/n266/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-068",
+     "kind": "premise",
+     "detail": "no refraction, reflection or shadow can alter them",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-065",
+   "question": "ray-colour-fixed",
+   "text": "Po",
+   "stance": "undecided",
+   "part": "dispute",
+   "statement": "Newton's rays, once separated and gathered again by a second glass, are said to keep their first colour. But this last experiment is not accepted by all who have tried it.",
+   "confidence": {
+    "level": "doubtful",
+    "printed": "non admittitur ab iis omnibus",
+    "translation": "is not accepted by all those"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "320",
+     "url": "https://archive.org/details/b30408064/page/n345/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Verùm hoc postremum experimentum non admittitur ab iis omnibus, qui illud tentarunt.",
+    "from_image": true,
+    "tr": "But this last experiment is not accepted by all those who have tried it."
+   },
+   "between": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "1725-light-066",
+   "question": "ray-colour-fixed",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Each of the kinds of light that make up sunlight is unchangeable.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "his Versuche, part II, § 159"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=227",
+     "section": "II.2 §§128-129",
+     "read_from": "image"
+    },
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=228",
+     "section": "II.2 §129",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-067",
+   "question": "ray-colour-fixed",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Newton's experiments are not mentioned."
+  },
+  {
+   "id": "1725-light-068",
+   "question": "ray-colour-fixed",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: the colours of rays well separated cannot be destroyed or altered by repeated refractions, by crossing, by the edge of a shadow, or by reflection from any natural body.",
+   "confidence": {
+    "level": "certain",
+    "printed": "cannot be at all altered"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the second prism"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "224",
+     "url": "https://archive.org/details/b30535529_0001/page/n265/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "225",
+     "url": "https://archive.org/details/b30535529_0001/page/n266/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "en",
+    "orig": "their Colours are not Modifications arising from Refraction, but immutable Properties belonging to their Nature",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-light-069",
+   "question": "colour-ray-difference",
+   "text": "Po",
+   "answer": "vibration",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The differences of colours are to be looked for in the vibration of the rays, but what vibration belongs to each colour is not known. Newton's experiments do not teach it either.",
+   "confidence": {
+    "level": "probable",
+    "printed": "repetenda videntur",
+    "translation": "seem to be what they must be traced to"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "reported",
+     "note": "what the kinds of ray are is not known to us"
+    }
+   ],
+   "cites": [
+    {
+     "page": "319",
+     "url": "https://archive.org/details/b30408064/page/n344/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "320",
+     "url": "https://archive.org/details/b30408064/page/n345/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    },
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Sed qualis esse debeat in singulis coloribus illa vibratio, hactenus ignoratur.",
+    "from_image": true,
+    "tr": "But what that vibration should be in each colour is so far unknown."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-057",
+     "kind": "instance",
+     "detail": "colours lie in the vibration",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-070",
+   "question": "colour-ray-difference",
+   "text": "W",
+   "answer": "speed",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Motions can differ only in speed or in the amount of matter moved. A strong and a weak light differ in the amount, so colours can differ only in speed. Look hard at the low sun and shut your eyes: its image turns yellow, then red, then blue, then black, as the motion dies away. So yellow is quicker than red, and red than blue.",
+   "confidence": {
+    "level": "certain",
+    "printed": "folgends nirgends anders als",
+    "translation": "and therefore from nowhere else than"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the image of the sun in closed eyes"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "the ways in which one motion can differ from another"
+    }
+   ],
+   "cites": [
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=225",
+     "section": "II.2 §§127-128",
+     "read_from": "image"
+    },
+    {
+     "page": "190",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=226",
+     "section": "II.2 §128",
+     "read_from": "image"
+    },
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=227",
+     "section": "II.2 §§128-129",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "folgends nirgends anders als von der verschienen Art der Geschwindigkeit herkommen",
+    "from_image": true,
+    "tr": "and therefore come from nowhere else than the different kind of speed"
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-023",
+     "kind": "premise",
+     "detail": "since light is carried by a motion of the heavenly air",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-light-060",
+     "kind": "premise",
+     "detail": "the rays are not all of one kind",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-071",
+   "question": "colour-ray-difference",
+   "text": "A",
+   "answer": "dimming",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The colours that are only light differ by how much the light is darkened. In the rainbow the brightest colour comes where the rays have gone least deep into the opacity of the cloud. The colours of bodies he does not explain in this way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the rainbow and the glass prism"
+    }
+   ],
+   "cites": [
+    {
+     "page": "847",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=859",
+     "section": "Physica particularis, tract. II, disp. IV, cap. I, § II",
+     "read_from": "image"
+    },
+    {
+     "page": "848",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=860",
+     "section": "Physica particularis, tract. II, disp. IV, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-062",
+     "kind": "instance",
+     "detail": "the case of the rainbow",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-072",
+   "question": "colour-ray-difference",
+   "text": "RC",
+   "answer": "spin",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: in a prism the shadow at the edges speeds or slows the turning of the globules. Where they turn with more force than they go forward we see red; where they go forward with more, blue; where the two are nearly equal, yellow.",
+   "confidence": {
+    "level": "certain",
+    "printed": "we cannot conceive what other Alteration than this can happen"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the prism"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "223",
+     "url": "https://archive.org/details/b30535529_0001/page/n264/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "226",
+     "url": "https://archive.org/details/b30535529_0001/page/n267/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "227",
+     "url": "https://archive.org/details/b30535529_0001/page/n268/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "228",
+     "url": "https://archive.org/details/b30535529_0001/page/n269/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-063",
+     "kind": "instance",
+     "detail": "the modifications of which the motion is capable",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-073",
+   "question": "colour-ray-difference",
+   "text": "RC",
+   "answer": "size",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: the rays differ, as is highly probable, in the size of their particles. The smallest are the most easily bent, and make the shortest vibrations in the retina and the darkest colour, violet; the biggest are bent least, and make red. Sounds differ in the same way by the vibrations of the air.",
+   "confidence": {
+    "level": "probable",
+    "printed": "as is highly probable"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "sounds"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "218",
+     "url": "https://archive.org/details/b30535529_0001/page/n259/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30535529_0001/page/n260/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-031",
+     "kind": "premise",
+     "detail": "light is particles, some larger and some smaller",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-074",
+   "question": "simple-colours",
+   "text": "Po",
+   "answer": "yellow-red-blue",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Besides white and black, which many think are light and shadow and not colours, the first colours are yellow, red and blue. Yellow and blue make green, as painters know, yellow and red make orange, and red and blue purple. A yellow glass laid on a blue one looks green.",
+   "confidence": {
+    "level": "probable",
+    "printed": "meritò habentur",
+    "translation": "are deservedly held"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "coloured glasses and cloths"
+    },
+    {
+     "kind": "consensus",
+     "detail": "the practice of painters"
+    }
+   ],
+   "cites": [
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-075",
+   "question": "simple-colours",
+   "text": "W",
+   "answer": "prism-colours",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Red, yellow, green, blue and purple light are simple, and the other colours come from mixing them in different proportions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "his Versuche, part II, § 170"
+    }
+   ],
+   "cites": [
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=227",
+     "section": "II.2 §§128-129",
+     "read_from": "image"
+    },
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=228",
+     "section": "II.2 §129",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-066",
+     "kind": "premise",
+     "detail": "each of them is unchangeable",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-076",
+   "question": "simple-colours",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the sections read."
+  },
+  {
+   "id": "1725-light-077",
+   "question": "simple-colours",
+   "text": "RC",
+   "answer": "prism-colours",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Clarke's note: the chief colours of the prism's image are red, yellow, green, blue and violet, and all of them brought together again make white.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the rays gathered by prisms or a lens; a painted disc turned quickly"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "224",
+     "url": "https://archive.org/details/b30535529_0001/page/n265/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "225",
+     "url": "https://archive.org/details/b30535529_0001/page/n266/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-078",
+   "question": "colours-apparent",
+   "text": "Po",
+   "answer": "all-true",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "It makes no difference whether colours are fixed, like the white of snow, or fleeting, like those of the rainbow and the dove's neck. The account of all of them is the same.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "318",
+     "url": "https://archive.org/details/b30408064/page/n343/mode/1up",
+     "section": "Physics I, sect. V, ch. III-IV",
+     "read_from": "image"
+    },
+    {
+     "page": "322",
+     "url": "https://archive.org/details/b30408064/page/n347/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-057",
+     "kind": "premise",
+     "detail": "all alike are ways in which light strikes the eye",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-079",
+   "question": "colours-apparent",
+   "text": "W",
+   "answer": "all-true",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The lasting colours of bodies are produced in just the same way as those of the rainbow and of optical instruments.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Es erhellet demnach",
+    "translation": "It is therefore clear"
+   },
+   "cites": [
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=230",
+     "section": "II.2 §§129-130",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-060",
+     "kind": "instance",
+     "detail": "light parted by refraction and thrown back",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-080",
+   "question": "colours-apparent",
+   "text": "A",
+   "answer": "apparent-differ",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The colours of shot silk and of a dove's neck change with the light and the point of view, and are a mere deception of sight, like the stick that looks broken in water. The colours of the rainbow and the clouds are true, though they are nothing but light, for nobody has proved that a true colour must last. He will not fight hard with anyone who calls these apparent too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "silk, the neck of the dove"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Francisco Suárez",
+     "dates": "1548-1617",
+     "role": "followed",
+     "note": "the colours of the rainbow are true"
+    }
+   ],
+   "cites": [
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=159",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Si quis tamen velit, & colores illos vel distinctos esse à luce; vel tantùm apparentes esse, cum illo, utpote de lanâ caprinâ, non multùm contendero.",
+    "from_image": true,
+    "tr": "But if anyone wants those colours too to be distinct from light, or to be only apparent, I shall not fight hard with him, since it is a matter of goat's wool."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-light-062",
+     "kind": "instance",
+     "detail": "colours that are not distinct from light",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-081",
+   "question": "colours-apparent",
+   "text": "RC",
+   "answer": "all-true",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: there is no foundation for dividing colours into real and seeming, or fixed and flying. The prism is as real as the tapestry, and the same light makes us see the colours of both. The only fault is in the judgment we make afterwards.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "231",
+     "url": "https://archive.org/details/b30535529_0001/page/n272/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "232",
+     "url": "https://archive.org/details/b30535529_0001/page/n273/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-063",
+     "kind": "premise",
+     "detail": "it is the same light that causes us to perceive both",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-082",
+   "question": "colours-dark",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not asked as such, though he quotes Lucretius on the blind dark."
+  },
+  {
+   "id": "1725-light-083",
+   "question": "colours-dark",
+   "text": "W",
+   "answer": "no",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Bodies have colours when they throw back the light by which they are lit.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=227",
+     "section": "II.2 §§128-129",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-060",
+     "kind": "instance",
+     "detail": "colour is the light thrown back",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-084",
+   "question": "colours-dark",
+   "text": "A",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Colours do not perish at night but are only hidden. One hymn of the Church sings that colour returns with the sun, but another that black night covers the colours of all things. Colours are not seen without light, but it does not follow that every colour is light.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "a hymn of the Church, against another"
+    }
+   ],
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=158",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    },
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=159",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Ergo non pereunt nocte colores, sed solùm occultantur, & tenebris quasi abduntur.",
+    "from_image": true,
+    "tr": "So colours do not perish at night, but are only hidden, and as it were put away in the dark."
+   }
+  },
+  {
+   "id": "1725-light-085",
+   "question": "colours-dark",
+   "text": "RC",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Rohault says that coloured bodies are not perceived in the dark and does not ask whether they keep their colours.",
+   "cites": [
+    {
+     "vol": "1",
+     "page": "218",
+     "url": "https://archive.org/details/b30535529_0001/page/n259/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-086",
+   "question": "opacity-cause",
+   "text": "Po",
+   "answer": "straight-pores",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Transparent solids seem to be pierced by little holes or passages, nearly straight. If two or more are put together their pores do not match, and the way of the light is stopped.",
+   "confidence": {
+    "level": "probable",
+    "printed": "pertusa videntur",
+    "translation": "seem to be pierced"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Lucretius on light passing through horn"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Lucretius",
+     "dates": "c. 99-c. 55 BC",
+     "role": "followed",
+     "note": "II.388"
+    }
+   ],
+   "cites": [
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-087",
+   "question": "opacity-cause",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The chapter says that the small parts of even the darkest bodies are transparent, and does not say what makes the whole opaque.",
+   "cites": [
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=229",
+     "section": "II.2 §129",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-088",
+   "question": "opacity-cause",
+   "text": "A",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the sections read."
+  },
+  {
+   "id": "1725-light-089",
+   "question": "opacity-cause",
+   "text": "RC",
+   "answer": "straight-pores",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: a transparent body is one whose pores are straight, or cross each other every way without interruption. In an opaque body they are not straight, or are not open all the way through.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Whence it is easy to infer"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "202",
+     "url": "https://archive.org/details/b30535529_0001/page/n243/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-029",
+     "kind": "premise",
+     "detail": "light is a tendency of the matter in the pores along straight lines",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-090",
+   "question": "opacity-cause",
+   "text": "RC",
+   "answer": "uneven-density",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: it is hard to conceive that water should have straight pores every way and leaf gold not. All bodies have far more pore than matter. A body is opaque when its parts and its gaps are unequal in density, so that the rays are bent backward and forward until they are lost. Paper dipped in water or oil grows clear, and glass ground to powder grows opaque.",
+   "confidence": {
+    "level": "certain",
+    "printed": "is not the want of Pores"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "oiled paper, powdered glass, froth"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported",
+     "note": "Problems XI.61, for straight pores"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "202",
+     "url": "https://archive.org/details/b30535529_0001/page/n243/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "203",
+     "url": "https://archive.org/details/b30535529_0001/page/n244/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-056",
+     "kind": "premise",
+     "detail": "reflections and refractions come from the unequal attraction",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-091",
+   "question": "cold-light",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Glow-worms, rotten wood, fish that begins to rot, the sea when it is stirred, the backs of cats, the stone of Bologna and the phosphorus made from urine all shine, because their parts are agitated and drive the ether. A learned priest he knew struck sparks when he combed his hair in the morning.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "bodies that shine in the dark"
+    },
+    {
+     "kind": "experiment",
+     "detail": "natural and artificial phosphors"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pierre Polinière",
+     "dates": "1671-1734",
+     "role": "credited",
+     "note": "a phosphorus, or pyrophorus, made with alum"
+    }
+   ],
+   "cites": [
+    {
+     "page": "315",
+     "url": "https://archive.org/details/b30408064/page/n340/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-092",
+   "question": "cold-light",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Not all light warms. Weaker lights than the sun's move less of the heavenly air, and so stir too little of the matter of heat in bodies for us to feel it or for a thermometer to show it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "196",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=232",
+     "section": "II.2 §§130-131",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-023",
+     "kind": "premise",
+     "detail": "a stronger light moves more of the heavenly air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-093",
+   "question": "cold-light",
+   "text": "A",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light does not belong to the sun alone. Many things shine at night that are fiery but cold, such as some rotten wood, the scales of fish, glow-worms, and certain diamonds and carbuncles.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "things that shine at night"
+    }
+   ],
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-094",
+   "question": "cold-light",
+   "text": "RC",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Rohault: rotten wood, stale fish and glow-worms shine, because their parts are in motion or something is breathed out of them. The Bologna stone, baked for six hours and set in the light, glows in the dark like a coal under ash. Every luminous body must give some heat, though it may be too little to feel. That carbuncles and diamonds shine in the dark is an idle story.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the Bologna stone, which he has seen"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "204",
+     "url": "https://archive.org/details/b30535529_0001/page/n245/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "205",
+     "url": "https://archive.org/details/b30535529_0001/page/n246/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "206",
+     "url": "https://archive.org/details/b30535529_0001/page/n247/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "217",
+     "url": "https://archive.org/details/b30535529_0001/page/n258/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-029",
+     "kind": "instance",
+     "detail": "the motion of the parts that we suppose in luminous bodies",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-095",
+   "question": "cold-light",
+   "text": "RC",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Clarke's note: when Boyle put rotten wood into the air pump it went out, and shone again when the air was let in. So this was true flame, which cannot be kept without air. Phosphorus too is turned into a kind of flame.",
+   "confidence": {
+    "level": "certain",
+    "printed": "For this was true Flame"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "rotten wood in the air pump, Philosophical Transactions no. 31"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Robert Boyle",
+     "dates": "1627-1691",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "205",
+     "url": "https://archive.org/details/b30535529_0001/page/n246/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "206",
+     "url": "https://archive.org/details/b30535529_0001/page/n247/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-096",
+   "question": "light-sound",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Nature always works in the same way. As sound is placed in the trembling, to-and-fro motion of the air, so colours are most probably placed in the to-and-fro motion of light.",
+   "confidence": {
+    "level": "probable",
+    "printed": "probabilissimè collocantur",
+    "translation": "are most probably placed"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "sound"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "319",
+     "url": "https://archive.org/details/b30408064/page/n344/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-097",
+   "question": "light-sound",
+   "text": "RC",
+   "answer": "no",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Clarke's note, quoting Newton: sounds bend round obstacles and go through crooked pipes as readily as straight ones, and light does not. Only in the eye is there a likeness, where rays of different size raise vibrations of different length, as the air does for sounds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed",
+     "note": "Opticks"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "201",
+     "url": "https://archive.org/details/b30535529_0001/page/n242/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30535529_0001/page/n260/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-013",
+     "kind": "premise",
+     "detail": "light never bends into the shadow",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-098",
+   "question": "qualities-resemble",
+   "text": "RC",
+   "answer": "unlike",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Rohault: a needle causes pain by its figure and hardness, and has no pain in it. So light and colour in bodies need be nothing like what we feel. Nobody thinks there is red in a glass prism. He himself sees yellow differently with his two eyes, since he tired one of them watching a battle through a telescope for twelve hours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the needle and pain"
+    },
+    {
+     "kind": "observation",
+     "detail": "his own two eyes; the prism"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "197",
+     "url": "https://archive.org/details/b30535529_0001/page/n238/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "199",
+     "url": "https://archive.org/details/b30535529_0001/page/n240/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "200",
+     "url": "https://archive.org/details/b30535529_0001/page/n241/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-099",
+   "question": "qualities-resemble",
+   "text": "A",
+   "answer": "like",
+   "stance": "leans",
+   "part": "why",
+   "statement": "Colour is a quality that fills the actually transparent with its own likeness, and by spreading that likeness to the power of sight moves it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle's definition, in the first of two senses, both good"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=158",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-100",
+   "question": "explanation-standard",
+   "text": "Po",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Light and colour are explained by the pressure, agitation and vibration of a fine matter and by the texture of bodies. An accident added to the body explains nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://archive.org/details/b30408064/page/n339/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "321",
+     "url": "https://archive.org/details/b30408064/page/n346/mode/1up",
+     "section": "Physics I, sect. V, ch. IV",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-101",
+   "question": "explanation-standard",
+   "text": "W",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Everything about light is drawn from a matter, the shape and spring of its parts, and motion passed on by touch. Experiments with balls may be applied to the heavenly air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "rows of elastic balls"
+    }
+   ],
+   "cites": [
+    {
+     "page": "182",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=218",
+     "section": "II.2 §122",
+     "read_from": "image"
+    },
+    {
+     "page": "183",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=219",
+     "section": "II.2 §§122-123",
+     "read_from": "image"
+    },
+    {
+     "page": "188",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=224",
+     "section": "II.2 §§125-127",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-102",
+   "question": "explanation-standard",
+   "text": "A",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Light is the form of the shining body and colour a quality of the coloured one. Why light is bent and thrown back has no further cause than the nature God gave it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    },
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=158",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-103",
+   "question": "explanation-standard",
+   "text": "RC",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Rohault: what is offered is a conjecture about matter in motion. If all the properties of light can be deduced from it, it will be received for a certain and manifest truth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "all the properties of light deduced from it"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "203",
+     "url": "https://archive.org/details/b30535529_0001/page/n244/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-104",
+   "question": "explanation-standard",
+   "text": "RC",
+   "answer": "law-from-phenomena",
+   "stance": "leans",
+   "part": "why",
+   "statement": "Clarke's note: the experiments of the prism are the touchstone of every hypothesis about colours. A power that acts on light without contact is demonstrated from experiments, and its own cause is not given.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the prism as touchstone"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "209",
+     "url": "https://archive.org/details/b30535529_0001/page/n250/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "212",
+     "url": "https://archive.org/details/b30535529_0001/page/n253/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "224",
+     "url": "https://archive.org/details/b30535529_0001/page/n265/mode/1up",
+     "section": "I.27",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-105",
+   "question": "heavens-medium",
+   "text": "W",
+   "answer": "fluid-heaven",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Since light is carried by a motion in a matter, the whole space from the earth to the sun, to the fixed stars and beyond, must be filled with such matter. It is not air, for a glass pumped empty stays as light as before.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Und demnach ist der Raum … erfüllet",
+    "translation": "And therefore the space is filled"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "light in a pumped glass and above the quicksilver"
+    }
+   ],
+   "cites": [
+    {
+     "page": "180",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=216",
+     "section": "II.2 §121",
+     "read_from": "image"
+    },
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=220",
+     "section": "II.2 §§123-124",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-023",
+     "kind": "premise",
+     "detail": "light comes to us from the stars by a motion in a matter",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-106",
+   "question": "fire-light-same",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Light in its source is nothing but fire, and holds much of Descartes's first element. As it spreads to our eyes it consists of the second element, the ether.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed",
+     "note": "the first and second elements"
+    }
+   ],
+   "cites": [
+    {
+     "page": "315",
+     "url": "https://archive.org/details/b30408064/page/n340/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    },
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-019",
+     "kind": "instance",
+     "detail": "light in its source and in its spreading",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-107",
+   "question": "fire-light-same",
+   "text": "W",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "The matter of heat, or elementary fire, is different from the matter that carries light. Flame is concentrated heat, and it is the cause of light and not light itself. Heat spreads through the air and does not make the dark bright.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Und demnach ist",
+    "translation": "And therefore is"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "heat in the dark"
+    }
+   ],
+   "cites": [
+    {
+     "page": "195",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=231",
+     "section": "II.2 §130",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-023",
+     "kind": "premise",
+     "detail": "light arises when the flame gives its motion to the heavenly air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-108",
+   "question": "fire-light-same",
+   "text": "A",
+   "stance": "reports",
+   "part": "open",
+   "statement": "In the volume of 1715 he had answered an objection about making gold by saying that light is the most perfect of three kinds of fire, and that art cannot make true light directly. In 1724 he explains that he was answering there on the opinion of those who, with Descartes, make light a body.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "378",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=390",
+     "section": "Physica universalis, tract. I, disp. V, cap. II, § III",
+     "read_from": "image"
+    },
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=157",
+     "work": "De anima (1724)",
+     "section": "Disp. III, cap. I, § II",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1725-light-109",
+   "question": "first-day-light",
+   "text": "Po",
+   "answer": "body",
+   "stance": "holds",
+   "part": "open",
+   "statement": "It may be said that the luminous, ethereal substance was made on the first day with a certain amount of motion, before the sun and stars. Those who make light a bare quality twist every way to defend its creation before them.",
+   "confidence": {
+    "level": "possible",
+    "printed": "dici potest",
+    "translation": "it can be said"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 1:3"
+    }
+   ],
+   "cites": [
+    {
+     "page": "316",
+     "url": "https://archive.org/details/b30408064/page/n341/mode/1up",
+     "section": "Physics I, sect. V, ch. II",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-019",
+     "kind": "instance",
+     "detail": "hence this too is easy to explain",
+     "basis": "page"
+    }
+   ]
+  }
+ ]
+}
