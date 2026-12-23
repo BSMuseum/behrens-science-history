@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): Division II, de la chaleur, pp. 53-54, 63-66 and 90, and from the last division the sources of heat, flame and animal heat, pp. 712, 715-716, 722 and 729, with the table of contents (pp. 754-755, 761-762); the expansions (p. 67), the capacities and radiation chapters (pp. 160-205) and the combustion and respiration pages (pp. 736-749) were not read, the library's text service failing or the session's credit running short. Baumgartner, Die Naturlehre (Vienna 1824), part 2 (ONB 103BA429, canvas = page + 28): Section II, von der Wärme, §§280-356 (pp. 149-189), read at pp. 149-150, 158-159, 162, 179-181, 183-184 and 186-189 with the table of contents (pp. XIII-XVI); part 1 (ONB 103BA410, canvas = page + 34) for the expansions (p. 132; contents p. XV). Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section III, on heat, chs. XVII-XX (pp. 155-222), read whole from the MDZ text layer, with the images at pp. 156, 191, 196, 216, 217 and 218. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Aerostatics, Sect. I, Of Heat, §§313-335 (pp. 223-242), read whole from the IA text, with the images at pp. 223, 224, 229, 232, 233, 234, 240, 241 and 242; §34 (p. 14) and Pneumatics §§393-396 (pp. 291-292) read for the questions coded. Not covered: the heat of gases and steam (air topic), the steam engine (Playfair §§355-360), the temperature of the globe and climate (globe and meteors topics), Fischer's tables of expansions and melting points beyond the questions coded.",
+  "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): Division II, de la chaleur, pp. 53-54, 63-66 and 90, and from the last division the sources of heat, flame and animal heat, pp. 712, 715-716, 722 and 729, with the table of contents (pp. 754-755, 761-762); the expansions (p. 67), the capacities and radiation chapters (pp. 160-205, but for p. 160) and pp. 736-749 were not read at first, the library's text service failing or the session's credit running short; pp. 160, 736-738, 740, 744 and 748 (capacities; respiration and his animal-heat experiments, §§767-769) were read in a follow-up on Dec 23. Baumgartner, Die Naturlehre (Vienna 1824), part 2 (ONB 103BA429, canvas = page + 28): Section II, von der Wärme, §§280-356 (pp. 149-189), read at pp. 149-150, 158-159, 162, 179-181, 183-184 and 186-189 with the table of contents (pp. XIII-XVI); part 1 (ONB 103BA410, canvas = page + 34) for the expansions (p. 132; contents p. XV). Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section III, on heat, chs. XVII-XX (pp. 155-222), read whole from the MDZ text layer, with the images at pp. 156, 191, 196, 216, 217 and 218. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Aerostatics, Sect. I, Of Heat, §§313-335 (pp. 223-242), read whole from the IA text, with the images at pp. 223, 224, 229, 232, 233, 234, 240, 241 and 242; §34 (p. 14) and Pneumatics §§393-396 (pp. 291-292) read for the questions coded. Not covered: the heat of gases and steam (air topic), the steam engine (Playfair §§355-360), the temperature of the globe and climate (globe and meteors topics), Fischer's tables of expansions and melting points beyond the questions coded.",
   "rests_on": {
    "date": "2026-12-18",
    "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Division II (de la chaleur), pp. 53-54, 63-66, 90; sources of heat, flame and animal heat, pp. 712, 715-716, 722, 729; table of contents pp. 754-755, 761-762; ONB 109B27EC, canvas = page + 16"
+   "parts": "Division II (de la chaleur), pp. 53-54, 63-66, 90, 160; sources of heat, flame and animal heat, pp. 712, 715-716, 722, 729; respiration and animal heat, pp. 736-738, 740, 744, 748; table of contents pp. 754-755, 761-762; ONB 109B27EC, canvas = page + 16"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -1266,11 +1266,17 @@
    "answer": "yes",
    "stance": "holds",
    "part": "common",
-   "statement": "The capacities of bodies for heat have a chapter of their own, with the method of mixtures, the method of cooling and the capacity of the gases.",
+   "statement": "The capacities of bodies for heat, or specific heats, are the ratios of the heat needed to raise equal masses of different bodies by the same number of degrees; the absolute quantities of heat in bodies are wholly unknown. A kilogram of water at zero mixed with a kilogram of iron at 11 degrees comes to 1 degree. The chapter gives three methods: mixtures, cooling and the capacity of the gases.",
    "confidence": {
     "level": "asserted"
    },
    "cites": [
+    {
+     "page": "160",
+     "url": "https://viewer.onb.ac.at/109B27EC/176",
+     "read_from": "ocr",
+     "section": "§§142-143"
+    },
     {
      "page": "754",
      "url": "https://viewer.onb.ac.at/109B27EC/770",
@@ -2733,11 +2739,11 @@
    "question": "vital-heat",
    "text": "De",
    "answer": "oxidation",
-   "stance": "leans",
+   "stance": "holds",
    "part": "open",
-   "statement": "Warm-blooded animals keep a nearly constant temperature, unlike inanimate bodies, because they hold within them a cause that reproduces heat; the chapter on the sources of animal heat goes on to the heat given off in the combustion of carbon and hydrogen, to respiration, and to the ratio of the heat due to respiration to all the heat an animal gives off.",
+   "statement": "Warm-blooded animals keep a nearly constant temperature because they hold within them a cause that reproduces heat. In his own calorimeter experiments the heat from forming carbonic acid and water in respiration comes to roughly three-quarters to nine-tenths of the animal's heat, and he concludes that respiration is the principal cause of animal heat, the small remainder perhaps from assimilation, the motion of the blood and friction; the oxygen that disappears beyond what makes carbonic acid is generally thought to burn the hydrogen of the blood.",
    "confidence": {
-    "level": "probable"
+    "level": "asserted"
    },
    "cites": [
     {
@@ -2747,10 +2753,16 @@
      "section": "§766"
     },
     {
-     "page": "762",
-     "url": "https://viewer.onb.ac.at/109B27EC/778",
+     "page": "740",
+     "url": "https://viewer.onb.ac.at/109B27EC/756",
      "read_from": "ocr",
-     "section": "Table des matières"
+     "section": "§769"
+    },
+    {
+     "page": "748",
+     "url": "https://viewer.onb.ac.at/109B27EC/764",
+     "read_from": "ocr",
+     "section": "§769"
     }
    ]
   },
