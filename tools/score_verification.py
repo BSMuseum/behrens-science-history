@@ -29,11 +29,17 @@ What it reports, with Wilson 95% intervals:
   (where Claude's errors may be shared, or the other model is wrong: to adjudicate); the
   blind Claude disagrees alone; the original stands alone (the original is probably wrong).
   With adjudication.json, how many of the adjudicated cases had the original wrong.
+- Rulings (visible-adjudication.json, written by the reconcile session): how many of the
+  verifier's corrections the page upholds, the rate of real errors after those rulings,
+  whether each planted error of sense was recognised, and what the rereading of a seeded
+  sample of confirmed claims found (errors the verifier passed). The scorer prints that
+  sample. Planted errors of sense are reported apart from the mechanical ones; without a
+  ruling, a correction logged on the planted field counts as caught.
 - Two visible verifiers: the capture-recapture (Chapman) estimate of real errors in the
   claims both checked, which assumes the two find errors independently; and, for each
   verifier, errors found divided by its planted-error recall.
 """
-import argparse, datetime, glob, hashlib, json, math, os, sys
+import argparse, datetime, glob, hashlib, json, math, os, random, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TYPES = {"quote-transcription", "translation", "statement", "stance", "answer", "question", "confidence",
@@ -168,6 +174,38 @@ def check_log(L, M, errs):
             errs.append(f"log-{lab}: missing claim needs question and text")
 
 
+RULINGS = {"upheld", "upheld in part", "rejected"}
+
+
+def rulings(rdir):
+    p = os.path.join(rdir, "visible-adjudication.json")
+    return json.load(open(p)) if os.path.exists(p) else None
+
+
+def reread_sample(M, confirmed):
+    """A seeded tenth (at least 5) of the claims a verifier confirmed, for the reconcile session to reread."""
+    ids = sorted(confirmed)
+    return sorted(random.Random(M["sample"]["seed"] + "-reread").sample(ids, min(len(ids), max(5, round(0.1 * len(ids))))))
+
+
+def adjudicated(V, rows, plants, M):
+    """The verifier's corrections after the reconcile session's rulings."""
+    chk = {c: r for c, r in rows.items() if c not in plants and r["verdict"] != "cannot_check"}
+    corrected = {c for c, r in chk.items() if r.get("changes")}
+    rule = {r["claim"]: r["ruling"] for r in V.get("rulings", [])}
+    up = {c for c in corrected if rule.get(c, "").startswith("upheld")}
+    out = {"corrected": len(corrected), "upheld": sum(rule.get(c) == "upheld" for c in corrected),
+           "upheld_in_part": sum(rule.get(c) == "upheld in part" for c in corrected),
+           "rejected": sum(rule.get(c) == "rejected" for c in corrected),
+           "no_ruling": sorted(corrected - set(rule)),
+           "claims_with_real_error": rate(len(up), len(chk))}
+    rr = V.get("rereads", [])
+    want = reread_sample(M, set(chk) - corrected)
+    out["rereads"] = {"sample": want, "done": len(rr), "errors_missed": rate(sum(bool(r["error"]) for r in rr), len(rr)),
+                      "not_done": sorted(set(want) - {r["claim"] for r in rr})}
+    return out
+
+
 def load(entry, run, key_path):
     rdir = os.path.join(ROOT, "verification", entry, run)
     M = json.load(open(os.path.join(rdir, "manifest.json")))
@@ -197,6 +235,15 @@ def score(entry, run, key_path, writer_family):
         return 1
     cpath = os.path.join(ROOT, "claims", entry + ".json")
     C = json.load(open(cpath))
+    if (C["entry"].get("verification") or {}).get("run") == run:
+        print("ERROR the corrections of this run are already applied; score.json compares with the original claims and is not rewritten")
+        return 1
+    V = rulings(rdir)
+    if V:
+        bad = [r["claim"] for r in V.get("rulings", []) if r.get("ruling") not in RULINGS]
+        if bad:
+            print("ERROR visible-adjudication.json: bad ruling on", ", ".join(bad))
+            return 1
     if hashlib.sha256(open(cpath, "rb").read()).hexdigest() != M["claims_sha256"]:
         print("NOTICE claims file has changed since setup; blind codings are compared with the current file")
     orig = {c["id"]: c for c in C["claims"]}
@@ -215,23 +262,29 @@ def score(entry, run, key_path, writer_family):
         if "visible" in v["arms"]:
             rows = {r["claim"]: r for r in L["checked"] if r["mode"] == "visible"}
             caught = touched = restored = 0
+            sense_rule = {x["claim"]: x["caught"] for x in (V or {}).get("planted_sense", [])} if (V or {}).get("verifier", "b") == lab else {}
+            def is_caught(cid, p):
+                if p["kind"] == "sense" and cid in sense_rule:
+                    return bool(sense_rule[cid])
+                return any(ch["field"] == p["field"] for ch in rows.get(cid, {}).get("changes", []))
+            mech = {c: p for c, p in plants.items() if p["kind"] != "sense"}
             for cid, p in plants.items():
                 r = rows.get(cid, {})
                 chs = r.get("changes", [])
                 if chs:
                     touched += 1
                 hit = [ch for ch in chs if ch["field"] == p["field"]]
-                if hit:
-                    caught += 1
+                caught += is_caught(cid, p)
+                if hit and p["kind"] != "sense":
                     if any(canon(ch.get("to")) == canon(p["original"]) for ch in hit):
                         restored += 1
             res["planted"] = {"caught": rate(caught, len(plants)), "touched": rate(touched, len(plants)),
-                              "restored": rate(restored, len(plants)),
+                              "restored": rate(restored, len(mech)),
                               "by_kind": {}}
             for p in plants.values():
                 d = res["planted"]["by_kind"].setdefault(p["kind"], {"planted": 0, "caught": 0})
                 d["planted"] += 1
-                d["caught"] += any(ch["field"] == p["field"] for ch in rows.get(p["claim"], {}).get("changes", []))
+                d["caught"] += bool(is_caught(p["claim"], p))
             strata = {}
             found = set()
             by_type = {}
@@ -257,6 +310,10 @@ def score(entry, run, key_path, writer_family):
             rc = res["planted"]["caught"]["rate"]
             res["real"]["errors_found"] = len(found)
             res["real"]["errors_estimated_from_recall"] = round(len(found) / rc, 1) if rc else None
+            if V and V.get("verifier", "b") == lab:
+                res["adjudicated"] = adjudicated(V, rows, plants, M)
+            else:
+                res["reread_sample"] = reread_sample(M, {c for c, r in rows.items() if c not in plants and r["verdict"] == "confirmed"})
             natural[lab] = (found, {c for c, r in rows.items() if c not in plants and r["verdict"] != "cannot_check"})
         out["verifiers"][lab] = res
 
@@ -321,10 +378,23 @@ def score(entry, run, key_path, writer_family):
         if "planted" in r:
             pc = r["planted"]["caught"]
             line += f": planted caught {pc['k']}/{pc['n']}"
+            sp = r["planted"]["by_kind"].get("sense")
+            if sp:
+                line += f" (of sense {sp['caught']}/{sp['planted']})"
             for s in ("quoted", "other"):
                 x = r["real"]["strata"][s]["any"]
                 line += f"; {s} with errors {x['k']}/{x['n']}"
         print(line)
+        if "adjudicated" in r:
+            x = r["adjudicated"]; e = x["claims_with_real_error"]; m = x["rereads"]["errors_missed"]
+            print(f"  after rulings: {x['upheld']} upheld, {x['upheld_in_part']} in part, {x['rejected']} rejected; "
+                  f"claims with a real error {e['k']}/{e['n']}; rereads of confirmed claims with a missed error {m['k']}/{m['n']}")
+            if x["no_ruling"]:
+                print("  NO RULING yet:", ", ".join(x["no_ruling"]))
+            if x["rereads"]["not_done"]:
+                print("  REREAD still to do:", ", ".join(x["rereads"]["not_done"]))
+        elif "reread_sample" in r:
+            print("  confirmed claims to reread:", ", ".join(r["reread_sample"]))
     for lab, r in out["blind"].items():
         x = r["agree_with_original"]
         print(f"blind {lab} ({r['family']}): agrees with original {x['k']}/{x['n']}")
@@ -347,6 +417,10 @@ def apply(entry, run, label, by):
     C = json.load(open(cpath))
     byid = {c["id"]: c for c in C["claims"]}
     applied, skipped, by_hand = 0, [], []
+    V = rulings(rdir)
+    rule = {r["claim"]: r["ruling"] for r in V.get("rulings", [])} if V and V.get("verifier", "b") == label else None
+    if rule is None and L["verifier"]["family"] != "anthropic":
+        sys.exit("write visible-adjudication.json first: this verifier's corrections are applied only as ruled")
     rows = [r for r in L["checked"] if r["mode"] == "visible"] + L.get("outside_sample", [])
     for r in rows:
         for ch in r.get("changes", []):
@@ -355,6 +429,9 @@ def apply(entry, run, label, by):
                 continue
             if cid in planted_claims:
                 by_hand.append(f"{cid} {ch['field']}: change on a planted claim, check by hand")
+                continue
+            if rule is not None and rule.get(cid) != "upheld":
+                (skipped if rule.get(cid) == "rejected" else by_hand).append(f"{cid} {ch['field']}: {rule.get(cid, 'no ruling')}")
                 continue
             if "to" not in ch:
                 by_hand.append(f"{cid} {ch['field']}: no 'to' value")

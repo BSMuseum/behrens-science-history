@@ -1,0 +1,467 @@
+{
+ "entry": "1825-elements",
+ "made": {
+  "date": "2026-12-20",
+  "by": "Claude Opus 5.5"
+ },
+ "read_before": [
+  "CONTRIBUTING.md (claiming, predictions)",
+  "data/questions.json",
+  "data/snapshots.json (1825 block)",
+  "proposals/1875-elements.json and claims/1875-elements.json (question ids and codes)",
+  "claims/1825-body.json, 1825-earth.json, 1825-water.json (Fischer and Playfair rows on these questions)",
+  "predictions/1825-earth.json (format)"
+ ],
+ "texts": {
+  "De": "Despretz, Traité élémentaire de physique (Paris 1825)",
+  "F": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27)",
+  "Ba": "Baumgartner, Die Naturlehre (Vienna 1824)",
+  "P": "Playfair, Outlines of Natural Philosophy, 3rd ed. vol. 1 (Edinburgh 1819), 2nd ed. vol. 2 (1816)"
+ },
+ "note": "Predictions are made for all four regional physics courses, although only Fischer and Playfair are read now. The plan puts Despretz's and Fischer's cells for this topic in the regions' chemistry texts (clause 14d); these predictions are for the physics courses.",
+ "predictions": [
+  {
+   "question": "element-definition",
+   "text": "De",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.85,
+   "why": "Lavoisier's definition, standard in French and Austrian courses by 1825"
+  },
+  {
+   "question": "matter-principles",
+   "text": "De",
+   "stance": "holds",
+   "answer": "chemical-elements",
+   "p": 0.7,
+   "why": "the simple bodies of chemistry as what bodies are made of"
+  },
+  {
+   "question": "combination-cause",
+   "text": "De",
+   "stance": "holds",
+   "answer": "affinity",
+   "p": 0.8,
+   "why": "chemical attraction or affinity is the period's standard cause"
+  },
+  {
+   "question": "combining-proportions",
+   "text": "De",
+   "stance": "holds",
+   "answer": "fixed-and-multiple",
+   "p": 0.5,
+   "why": "Dalton, Berzelius and Gay-Lussac known by 1825, but a physics course may skip it"
+  },
+  {
+   "question": "water-composition",
+   "text": "De",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.9,
+   "why": "standard since Lavoisier"
+  },
+  {
+   "question": "four-elements",
+   "text": "De",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.45,
+   "why": "may mention the old elements only to dismiss them"
+  },
+  {
+   "question": "gold-making",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "alchemy dropped"
+  },
+  {
+   "question": "combining-capacity",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "valence is a post-1850 idea"
+  },
+  {
+   "question": "element-definition",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.85,
+   "why": "Lavoisier's definition, standard in French and Austrian courses by 1825"
+  },
+  {
+   "question": "matter-principles",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "chemical-elements",
+   "p": 0.7,
+   "why": "the simple bodies of chemistry as what bodies are made of"
+  },
+  {
+   "question": "combination-cause",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "affinity",
+   "p": 0.8,
+   "why": "chemical attraction or affinity is the period's standard cause"
+  },
+  {
+   "question": "combining-proportions",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "fixed-and-multiple",
+   "p": 0.5,
+   "why": "Dalton, Berzelius and Gay-Lussac known by 1825, but a physics course may skip it"
+  },
+  {
+   "question": "water-composition",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.9,
+   "why": "standard since Lavoisier"
+  },
+  {
+   "question": "four-elements",
+   "text": "Ba",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.45,
+   "why": "may mention the old elements only to dismiss them"
+  },
+  {
+   "question": "gold-making",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "alchemy dropped"
+  },
+  {
+   "question": "combining-capacity",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "valence is a post-1850 idea"
+  },
+  {
+   "question": "atoms-established",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "hypothesis",
+   "p": 0.6,
+   "why": "Austrian dynamist leanings; atoms as a hypothesis"
+  },
+  {
+   "question": "atoms-established",
+   "text": "De",
+   "stance": "holds",
+   "answer": "hypothesis",
+   "p": 0.55,
+   "why": "French physics courses present molecules as an assumption"
+  },
+  {
+   "question": "combining-weights-atomic",
+   "text": "De",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "left to chemistry"
+  },
+  {
+   "question": "combining-weights-atomic",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "left to chemistry"
+  },
+  {
+   "question": "element-definition",
+   "text": "F",
+   "stance": "holds",
+   "answer": "simple-first-body",
+   "p": 0.9,
+   "why": "already coded in 1825-earth-001"
+  },
+  {
+   "question": "matter-principles",
+   "text": "F",
+   "stance": "holds",
+   "answer": "chemical-elements",
+   "p": 0.9,
+   "why": "already coded in 1825-body-065"
+  },
+  {
+   "question": "atoms-established",
+   "text": "F",
+   "stance": "holds",
+   "answer": "hypothesis",
+   "p": 0.85,
+   "why": "1825-body-021: atoms not needed for crystallization"
+  },
+  {
+   "question": "elements-decomposable",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "1825-earth-005"
+  },
+  {
+   "question": "water-composition",
+   "text": "F",
+   "stance": "holds",
+   "answer": "hydrogen-and-oxygen",
+   "p": 0.9,
+   "why": "1825-water-033"
+  },
+  {
+   "question": "matter-conserved",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "1825-body-033"
+  },
+  {
+   "question": "four-elements",
+   "text": "F",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.9,
+   "why": "1825-body-037"
+  },
+  {
+   "question": "chemistry-use",
+   "text": "F",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "1825-earth-057"
+  },
+  {
+   "question": "divisibility",
+   "text": "F",
+   "stance": "holds",
+   "answer": "not-for-physics",
+   "p": 0.85,
+   "why": "1825-body-057"
+  },
+  {
+   "question": "combination-cause",
+   "text": "F",
+   "stance": "holds",
+   "answer": "affinity",
+   "p": 0.75,
+   "why": "a mechanical Naturlehre should name chemical attraction among the attractions"
+  },
+  {
+   "question": "combining-proportions",
+   "text": "F",
+   "stance": "holds",
+   "answer": "fixed-and-multiple",
+   "p": 0.4,
+   "why": "may mention definite proportions where he treats affinity; may also leave it to chemistry"
+  },
+  {
+   "question": "combining-weights-atomic",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "dynamist leaning; atomic weights left to chemistry"
+  },
+  {
+   "question": "gas-volumes",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "Avogadro unknown in German physics courses of the 1820s"
+  },
+  {
+   "question": "combining-capacity",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.97,
+   "why": "valence after 1850"
+  },
+  {
+   "question": "elements-distinguished",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.65,
+   "why": "no account of what makes elements differ"
+  },
+  {
+   "question": "mixture-nature",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "the scholastic question not raised; chemical union described as combination"
+  },
+  {
+   "question": "elements-in-mixt",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "scholastic question gone"
+  },
+  {
+   "question": "chemical-principles",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "Paracelsian principles gone"
+  },
+  {
+   "question": "element-change",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "1825-earth-073"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "1825-earth searched Gold, Alchemie"
+  },
+  {
+   "question": "gold-making",
+   "text": "F",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "1825-earth-069"
+  },
+  {
+   "question": "element-definition",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "1825-earth-002: Playfair's elements are corpuscles"
+  },
+  {
+   "question": "matter-principles",
+   "text": "P",
+   "stance": "leans",
+   "answer": "atoms",
+   "p": 0.85,
+   "why": "1825-body-066"
+  },
+  {
+   "question": "atoms-established",
+   "text": "P",
+   "stance": "holds",
+   "answer": "hypothesis",
+   "p": 0.85,
+   "why": "1825-body-022"
+  },
+  {
+   "question": "divisibility",
+   "text": "P",
+   "stance": "holds",
+   "answer": "without-end",
+   "p": 0.85,
+   "why": "1825-body-058"
+  },
+  {
+   "question": "combination-cause",
+   "text": "P",
+   "stance": "holds",
+   "answer": "affinity",
+   "p": 0.5,
+   "why": "may name chemical affinity among the attractions at small distances, then leave it to chemistry"
+  },
+  {
+   "question": "combining-proportions",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "no chemistry in the Outlines"
+  },
+  {
+   "question": "combining-weights-atomic",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "no chemistry"
+  },
+  {
+   "question": "water-composition",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "1825-water-034"
+  },
+  {
+   "question": "matter-conserved",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "1825-body-034"
+  },
+  {
+   "question": "four-elements",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "1825-body-038"
+  },
+  {
+   "question": "chemistry-use",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "1825-earth-058"
+  },
+  {
+   "question": "elements-decomposable",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "1825-earth-006"
+  },
+  {
+   "question": "gas-volumes",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "no chemistry"
+  },
+  {
+   "question": "gold-making",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "alchemy dropped"
+  },
+  {
+   "question": "element-change",
+   "text": "P",
+   "stance": "not_taken_up",
+   "p": 0.9,
+   "why": "no chemistry"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Fischer has a passage on chemical attraction (Verwandtschaft) as distinct from cohesion",
+   "p": 0.7
+  },
+  {
+   "text": "Fischer names Berzelius or Dalton",
+   "p": 0.35
+  },
+  {
+   "text": "Playfair names chemical affinity only to assign it to chemistry",
+   "p": 0.55
+  },
+  {
+   "text": "Neither text names Avogadro or Ampère's hypothesis on gas volumes",
+   "p": 0.9
+  },
+  {
+   "text": "Neither text has a section of its own on the chemical elements",
+   "p": 0.6
+  }
+ ]
+}

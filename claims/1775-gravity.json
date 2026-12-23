@@ -17,9 +17,12 @@
    "from": "the published entry; no new reading"
   },
   "verification": {
-   "status": "unverified",
-   "by": null,
-   "date": null
+   "status": "checked",
+   "by": "GPT-6",
+   "date": "2026-12-23",
+   "run": "2026-12-23-97d2",
+   "record": "verification/1775-gravity/2026-12-23-97d2/score.json",
+   "applied_by": "Claude Opus 5.6, reconcile session 2026-12-23; corrections adjudicated one by one, see visible-adjudication.json"
   },
   "rests_on": {
    "date": "2026-11-25",
@@ -601,7 +604,7 @@
    ],
    "cites": [
     {
-     "page": "299",
+     "page": "299-300",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10130800?page=321",
      "read_from": "unknown"
     }
@@ -726,10 +729,10 @@
    "id": "1775-gravity-026",
    "question": "fall-cause",
    "text": "N",
-   "answer": "natural-place",
+   "answer": "own-form",
    "stance": "rejects",
    "part": "dispute",
-   "statement": "To say with Aristotle that falling bodies obey a principle that makes them fall is to say nothing.",
+   "statement": "To say with Aristotle that falling bodies obey a principle that makes them fall is to say nothing that could enlighten the mind.",
    "confidence": {
     "level": "asserted"
    },
@@ -756,7 +759,7 @@
    "answer": "attraction",
    "stance": "rejects",
    "part": "dispute",
-   "statement": "To take weight with Newton as the consequence of a general gravitation is to abandon the cause for the effect; to make it, with most Newtonians, a reciprocal attraction given by God's will brings into physics a novelty Newton did not want imputed to him; to make it an inherent quality with no cause but the Creator's will cuts short all difficulties.",
+   "statement": "To take weight with Newton as the consequence of a general gravitation is to abandon the cause for the effect; to make it, with most Newtonians, a reciprocal attraction given by God's will brings into physics a novelty Newton did not want imputed to him, if his own words are to be believed; to make it an inherent quality with no cause but the Creator's will cuts short all difficulties.",
    "confidence": {
     "level": "asserted"
    },
@@ -904,9 +907,9 @@
    "question": "fall-cause",
    "text": "E",
    "answer": "attraction",
-   "stance": "holds",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "All matter may have a power of attracting other matter even at a distance, and the earth's attractive force may be the cause of gravity; Erxleben is not afraid to grant this hypothesis some probability.",
+   "statement": "Erxleben asks whether all matter may not attract other matter even at a distance, and whether this attractive force of the earth is the cause of gravity; he is not afraid to grant some probability to the hypothesis that matter has such a force.",
    "confidence": {
     "level": "probable",
     "printed": "einige Wahrscheinlichkeit",
@@ -1004,7 +1007,7 @@
    "answer": "subtle-matter",
    "stance": "rejects",
    "part": "dispute",
-   "statement": "The Cartesians take refuge in subtle matter as in a sacred anchor; their systems, now almost antiquated, fall into three classes (straight streams or pressure, an elastic oscillating matter, vortices), and each is refuted, with Newton's elastic medium of Query 21 and Bertier's revived vortices.",
+   "statement": "The Cartesians take refuge in subtle matter as in a sacred anchor; their systems, now almost antiquated, fall into three classes (straight streams or pressure, an elastic oscillating matter, vortices), and each is refuted. The same arguments tell against the elastic medium that some have drawn from Newton's Query 21; Bertier's revived vortices are described and their examination put off.",
    "confidence": {
     "level": "asserted"
    },
@@ -1018,13 +1021,13 @@
     {
      "name": "Isaac Newton",
      "dates": "1642-1727",
-     "role": "opposed",
+     "role": "reported",
      "note": "Opticks, Query 21"
     },
     {
      "name": "Joseph-Étienne Bertier",
      "dates": "1702-1783",
-     "role": "opposed"
+     "role": "reported"
     }
    ],
    "cites": [
@@ -1107,10 +1110,10 @@
    "id": "1775-gravity-036",
    "question": "fall-cause",
    "text": "B",
-   "answer": "natural-place",
+   "answer": "own-form",
    "stance": "rejects",
    "part": "dispute",
-   "statement": "Biwald refutes the inborn striving of the Peripatetics.",
+   "statement": "Biwald rejects the inborn striving toward the earth's centre that the Peripatetics gave to bodies: what it is cannot be explained.",
    "confidence": {
     "level": "asserted"
    },
@@ -1421,9 +1424,9 @@
    "question": "action-at-distance",
    "text": "E",
    "answer": "yes",
-   "stance": "holds",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Matter probably has a power of attracting other matter even at a distance.",
+   "statement": "Erxleben asks whether all matter may not attract other matter even at a distance, and grants the hypothesis of an attractive force some probability.",
    "confidence": {
     "level": "probable",
     "printed": "einige Wahrscheinlichkeit",
@@ -1870,7 +1873,7 @@
    "id": "1775-gravity-059",
    "question": "fall-cause",
    "text": "EB",
-   "stance": "declines",
+   "stance": "holds",
    "part": "open",
    "statement": "The cause of gravity is among the things that must and ever will elude our researches.",
    "cites": [
@@ -1899,7 +1902,12 @@
      "detail": "since Bacon all knowledge comes from experiment; seeking the cause of gravity is conjecture (entry Aether)",
      "basis": "entry"
     }
-   ]
+   ],
+   "answer": "unknown",
+   "confidence": {
+    "level": "certain",
+    "printed": "must, and ever will, elude our researches"
+   }
   },
   {
    "id": "1775-gravity-060",
@@ -1907,9 +1915,11 @@
    "text": "E",
    "stance": "reports",
    "part": "open",
-   "statement": "No explanation of gravity is more mysterious than Colden's, translated with notes by Kästner in 1748.",
+   "statement": "There is probably no explanation of gravity more mysterious than Colden's, translated with notes by Kästner in 1748.",
    "confidence": {
-    "level": "none"
+    "level": "probable",
+    "printed": "wohl",
+    "translation": "probably"
    },
    "persons": [
     {
@@ -1934,7 +1944,7 @@
     "lang": "de",
     "orig": null,
     "from_image": true,
-    "tr": "No explanation of gravity is more mysterious",
+    "tr": "There is probably no explanation of gravity more mysterious",
     "note": "German original not reproduced in the entry"
    }
   },
@@ -2400,7 +2410,7 @@
    "answer": "law-from-phenomena",
    "stance": "holds",
    "part": "why",
-   "statement": "Newton insisted that it was high time to banish vague conjectures and hypotheses from natural philosophy and to bring it under entire subjection to experiments and geometry; Ferguson assigns gravitation no cause.",
+   "statement": "Newton insisted that it was high time to banish vague conjectures and hypotheses from natural philosophy and to bring it under entire subjection to experiments and geometry.",
    "confidence": {
     "level": "asserted"
    },

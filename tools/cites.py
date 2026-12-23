@@ -179,3 +179,20 @@ def GT(page, rf="unknown", section=None):  # Goudin t. 2, Bologna 1686
     c = {"vol": "2", "page": str(page), "url": f"{IA}bub_gb_D2e2JGtx1rwC/page/n{n}/mode/1up", "read_from": rf}
     if section: c["section"] = section
     return c
+
+# c. 1725 texts. Offsets read from the printed running heads on the page images, 2026-12-20 (every leaf in the
+# ranges below was fetched and its page number read). The first 1725 entries (place-void-time, motion) had used
+# + 26 and + 42, one leaf late throughout. Pages outside the checked ranges raise rather than guess.
+
+# Pourchot, Institutiones philosophicae, 4th ed., Lyon 1733 (IA b30408064): /page/n = page + 25 (pp. 250-310).
+POURCHOT = [(250, 310, 25)]
+def PO(page, rf="unknown", section=None):
+    n = _ranged("PO", _first(page), POURCHOT)
+    return _cite(page, f"{IA}b30408064/page/n{n}/mode/1up", rf, section)
+
+# Rohault, System of Natural Philosophy, trans. John Clarke, with Samuel Clarke's notes, London 1723, vol. 1
+# (IA b30535529_0001): /page/n = page + 41 (pp. 27-97).
+ROHAULT_CLARKE1 = [(27, 97, 41)]
+def RC(page, rf="unknown", section=None):
+    n = _ranged("RC", _first(page), ROHAULT_CLARKE1)
+    return _cite(page, f"{IA}b30535529_0001/page/n{n}/mode/1up", rf, section)

@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), vol. 1 Section II, chapter XVI, 'Von vibrirenden Bewegungen, und dem dadurch entstehenden Schalle; oder erste Gründe der Akustik', §§1-19 (pp. 130-154), read whole in the MDZ OCR (bsb10707521, canvas = page + 40); the whole volume's OCR searched for Schall, Klang and Ton (other hits are passing). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819), Pneumatics sect. II, 'Air as the vehicle of sound', §§377-392 (pp. 281-291), read whole in the IA OCR (outlinesofnatura01playrich, /page/n = page + 13). Read in the OCR.",
+  "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), vol. 1 Section II, chapter XVI, 'Von vibrirenden Bewegungen, und dem dadurch entstehenden Schalle; oder erste Gründe der Akustik', §§1-19 (pp. 130-154), read whole in the MDZ OCR (bsb10707521, canvas = page + 40); the whole volume's OCR searched for Schall, Klang and Ton (other hits are passing). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819), Pneumatics sect. II, 'Air as the vehicle of sound', §§377-392 (pp. 281-291), read whole in the IA OCR (outlinesofnatura01playrich, /page/n = page + 13). Read in the OCR. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16), Acoustique §§529-545: pp. 634-643 (p. 641 on a second try, Dec 23), 646-649 and 664-667 read in the ONB OCR, with the contents pp. 760-761; the library's text searched for consonance and gamme. Baumgartner, Die Naturlehre (Vienna 1824), Part 1 (ONB 103BA410, canvas = page + 34), dynamics ch. 4, Akustik §§381-444: pp. 218-223 and 243-250 (not 247) read in the ONB OCR, with the contents pp. XXV-XXVII; the library's text searched for Akustik, Laplace, Newton and luftleeren. Despretz and Baumgartner added 2026-12-23.",
   "rests_on": {
    "date": "2026-12-19",
    "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "Acoustique, §§529-545 (pp. 634-667): §§529-535 (pp. 634-643), the scale and harmonics §§536-538 (pp. 646-649), reeds and the ear §§543-545 (pp. 664-667); pp. 644-645 and 650-663 not read; contents pp. 760-761; ONB 109B27EC, canvas = page + 16"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -43,7 +43,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part 1, dynamics ch. 4, Akustik, §§381-444 (pp. 218-252): §§381-388 (pp. 218-223) and §§426-440 (pp. 243-250, not p. 247); §§389-425 and 441-444 seen only in the contents pp. XXV-XXVII; ONB 103BA410, canvas = page + 34"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -51,6 +51,24 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "Near the end of the course, after optics and the heliostat and before capillary tubes and meteorology: a short acoustics that, Despretz says, could be treated in full only by the highest analysis, as a physico-mathematical science",
+   "cites": [
+    {
+     "page": "634",
+     "url": "https://viewer.onb.ac.at/109B27EC/650",
+     "read_from": "ocr",
+     "section": "§529"
+    },
+    {
+     "page": "760",
+     "url": "https://viewer.onb.ac.at/109B27EC/776",
+     "read_from": "ocr",
+     "section": "contents"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "A chapter of its own in the section on solid bodies, after impact, because all that is known of how sound arises was learned from sounding solids; Fischer says the usual place is with the air",
@@ -61,6 +79,26 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=170",
      "read_from": "ocr",
      "section": "XVI.1"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "In Part 1, mechanics, as the fourth chapter of the dynamics, the laws of motions accompanied by sound, after the motion of liquids and of expansible bodies",
+   "cites": [
+    {
+     "page": "218",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/252",
+     "read_from": "ocr",
+     "section": "ch. 4"
+    },
+    {
+     "page": "XXV",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/31",
+     "read_from": "ocr",
+     "section": "contents"
     }
    ]
   },
@@ -153,17 +191,56 @@
    "id": "1825-sound-003",
    "question": "sound-nature",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "motion",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Sound is the result of certain vibratory motions produced in sounding bodies; the vibrations are passed to the air and from the air to the ear. The most distinct sounds come from bodies elastic enough to vibrate: a ball of wet clay, without elasticity, gives only the noise of the air squeezed between it and the hammer, a copper ball more. A glass bell set ringing between two iron points strikes them in turn, each ring of it taking an oval figure and returning.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "634",
+     "url": "https://viewer.onb.ac.at/109B27EC/650",
+     "read_from": "ocr",
+     "section": "§529"
+    },
+    {
+     "page": "635",
+     "url": "https://viewer.onb.ac.at/109B27EC/651",
+     "read_from": "ocr",
+     "section": "§529"
+    }
+   ]
   },
   {
    "id": "1825-sound-004",
    "question": "sound-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "motion",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "A long elastic rod clamped in a vice and bowed or struck swings visibly; shortened, it vibrates too fast to see, and at last its vibrations are accompanied by a sound that lasts as long as they do and stops when a soft body damps them. The same holds for strings, bells and all sounding bodies, so one may assert 'with full right' that the sensation of sound is produced by sufficiently rapid vibrations of bodies and that sound, objectively, consists in such vibrations. Bodies vibrate because of their elasticity, which is why the more elastic sound more.",
+   "confidence": {
+    "level": "certain",
+    "printed": "mit vollem Rechte"
+   },
+   "cites": [
+    {
+     "page": "218",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/252",
+     "read_from": "ocr",
+     "section": "§381"
+    },
+    {
+     "page": "219",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/253",
+     "read_from": "ocr",
+     "section": "§§381-382"
+    }
+   ]
   },
   {
    "id": "1825-sound-005",
@@ -194,8 +271,7 @@
    ],
    "rests_on": [
     {
-     "question": "air-nature",
-     "answer": "heavy-elastic-fluid",
+     "claim": "1825-air-001",
      "kind": "premise",
      "detail": "the propagation is derived from the air's expansive force, which strives to restore any compression by spreading on all sides",
      "basis": "page"
@@ -243,17 +319,77 @@
    "id": "1825-sound-007",
    "question": "sound-propagation",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "carried",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "It is 'generally believed' that sound spreads through the air in concentric vibrations like the rings on a pond when a stone is thrown in, weakening as they move from the sounding body until too faint to affect the nerve of hearing. Each undulation is alternately condensed and dilated; in a cylindrical pipe sound does not weaken, so a whisper at one end is heard far off, while in open air the shaken molecules lie on a growing sphere and the intensity falls as the inverse square of the distance. In a column of air a vibrating plate pushes and compresses the layer next to it and, on its return, leaves room for it to expand; each layer acts in turn on the next, and the sound wave is the whole of the undulations passed to the layers of air, its length nearly the space the sound covers during one excursion of the sounding body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "635",
+     "url": "https://viewer.onb.ac.at/109B27EC/651",
+     "read_from": "ocr",
+     "section": "§529"
+    },
+    {
+     "page": "641",
+     "url": "https://viewer.onb.ac.at/109B27EC/657",
+     "read_from": "ocr",
+     "section": "§534"
+    },
+    {
+     "page": "642",
+     "url": "https://viewer.onb.ac.at/109B27EC/658",
+     "read_from": "ocr",
+     "section": "§534"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-003",
+     "kind": "premise",
+     "detail": "what spreads is the vibration of the sounding body passed to the air",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-008",
    "question": "sound-propagation",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "carried",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "A sounding body passes its vibration to a body touching it, and so sound excited far away is carried to the ear, usually by the air but also by solids, liquids and vapours. The body's excursions make a wave of condensed air followed by a wave of rarefied air, and so on; what happens in a cylinder of air happens in the air all round the body, except that the waves weaken as they spread. The air is thrown into longitudinal vibrations as if it were itself the sounding body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "220",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/254",
+     "read_from": "ocr",
+     "section": "§384"
+    },
+    {
+     "page": "243",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/277",
+     "read_from": "ocr",
+     "section": "§§426-428"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-004",
+     "kind": "premise",
+     "detail": "the vibration of the sounding body is what is passed on",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-009",
@@ -336,8 +472,7 @@
    ],
    "rests_on": [
     {
-     "question": "air-nature",
-     "answer": "heavy-elastic-fluid",
+     "claim": "1825-air-002",
      "kind": "premise",
      "detail": "the speed is reckoned from the height of a homogeneous atmosphere of the air's weight and elasticity at the surface",
      "basis": "page"
@@ -348,17 +483,61 @@
    "id": "1825-sound-011",
    "question": "sound-time",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "yes",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The speed of sound is constant: it covers spaces proportional to the times. First put at 1038 feet a second, it was measured again by the Academy in 1738 between Montlhéry and Montmartre, timing the report of a gun against its flash, and found to be 337.18 m a second; an Academy commission measured it again on the night of 21 June 1822 at 16 degrees, with reciprocal guns to cancel the wind, and found little difference (Arago's report). The speed gives the distance of a besieged town or a fort from the seconds between flash and report.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "636",
+     "url": "https://viewer.onb.ac.at/109B27EC/652",
+     "read_from": "ocr",
+     "section": "§531"
+    },
+    {
+     "page": "637",
+     "url": "https://viewer.onb.ac.at/109B27EC/653",
+     "read_from": "ocr",
+     "section": "§531"
+    },
+    {
+     "page": "639",
+     "url": "https://viewer.onb.ac.at/109B27EC/655",
+     "read_from": "ocr",
+     "section": "§531"
+    }
+   ]
   },
   {
    "id": "1825-sound-012",
    "question": "sound-time",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "yes",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Cannon fired at night, timed from the flash to the report, measure the passage of sound. The experiments of 1738 (Cassini, Maraldi, La Caille), Benzenberg in 1809 and Arago, Humboldt, Mathieu and Prony in 1822 showed the propagation uniform, twice the distance in twice the time, and quickened by warmth, about 2 feet for each degree Réaumur; in 1822, with reciprocal cannon 9549.6 toises apart, sound took 46.6 seconds at 17.6 C, 169 toises a second at 0 C (173.7 Vienna Klafter).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "244",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/278",
+     "read_from": "ocr",
+     "section": "§§429-430"
+    },
+    {
+     "page": "245",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/279",
+     "read_from": "ocr",
+     "section": "§430"
+    }
+   ]
   },
   {
    "id": "1825-sound-013",
@@ -450,17 +629,55 @@
    "id": "1825-sound-015",
    "question": "pitch-cause",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "vibration-speed",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The faster the vibrations, the higher (more acute) the sound. Of the three qualities of a musical sound, intensity depends on the width of the vibrations and the tone, by which a sound is graver or more acute, on the number of vibrations made in a given time; a thin steel blade fixed at one end, shortened until its vibrations can no longer be counted, shows it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "634",
+     "url": "https://viewer.onb.ac.at/109B27EC/650",
+     "read_from": "ocr",
+     "section": "§529"
+    },
+    {
+     "page": "640",
+     "url": "https://viewer.onb.ac.at/109B27EC/656",
+     "read_from": "ocr",
+     "section": "§§532-533"
+    }
+   ]
   },
   {
    "id": "1825-sound-016",
    "question": "pitch-cause",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "vibration-speed",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Which of two tones is higher is, subjectively, a matter of sensation that admits no explanation; objectively, a body gives the higher tone the more vibrations it makes in the same time, as a monochord shows: the shorter the string, the higher. The number of a string's vibrations goes as the square root of the stretching weight over the thickness, length and density, which is why string instruments go flat in warmth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "221",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/255",
+     "read_from": "ocr",
+     "section": "§§386-387"
+    },
+    {
+     "page": "222",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/256",
+     "read_from": "ocr",
+     "section": "§387"
+    }
+   ]
   },
   {
    "id": "1825-sound-017",
@@ -584,17 +801,65 @@
    "id": "1825-sound-020",
    "question": "echo-cause",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "reflection",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Sound can be reflected like light and heat, the angle of reflection equal to the angle of incidence: a sound wave meeting an obstacle is sent back by that law. In closed rooms the interval between direct and reflected sound is too short to notice; in open air at some distance from the obstacle a sensible time passes, and several obstacles give as many echoes, some repeating a sound up to forty times.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "643",
+     "url": "https://viewer.onb.ac.at/109B27EC/659",
+     "read_from": "ocr",
+     "section": "§535"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-007",
+     "kind": "premise",
+     "detail": "what is reflected is the sound wave",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-021",
    "question": "echo-cause",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "reflection",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "A sound ray striking a body that cannot vibrate like the air sets the air particles lying at an equal angle into the same motion, and so the sound is thrown back: two concave mirrors facing each other carry a whisper from one focus to the other, and vaults and hollows do the same (the Ear of Dionysius). A near reflector strengthens the sound, a farther one prolongs it (Nachhall), and one far enough for the ear to have recovered gives it twice, the Wiederhall or echo; since the ear takes in nine sounds a second, an echo of one syllable needs a reflector 9.7 Klafter away.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "249",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/283",
+     "read_from": "ocr",
+     "section": "§439"
+    },
+    {
+     "page": "250",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/284",
+     "read_from": "ocr",
+     "section": "§§439-440"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-012",
+     "kind": "premise",
+     "detail": "the distance for an echo is reckoned from the speed of 173.7 Klafter a second",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-022",
@@ -633,8 +898,7 @@
    ],
    "rests_on": [
     {
-     "question": "air-heat",
-     "answer": "yes",
+     "claim": "1825-air-018",
      "kind": "premise",
      "detail": "the heat set free by compression changes the elastic fluid's elasticity relative to its density",
      "basis": "page"
@@ -672,17 +936,72 @@
    "id": "1825-sound-024",
    "question": "sound-speed-heat",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "heat-of-compression",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The speed computed from the elasticity and density of the air, 282.42 m at ten degrees, is a sixth less than the 337.18 m observed, a discord between exact experiment and mathematical theory that has much exercised the geometers. Laplace thought its chief cause the heat set free in the air by compression. That heat cannot be shown directly, but what makes it 'very probable' is that the speed computed on this hypothesis by Laplace and by Poisson differs from the observed by only a few metres; Biot's experiments on sound through vapours point the same way.",
+   "confidence": {
+    "level": "probable",
+    "printed": "très probable"
+   },
+   "cites": [
+    {
+     "page": "637",
+     "url": "https://viewer.onb.ac.at/109B27EC/653",
+     "read_from": "ocr",
+     "section": "§531"
+    },
+    {
+     "page": "638",
+     "url": "https://viewer.onb.ac.at/109B27EC/654",
+     "read_from": "ocr",
+     "section": "§531"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-011",
+     "kind": "premise",
+     "detail": "the measured 337.18 m is what the formula falls short of",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-025",
    "question": "sound-speed-heat",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "heat-of-compression",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Newton and lately Poisson derived the speed of sound in air from theory as the square root of the height of a homogeneous atmosphere times g, which gives 887 feet, much less than experience. Laplace sought the cause of the difference in the heat set free while the air is condensed, brought it into the reckoning and found a result only 3 metres from the newest experiments, which 'proves sufficiently how rightly he had conjectured'.",
+   "confidence": {
+    "level": "certain",
+    "printed": "sattsam beweist"
+   },
+   "cites": [
+    {
+     "page": "245",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/279",
+     "read_from": "ocr",
+     "section": "§431"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-012",
+     "kind": "premise",
+     "detail": "the measured speed is what the theory falls short of",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-sound-008",
+     "kind": "premise",
+     "detail": "the heat is set free in the condensed parts of the wave",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-026",
@@ -761,17 +1080,60 @@
    "id": "1825-sound-028",
    "question": "consonance-cause",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz lists the consonances as the ratios that a bridge on a string gives (octave 2, fifth 3/2, fourth 4/3, major third 5/4, minor third 6/5) and the vibration numbers of the natural scale, but does not ask why some intervals sound well together.",
+   "cites": [
+    {
+     "page": "646",
+     "url": "https://viewer.onb.ac.at/109B27EC/662",
+     "read_from": "ocr",
+     "section": "§536"
+    }
+   ]
   },
   {
    "id": "1825-sound-029",
    "question": "consonance-cause",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
+   "answer": "simple-ratios",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Consonant tones are those that sound agreeable together. Of the scale's tones the octave and fifth consonate best with the fundamental, the third, fourth and sixth less well, and the minor third too; 'the vibration ratios of the consonances are at the same time those expressed by the simplest numbers'. What we know exactly of sound is the Klang, made by vibrations that are simultaneous or whose times stand in simple ratios.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "220",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/254",
+     "read_from": "ocr",
+     "section": "§385"
+    },
+    {
+     "page": "221",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/255",
+     "read_from": "ocr",
+     "section": "§386"
+    },
+    {
+     "page": "223",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/257",
+     "read_from": "ocr",
+     "section": "§388"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-sound-016",
+     "kind": "premise",
+     "detail": "the intervals are reckoned as ratios of vibration numbers",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-sound-030",
@@ -839,17 +1201,42 @@
    "id": "1825-sound-032",
    "question": "sound-vacuum",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "no",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Sound is not transmitted in a vacuum. Clockwork set on a cotton cushion under the receiver of an air pump, the air drawn out, shows its hammer striking the bell without a sound; covering the first receiver with a second and exhausting the space between makes the test more decisive, and the sound grows again as the air is let back in.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "636",
+     "url": "https://viewer.onb.ac.at/109B27EC/652",
+     "read_from": "ocr",
+     "section": "§530"
+    }
+   ]
   },
   {
    "id": "1825-sound-033",
    "question": "sound-vacuum",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "leans",
+   "answer": "no",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "At the same distance a sound is the stronger the denser and more elastic the air that carries it, which is why sound is so weak in thin air, under the receiver of an air pump or on high mountains. A vacuum as such is not mentioned in the pages read.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "248",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/282",
+     "read_from": "ocr",
+     "section": "§437"
+    }
+   ]
   },
   {
    "id": "1825-sound-034",
@@ -872,17 +1259,68 @@
    "id": "1825-sound-035",
    "question": "sound-in-water",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "yes",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Air is not the only conductor of sound, since all elastic bodies carry it: the lightest scratch of a pin at one end of a long beam is heard with the ear at the other. Sound travels much faster through solids and liquids than through gases: by Laplace's calculations, taking air as 1, about 4 in pure water, a little more in sea water and 10 in brass, in agreement with Chladni and Hassenfratz, and Biot found it much faster along a line of cast-iron pipes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "635",
+     "url": "https://viewer.onb.ac.at/109B27EC/651",
+     "read_from": "ocr",
+     "section": "§529"
+    },
+    {
+     "page": "639",
+     "url": "https://viewer.onb.ac.at/109B27EC/655",
+     "read_from": "ocr",
+     "section": "§531"
+    },
+    {
+     "page": "640",
+     "url": "https://viewer.onb.ac.at/109B27EC/656",
+     "read_from": "ocr",
+     "section": "§531"
+    }
+   ]
   },
   {
    "id": "1825-sound-036",
    "question": "sound-in-water",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "yes",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "All bodies, solid or liquid, and even vapours carry sound: a watch is heard better through a rod held to the ear than through the air, the earth carries the thunder of cannon over great distances, two stones struck under water are heard in it and out of it, fish follow a bell rung outside the water, and a bell in a glass globe of steam is heard through the vapour. Sound goes much faster through solids and liquids than through air: Biot found it ten times faster along iron pipes 2927.5 feet long, and Chladni 7 to 17 times in metals, glass and wood.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "220",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/254",
+     "read_from": "ocr",
+     "section": "§384"
+    },
+    {
+     "page": "246",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/280",
+     "read_from": "ocr",
+     "section": "§434"
+    },
+    {
+     "page": "248",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/282",
+     "read_from": "ocr",
+     "section": "§436"
+    }
+   ]
   },
   {
    "id": "1825-sound-037",
@@ -939,17 +1377,42 @@
    "id": "1825-sound-039",
    "question": "sound-speed-same",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "yes",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The 1738 experiments showed that a strong and a weak sound travel at the same speed, and that the speed is about the same in rainy and in clear weather.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "637",
+     "url": "https://viewer.onb.ac.at/109B27EC/653",
+     "read_from": "ocr",
+     "section": "§531"
+    }
+   ]
   },
   {
    "id": "1825-sound-040",
    "question": "sound-speed-same",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
+   "answer": "yes",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The 1738 observers found that the strength of a sound, the kind of Klang, its height or depth and the barometer have no influence on its speed; only warmth increases it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "244",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/278",
+     "read_from": "ocr",
+     "section": "§430"
+    }
+   ]
   },
   {
    "id": "1825-sound-041",
@@ -1193,6 +1656,284 @@
      "url": "https://archive.org/details/outlinesofnatura01playrich/page/n300/mode/1up",
      "read_from": "ocr",
      "section": "§385"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-055",
+   "question": "sound-wind",
+   "text": "De",
+   "stance": "holds",
+   "answer": "yes",
+   "part": "open",
+   "statement": "The direction and strength of the wind influence the speed of sound: a wind going with the sound increases it, one against it lessens it, and one across it leaves it unaltered; the 1822 commission fired reciprocal guns for that reason.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "637",
+     "url": "https://viewer.onb.ac.at/109B27EC/653",
+     "read_from": "ocr",
+     "section": "§531"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-056",
+   "question": "sound-wind",
+   "text": "Ba",
+   "stance": "holds",
+   "answer": "yes",
+   "part": "open",
+   "statement": "The wind increases or lessens the strength of a sound as it goes with it or against it, and the 1822 cannon were fired in opposite directions to free the speed from the wind, 'whose influence the earlier experiments seemed not to have considered enough'.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "245",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/279",
+     "read_from": "ocr",
+     "section": "§430"
+    },
+    {
+     "page": "248",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/282",
+     "read_from": "ocr",
+     "section": "§437"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-057",
+   "question": "timbre-cause",
+   "text": "De",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Despretz names timbre as the third quality of a musical sound, the quality each instrument gives it, so that the same note differs on oboe and flute, but gives no cause. His harmonics (a string sounding 1, 2, 3, 4, 5, from its parts vibrating with the whole, after Sauveur) are not tied to it.",
+   "cites": [
+    {
+     "page": "640",
+     "url": "https://viewer.onb.ac.at/109B27EC/656",
+     "read_from": "ocr",
+     "section": "§532"
+    },
+    {
+     "page": "647",
+     "url": "https://viewer.onb.ac.at/109B27EC/663",
+     "read_from": "ocr",
+     "section": "§537"
+    },
+    {
+     "page": "648",
+     "url": "https://viewer.onb.ac.at/109B27EC/664",
+     "read_from": "ocr",
+     "section": "§537"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-058",
+   "question": "timbre-cause",
+   "text": "Ba",
+   "stance": "declines",
+   "part": "open",
+   "statement": "Of the Klang we know only its height, depth and strength; 'of the proper character by which one tone differs from another of the same height, for instance the human voice from a string or a wind instrument, we can give no wholly satisfying account'.",
+   "cites": [
+    {
+     "page": "220",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/254",
+     "read_from": "ocr",
+     "section": "§385"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-059",
+   "question": "light-sound",
+   "text": "De",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Despretz says sound is reflected 'in the manner of light and of heat', with equal angles, but makes no further comparison of light and sound in the acoustics read.",
+   "cites": [
+    {
+     "page": "643",
+     "url": "https://viewer.onb.ac.at/109B27EC/659",
+     "read_from": "ocr",
+     "section": "§535"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-060",
+   "question": "light-sound",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Baumgartner speaks of sound rays and of concave mirrors that gather them, but does not compare light with sound in the paragraphs of his acoustics read.",
+   "cites": [
+    {
+     "page": "250",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/284",
+     "read_from": "ocr",
+     "section": "§439"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-061",
+   "question": "sound-interference",
+   "text": "De",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Despretz states the coexistence of small motions, which lets the sounds made at once in a hall travel separately and reach the ear distinct, but does not raise whether two sounds can make silence.",
+   "cites": [
+    {
+     "page": "643",
+     "url": "https://viewer.onb.ac.at/109B27EC/659",
+     "read_from": "ocr",
+     "section": "§534"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-062",
+   "question": "sound-interference",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Baumgartner's contents for the acoustics (pp. XXV-XXVII) show no paragraph on two sounds making silence; the paragraphs on sounding bodies and the communication of vibrations (§§394-425) were seen only in the contents.",
+   "cites": [
+    {
+     "page": "XXVI",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/32",
+     "read_from": "ocr",
+     "section": "contents"
+    },
+    {
+     "page": "XXVII",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/33",
+     "read_from": "ocr",
+     "section": "contents"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-063",
+   "question": "sound-doppler",
+   "text": "De",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Despretz does not raise a change of pitch from a moving source.",
+   "cites": [
+    {
+     "page": "637",
+     "url": "https://viewer.onb.ac.at/109B27EC/653",
+     "read_from": "ocr",
+     "section": "§531"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-064",
+   "question": "sound-doppler",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Baumgartner does not raise a change of pitch from a moving source in the paragraphs read or in his contents for the acoustics.",
+   "cites": [
+    {
+     "page": "XXVII",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/33",
+     "read_from": "ocr",
+     "section": "contents"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-065",
+   "question": "hearing-fibres",
+   "text": "De",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Despretz describes the ear after Cuvier and Magendie: drum, four small bones, oval and round windows, and the labyrinth of cochlea, vestibule and semicircular canals filled with a liquid into which the auditory nerve enters; the sound waves pass by the air and the chain of bones to the labyrinth and by the liquid to the nerve. Hearing survives the loss of the drum and three of the bones. He says nothing of fibres tuned to single notes.",
+   "cites": [
+    {
+     "page": "666",
+     "url": "https://viewer.onb.ac.at/109B27EC/682",
+     "read_from": "ocr",
+     "section": "§545"
+    },
+    {
+     "page": "667",
+     "url": "https://viewer.onb.ac.at/109B27EC/683",
+     "read_from": "ocr",
+     "section": "§545"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-066",
+   "question": "hearing-fibres",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Baumgartner's acoustics has no paragraph on the ear (contents pp. XXV-XXVII); he says only that the ear can take in nine distinct sounds a second.",
+   "cites": [
+    {
+     "page": "XXVII",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/33",
+     "read_from": "ocr",
+     "section": "contents"
+    },
+    {
+     "page": "250",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/284",
+     "read_from": "ocr",
+     "section": "§440"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-067",
+   "question": "heavens-harmony",
+   "text": "De",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Despretz does not raise a sound of the heavens.",
+   "cites": [
+    {
+     "page": "634",
+     "url": "https://viewer.onb.ac.at/109B27EC/650",
+     "read_from": "ocr",
+     "section": "§529"
+    }
+   ]
+  },
+  {
+   "id": "1825-sound-068",
+   "question": "heavens-harmony",
+   "text": "Ba",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Baumgartner does not raise a sound of the heavens.",
+   "cites": [
+    {
+     "page": "218",
+     "vol": "1",
+     "url": "https://viewer.onb.ac.at/103BA410/252",
+     "read_from": "ocr",
+     "section": "§381"
     }
    ]
   }

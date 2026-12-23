@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-18 (1825 snapshot proposed)",
+ "updated": "2026-12-20 (merge pass: the 1825 chemical elements published)",
  "grid": [
   "1250",
   "1300",
@@ -44,7 +44,7 @@
   {
    "id": "1875",
    "window": "1860-1890",
-   "status": "texts chosen under R1 (setup pull requests #91 and #92, merged 2026-12-14); 7 of 17 topics published (mind, mesmerism and spiritualism, a first cut from two of its four texts and part of a third; body, motion, gravity, water and air from the four physics courses; the system of the world from three of its four texts), 2026-12-15; texts for topics outside physics are counted as each topic is written (clause 14)",
+   "status": "texts chosen under R1 (setup pull requests #91 and #92, merged 2026-12-14); 17 of 17 topics published: mind, mesmerism and spiritualism (a first cut from two of its four texts and part of a third), body, motion, gravity, water and air from the four physics courses and the system of the world from three of its four texts, 2026-12-15; heat, light, electricity, the magnet, meteors, sound and work and energy from the four physics courses, and earth, the terraqueous globe and the chemical elements from texts counted under clause 14(d), 2026-12-17; texts for topics outside physics are counted as each topic is written (clause 14)",
    "texts": {
     "France": "langlebert-physique-1885",
     "Protestant German lands": "koppe-anfangsgruende-1878",
@@ -96,61 +96,61 @@
      "id": "fire",
      "title": "Heat (fire, warmth and cold)",
      "source": "carried forward from 1775 ('Fire, warmth and cold'); the 1875 physics courses treat it as the doctrine of heat",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #fire)"
     },
     {
      "id": "light",
      "title": "Light and colours",
      "source": "carried forward from 1775",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #light)"
     },
     {
      "id": "electricity",
      "title": "Electricity",
      "source": "carried forward from 1775; galvanism and electromagnetism inside it",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #electricity)"
     },
     {
      "id": "magnet",
      "title": "The magnet",
      "source": "carried forward from 1775",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #magnet)"
     },
     {
      "id": "earth",
      "title": "Earth and the bodies drawn from it",
      "source": "carried forward from 1775; in 1875 in chemistry and mineralogy (clause 14d)",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #earth), from Roscoe, Koppe, Münch and Langlebert's Chimie (clause 14(d))"
     },
     {
      "id": "meteors",
      "title": "Meteors (meteorology)",
      "source": "carried forward from 1775",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #meteors)"
     },
     {
      "id": "globe",
      "title": "The terraqueous globe",
      "source": "carried forward from 1775; in 1875 in geology (Lyell) and physical geography (clause 14d)",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #globe), from Page, Schoedler's Part II, Münch and Langlebert's natural history (clause 14(d))"
     },
     {
      "id": "sound",
      "title": "Sound",
      "source": "new, from the physics courses' own divisions (Münch 1876, Part II B, 'Akustik oder die Lehre vom Schalle'; Ganot's Book on acoustics)",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #sound)"
     },
     {
      "id": "energy",
      "title": "Work, energy and the mechanical theory of heat",
      "source": "new, from the physics courses' own divisions (Münch 1876, Part I B c, 'Von der mechanischen Arbeit', and the mechanical theory of heat added to his doctrine of heat, preface to the third edition)",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #energy)"
     },
     {
      "id": "elements",
      "title": "The chemical elements and atoms",
      "source": "new, from the chemistry appendices of the physics courses (Münch 1876, 'Die Grundlehren der Chemie'; Koppe from the later editions 'mit Einschluss der Chemie'); the thread of 1675's elements and the chemists' principles",
-     "status": "planned"
+     "status": "published 2026-12-17 (site c. 1875, #elements), from Roscoe, Koppe, Münch and Langlebert's Chimie (clause 14(d))"
     },
     {
      "id": "mind",
@@ -188,6 +188,45 @@
       "France": "cosmography"
      },
      "note": "R1 clause 14(d): the physics courses give the system of the world no section of its own (Kepler, gravitation and Foucault appear only as examples in their mechanics and optics), so each region takes its most-reprinted school astronomy or cosmography; for the Catholic German lands, the snapshot course's own appendix on mathematical geography, which first appears in its 5th edition (Freiburg 1878), read as the same text (clause 3). Dufailly was not read (Gallica out of reach); his column is 'not found'."
+    },
+    "earth": {
+     "British Isles": "roscoe-lessons-1873",
+     "Protestant German lands": "koppe-anfangsgruende-1878",
+     "Catholic German lands": "muench-lehrbuch-1876",
+     "France": "langlebert-chimie-1879",
+     "field": {
+      "British Isles": "chemistry",
+      "Protestant German lands": "physics (chemical section)",
+      "Catholic German lands": "physics (chemistry appendix)",
+      "France": "chemistry"
+     },
+     "note": "R1 clause 14(d): Koppe and Münch treat chemistry in sections of their own physics; Ganot's physics has none, so Britain takes its most-reprinted school chemistry (Roscoe); Langlebert's physics leaves chemistry to the Chimie of the same series, which is read (Gallica bpt6k2023106; Bruce's decision 2026-12-17, replacing the natural history first read)."
+    },
+    "elements": {
+     "British Isles": "roscoe-lessons-1873",
+     "Protestant German lands": "koppe-anfangsgruende-1878",
+     "Catholic German lands": "muench-lehrbuch-1876",
+     "France": "langlebert-chimie-1879",
+     "field": {
+      "British Isles": "chemistry",
+      "Protestant German lands": "physics (chemical section)",
+      "Catholic German lands": "physics (chemistry appendix)",
+      "France": "chemistry"
+     },
+     "note": "R1 clause 14(d): as for earth. The British and French physics courses have no chemistry, so Britain takes Roscoe and France Langlebert's Chimie, the companion volume of his Physique; Koppe and Münch are read in their own chemical sections."
+    },
+    "globe": {
+     "British Isles": "page-introductory-geology-1877",
+     "Protestant German lands": "schoedler-buch-der-natur-1875",
+     "Catholic German lands": "muench-lehrbuch-1876",
+     "France": "langlebert-histoire-naturelle-1875",
+     "field": {
+      "British Isles": "geology",
+      "Protestant German lands": "geology (Part II of a school natural science)",
+      "Catholic German lands": "physics (appendix on mathematical geography; the earth's heat)",
+      "France": "natural history (geology)"
+     },
+     "note": "R1 clause 14(d): the globe has gone to geology. Britain takes its most-reprinted school geology (Page) in place of Lyell; Schoedler's Part II is read as the companion of the Part I already read for the system of the world; Langlebert's natural history as in the first reading of the earth entry (clause 11); no Catholic German school geology was counted, so Münch's physics answers what it raises and is 'not taken up' on the rest. Page, Schoedler's Part II and Langlebert's natural history were proposed in #109 for Bruce's decision."
     }
    },
    "first_topic": "mind (Bruce, 2026-11-28)",
@@ -207,17 +246,19 @@
     "Li": "lindner-lehrbuch-1875",
     "Lo": "lockyer-astronomy-1876",
     "Sc": "schoedler-buch-der-natur-1875",
-    "Du": "dufailly-cosmographie-1873"
+    "Du": "dufailly-cosmographie-1873",
+    "R": "roscoe-lessons-1873",
+    "Pa": "page-introductory-geology-1877"
    },
    "boundary_notes": [
     "Natural philosophy has become physics. The 1875 physics courses keep body, motion, gravity, fluids, air, heat, light, electricity and the magnet, add sound and the mechanical theory of heat, and send minerals to chemistry and mineralogy, the globe to geology, and the soul to mental physiology and psychology. Münch keeps short appendices on the elements of chemistry and on mathematical geography (from the table of contents of the 1876 edition)."
    ],
-   "sigla_note": "La, K, Mu and Ga are the physics courses; C, Be, J and Li are the texts of the mind topic (R1 clause 14(d)). Be also covers Beck's Encyklopädie, cited 'Be Enc.'. Lo, Sc and Du are the texts of the system of the world (clause 14(d)), with Mu read there in its 5th edition (1878)."
+   "sigla_note": "La, K, Mu and Ga are the physics courses; C, Be, J and Li are the texts of the mind topic (R1 clause 14(d)). Be also covers Beck's Encyklopädie, cited 'Be Enc.'. Lo, Sc and Du are the texts of the system of the world (clause 14(d)), with Mu read there in its 5th edition (1878). R (Roscoe) is the British text of earth and of the chemical elements, and Pa (Page) of the terraqueous globe (clause 14(d)); in those three topics La stands for Langlebert's Chimie (earth, elements) or his Manuel d'histoire naturelle (globe), and Sc in the globe for Schoedler's Part II."
   },
   {
    "id": "1825",
    "window": "1810-1840",
-   "status": "proposed 2026-12-18 (setup pull request, not yet approved): the physics course of each region chosen under R1 v9 on first-pass counts; topic list proposed; texts for topics outside physics are counted as each topic is written (clause 14). No topic is ready to claim until Bruce approves.",
+   "status": "texts chosen under R1 (setup pull request #115, merged 2026-12-19); all 15 topics published (14 on 2026-12-19, the chemical elements on 2026-12-20), from all four texts (Fischer and Playfair first; Despretz and Baumgartner added 2026-12-21 to 2026-12-23, read in their first editions in the Austrian National Library's viewer, from its machine-read text); texts for topics outside physics are counted as each topic is written (clause 14)",
    "texts": {
     "France": "despretz-traite-1825",
     "Protestant German lands": "fischer-lehrbuch-1827",
@@ -233,91 +274,91 @@
      "id": "body",
      "title": "Body in general and its properties",
      "source": "carried forward from 1775 (R1 clause 14b)",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #body), from all four texts (Despretz and Baumgartner added 2026-12-21)"
     },
     {
      "id": "motion",
      "title": "Motion, force and the balance of forces",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #motion), from all four texts (Despretz and Baumgartner added 2026-12-21)"
     },
     {
      "id": "gravity",
      "title": "Gravity",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #gravity), from all four texts (Despretz and Baumgartner added 2026-12-21)"
     },
     {
      "id": "world",
      "title": "The system of the world",
      "source": "carried forward from 1775; in Baumgartner's Part III (physical astronomy) and Playfair's second volume; Despretz and Fischer leave astronomy out of physics",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #world), from all four texts (Despretz and Baumgartner added 2026-12-21); Fischer and Despretz have no section on the topic and their columns hold their passing statements until Bruce decides on a clause 13/14(d) text"
     },
     {
      "id": "water",
      "title": "Water and other fluids",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #water), from all four texts (Despretz and Baumgartner added 2026-12-21)"
     },
     {
      "id": "air",
      "title": "Air and gases",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #air), from all four texts (Despretz and Baumgartner added 2026-12-22)"
     },
     {
      "id": "fire",
      "title": "Heat (fire, warmth and cold)",
      "source": "carried forward from 1775 ('Fire, warmth and cold'); a division of its own in all four courses (Baumgartner's 'Wärme' among the imponderables)",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #fire), from all four texts (Despretz and Baumgartner added 2026-12-22)"
     },
     {
      "id": "light",
      "title": "Light and colours",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #light), from all four texts (Despretz and Baumgartner added 2026-12-22); Playfair has no optics and his column holds his passing statements until Bruce decides on a British text (clauses 5, 13, 14(d))"
     },
     {
      "id": "electricity",
      "title": "Electricity",
      "source": "carried forward from 1775; galvanism and electromagnetism inside it (Despretz's fourth division, Baumgartner's 'Electricität')",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #electricity), from all four texts (Despretz and Baumgartner added 2026-12-22); Baumgartner's lightning, in his part 3, not read; Playfair has no electricity and his column holds his passing statements until Bruce decides on a British text (clauses 5, 13, 14(d))"
     },
     {
      "id": "magnet",
      "title": "The magnet",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #magnet), from all four texts (Despretz and Baumgartner added 2026-12-22); Baumgartner read at two pages and his contents; Playfair has no magnet and his column holds his passing statements until Bruce decides on a British text (clauses 5, 13, 14(d))"
     },
     {
      "id": "earth",
      "title": "Earth and the bodies drawn from it",
      "source": "carried forward from 1775; in 1825 in chemistry and mineralogy (clause 14d)",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #earth), from all four texts (Despretz and Baumgartner added 2026-12-23); only Baumgartner has a section on it (Part I, ch. 2 B); the other three columns hold their passing statements until Bruce decides on chemistry texts (clause 14(d))"
     },
     {
      "id": "meteors",
      "title": "Meteors (meteorology)",
      "source": "carried forward from 1775",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #meteors), from all four texts (Despretz and Baumgartner added 2026-12-23); Fischer has no section on meteorology and his column holds his passing statements until Bruce decides on a text (clauses 5, 13)"
     },
     {
      "id": "globe",
      "title": "The terraqueous globe",
      "source": "carried forward from 1775; Baumgartner's 'Physische Geographie' and Despretz's temperatures of the globe; otherwise in geology and mineralogy (clause 14d)",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #globe), from all four texts (Despretz and Baumgartner added 2026-12-23); Fischer and Despretz have no section on the globe, and Playfair none on geology; their columns hold what they say in passing until Bruce decides (clauses 5, 13, 14(d))"
     },
     {
      "id": "sound",
      "title": "Sound",
      "source": "new, from the courses' own divisions (Despretz, acoustique; Baumgartner, 'Geseze der schallenden Bewegungen'; Playfair, 'Air, as the vehicle of Sound'); the same topic id as 1875",
-     "status": "proposed"
+     "status": "published 2026-12-19 (site c. 1825, #sound), from all four texts (Despretz and Baumgartner added 2026-12-23)"
     },
     {
      "id": "elements",
      "title": "The chemical elements and atoms",
      "source": "new, from Baumgartner's 'Chemische Verschiedenheit der Körper' (Part I, ch. 2 B); Despretz and Fischer say in their prefaces that they leave chemistry out, so those cells go to the regions' chemistry texts (clause 14d); the same topic id as 1875",
-     "status": "proposed"
+     "status": "published 2026-12-20 (site c. 1825, #elements), from all four texts (Despretz and Baumgartner added 2026-12-23); Fischer treats it in a chapter of its own (vol. 1 ch. III), though the plan sent his cell to a chemistry text; Despretz and Playfair have no section and their columns hold their passing statements until Bruce decides on French and British chemistry texts (clause 14(d))"
     }
    ],
    "supplementary_candidates": [

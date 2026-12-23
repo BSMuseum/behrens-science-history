@@ -2,26 +2,37 @@
 """Set up a verification run on one entry: draw the sample, plant errors, write the work copy.
 
     python3 -I tools/verify_setup.py <entry> --by "<model and session>" [--fraction 0.2]
-            [--min-other 20] [--blind-share 0.5] [--min-blind 12] [--min-visible-other 3]
-            [--plants N] [--key-out <path>]
+            [--min-blind 12] [--plants N] [--key-out <path>]
+            --sense-file <path> [--sense N]        (or --no-sense)
+            [--sampled [--min-other 20] [--blind-share 0.5] [--min-visible-other 3]]
 
 Run by a setup session that will not verify this run (CONTRIBUTING.md, "The verification
 pass"). Writes, under verification/<entry>/<run>/:
 
   manifest.json  the run: the sample (seed and claim ids, public), the number of planted
                  errors and the SHA-256 of the key (the key itself is not here)
-  work.json      the claims file the verifiers check: the planted errors applied, and the
-                 blind claims cut down to question, text, part and citations
+  work.json      the claims file the visible arm checks, with the planted errors applied
+  blind.json     the blind claims, cut down to question, text, part and citations
 
 and writes the key (which claims were planted, with the original and planted values) to
 --key-out, default /tmp/<entry>-<run>-key.json, outside the repository. The setup session
 commits the key on its own branch keys/<entry>-<run> (see CONTRIBUTING.md); the reconcile
 session fetches it only after every verifier has pushed its log.
 
-The sample: every claim with a quotation (a census), and a seeded random fraction (at least
+Since 2026-12-23 every claim that cites a page is checked visibly. A seeded share of the
+claims without a quotation (--fraction, at least --min-blind) is coded blind first and then
+checked visibly like the rest, so the blind log must be finished before the visible arm
+starts. No error is planted in a blind claim. Besides the errors a script can make, the run
+plants errors of sense: false statements the setup session writes after reading the page.
+--sense-file is a JSON list of {"claim", "field", "planted", "note"} (field is statement or
+reasons.N.detail; note says what the page has); the script draws --sense of them at random,
+so write more than it needs.
+
+With --sampled, the design used before that date: every claim with a quotation (a census), and a seeded random fraction (at least
 --min-other) of the other claims that cite a page. A seeded share of that sample (at least
 --min-blind, while leaving at least --min-visible-other of them for the visible arm) is
-checked blind; those claims are not checked visibly. Defaults since 2026-12-03: at least 20
+checked blind; those claims are not checked visibly, and work.json holds them cut down.
+Defaults since 2026-12-03: at least 20
 sampled and 12 blind (was 10 and 6), since six blind claims could not bound the rate of
 errors two Claude readings share (run 1675-light 2026-12-02-fbf5). Planted
 errors go only into visible sampled claims, at most one per claim, and only of kinds a
@@ -99,6 +110,12 @@ def plant_options(c, codes, rng):
     return out
 
 
+def get_path(obj, path):
+    for p in path.split("."):
+        obj = obj[int(p)] if p.isdigit() else obj[p]
+    return obj
+
+
 def set_path(obj, path, value):
     parts = path.split(".")
     for p in parts[:-1]:
@@ -122,7 +139,13 @@ def main():
                     help="at least this many sampled non-quotation claims left for the visible arm")
     ap.add_argument("--plants", type=int, default=None, help="planted errors (default: 15%% of the visible sample, at least 3)")
     ap.add_argument("--key-out", default=None)
+    ap.add_argument("--sampled", action="store_true", help="the design before 2026-12-23: check a sample, not every citing claim")
+    ap.add_argument("--sense-file", default=None, help="JSON list of candidate errors of sense")
+    ap.add_argument("--sense", type=int, default=5, help="errors of sense to plant (default 5)")
+    ap.add_argument("--no-sense", action="store_true", help="plant only errors a script can make")
     a = ap.parse_args()
+    if bool(a.sense_file) == a.no_sense:
+        sys.exit("give --sense-file, or --no-sense to plant only mechanical errors")
 
     cpath = os.path.join(ROOT, "claims", a.entry + ".json")
     C = json.load(open(cpath))
@@ -138,20 +161,41 @@ def main():
     rs = random.Random(sample_seed)
     quoted = [c["id"] for c in claims if c.get("quote")]
     others = sorted(c["id"] for c in claims if not c.get("quote") and c.get("stance") not in NO_CITE and c.get("cites"))
-    n_other = min(len(others), max(a.min_other, round(a.fraction * len(others))))
+    n_other = len(others) if not a.sampled else min(len(others), max(a.min_other, round(a.fraction * len(others))))
     other_sample = sorted(rs.sample(others, n_other))
     n_blind = min(max(0, len(other_sample) - a.min_visible_other),
                   max(a.min_blind, round(a.blind_share * len(other_sample))))
+    if not a.sampled:
+        n_blind = min(len(others), max(a.min_blind, round(a.fraction * len(others))))
     blind = sorted(rs.sample(other_sample, n_blind))
-    visible = sorted(set(quoted) | (set(other_sample) - set(blind)))
+    visible = sorted(set(quoted) | (set(other_sample) - (set(blind) if a.sampled else set())))
 
     rp = random.Random(plant_seed)
     codes = answer_codes()
     byid = {c["id"]: c for c in claims}
-    n_plants = a.plants if a.plants is not None else max(3, round(0.15 * len(visible)))
-    candidates = [cid for cid in visible if plant_options(byid[cid], codes, random.Random(0))]
-    n_plants = min(n_plants, len(candidates))
     plants = []
+    if a.sense_file:
+        cand = json.load(open(a.sense_file))
+        for s in cand:
+            c = byid.get(s["claim"])
+            if c is None or s["claim"] not in visible:
+                sys.exit(f"sense candidate {s['claim']}: not a claim checked in this run")
+            if not (s["field"] == "statement" or (s["field"].startswith("reasons.") and s["field"].endswith(".detail"))):
+                sys.exit(f"sense candidate {s['claim']}: field must be statement or reasons.N.detail")
+            if get_path(c, s["field"]) == s["planted"] or not s.get("note"):
+                sys.exit(f"sense candidate {s['claim']}: unchanged text, or no note")
+        usable = [s for s in cand if s["claim"] not in blind]
+        if len({s["claim"] for s in usable}) != len(usable):
+            sys.exit("sense candidates: one per claim")
+        if len(usable) < a.sense:
+            sys.exit(f"only {len(usable)} sense candidates outside the blind sample; {a.sense} needed, write more")
+        for s in rp.sample(usable, a.sense):
+            plants.append({"claim": s["claim"], "kind": "sense", "field": s["field"],
+                           "original": get_path(byid[s["claim"]], s["field"]), "planted": s["planted"], "note": s["note"]})
+    n_plants = a.plants if a.plants is not None else max(3, round((0.15 if a.no_sense else 0.07) * len(visible)))
+    taken = {p["claim"] for p in plants} | set(blind)
+    candidates = [cid for cid in visible if cid not in taken and plant_options(byid[cid], codes, random.Random(0))]
+    n_plants = min(n_plants, len(candidates))
     for cid in sorted(rp.sample(candidates, n_plants)):
         kind, field, orig, planted = rp.choice(plant_options(byid[cid], codes, rp))
         plants.append({"claim": cid, "kind": kind, "field": field, "original": orig, "planted": planted})
@@ -160,16 +204,20 @@ def main():
     wby = {c["id"]: c for c in work["claims"]}
     for p in plants:
         set_path(wby[p["claim"]], p["field"], p["planted"])
+    plants.sort(key=lambda p: p["claim"])
+    stubs = []
     for cid in blind:
         c = wby[cid]
         stub = {k: c[k] for k in BLIND_KEEP if k in c}
-        stub["cites"] = [{k: v for k, v in ci.items() if k in ("vol", "page", "section", "url", "work")} for ci in c.get("cites", [])]
+        stub["cites"] = [{k: v for k, v in ci.items() if k in ("vol", "page", "section", "url", "work", "scan")} for ci in c.get("cites", [])]
         stub["blind"] = True
-        wby[cid].clear()
-        wby[cid].update(stub)
+        stubs.append(stub)
+        if a.sampled:
+            wby[cid].clear()
+            wby[cid].update(stub)
     work["entry"]["verification_work"] = {
         "run": run,
-        "note": "Work copy for a verification run. Some claims here contain planted errors and some are cut down for blind coding. Never copy this file into claims/.",
+        "note": "Work copy for a verification run. Some claims here contain planted errors (and in a sampled run some are cut down for blind coding). Never copy this file into claims/.",
     }
 
     key = {"run": run, "entry": a.entry, "plant_seed": plant_seed, "plants": plants}
@@ -181,7 +229,9 @@ def main():
         "writer": C["entry"].get("encoded", {}).get("by"),
         "sample": {
             "seed": sample_seed,
-            "rule": "every claim with a quotation, plus a seeded random fraction of the other claims that cite a page; a seeded share of that fraction checked blind",
+            "rule": ("every claim with a quotation, plus a seeded random fraction of the other claims that cite a page; a seeded share of that fraction checked blind"
+                     if a.sampled else
+                     "every claim that cites a page; a seeded share of those without a quotation coded blind first, then checked visibly too"),
             "fraction": a.fraction,
             "min_other": a.min_other,
             "blind_share": a.blind_share,
@@ -191,18 +241,20 @@ def main():
             "visible": visible,
             "blind": blind,
         },
-        "plants": {"count": len(plants), "key_sha256": sha(key), "key_branch": f"keys/{a.entry}-{run}"},
+        "plants": {"count": len(plants), "sense": sum(p["kind"] == "sense" for p in plants), "key_sha256": sha(key), "key_branch": f"keys/{a.entry}-{run}"},
     }
     os.makedirs(rdir)
     with open(os.path.join(rdir, "manifest.json"), "w") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1); f.write("\n")
     with open(os.path.join(rdir, "work.json"), "w") as f:
         json.dump(work, f, ensure_ascii=False, indent=1); f.write("\n")
+    with open(os.path.join(rdir, "blind.json"), "w") as f:
+        json.dump({"run": run, "entry": a.entry, "claims": stubs}, f, ensure_ascii=False, indent=1); f.write("\n")
     kout = a.key_out or f"/tmp/{a.entry}-{run}-key.json"
     with open(kout, "w") as f:
         json.dump(key, f, ensure_ascii=False, indent=1); f.write("\n")
-    print(f"run {run}: {len(visible)} visible ({len(quoted)} quoted), {len(blind)} blind, {len(plants)} planted")
-    print(f"wrote {os.path.relpath(rdir, ROOT)}/manifest.json and work.json; key at {kout} (do not commit it to the run branch)")
+    print(f"run {run}: {len(visible)} visible ({len(quoted)} quoted), {len(blind)} blind, {len(plants)} planted ({manifest['plants']['sense']} of sense)")
+    print(f"wrote {os.path.relpath(rdir, ROOT)}/manifest.json, work.json and blind.json; key at {kout} (do not commit it to the run branch)")
 
 
 if __name__ == "__main__":
