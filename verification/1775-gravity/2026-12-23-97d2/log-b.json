@@ -1,0 +1,632 @@
+{
+  "run": "2026-12-23-97d2",
+  "entry": "1775-gravity",
+  "verifier": {
+    "label": "b",
+    "model": "GPT-6",
+    "family": "openai",
+    "session": "ChatGPT chat, 2026-12-23",
+    "date": "2026-12-23",
+    "arms": [
+      "visible"
+    ]
+  },
+  "relay_note": "This visible-arm audit was performed in the same ChatGPT chat, after the blind job had been finished. I did not change log-x.json or reuse any of its answers. I inspected the page images in the five attached PDFs for the cited scan sequences, reading printed page numbers from the page images themselves. I did not browse the web or use outside sources. The scans were readable. Biwald's logically numbered page 319 is visibly misprinted 819; that distinction is recorded in pages_viewed.",
+  "checked": [
+    {
+      "claim": "1775-gravity-002",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "N 105",
+        "N 106",
+        "N 107"
+      ],
+      "changes": [
+        {
+          "field": "statement",
+          "from": "Long and continual experience shows no body in our power exempt from weight; in an exhausted receiver the smoke of a snuffed candle falls to the plate.",
+          "to": "Long and continual experience does not allow us to believe that any body in our power is exempt from weight; when the air in the receiver is rarefied to a certain degree, smoke from the candle wick or vapour rising from paper falls like heavy bodies and spreads over the plate.",
+          "type": "statement",
+          "severity": "sense",
+          "note": "N 105 gives 'une longue & continuelle expérience ne nous permet pas de croire'; N 107 says that when the air is 'raréfié à un certain degré', smoke from the wick or vapour from paper falls like heavy bodies and spreads over the plate. The page does not say the receiver is fully exhausted for this demonstration."
+        },
+        {
+          "field": "reasons.0.detail",
+          "from": "smoke falling in an exhausted receiver",
+          "to": "smoke from the wick or vapour from paper falling when the receiver's air is rarefied to a certain degree",
+          "type": "reasons",
+          "severity": "sense",
+          "note": "N 107 distinguishes the candle flame going out in air that is too rarefied from the later condition in which the smoke or paper vapour falls when the air is rarefied to a certain degree."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-005",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "EB III 34"
+      ]
+    },
+    {
+      "claim": "1775-gravity-007",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "E 83"
+      ]
+    },
+    {
+      "claim": "1775-gravity-021",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "B 299",
+        "B 300"
+      ],
+      "changes": [
+        {
+          "field": "cites.0.page",
+          "from": "299",
+          "to": "299-300",
+          "type": "citation",
+          "severity": "reference",
+          "note": "The cited scan begins at printed page 299; the continuation on printed page 300 gives the pendulum-length change needed at Cayenne. The claim's assertion that it had to be shortened requires both pages."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-025",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "N 99",
+        "N 100",
+        "N 101"
+      ]
+    },
+    {
+      "claim": "1775-gravity-027",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "N 99",
+        "N 100",
+        "N 101"
+      ],
+      "changes": [
+        {
+          "field": "statement",
+          "from": "To take weight with Newton as the consequence of a general gravitation is to abandon the cause for the effect; to make it, with most Newtonians, a reciprocal attraction given by God's will brings into physics a novelty Newton did not want imputed to him; to make it an inherent quality with no cause but the Creator's will cuts short all difficulties.",
+          "to": "To take weight with Newton as the consequence of a general gravitation is to abandon the cause for the effect; to make it, with most Newtonians, a reciprocal attraction given by God's will brings into physics a novelty Newton did not want imputed to him, if his own words are to be believed; to make it an inherent quality with no cause but the Creator's will cuts short all difficulties.",
+          "type": "statement",
+          "severity": "sense",
+          "note": "N 100 qualifies the claim about Newton with 's'il en faut croire ses propres paroles'—if we are to believe his own words. The original statement omitted that qualification."
+        },
+        {
+          "field": "confidence.level",
+          "from": "asserted",
+          "to": "probable",
+          "type": "confidence",
+          "severity": "sense",
+          "note": "The Newton attribution is explicitly qualified by 's'il en faut croire ses propres paroles' ('if we are to believe his own words'), so the claim as worded is not flatly asserted."
+        },
+        {
+          "field": "confidence.printed",
+          "from": null,
+          "to": "s'il en faut croire ses propres paroles",
+          "type": "omission",
+          "severity": "sense",
+          "note": "These are the printed qualifying words on N 100."
+        },
+        {
+          "field": "confidence.translation",
+          "from": null,
+          "to": "if we are to believe his own words",
+          "type": "omission",
+          "severity": "sense",
+          "note": "Translation of the printed qualification on N 100."
+        },
+        {
+          "field": "reasons.0.detail",
+          "from": "abandons the cause for the effect; a novelty Newton disowned",
+          "to": "abandons the cause for the effect; the alleged novelty Newton did not want imputed to him, if his own words are to be believed",
+          "type": "reasons",
+          "severity": "sense",
+          "note": "The reason must retain the same qualification as the passage on N 100."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-031",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "E 84",
+        "E 85"
+      ],
+      "changes": [
+        {
+          "field": "stance",
+          "from": "holds",
+          "to": "leans",
+          "type": "stance",
+          "severity": "sense",
+          "note": "E 85 says Erxleben is not afraid to grant 'einige Wahrscheinlichkeit' ('some probability') to the hypothesis of mutual attraction; this is a leaning, not a settled holding."
+        },
+        {
+          "field": "statement",
+          "from": "All matter may have a power of attracting other matter even at a distance, and the earth's attractive force may be the cause of gravity; Erxleben is not afraid to grant this hypothesis some probability.",
+          "to": "Erxleben asks whether matter may attract other matter even at a distance and whether the earth's attractive force is the cause of gravity; he then grants some probability to the hypothesis that matter has an attractive force toward other matter.",
+          "type": "statement",
+          "severity": "sense",
+          "note": "E 84 §100 poses the earth-force question; E 85 §101 grants some probability to the narrower hypothesis that matter possesses mutual attractive force. The original statement conflated the question in §100 with the proposition to which probability is granted in §101."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-032",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "B 286",
+        "B 819"
+      ],
+      "changes": [
+        {
+          "field": "cites.1",
+          "from": {
+            "page": "319",
+            "url": "https://www.digitale-sammlungen.de/en/view/bsb10130800?page=341",
+            "read_from": "image"
+          },
+          "to": null,
+          "type": "citation",
+          "severity": "reference",
+          "note": "The scan linked as page 319 is printed '819' (the known misprint) and discusses Peripatetic natural inclination, an elastic medium, and Bertier's vortices. It does not support the definition of universal gravity or its inverse-square curve; those points are supported by B 286."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-033",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "B 313",
+        "B 314",
+        "B 318",
+        "B 819"
+      ],
+      "changes": [
+        {
+          "field": "statement",
+          "from": "The Cartesians take refuge in subtle matter as in a sacred anchor; their systems, now almost antiquated, fall into three classes (straight streams or pressure, an elastic oscillating matter, vortices), and each is refuted, with Newton's elastic medium of Query 21 and Bertier's revived vortices.",
+          "to": "Biwald calls the Cartesian appeal to subtle matter a refuge and groups the hypotheses into streams or pressure, elastic matter, and vortices. He says some authors took Newton's Query 21 as an occasion to propose an elastic medium, while Bertier's revived vortex hypothesis is deferred for later examination.",
+          "type": "statement",
+          "severity": "sense",
+          "note": "B 313–314 classifies the Cartesian explanations; B 319 (printed 819) says some authors used Newton's Query 21 as an occasion for an elastic-medium explanation and postpones closer examination of Bertier's system. It does not say Newton himself proposed the medium, nor simply declare Bertier's revived vortex refuted on that page."
+        },
+        {
+          "field": "reasons.0.detail",
+          "from": "three classes refuted",
+          "to": "Biwald refutes the Cartesian subtle-matter explanations discussed; the elastic-medium proposal is answered by earlier arguments, while Bertier's revived vortex hypothesis is deferred for later examination",
+          "type": "reasons",
+          "severity": "sense",
+          "note": "B 319 says the earlier arguments also oppose the elastic-medium opinion, but says Bertier's system will be examined more accurately later; 'three classes refuted' overstates the treatment of Bertier."
+        },
+        {
+          "field": "persons.0.role",
+          "from": "opposed",
+          "to": "reported",
+          "type": "persons",
+          "severity": "sense",
+          "note": "B 319 reports that some authors drew an elastic-medium explanation from Newton's Query 21; it does not identify Newton as the proponent being opposed."
+        },
+        {
+          "field": "persons.1.role",
+          "from": "opposed",
+          "to": "reported",
+          "type": "persons",
+          "severity": "sense",
+          "note": "B 319 reports Bertier's revived vortex system and explicitly postpones its fuller examination; it does not give a verdict against Bertier in this passage."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-037",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "EB III 34"
+      ]
+    },
+    {
+      "claim": "1775-gravity-038",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "EB III 40",
+        "EB I 31"
+      ],
+      "changes": [
+        {
+          "field": "stance",
+          "from": "holds",
+          "to": "rejects",
+          "type": "stance",
+          "severity": "sense",
+          "note": "EB III 40 demonstrates the absurdity of the Cartesian vortex doctrine; EB I 31 describes æther as an imaginary fluid. These are criticisms, not an endorsement of subtle matter."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-040",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "E 478"
+      ],
+      "changes": [
+        {
+          "field": "stance",
+          "from": "rejects",
+          "to": "holds",
+          "type": "stance",
+          "severity": "sense",
+          "note": "E 478 calls Richer's pendulum observation 'ein neuer Beweis, daß sich die Erde in der That um ihre Axe drehe' ('a new proof that the earth does in fact turn on its axis'). The submitted 'rejects' stance reverses the page's claim."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-041",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "B 303",
+        "B 304",
+        "B 305"
+      ]
+    },
+    {
+      "claim": "1775-gravity-043",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "B 303",
+        "B 304",
+        "B 305"
+      ]
+    },
+    {
+      "claim": "1775-gravity-047",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "E 84",
+        "E 85"
+      ],
+      "changes": [
+        {
+          "field": "stance",
+          "from": "holds",
+          "to": "leans",
+          "type": "stance",
+          "severity": "sense",
+          "note": "E 85 grants 'einige Wahrscheinlichkeit' ('some probability') to mutual attraction, which warrants 'leans' rather than 'holds'."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-051",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "B 313"
+      ]
+    },
+    {
+      "claim": "1775-gravity-052",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "E 85",
+        "E 86"
+      ]
+    },
+    {
+      "claim": "1775-gravity-053",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "EB I 31",
+        "EB I 32"
+      ]
+    },
+    {
+      "claim": "1775-gravity-054",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "N 75",
+        "N 76",
+        "N 77",
+        "N 78"
+      ]
+    },
+    {
+      "claim": "1775-gravity-055",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "B 316",
+        "B 317",
+        "B 318"
+      ]
+    },
+    {
+      "claim": "1775-gravity-056",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "E 83"
+      ]
+    },
+    {
+      "claim": "1775-gravity-059",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "EB I 31"
+      ],
+      "changes": [
+        {
+          "field": "cites.0.page",
+          "from": "30",
+          "to": "31",
+          "type": "citation",
+          "severity": "reference",
+          "note": "The URL's scan leaf 48 is EB volume I printed page 31, not page 30."
+        },
+        {
+          "field": "stance",
+          "from": "declines",
+          "to": "holds",
+          "type": "stance",
+          "severity": "sense",
+          "note": "EB I 31 says the relevant inquiries 'must, and ever will, elude our researches' and immediately treats Newton's attempt to assign the cause of gravity as an example. The text asserts the limit; it does not merely decline to treat the question."
+        },
+        {
+          "field": "answer",
+          "from": null,
+          "to": "unknown",
+          "type": "omission",
+          "severity": "sense",
+          "note": "Given the corrected 'holds' stance, the matching fall-cause answer is 'unknown': the cause is said to elude research."
+        },
+        {
+          "field": "confidence.level",
+          "from": null,
+          "to": "certain",
+          "type": "omission",
+          "severity": "sense",
+          "note": "The page says the relevant matters 'must, and ever will' elude research, an explicit statement of certainty."
+        },
+        {
+          "field": "confidence.printed",
+          "from": null,
+          "to": "must, and ever will",
+          "type": "omission",
+          "severity": "sense",
+          "note": "These are the emphatic words printed on EB I 31."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-060",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "E 84"
+      ],
+      "changes": [
+        {
+          "field": "statement",
+          "from": "No explanation of gravity is more mysterious than Colden's, translated with notes by Kästner in 1748.",
+          "to": "Perhaps no explanation of gravity is more mysterious than the explanation of gravity by Cadwallader Colden, translated from English with notes by Kästner in Hamburg, 1748.",
+          "type": "statement",
+          "severity": "sense",
+          "note": "E 84 begins 'Geheimnisvoller ist wohl keine Erklärung der Schwere...' The modal 'wohl' makes the judgment 'perhaps'; the printed bibliographic note identifies Colden, Kästner, and Hamburg 1748."
+        },
+        {
+          "field": "confidence.level",
+          "from": "none",
+          "to": "probable",
+          "type": "confidence",
+          "severity": "sense",
+          "note": "The printed modal 'wohl' qualifies the judgment as probable rather than leaving confidence at none."
+        },
+        {
+          "field": "confidence.printed",
+          "from": null,
+          "to": "wohl",
+          "type": "omission",
+          "severity": "sense",
+          "note": "E 84 uses 'wohl' in the opening description."
+        },
+        {
+          "field": "confidence.translation",
+          "from": null,
+          "to": "perhaps",
+          "type": "omission",
+          "severity": "sense",
+          "note": "Here 'wohl' is rendered as 'perhaps'."
+        },
+        {
+          "field": "cites.0.page",
+          "from": "86",
+          "to": "84",
+          "type": "citation",
+          "severity": "reference",
+          "note": "The link ends in scan n110, whose page image is printed page 84, not 86."
+        },
+        {
+          "field": "quote.tr",
+          "from": "No explanation of gravity is more mysterious",
+          "to": "Perhaps no explanation of gravity is more mysterious",
+          "type": "translation",
+          "severity": "sense",
+          "note": "The German phrase on E 84 includes 'wohl', so the translation must preserve 'perhaps'."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-061",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "B 819"
+      ]
+    },
+    {
+      "claim": "1775-gravity-063",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "EB III 33"
+      ]
+    },
+    {
+      "claim": "1775-gravity-067",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 9"
+      ]
+    },
+    {
+      "claim": "1775-gravity-068",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 8",
+        "F 10"
+      ]
+    },
+    {
+      "claim": "1775-gravity-069",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 10",
+        "F 11",
+        "F 12"
+      ]
+    },
+    {
+      "claim": "1775-gravity-070",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 183"
+      ]
+    },
+    {
+      "claim": "1775-gravity-071",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 10",
+        "F 35",
+        "F 38"
+      ]
+    },
+    {
+      "claim": "1775-gravity-073",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 8",
+        "F 9"
+      ]
+    },
+    {
+      "claim": "1775-gravity-074",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 35",
+        "F 36"
+      ]
+    },
+    {
+      "claim": "1775-gravity-076",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "F 6",
+        "F 8"
+      ],
+      "changes": [
+        {
+          "field": "cites.0.page",
+          "from": "7",
+          "to": "6",
+          "type": "citation",
+          "severity": "reference",
+          "note": "The linked scan is F scan n021; the page image itself is printed page 6, not page 7."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-077",
+      "mode": "visible",
+      "verdict": "corrected",
+      "pages_viewed": [
+        "F ix"
+      ],
+      "changes": [
+        {
+          "field": "statement",
+          "from": "Newton insisted that it was high time to banish vague conjectures and hypotheses from natural philosophy and to bring it under entire subjection to experiments and geometry; Ferguson assigns gravitation no cause.",
+          "to": "Newton insisted that it was high time to banish vague conjectures and hypotheses from natural philosophy and to bring that science under an entire subjection to experiments and geometry.",
+          "type": "statement",
+          "severity": "sense",
+          "note": "Ferguson's preface, printed page ix, supports the Newton quotation. It does not say on this page that Ferguson assigns gravitation no cause; that clause is not supported by the cited page."
+        }
+      ]
+    },
+    {
+      "claim": "1775-gravity-078",
+      "mode": "visible",
+      "verdict": "confirmed",
+      "pages_viewed": [
+        "F 6",
+        "F 38"
+      ]
+    }
+  ],
+  "outside_sample": [],
+  "missing": [
+    {
+      "question": "action-at-distance",
+      "text": "B",
+      "note": "B 286 defines universal gravity as the affection by which bodies placed at greater distances perpetually strive to approach one another. This also takes a position on action at a distance, but no visible-arm Biwald claim is assigned to that question; it may already be recorded."
+    },
+    {
+      "question": "action-at-distance",
+      "text": "EB",
+      "note": "EB volume III, page 34 defines gravitational attraction as the power by which distant bodies tend toward one another. This also answers the action-at-distance question, but no visible-arm Britannica claim is assigned to that question; it may already be recorded."
+    },
+    {
+      "question": "explanation-standard",
+      "text": "N",
+      "note": "N 101 concludes 'Tenons-nous-en donc aux phénomènes' ('Let us keep, then, to the phenomena') after saying that no known work supplies a satisfying and intelligible account of gravity's physical cause. This addresses the explanation-standard question, but no visible-arm Nollet claim is assigned to it; it may already be recorded."
+    },
+    {
+      "question": "gravity-reach",
+      "text": "B",
+      "note": "B 286 defines universal gravity as the affection of all bodies of the universe, or at least the planetary system, by which bodies placed at greater distances continually strive to approach one another. This directly addresses gravity's reach beyond the earth, but no visible-arm Biwald claim is assigned to that question; it may already be recorded."
+    }
+  ]
+}
