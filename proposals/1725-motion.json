@@ -1,0 +1,97 @@
+{
+  "questions": [
+    {
+      "id": "matter-always-moving",
+      "theme": "motion",
+      "status": "persistent",
+      "wording": "Is all matter always in motion?",
+      "answers": [
+        {
+          "code": "yes",
+          "label": "Yes: matter at rest could not exist, or is nowhere found"
+        },
+        {
+          "code": "no",
+          "label": "No: matter can be at rest"
+        }
+      ],
+      "drawn_from": [
+        "1725-motion:dispute"
+      ]
+    },
+    {
+      "id": "moving-force-own",
+      "theme": "motion",
+      "status": "persistent",
+      "wording": "Do bodies have a moving force of their own?",
+      "answers": [
+        {
+          "code": "yes",
+          "label": "Yes: a moving force belongs to every body"
+        },
+        {
+          "code": "no",
+          "label": "No: bodies have no power of their own to produce motion"
+        }
+      ],
+      "drawn_from": [
+        "1725-motion:dispute"
+      ]
+    },
+    {
+      "id": "motion-pauses",
+      "theme": "motion",
+      "status": "persistent",
+      "parent": "continuum-indivisibles",
+      "wording": "Is a slower motion broken by little rests?",
+      "answers": [
+        {
+          "code": "yes",
+          "label": "Yes: every motion but the fastest is interrupted by pauses, and slower bodies rest more"
+        },
+        {
+          "code": "no",
+          "label": "No: motion is continuous, however slow"
+        }
+      ],
+      "names": [
+        "la: morulae"
+      ],
+      "drawn_from": [
+        "1725-motion:dispute"
+      ]
+    }
+  ],
+  "answers": {
+    "motion-persistence": [
+      {
+        "code": "god-conserves",
+        "label": "God continuously conserves the body's motion until an external body or obstacle changes it"
+      }
+    ],
+    "motion-transfer": [
+      {
+        "code": "impressed-quality",
+        "label": "By producing in it a quality, impetus or impulse, at whose demand it changes place"
+      }
+    ],
+    "motion-in-plenum": [
+      {
+        "code": "rarefied-condensed",
+        "label": "What lies before it is condensed and what lies behind it rarefied, so that no void and no penetration follows"
+      }
+    ]
+  },
+  "drawn_from": {
+    "motion-distinct": [
+      "1725-motion:dispute"
+    ]
+  },
+  "texts": [],
+  "texts_notes": "Scan offsets, checked against the running heads. Pourchot, IA b30408064: /page/n = printed page + 25. Rohault-Clarke, IA b30535529_0001: /page/n = printed page + 41. Wolff, MDZ bsb11109183: canvas = printed page + 36. Aler, MDZ bsb10008320: canvas = printed page + 12. Clarke's marginal notes are attributed to Samuel Clarke, not to Rohault.",
+  "snapshot": "Topic motion published, from all four texts. Sections settled: Wolff, Physik I.1, §§8-15 (pp. 23-34), with I.2 §40; Aler, tract. III, disp. I (pp. 657-670), with headed passages in tract. I, disp. V, tract. II, disp. IV-V and tract. III, disp. II and IV.",
+  "home": "Row 'Motion and its communication': Wolff 'Physik I.1, §§8-15 (pp. 23-34); the rules of motion are in the Metaphysik'; Aler 'Physica universalis, tract. III, disp. I (De Motu)'; entry published.",
+  "page_title": "Motion and Its Communication c. 1725",
+  "cites": "Helpers WP (Wolff) and AL (Aler), as proposed in 1725-place-void-time.",
+  "notes": "First pass by GPT-6 from Pourchot and Rohault-Clarke (2026-12-20); Wolff and Aler added by Claude Opus 5.6 (2026-12-23). New codes: god-conserves (Pourchot), impressed-quality and rarefied-condensed (Aler). Three new questions. Claims that rest on 1725-place-void-time (void, penetration, continuum-indivisibles) are placeholders, because that entry is in an open pull request; the merge pass or a dependency pass should replace them with claim ids. The predictions are unchanged."
+}
