@@ -13,17 +13,17 @@
   "encoded": {
    "date": "2026-12-18",
    "by": "Claude Opus 5.5",
-   "from": "new reading, with the entry"
+   "from": "new reading, with the entry; Despretz and Baumgartner added 2026-12-21 from new reading"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "Two of the four regional texts read; Despretz (France) and Baumgartner (Catholic German lands) not yet read, since their first editions (Paris 1825, Vienna 1824) could not be opened from the workspace; Bruce is looking for scans, and their claims are not_found until then. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section IV, liquid bodies, chs. XXI-XXVI (pp. 223-317), read whole from the MDZ text layer, with the images at pp. 224, 225, 236, 240, 247, 249, 253, 278, 291 and 303. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, IA PDF page = page + 14): Hydrostatics §§247-282 (pp. 168-193) and Hydraulics §§283-299 (pp. 194-210), read from the IA text, with the images at pp. 168, 171, 172, 184, 188, 190, 193, 194 and 208. Not covered: Fischer's ch. VII on specific gravity (body topic), the ethers and spirits of wine (XXI.11-14), heat and the change of state (heat topic), sound in water (sound topic); Playfair's conduit pipes, canals, waves and hydraulic engines (§§288-296, pp. 199-222), read only for the questions coded.",
+  "coverage": "All four regional texts read. Despretz and Baumgartner added 2026-12-21 from their first editions in the Austrian National Library's viewer, read from the library's machine-read text only (no page images): Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16), §§39-52 (pp. 37-48), §369 (pp. 411-412), §§547-550 (pp. 671-675) and the table of contents; Baumgartner, Die Naturlehre (Vienna 1824), Part I (ONB 103BA410, canvas = page + 34) §§147-150, 167-169, 190-201 (pp. 106-107, 110, 113-114 read), 213, 350, 363-366, 370-371, and Part III (ONB 103BA432, canvas = page + 22) §§207-211 and 221-222. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section IV, liquid bodies, chs. XXI-XXVI (pp. 223-317), read whole from the MDZ text layer, with the images at pp. 224, 225, 236, 240, 247, 249, 253, 278, 291 and 303. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, IA PDF page = page + 14): Hydrostatics §§247-282 (pp. 168-193) and Hydraulics §§283-299 (pp. 194-210), read from the IA text, with the images at pp. 168, 171, 172, 184, 188, 190, 193, 194 and 208. Not covered: Fischer's ch. VII on specific gravity (body topic), the ethers and spirits of wine (XXI.11-14), heat and the change of state (heat topic), sound in water (sound topic); Playfair's conduit pipes, canals, waves and hydraulic engines (§§288-296, pp. 199-222), read only for the questions coded.",
   "rests_on": {
-   "date": "2026-12-18",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages; Despretz and Baumgartner added 2026-12-21)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "General properties of fluids, hydrostatics and the motion of liquids §§39-52 (pp. 37-48); the decomposition of water by the pile §369 (pp. 411-412); capillary tubes §§547-550 (pp. 671-675); table of contents (pp. 753-762); ONB 109B27EC, canvas = page + 16, machine-read text only"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -43,7 +43,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Part I: statics of liquids §§147-150 (pp. 85-86), §§167-169 (p. 95), capillarity §§190-201 (pp. 106-114, read pp. 106-107, 110, 113-114); hydrogen gas §213 (p. 122); resistance of the medium §350 (pp. 203-204); motion of liquids §§363-366 (p. 209), §§370-371 (p. 212); ONB 103BA410, canvas = page + 34. Part III: springs §§207-211 (pp. 139-140), spring water §§221-222 (p. 144); ONB 103BA432, canvas = page + 22. Machine-read text only"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -51,6 +51,24 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "Liquids follow the simple machines in Division I, the preliminary notions, as the general properties of fluids, their equilibrium and their motion (pp. 37-48), before heat; capillary tubes come near the end, after sound and before meteorology (pp. 671-675), and the decomposition of water under the chemical effects of the pile (p. 411)",
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://viewer.onb.ac.at/109B27EC/53",
+     "read_from": "ocr",
+     "section": "§39"
+    },
+    {
+     "page": "671",
+     "url": "https://viewer.onb.ac.at/109B27EC/687",
+     "read_from": "ocr",
+     "section": "§547"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "Liquids are the fourth of Fischer's eight sections, after heat and before the gases: water, mercury, spirits of wine and ether as the self-standing liquids, the essential marks of the liquid state, hydrostatics, floating bodies, the hydrostatic balance and hydrometers, the 'hydrostatic anomalies' from cohesion and adhesion (capillarity), and hydraulics, whose working out he leaves to physical geography and the science of machines",
@@ -72,6 +90,25 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=328",
      "read_from": "ocr",
      "section": "XXVI.1"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "Part I, second section, statics: chapter 2, the statics of liquids (§§147-204), with capillarity, between the solids and the expansible bodies; the motion of liquids is chapter 2 of the third section, dynamics (§360 on); the waters of the earth, springs and rivers, are in Part III's physical geography (§§206 on)",
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§147"
+    },
+    {
+     "page": "139",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/161",
+     "read_from": "ocr",
+     "section": "§207"
     }
    ]
   },
@@ -222,17 +259,119 @@
    "id": "1825-water-003",
    "question": "water-compressible",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Liquids change their volume only a little under large changes of pressure, which is why they were called incompressible fluids. The Florentine academicians (1650) saw water forced through the pores of a gold sphere and wrongly concluded that it cannot be compressed; many physicists held it elastic because it carries sound, but the early trials did not separate the water's shrinking from the vessel's stretching. Canton kept the vessel equally pressed inside and out and found a compression of 0.000046 of the volume for one atmosphere, Ørsted 0.000045 with a piston and screw, and Perkins, at several hundred atmospheres, about the same. The compressibility of liquids is therefore a fact now well established.",
+   "answer": "yes",
+   "confidence": {
+    "level": "certain"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Canton's open thermometer tube under the air-pump, the air let back in suddenly"
+    },
+    {
+     "kind": "experiment",
+     "detail": "Ørsted's tube in a water-filled jar pressed by a screw piston; Perkins at several hundred atmospheres"
+    },
+    {
+     "kind": "explanatory-scope",
+     "detail": "water carries sound (the argument of many physicists before the experiments)"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Accademia del Cimento",
+     "role": "reported"
+    },
+    {
+     "name": "John Canton",
+     "role": "credited"
+    },
+    {
+     "name": "Hans Christian Ørsted",
+     "role": "credited"
+    },
+    {
+     "name": "Jacob Perkins",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://viewer.onb.ac.at/109B27EC/54",
+     "read_from": "ocr",
+     "section": "§39"
+    },
+    {
+     "page": "42",
+     "url": "https://viewer.onb.ac.at/109B27EC/58",
+     "read_from": "ocr",
+     "section": "§47"
+    },
+    {
+     "page": "43",
+     "url": "https://viewer.onb.ac.at/109B27EC/59",
+     "read_from": "ocr",
+     "section": "§47"
+    }
+   ]
   },
   {
    "id": "1825-water-004",
    "question": "water-compressible",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Incompressibility holds of real liquids no more in the mathematical sense than perfectly free mobility of the parts: they can be compressed, but so little that it can be wholly disregarded in hydrostatics. Herbert, Abich, Zimmermann and lately Perkins and Pfaff studied the compressibility of water; in Herbert's apparatus a ball of water pressed by mercury, itself surrounded by water, gives way more than the outside water rises, so the liquid is compressible. Of the liquids, alcohol and ether come nearest the perfect liquid, water stands farther off, and fatty oils farther still, above all when cold.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Herbert's apparatus (Vienna 1774): a water-filled ball pressed by mercury inside a water-filled vessel"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Joseph von Herbert",
+     "role": "credited"
+    },
+    {
+     "name": "Abich",
+     "role": "reported"
+    },
+    {
+     "name": "Zimmermann",
+     "role": "reported"
+    },
+    {
+     "name": "Jacob Perkins",
+     "role": "reported"
+    },
+    {
+     "name": "Christoph Heinrich Pfaff",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§§147-148"
+    },
+    {
+     "page": "86",
+     "url": "https://viewer.onb.ac.at/103BA410/120",
+     "read_from": "ocr",
+     "section": "§§148-149"
+    }
+   ]
   },
   {
    "id": "1825-water-005",
@@ -395,17 +534,47 @@
    "id": "1825-water-007",
    "question": "fluid-pressure",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The principle of equal pressure, on which hydrostatics rests, follows from the perfect mobility of the liquid's particles; it can be seen a priori and is shown by pistons on the faces of a vessel, which need forces equal to each other, or proportional to their bases. With the liquid's weight the pressure grows with the depth, so water runs faster from lower openings; the pressure depends only on the height, whatever the shape of the walls, which is the hydrostatic paradox, and two liquids that do not mix stand at heights inversely as their densities.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://viewer.onb.ac.at/109B27EC/54",
+     "read_from": "ocr",
+     "section": "§40"
+    },
+    {
+     "page": "39",
+     "url": "https://viewer.onb.ac.at/109B27EC/55",
+     "read_from": "ocr",
+     "section": "§§40-41"
+    }
+   ]
   },
   {
    "id": "1825-water-008",
    "question": "fluid-pressure",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The free mobility and the incompressibility of the parts ground every law of the equilibrium of liquids. Their first consequence is the even spreading of a pressure applied on one side to all sides: a piston of weight P on water in a vessel presses the bottom as if it lay on it, each piece of the bottom bearing a part of P in proportion to its area. With the liquid's weight, the pressure on the bottom and walls goes on to be worked out in the following paragraphs.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "86",
+     "url": "https://viewer.onb.ac.at/103BA410/120",
+     "read_from": "ocr",
+     "section": "§§149-150"
+    }
+   ]
   },
   {
    "id": "1825-water-009",
@@ -532,17 +701,69 @@
    "id": "1825-water-011",
    "question": "buoyancy",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Archimedes' principle: a body dipped in a fluid loses as much of its weight as the volume of fluid it displaces weighs. Imagine a mass of the fluid singled out in thought: the horizontal pressures on it cancel and the vertical ones add up to its weight; put a denser body in its place and it falls, lighter by that weight. A balance with a solid cylinder and a hollow one of the same inside volume shows it, and a body lighter than the fluid rises until the fluid it displaces weighs as much as it does.",
+   "answer": "displaced-weight",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Archimedes",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "40",
+     "url": "https://viewer.onb.ac.at/109B27EC/56",
+     "read_from": "ocr",
+     "section": "§43"
+    },
+    {
+     "page": "41",
+     "url": "https://viewer.onb.ac.at/109B27EC/57",
+     "read_from": "ocr",
+     "section": "§43"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-007",
+     "kind": "premise",
+     "detail": "the principle drawn from the pressures on a mass of fluid singled out in thought",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-012",
    "question": "buoyancy",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "A foreign body in a fluid suffers on all sides the pressure the fluid would suffer in its place: the side pressures cancel, and the upward pressure exceeds the downward by the weight of the fluid it displaces, so all the pressures have one resultant, upward through the centre of gravity of the displaced fluid and equal to its weight. It follows that every heavy body loses in a fluid as much of its weight as the displaced fluid weighs.",
+   "answer": "displaced-weight",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "95",
+     "url": "https://viewer.onb.ac.at/103BA410/129",
+     "read_from": "ocr",
+     "section": "§§168-169"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-008",
+     "kind": "premise",
+     "detail": "the immersed body suffers the pressure on all sides that the fluid would suffer in its place",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-013",
@@ -673,17 +894,77 @@
    "id": "1825-water-015",
    "question": "capillary-rise",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Capillary phenomena are the same in a vacuum as in air, so they owe nothing to the pressure of the atmosphere; their cause is an attraction acting at very small distances, as shown by tubes of equal bore and unequal wall thickness that raise water equally, and by discs that cling to a liquid. Following Laplace, a liquid acts on itself independently of terrestrial gravity, and this action is weaker under a concave surface and stronger under a convex one than under a plane, which raises water and alcohol, which wet glass, and depresses mercury.",
+   "answer": "attraction",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pierre-Simon Laplace",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "672",
+     "url": "https://viewer.onb.ac.at/109B27EC/688",
+     "read_from": "ocr",
+     "section": "§547"
+    },
+    {
+     "page": "673",
+     "url": "https://viewer.onb.ac.at/109B27EC/689",
+     "read_from": "ocr",
+     "section": "§547"
+    },
+    {
+     "page": "674",
+     "url": "https://viewer.onb.ac.at/109B27EC/690",
+     "read_from": "ocr",
+     "section": "§548"
+    }
+   ]
   },
   {
    "id": "1825-water-016",
    "question": "capillary-rise",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Laplace's theory derives the phenomena of hair-tubes from the attraction between the tube's wall and the liquid and from that of the liquid's parts for each other. The wall's attraction is shown by the rise only in tubes the liquid wets, but it reaches no perceptible distance, since the thinnest coat of grease stops it and the wall's thickness does not matter, so the liquid's attraction for itself must help, chiefly at the surface. The wall gives the surface its shape, and the surface's shape sets the liquid's action on itself and so the rise or the depression; the column rises when the liquid's parts attract each other less than half as strongly as the wall attracts the liquid, and sinks when more.",
+   "answer": "attraction",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pierre-Simon Laplace",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "106",
+     "url": "https://viewer.onb.ac.at/103BA410/140",
+     "read_from": "ocr",
+     "section": "§§190-191"
+    },
+    {
+     "page": "107",
+     "url": "https://viewer.onb.ac.at/103BA410/141",
+     "read_from": "ocr",
+     "section": "§191"
+    },
+    {
+     "page": "113",
+     "url": "https://viewer.onb.ac.at/103BA410/147",
+     "read_from": "ocr",
+     "section": "§199"
+    }
+   ]
   },
   {
    "id": "1825-water-017",
@@ -788,17 +1069,93 @@
    "id": "1825-water-019",
    "question": "capillary-height",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "In a tube that the liquid wets, the level inside stands higher than outside (clean glass in water or alcohol), and in one it does not wet, lower (mercury, or a greased tube in water); the phenomena are the same in a vacuum as in air. Since the radius of the meniscus is the tube's own, the height of the raised column is inversely as the diameter of the tube, in agreement with the experiments of several physicists and above all Gay-Lussac's, made with extreme care; a convex surface gives a depression, again inversely as the diameter.",
+   "answer": "inverse-to-bore",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "672",
+     "url": "https://viewer.onb.ac.at/109B27EC/688",
+     "read_from": "ocr",
+     "section": "§547"
+    },
+    {
+     "page": "674",
+     "url": "https://viewer.onb.ac.at/109B27EC/690",
+     "read_from": "ocr",
+     "section": "§548"
+    },
+    {
+     "page": "675",
+     "url": "https://viewer.onb.ac.at/109B27EC/691",
+     "read_from": "ocr",
+     "section": "§§548-549"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-015",
+     "kind": "premise",
+     "detail": "the height derived from Laplace's unequal action of concave and plane surfaces",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-020",
    "question": "capillary-height",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Water rises in a clean glass tube above the outer level, and every liquid that wets the tube does the same, while mercury stays below; this happens in a vacuum as in air. The height is the greater the smaller the tube's diameter and is independent of the wall's thickness, the length immersed, the tube's length, and even its material, if the wall is wetted beforehand. The theory gives the height inversely as the tube's radius, and between two parallel plates half that in a tube, just as experience teaches; Gay-Lussac's very exact measures for water and spirit of wine agree with the heights computed.",
+   "answer": "inverse-to-bore",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "106",
+     "url": "https://viewer.onb.ac.at/103BA410/140",
+     "read_from": "ocr",
+     "section": "§190"
+    },
+    {
+     "page": "110",
+     "url": "https://viewer.onb.ac.at/103BA410/144",
+     "read_from": "ocr",
+     "section": "§195"
+    },
+    {
+     "page": "114",
+     "url": "https://viewer.onb.ac.at/103BA410/148",
+     "read_from": "ocr",
+     "section": "§§199-200"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-016",
+     "kind": "premise",
+     "detail": "the height inversely as the radius computed from the attractions of wall and liquid",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-021",
@@ -924,17 +1281,68 @@
    "id": "1825-water-023",
    "question": "efflux-speed",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Torricelli found that a liquid of perfect mobility, running from a small orifice under its own weight, leaves it with the speed a heavy body would gain in falling freely from the upper surface to the orifice, and that the result holds in the open air, both surfaces being equally pressed. The quantity run out is the speed times the orifice, less by the contraction of the jet; by Torricelli's rule the product goes as the square root of the height, so four times the head gives twice the water. In a vacuum the jet would rise to the level of the water; in air it falls short.",
+   "answer": "fall-from-height",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Evangelista Torricelli",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "44",
+     "url": "https://viewer.onb.ac.at/109B27EC/60",
+     "read_from": "ocr",
+     "section": "§§48-49"
+    },
+    {
+     "page": "45",
+     "url": "https://viewer.onb.ac.at/109B27EC/61",
+     "read_from": "ocr",
+     "section": "§50"
+    },
+    {
+     "page": "47",
+     "url": "https://viewer.onb.ac.at/109B27EC/63",
+     "read_from": "ocr",
+     "section": "§51"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "fall-acceleration",
+     "answer": "uniformly-with-time",
+     "kind": "premise",
+     "detail": "the speed of a body fallen from the height, 'as we saw in the article on gravity'",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-024",
    "question": "efflux-speed",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "When the opening is very small against the width of the vessel, the water runs out as fast as if it had fallen from the height of the surface above the opening: the mass above may be taken as at rest for a moment, so the small layer at the opening is driven by the pressure of the whole column above it as well as by its own weight. The speed at which the surface sinks is to the speed of outflow as the area of the opening to the area of the vessel, which lets experiments find the second from the first.",
+   "answer": "fall-from-height",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://viewer.onb.ac.at/103BA410/243",
+     "read_from": "ocr",
+     "section": "§§364-366"
+    }
+   ]
   },
   {
    "id": "1825-water-025",
@@ -974,17 +1382,33 @@
    "id": "1825-water-027",
    "question": "water-qualities",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz does not describe water as a substance (its taste, colour or clearness). His preface leaves chemistry out, and the table of contents has no section on water apart from its maximum density among the densities (p. 224) and the effects of the pile.",
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://viewer.onb.ac.at/109B27EC/53",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ]
   },
   {
    "id": "1825-water-028",
    "question": "water-qualities",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pages read (the liquids, Part I §§147-201 and §§360-371; hydrogen gas, §213; the waters of the earth, Part III §§207-222) do not describe the qualities of water as a substance; the short chemistry of Part I, §§41-51, was not re-read for this topic.",
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§147"
+    }
+   ]
   },
   {
    "id": "1825-water-029",
@@ -1030,17 +1454,38 @@
    "id": "1825-water-031",
    "question": "water-purity",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz does not discuss the purity of natural waters. Pure water appears only as boiled water, which, in Gay-Lussac and Thénard's experiments, gives almost no gas under the pile unless acid or salt is added.",
+   "cites": [
+    {
+     "page": "412",
+     "url": "https://viewer.onb.ac.at/109B27EC/428",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-water-032",
    "question": "water-purity",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Water in the earth must flow through rock holding many soluble substances before it finds an outlet, so it must come out charged with them. The purest spring water comes from primary or sandstone mountains, yet it is not as pure as rain water; water that runs through limestone or gypsum takes up some of them, gets a taste of its own and is unfit for some household uses (hard water, against soft); water with very many mineral parts is mineral water, and most spring water carries some carbonic acid gas.",
+   "answer": "no",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "144",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/166",
+     "read_from": "ocr",
+     "section": "§§221-222"
+    }
+   ]
   },
   {
    "id": "1825-water-033",
@@ -1096,17 +1541,65 @@
    "id": "1825-water-035",
    "question": "water-composition",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pile can separate the elements of every compound, and its first use in chemistry, by Carlisle and Nicholson, was the decomposition of water: with platinum wires dipped in water, oxygen rises at the positive wire and hydrogen at the negative, twice as much hydrogen as oxygen by volume, which is the proportion of these gases in water. Iron wires take up the oxygen and give hydrogen only.",
+   "answer": "hydrogen-and-oxygen",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Anthony Carlisle",
+     "role": "credited"
+    },
+    {
+     "name": "William Nicholson",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    },
+    {
+     "name": "Louis Jacques Thénard",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://viewer.onb.ac.at/109B27EC/427",
+     "read_from": "ocr",
+     "section": "§369"
+    },
+    {
+     "page": "412",
+     "url": "https://viewer.onb.ac.at/109B27EC/428",
+     "read_from": "ocr",
+     "section": "§369"
+    }
+   ]
   },
   {
    "id": "1825-water-036",
    "question": "water-composition",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Hydrogen gas is obtained by decomposing water, most easily by pouring dilute sulphuric acid on iron or zinc, and in its pure state by leading steam through a red-hot iron tube. Mixed with oxygen gas in the right proportion, two volumes of hydrogen to one of oxygen, and fired, the whole burns at once with a loud bang, and the product is water.",
+   "answer": "hydrogen-and-oxygen",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "122",
+     "url": "https://viewer.onb.ac.at/103BA410/156",
+     "read_from": "ocr",
+     "section": "§213"
+    }
+   ]
   },
   {
    "id": "1825-water-037",
@@ -1114,7 +1607,7 @@
    "text": "F",
    "answer": "rain",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "statement": "The bed of a river seldom stops water, so there is always ground water near a river, standing as a rule at the river's level; it owes its being not only to the river but to rain and snow. In it lies the most natural explanation of the origin and upkeep of springs and rivers, for which strange hypotheses have been devised; Fischer says no physics book he knows describes it rightly.",
    "confidence": {
     "level": "asserted"
@@ -1153,24 +1646,70 @@
    "question": "springs-origin",
    "text": "P",
    "stance": "not_taken_up",
-   "part": "common",
+   "part": "dispute",
    "statement": "The hydrostatics and hydraulics of Playfair's first volume do not say where springs come from."
   },
   {
    "id": "1825-water-039",
    "question": "springs-origin",
    "text": "De",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Despretz's table of contents has no section on springs; rain is treated in the meteorology (p. 678), which was not read for this topic.",
+   "cites": [
+    {
+     "page": "761",
+     "url": "https://viewer.onb.ac.at/109B27EC/777",
+     "read_from": "ocr",
+     "section": "Table"
+    }
+   ]
   },
   {
    "id": "1825-water-040",
    "question": "springs-origin",
    "text": "Ba",
-   "stance": "not_found",
-   "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The oldest naturalists asked where springs get their water, but wanting one cause for all of them, they never reached clarity. Today it is known on good grounds that several causes produce springs, even several at one spring. The most effective is the water fallen from the atmosphere, which seeps into clefts in the rock, is raised hydrostatically and comes out where the ground allows, or falls as snow on high mountains and is melted by the earth's warmth; Mariotte's reckoning for the Seine, though open to objection, and Dalton's surer measures show the rain and snow at least three times what the rivers carry to the sea. Sea water seeped in and raised partly by pressure and partly by capillarity can feed some springs, which must then be salty; underground water warmed by the earth can rise as vapour and condense; and water can be driven out by the pressure of an expansible body, even as a fountain.",
+   "answer": "several",
+   "confidence": {
+    "level": "certain"
+   },
+   "persons": [
+    {
+     "name": "Edme Mariotte",
+     "role": "credited"
+    },
+    {
+     "name": "John Dalton",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "139",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/161",
+     "read_from": "ocr",
+     "section": "§§207-208"
+    },
+    {
+     "page": "140",
+     "vol": "3",
+     "url": "https://viewer.onb.ac.at/103BA432/162",
+     "read_from": "ocr",
+     "section": "§§208-211"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-016",
+     "kind": "instance",
+     "detail": "sea water raised partly by capillarity feeds some springs",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-041",
@@ -1284,17 +1823,55 @@
    "id": "1825-water-043",
    "question": "fluid-resistance",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz gives no law of the resistance of fluids. It appears only where a jet in air rises much lower than in a vacuum because of the air's resistance, with Mariotte's rule that the excess height of the reservoir grows as the square of the jet's height.",
+   "persons": [
+    {
+     "name": "Edme Mariotte",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://viewer.onb.ac.at/109B27EC/63",
+     "read_from": "ocr",
+     "section": "§52"
+    },
+    {
+     "page": "48",
+     "url": "https://viewer.onb.ac.at/109B27EC/64",
+     "read_from": "ocr",
+     "section": "§52"
+    }
+   ]
   },
   {
    "id": "1825-water-044",
    "question": "fluid-resistance",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Nearly all motion takes place in air or water, and the moving body must drive some of the fluid from its place, as if part of its moving force were destroyed. The greatest mathematicians computed this resistance on the assumption that a body moving through a fluid is the same as a fluid streaming against the body at rest, which makes it equal to the weight of a column of the fluid with the body's front face for base and the height due to its speed for height, and so dependent on the fluid's density, the size and shape of the front face, and the square of the speed. But experience agrees with these laws only at middling speeds, and departs far from them at greater and at very small ones.",
+   "answer": "no-sure-law",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://viewer.onb.ac.at/103BA410/237",
+     "read_from": "ocr",
+     "section": "§350"
+    },
+    {
+     "page": "204",
+     "url": "https://viewer.onb.ac.at/103BA410/238",
+     "read_from": "ocr",
+     "section": "§350"
+    }
+   ]
   },
   {
    "id": "1825-water-045",
@@ -1381,17 +1958,99 @@
    "id": "1825-water-047",
    "question": "capillary-theory-settled",
    "text": "De",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The theory of capillary phenomena can be set out completely only with the help of the highest analysis. Clairaut gave a mathematical theory, but it was incomplete; Laplace took the subject up again and treated it in its whole extent. His results explain the rise and the depression, the height inversely as the diameter (agreeing with Gay-Lussac's careful experiments), and experience agrees with the theory entirely; the same theory explains the rise between cylinders and plates, in conical tubes, the round shape of drops and the curve of a liquid between two glass plates.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Alexis Claude Clairaut",
+     "role": "reported"
+    },
+    {
+     "name": "Pierre-Simon Laplace",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "671",
+     "url": "https://viewer.onb.ac.at/109B27EC/687",
+     "read_from": "ocr",
+     "section": "§547"
+    },
+    {
+     "page": "673",
+     "url": "https://viewer.onb.ac.at/109B27EC/689",
+     "read_from": "ocr",
+     "section": "§547"
+    },
+    {
+     "page": "675",
+     "url": "https://viewer.onb.ac.at/109B27EC/691",
+     "read_from": "ocr",
+     "section": "§§548-550"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-019",
+     "kind": "premise",
+     "detail": "experience agrees entirely with the theory's heights",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-048",
    "question": "capillary-theory-settled",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The greatest heads tried in vain to explain capillary action until Laplace drew its theory from the deepest analysis, explaining the matter in general, giving its measure and showing its connexion with phenomena thought quite unlike it. The excellence of this view shows again in Gay-Lussac's very exact experiments, whose observed heights for water and spirit of wine match the computed ones closely.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pierre-Simon Laplace",
+     "role": "credited"
+    },
+    {
+     "name": "Joseph Louis Gay-Lussac",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "106",
+     "url": "https://viewer.onb.ac.at/103BA410/140",
+     "read_from": "ocr",
+     "section": "§191"
+    },
+    {
+     "page": "114",
+     "url": "https://viewer.onb.ac.at/103BA410/148",
+     "read_from": "ocr",
+     "section": "§200"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-020",
+     "kind": "premise",
+     "detail": "Gay-Lussac's observed heights match the computed ones",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-049",
@@ -1413,17 +2072,33 @@
    "id": "1825-water-051",
    "question": "water-natural-state",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz's general properties of fluids (pp. 37-38) and hydrostatics do not ask whether water is by nature fluid or solid.",
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://viewer.onb.ac.at/109B27EC/54",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ]
   },
   {
    "id": "1825-water-052",
    "question": "water-natural-state",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Baumgartner's statics of liquids does not ask whether water is by nature fluid or solid.",
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§147"
+    }
+   ]
   },
   {
    "id": "1825-water-053",
@@ -1445,17 +2120,33 @@
    "id": "1825-water-055",
    "question": "water-into-earth",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pages read do not ask whether water can be turned into earth.",
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://viewer.onb.ac.at/109B27EC/53",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ]
   },
   {
    "id": "1825-water-056",
    "question": "water-into-earth",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pages read do not ask whether water can be turned into earth.",
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§147"
+    }
+   ]
   },
   {
    "id": "1825-water-057",
@@ -1477,17 +2168,33 @@
    "id": "1825-water-059",
    "question": "fluid-particles",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Despretz makes the great mobility of the particles the mark of a fluid but says nothing of their shape.",
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://viewer.onb.ac.at/109B27EC/54",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ]
   },
   {
    "id": "1825-water-060",
    "question": "fluid-particles",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Baumgartner makes the absolutely free displaceability of the parts the essential character of a liquid but says nothing of their shape.",
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§147"
+    }
+   ]
   },
   {
    "id": "1825-water-061",
@@ -1509,17 +2216,49 @@
    "id": "1825-water-063",
    "question": "heat-fluidity",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pages read on liquids and their motion do not ask whether hot water is more fluid than cold.",
+   "cites": [
+    {
+     "page": "44",
+     "url": "https://viewer.onb.ac.at/109B27EC/60",
+     "read_from": "ocr",
+     "section": "§48"
+    }
+   ]
   },
   {
    "id": "1825-water-064",
    "question": "heat-fluidity",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "holds",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The quantity that runs out of an opening comes nearer the computed one the smaller the adhesion of the water to the walls and the less the jet contracts; since by experience the adhesion is smaller at greater warmth, the outflow must grow with the warmth, as Gerstner showed by experiment. Among liquids, the fatty oils stand farther from the perfect liquid than water, above all at somewhat lower temperatures.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Franz Joseph von Gerstner",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://viewer.onb.ac.at/103BA410/119",
+     "read_from": "ocr",
+     "section": "§147"
+    },
+    {
+     "page": "212",
+     "url": "https://viewer.onb.ac.at/103BA410/246",
+     "read_from": "ocr",
+     "section": "§371"
+    }
+   ]
   },
   {
    "id": "1825-water-065",
@@ -1541,17 +2280,33 @@
    "id": "1825-water-067",
    "question": "fluid-internal-motion",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pages read do not ask whether a fluid's parts are always in motion among themselves.",
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://viewer.onb.ac.at/109B27EC/54",
+     "read_from": "ocr",
+     "section": "§39"
+    }
+   ]
   },
   {
    "id": "1825-water-068",
    "question": "fluid-internal-motion",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pages read do not ask whether a fluid's parts are always in motion among themselves; the inner motion of §363 is that of water sinking toward an opening.",
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://viewer.onb.ac.at/103BA410/243",
+     "read_from": "ocr",
+     "section": "§363"
+    }
+   ]
   },
   {
    "id": "1825-water-069",
@@ -1573,17 +2328,33 @@
    "id": "1825-water-071",
    "question": "endosmosis-cause",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The passage of liquids through membranes is not taken up; the table of contents has no such section.",
+   "cites": [
+    {
+     "page": "761",
+     "url": "https://viewer.onb.ac.at/109B27EC/777",
+     "read_from": "ocr",
+     "section": "Table"
+    }
+   ]
   },
   {
    "id": "1825-water-072",
    "question": "endosmosis-cause",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The passage of liquids through membranes is not taken up in the pages read; filtering through porous bodies is named among the effects of capillary attraction.",
+   "cites": [
+    {
+     "page": "114",
+     "url": "https://viewer.onb.ac.at/103BA410/148",
+     "read_from": "ocr",
+     "section": "§201"
+    }
+   ]
   }
  ]
 }
