@@ -1,0 +1,142 @@
+{
+ "run": "2026-12-23-97d2",
+ "entry": "1775-gravity",
+ "scored": "2026-12-23",
+ "caveat": "Planted errors are mechanical (codes, pages, word order, roles); recall on them is an upper bound for real errors of the same kinds and says nothing about errors of sense in statements. All checks here are by AI models; no human check is part of the design.",
+ "verifiers": {
+  "b": {
+   "model": "GPT-6",
+   "family": "openai",
+   "arms": [
+    "visible"
+   ],
+   "planted": {
+    "caught": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.566,
+      1
+     ]
+    },
+    "touched": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.566,
+      1
+     ]
+    },
+    "restored": {
+     "k": 5,
+     "n": 5,
+     "rate": 1.0,
+     "ci95": [
+      0.566,
+      1
+     ]
+    },
+    "by_kind": {
+     "stance": {
+      "planted": 2,
+      "caught": 2
+     },
+     "citation": {
+      "planted": 3,
+      "caught": 3
+     }
+    }
+   },
+   "real": {
+    "strata": {
+     "quoted": {
+      "any": {
+       "k": 6,
+       "n": 22,
+       "rate": 0.273,
+       "ci95": [
+        0.132,
+        0.482
+       ]
+      },
+      "sense": {
+       "k": 5,
+       "n": 22,
+       "rate": 0.227,
+       "ci95": [
+        0.101,
+        0.434
+       ]
+      }
+     },
+     "other": {
+      "any": {
+       "k": 2,
+       "n": 8,
+       "rate": 0.25,
+       "ci95": [
+        0.071,
+        0.591
+       ]
+      },
+      "sense": {
+       "k": 1,
+       "n": 8,
+       "rate": 0.125,
+       "ci95": [
+        0.022,
+        0.471
+       ]
+      }
+     }
+    },
+    "by_type": {
+     "citation": 2,
+     "statement": 5,
+     "reasons": 3,
+     "persons": 2,
+     "stance": 2,
+     "confidence": 1,
+     "omission": 2
+    },
+    "claims_with_error_expected_in_file": 18.1,
+    "cannot_check": 0,
+    "outside_sample": 0,
+    "missing_claims": 4,
+    "errors_found": 14,
+    "errors_estimated_from_recall": 14.0
+   }
+  },
+  "x": {
+   "model": "GPT-6",
+   "family": "openai",
+   "arms": [
+    "blind"
+   ]
+  }
+ },
+ "blind": {
+  "x": {
+   "family": "openai",
+   "agree_with_original": {
+    "k": 9,
+    "n": 12,
+    "rate": 0.75,
+    "ci95": [
+     0.468,
+     0.911
+    ]
+   },
+   "disagreements": [
+    "1775-gravity-026",
+    "1775-gravity-036",
+    "1775-gravity-048"
+   ],
+   "agree_by_two_code_rule": []
+  }
+ },
+ "cross_model": null,
+ "capture_recapture": null
+}
