@@ -20,14 +20,14 @@
    "by": null,
    "date": null
   },
-  "coverage": "Two of the four regional texts read; Despretz (France) and Baumgartner (Catholic German lands) not yet read, since their first editions (Paris 1825, Vienna 1824) could not be opened from the workspace; Bruce is looking for scans, and their claims are not_found until then. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40, checked on the images at pp. 8-11, 13-14, 18, 21, 45, 65 and 82-83): introduction §§10-12 (p. 5), Section I chs. I-III (pp. 7-21), weight and density VI.2-3 (p. 45), cohesion VIII.1-5 (pp. 61-65), the inner structure of solids IX.4-7 (pp. 80-83), melting XVIII (p. 182); the rest from the MDZ text layer. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, leaf = page + 14 from the scan's page_numbers.json): introduction §§15-30 (pp. 7-13), first law of motion §60 (p. 27), heat §313 (p. 223) and the caloric hypothesis §335 (pp. 240-241); every cited page read from the page images (the IA PDF). Searched Fischer's vol. 1 text layer for atoms, Dalton, pores, empty space and cohesion; Playfair's for impenetrability, porosity, Boscovich, atoms, cohesion, caloric and repulsion. Inertia as a law of motion is left to the motion topic, heat to the heat topic.",
+  "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16, checked on the images at pp. 3-6 and 53): preface (pp. i-iv, machine-read text), Division I pp. 1-7, the air pp. 37-38, caloric pp. 53-54, change of state pp. 89-90, densities p. 205 and the table of contents (pp. 753-755). Baumgartner, Die Naturlehre nach ihrem gegenwärtigen Zustande, part 1 (Vienna 1824; ONB 103BA410, canvas = page + 34, checked on the images at pp. 10-15, 22 and 25-26): preface, Einleitung §§1, 10-16 (pp. 3-9), §§17-51 (pp. 10-33) and §§81-84 (pp. 50-51). Both read in the Austrian National Library's viewer (Austrian Books Online), from the page images and the library's OCR; read 2026-12-21. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40, checked on the images at pp. 8-11, 13-14, 18, 21, 45, 65 and 82-83): introduction §§10-12 (p. 5), Section I chs. I-III (pp. 7-21), weight and density VI.2-3 (p. 45), cohesion VIII.1-5 (pp. 61-65), the inner structure of solids IX.4-7 (pp. 80-83), melting XVIII (p. 182); the rest from the MDZ text layer. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, leaf = page + 14 from the scan's page_numbers.json): introduction §§15-30 (pp. 7-13), first law of motion §60 (p. 27), heat §313 (p. 223) and the caloric hypothesis §335 (pp. 240-241); every cited page read from the page images (the IA PDF). Searched Fischer's vol. 1 text layer for atoms, Dalton, pores, empty space and cohesion; Playfair's for impenetrability, porosity, Boscovich, atoms, cohesion, caloric and repulsion. Inertia as a law of motion is left to the motion topic, heat to the heat topic.",
   "rests_on": {
-   "date": "2026-12-18",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages; Despretz and Baumgartner added 2026-12-21)"
   },
   "built_with": "Claude only",
   "quote_check": {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "by": "Claude Opus 5.5 (same session; not independent)",
    "result": "Every quotation was transcribed from the page image; none rests on OCR."
   }
@@ -35,7 +35,7 @@
  "texts": {
   "De": {
    "text": "despretz-traite-1825",
-   "parts": "Not yet read: the first edition (Paris 1825) could not be opened from the workspace (2026-12-18)."
+   "parts": "Préface (pp. i-iv); Division I, Notions préliminaires and Propriétés générales des corps (pp. 1-7); air pp. 37-38; caloric pp. 53-54; change of state pp. 89-90; densities p. 205; ONB 109B27EC, canvas = page + 16, checked on the images at pp. 3-6 and 53"
   },
   "F": {
    "text": "fischer-lehrbuch-1827",
@@ -43,7 +43,7 @@
   },
   "Ba": {
    "text": "baumgartner-naturlehre-1824",
-   "parts": "Not yet read: the first edition (Vienna 1824) could not be opened from the workspace (2026-12-18)."
+   "parts": "Einleitung §§1, 11-12 (pp. 3-7); Part I, Section I, ch. 1 §§17-33 (pp. 10-23), ch. 2 §§34-51 (pp. 23-33); §82 (p. 51); ONB 103BA410, canvas = page + 34, checked on the images at pp. 10-15, 22 and 25-26"
   },
   "P": {
    "text": "playfair-outlines-1819",
@@ -51,6 +51,24 @@
   }
  },
  "placement": [
+  {
+   "text": "De",
+   "where": "Opens the course: Division I, Notions préliminaires, with the general properties of bodies (pp. 1-7), before motion and the simple machines; heat opens Division II (p. 53). The preface leaves chemistry out",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    },
+    {
+     "page": "1",
+     "url": "https://viewer.onb.ac.at/109B27EC/17",
+     "read_from": "ocr",
+     "section": "Div. I"
+    }
+   ]
+  },
   {
    "text": "F",
    "where": "Opens the course: Section I, bodies in general, after an introduction that divides the mechanical Naturlehre into the doctrine of perceptible bodies (bodies in general, solids, liquids, gases) and of imperceptible matters (heat, electricity, the magnetic force, light). Chapter I gives the general properties, II the states of aggregation, III the chemical make-up of bodies, before the mathematics of motion (IV); cohesion and the inner structure of solids come in Section II",
@@ -66,6 +84,24 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=47",
      "read_from": "ocr",
      "section": "I.1"
+    }
+   ]
+  },
+  {
+   "text": "Ba",
+   "where": "Part I, Section I, Of bodies in general: chapter 1 the general properties (§§17-33), chapter 2 the states of aggregation (§§34-40) and a short chemistry (§§41-51), after an introduction (§§1-16) on matter and the fundamental forces",
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://viewer.onb.ac.at/103BA410/37",
+     "read_from": "ocr",
+     "section": "§1"
+    },
+    {
+     "page": "10",
+     "url": "https://viewer.onb.ac.at/103BA410/44",
+     "read_from": "image",
+     "section": "§17"
     }
    ]
   },
@@ -172,17 +208,87 @@
    "id": "1825-body-003",
    "question": "body-nature",
    "text": "De",
-   "stance": "not_found",
+   "answer": "extended-impenetrable",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Extension and impenetrability together are enough to characterize matter: two bodies cannot be in the same place at once. The other properties he goes on to list belong to all bodies too, but are set apart because they do not follow from the existence of matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "no two bodies in one place"
+    }
+   ],
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://viewer.onb.ac.at/109B27EC/19",
+     "read_from": "image",
+     "section": "Div. I, Notions préliminaires"
+    },
+    {
+     "page": "4",
+     "url": "https://viewer.onb.ac.at/109B27EC/20",
+     "read_from": "image",
+     "section": "Div. I, Propriétés générales"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La réunion des deux propriétés de l'étendue et de l'impénétrabilité suffit pour caractériser la matière.",
+    "from_image": true,
+    "translation": "The union of the two properties of extension and impenetrability is enough to characterize matter."
+   }
   },
   {
    "id": "1825-body-004",
    "question": "body-nature",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "extended-impenetrable",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Matter is what fills a space, and a body is matter within bounds. Extension, figurability and impenetrability belong to all bodies because we could not perceive them without these; inertia, porosity, expansibility, divisibility and weight because experience, as far as it reaches, shows them in all.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "what we could not perceive a body without"
+    },
+    {
+     "kind": "observation",
+     "detail": "what experience shows in all bodies"
+    }
+   ],
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://viewer.onb.ac.at/103BA410/37",
+     "read_from": "ocr",
+     "section": "§1"
+    },
+    {
+     "page": "11",
+     "url": "https://viewer.onb.ac.at/103BA410/45",
+     "read_from": "image",
+     "section": "§18"
+    },
+    {
+     "page": "13",
+     "url": "https://viewer.onb.ac.at/103BA410/47",
+     "read_from": "image",
+     "section": "§21"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Es gibt gewisse Eigenschaften, die allen Körpern zukommen, entweder, weil wir sie ohne diese nicht wahrnehmen könnten, oder weil sie uns die Erfahrung, soweit sie reicht, an allen Körpern zeigt. Zu den ersten gehören Ausdehnung, Figurabilität, Undurchdringlichkeit, zu den zweiten Trägheit, Porosität, Ausdehnbarkeit, Theilbarkeit und Schwere.",
+    "from_image": true,
+    "translation": "There are certain properties that belong to all bodies, either because we could not perceive them without these, or because experience, as far as it reaches, shows them in all bodies. To the first belong extension, figurability, impenetrability; to the second inertia, porosity, expansibility, divisibility and weight."
+   }
   },
   {
    "id": "1825-body-005",
@@ -265,17 +371,59 @@
    "id": "1825-body-007",
    "question": "division-reach",
    "text": "De",
-   "stance": "not_found",
+   "answer": "beyond-senses",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Matter divides into parts far below the senses, as colouring with a little indigo and the spreading smells of oil of turpentine and musk show.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "dyes and odours"
+    }
+   ],
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://viewer.onb.ac.at/109B27EC/21",
+     "read_from": "ocr",
+     "section": "Div. I, Divisibilité"
+    }
+   ]
   },
   {
    "id": "1825-body-008",
    "question": "division-reach",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "beyond-senses",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Division goes far below the senses: beaten gold leaf, the scent of musk, and small amounts of phosphorus and carmine spread through large spaces; Boyle's examples are cited.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "gold leaf, scents and dyes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Robert Boyle",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://viewer.onb.ac.at/103BA410/56",
+     "read_from": "ocr",
+     "section": "§32"
+    }
+   ]
   },
   {
    "id": "1825-body-009",
@@ -341,17 +489,55 @@
    "id": "1825-body-011",
    "question": "density",
    "text": "De",
-   "stance": "not_found",
+   "answer": "more-matter-in-place",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Density is the quantity of matter a body holds in a given volume; his tables of the densities of bodies rest on it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "205",
+     "url": "https://viewer.onb.ac.at/109B27EC/221",
+     "read_from": "ocr",
+     "section": "Densités"
+    }
+   ]
   },
   {
    "id": "1825-body-012",
    "question": "density",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "more-matter-in-place",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Density is pictured as more or less matter in the same space; the masses of bodies are not as their volumes because matter is broken by larger or smaller interstices.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://viewer.onb.ac.at/103BA410/49",
+     "read_from": "image",
+     "section": "§23"
+    },
+    {
+     "page": "51",
+     "url": "https://viewer.onb.ac.at/103BA410/85",
+     "read_from": "ocr",
+     "section": "§82"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-048",
+     "kind": "premise",
+     "detail": "masses differ from volumes because of the interstices",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-013",
@@ -437,17 +623,63 @@
    "id": "1825-body-015",
    "question": "cohesion",
    "text": "De",
-   "stance": "not_found",
+   "answer": "attraction",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The resistance of a body's parts to being separated is produced by molecular attraction; the heat spread through every body constantly works against it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "image",
+     "section": "Div. II, Calorique"
+    }
+   ]
   },
   {
    "id": "1825-body-016",
    "question": "cohesion",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "attraction",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Every body is an aggregate of small masses with a constant striving to unite, called attraction; that striving is a fact, not a hypothesis, so long as the attraction is not defined further.",
+   "confidence": {
+    "level": "certain",
+    "printed": "sondern eine Thatsache",
+    "translation": "but a fact"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "bodies resist the separation of their parts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://viewer.onb.ac.at/103BA410/59",
+     "read_from": "image",
+     "section": "§38"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Jeder Körper ist ein Aggregat von kleinen materiellen Massen, die ein beständiges Bestreben sich zu vereinigen besitzen, das man mit dem Worte Anziehung bezeichnet. Dieses ist keine hypothetische Voraussetzung (so lange man diese Anziehung nicht näher bestimmt), sondern eine Thatsache",
+    "from_image": true,
+    "translation": "Every body is an aggregate of small material masses that have a constant striving to unite, which is called by the word attraction. This is no hypothetical assumption (so long as this attraction is not defined more closely), but a fact"
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-064",
+     "kind": "premise",
+     "detail": "forces thought of as belonging to matter",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-017",
@@ -530,17 +762,71 @@
    "id": "1825-body-019",
    "question": "gravity-essential",
    "text": "De",
-   "stance": "not_found",
+   "answer": "not-essential",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Weight is not an essential condition of the existence of bodies; but since materiality and weight always seem to go together, either can be inferred from the other by induction.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "induction: matter and weight always found together"
+    }
+   ],
+   "cites": [
+    {
+     "page": "4",
+     "url": "https://viewer.onb.ac.at/109B27EC/20",
+     "read_from": "image",
+     "section": "Div. I, Propriétés générales"
+    },
+    {
+     "page": "6",
+     "url": "https://viewer.onb.ac.at/109B27EC/22",
+     "read_from": "image",
+     "section": "Div. I, Pesanteur"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Cette propriété n'est pas une condition essentielle à l'existence des corps; cependant comme la matérialité et la pesanteur paraissent toujours s'accompagner, l'existence de l'une suffit pour juger par induction de l'existence de l'autre.",
+    "from_image": true,
+    "translation": "This property is not an essential condition of the existence of bodies; however, since materiality and weight always seem to go together, the existence of the one is enough to judge by induction of the existence of the other."
+   }
   },
   {
    "id": "1825-body-020",
    "question": "gravity-essential",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "not-essential",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Weight is among the properties that experience, as far as it reaches, shows in all bodies, not among those without which a body could not be perceived.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "known by experience only"
+    }
+   ],
+   "cites": [
+    {
+     "page": "11",
+     "url": "https://viewer.onb.ac.at/103BA410/45",
+     "read_from": "image",
+     "section": "§18"
+    },
+    {
+     "page": "23",
+     "url": "https://viewer.onb.ac.at/103BA410/57",
+     "read_from": "ocr",
+     "section": "§33"
+    }
+   ]
   },
   {
    "id": "1825-body-021",
@@ -621,17 +907,73 @@
    "id": "1825-body-023",
    "question": "atoms-established",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He speaks of molecules throughout as a matter of course, separated by pores, without raising whether they are established or a hypothesis.",
+   "cites": [
+    {
+     "page": "4",
+     "url": "https://viewer.onb.ac.at/109B27EC/20",
+     "read_from": "image",
+     "section": "Div. I, Porosité"
+    }
+   ]
   },
   {
    "id": "1825-body-024",
    "question": "atoms-established",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "hypothesis",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Atomists and dynamists both rest on mere hypotheses; the atomists' is the less satisfying, since it explains matter by material things endowed with qualities, while the dynamists', which derives all appearances from the fundamental forces, seems simpler. He follows Kant.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "simplicity and the laws of thought"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Immanuel Kant",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "13",
+     "url": "https://viewer.onb.ac.at/103BA410/47",
+     "read_from": "ocr",
+     "section": "§21"
+    },
+    {
+     "page": "14",
+     "url": "https://viewer.onb.ac.at/103BA410/48",
+     "read_from": "image",
+     "section": "§21"
+    },
+    {
+     "page": "15",
+     "url": "https://viewer.onb.ac.at/103BA410/49",
+     "read_from": "ocr",
+     "section": "§23"
+    },
+    {
+     "page": "32",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§49"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Eigentlich sind die Voraussetzungen beider bloße Hypothesen, nur ist die der Atomisten weniger genügend, indem sie zur Erklärung der Natur der Materie materielle Dinge voraussetzt, ihnen allerlei Qualitäten beilegt und dem Forschungsgeiste eine willkürliche Grenze setzt.",
+    "from_image": true,
+    "translation": "Properly, the assumptions of both are mere hypotheses, only that of the atomists is less satisfying, since to explain the nature of matter it presupposes material things, attributes all sorts of qualities to them and sets an arbitrary limit to the spirit of inquiry."
+   }
   },
   {
    "id": "1825-body-025",
@@ -686,8 +1028,7 @@
    },
    "rests_on": [
     {
-     "question": "heat-nature",
-     "answer": "matter-of-fire",
+     "claim": "1825-fire-001",
      "kind": "same-agent",
      "detail": "the repulsive force is the heat-matter's",
      "basis": "page"
@@ -733,8 +1074,7 @@
    },
    "rests_on": [
     {
-     "question": "heat-nature",
-     "answer": "matter-of-fire",
+     "claim": "1825-fire-003",
      "kind": "premise",
      "detail": "caloric, an elastic fluid, overcomes cohesion",
      "basis": "page"
@@ -745,17 +1085,115 @@
    "id": "1825-body-027",
    "question": "fluidity",
    "text": "De",
-   "stance": "not_found",
+   "answer": "loosened-cohesion",
+   "stance": "holds",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Heat, spread through all bodies, tends to push their parts apart and so balances molecular attraction more or less; added heat turns solids to liquids and liquids to vapours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "melting and boiling by heat"
+    }
+   ],
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "image",
+     "section": "Div. II, Calorique"
+    },
+    {
+     "page": "89",
+     "url": "https://viewer.onb.ac.at/109B27EC/105",
+     "read_from": "ocr",
+     "section": "Changement d'état"
+    },
+    {
+     "page": "90",
+     "url": "https://viewer.onb.ac.at/109B27EC/106",
+     "read_from": "ocr",
+     "section": "Changement d'état"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "mais la chaleur, répandue dans l'intérieur de tous les corps, tend sans cesse à écarter les parties qui la constituent, et balance ainsi plus ou moins les effets de l'attraction moléculaire.",
+    "from_image": true,
+    "translation": "but heat, spread through the inside of all bodies, constantly tends to push apart the parts that make it up, and so balances more or less the effects of molecular attraction."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-015",
+     "kind": "premise",
+     "detail": "the attraction that heat balances",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-body-071",
+     "kind": "same-agent",
+     "detail": "the heat that pushes the parts apart is caloric",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-028",
    "question": "fluidity",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "loosened-cohesion",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "The state of aggregation depends on the balance of attraction and a repulsive principle; heat alone changes it, and by the law of parsimony the repulsive principle at work in the states of aggregation must for now be taken as one with that of heat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "ice, water and steam by heat alone"
+    },
+    {
+     "kind": "simplicity",
+     "detail": "the law of parsimony"
+    }
+   ],
+   "cites": [
+    {
+     "page": "24",
+     "url": "https://viewer.onb.ac.at/103BA410/58",
+     "read_from": "ocr",
+     "section": "§36"
+    },
+    {
+     "page": "26",
+     "url": "https://viewer.onb.ac.at/103BA410/60",
+     "read_from": "image",
+     "section": "§39"
+    },
+    {
+     "page": "27",
+     "url": "https://viewer.onb.ac.at/103BA410/61",
+     "read_from": "ocr",
+     "section": "§40"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Nach einer gesunden Philosophie, die dem Gesetze der Sparsamkeit nicht zuwider laufen darf, muß man vor der Hand annehmen, daß das abstoßende Princip, welches bei den Erscheinungen des Aggregationszustandes thätig gedacht wird, mit dem einerlei sey, welches sich bei den Wirkungen der Wärme äußert.",
+    "from_image": true,
+    "translation": "According to a sound philosophy, which may not run against the law of parsimony, one must for the present assume that the repulsive principle thought to act in the appearances of the state of aggregation is the same as that which shows itself in the effects of heat."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-016",
+     "kind": "premise",
+     "detail": "the attraction that the repulsive principle balances",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-029",
@@ -784,8 +1222,7 @@
    ],
    "rests_on": [
     {
-     "question": "heat-nature",
-     "answer": "matter-of-fire",
+     "claim": "1825-fire-001",
      "kind": "same-agent",
      "detail": "the repulsive force is the heat-matter's",
      "basis": "page"
@@ -825,8 +1262,7 @@
    },
    "rests_on": [
     {
-     "question": "heat-nature",
-     "answer": "matter-of-fire",
+     "claim": "1825-fire-003",
      "kind": "premise",
      "detail": "the heat combined with the particles makes them repel",
      "basis": "page"
@@ -837,17 +1273,57 @@
    "id": "1825-body-031",
    "question": "air-spring",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He gives Mariotte's law for the air (pp. 37-38) but no cause of its spring in the pages read; heat's expansive action is treated only in general (p. 53).",
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://viewer.onb.ac.at/109B27EC/53",
+     "read_from": "ocr",
+     "section": "Loi de Mariotte"
+    },
+    {
+     "page": "38",
+     "url": "https://viewer.onb.ac.at/109B27EC/54",
+     "read_from": "ocr",
+     "section": "Loi de Mariotte"
+    }
+   ]
   },
   {
    "id": "1825-body-032",
    "question": "air-spring",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "repulsion",
+   "stance": "holds",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Expansible bodies constantly strive to enlarge their space, because in them the repulsive principle, the one shown in heat, prevails over attraction.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://viewer.onb.ac.at/103BA410/57",
+     "read_from": "ocr",
+     "section": "§35"
+    },
+    {
+     "page": "26",
+     "url": "https://viewer.onb.ac.at/103BA410/60",
+     "read_from": "image",
+     "section": "§39"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-028",
+     "kind": "same-agent",
+     "detail": "the repulsive principle of the states of aggregation",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-033",
@@ -901,17 +1377,33 @@
    "id": "1825-body-035",
    "question": "matter-conserved",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The preface leaves the notions of chemistry out of the course, and the pages read do not say whether matter is conserved.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-body-036",
    "question": "matter-conserved",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "His chemistry (§§41-51) lists the undecomposed stuffs and how they combine, but the pages read do not say whether matter is conserved.",
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    }
+   ]
   },
   {
    "id": "1825-body-037",
@@ -963,17 +1455,33 @@
    "id": "1825-body-039",
    "question": "four-elements",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Chemistry is left out of the course (preface), and the four elements are not mentioned in the pages read.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-body-040",
    "question": "four-elements",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Elements are what chemistry cannot yet decompose (§42), and the old four are not discussed in the pages read.",
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    }
+   ]
   },
   {
    "id": "1825-body-041",
@@ -1072,17 +1580,81 @@
    "id": "1825-body-043",
    "question": "penetration",
    "text": "De",
-   "stance": "not_found",
+   "answer": "never",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Two bodies cannot be in the same place at once; where one seems to enter another, as in mixtures, the penetration is only apparent, because every body has pores.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "apparent penetration explained by porosity"
+    }
+   ],
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://viewer.onb.ac.at/109B27EC/19",
+     "read_from": "image",
+     "section": "Div. I, Impénétrabilité"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Dans ces diverses circonstances, la pénétration n'est qu'apparente, et on le concevra avec facilité si l'on remarque, comme l'observation va nous le faire bientôt connaître, que la porosité appartient à tous les corps, c'est-à-dire que leurs molécules laissent entre elles des interstices plus ou moins grands.",
+    "from_image": true,
+    "translation": "In these various circumstances the penetration is only apparent, and this will easily be understood if one notes, as observation will soon show us, that porosity belongs to all bodies, that is, that their molecules leave gaps more or less large between them."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-047",
+     "kind": "premise",
+     "detail": "apparent penetration is entry into pores",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-044",
    "question": "penetration",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "never",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "All bodies we can know fill a space so that no other can be in it at the same time; on the dynamic view this impenetrability is the work of a repulsive force.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "13",
+     "url": "https://viewer.onb.ac.at/103BA410/47",
+     "read_from": "image",
+     "section": "§21"
+    },
+    {
+     "page": "14",
+     "url": "https://viewer.onb.ac.at/103BA410/48",
+     "read_from": "image",
+     "section": "§21"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Alle für uns erkennbaren Körper füllen einen Raum so aus, daß in demselben zu gleicher Zeit kein anderer seyn kann, d. i. sie sind undurchdringlich.",
+    "from_image": true,
+    "translation": "All bodies knowable to us fill a space in such a way that no other can be in it at the same time, that is, they are impenetrable."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-064",
+     "kind": "premise",
+     "detail": "impenetrability as the work of a repulsive force",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-045",
@@ -1179,17 +1751,71 @@
    "id": "1825-body-047",
    "question": "pores",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The molecules of bodies are not in perfect contact; they are separated by empty spaces, of different sizes in different bodies, called pores. Porosity belongs to all bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "compression and expansion"
+    }
+   ],
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://viewer.onb.ac.at/109B27EC/19",
+     "read_from": "image",
+     "section": "Div. I, Impénétrabilité"
+    },
+    {
+     "page": "4",
+     "url": "https://viewer.onb.ac.at/109B27EC/20",
+     "read_from": "image",
+     "section": "Div. I, Porosité"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Les molécules des corps ne sont pas en contact parfait; elles sont séparées par des espaces vides, variables en grandeur pour les différens corps.",
+    "from_image": true,
+    "translation": "The molecules of bodies are not in perfect contact; they are separated by empty spaces, of varying size for different bodies."
+   }
   },
   {
    "id": "1825-body-048",
    "question": "pores",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Experience shows that matter is broken by larger or smaller interstices, so that bodies have porosity and their masses are not as their volumes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the testimony of experience"
+    }
+   ],
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://viewer.onb.ac.at/103BA410/49",
+     "read_from": "image",
+     "section": "§23"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Das Verhältniß der Massen ist jenen der Rauminhalte nicht bei allen Körpern gleich, weil nach dem Zeugnisse der Erfahrung die Materie durch größere oder kleinere Zwischenräume unterbrochen ist, d. i. Porosität besitzt.",
+    "from_image": true,
+    "translation": "The ratio of the masses is not the same as that of the volumes in all bodies, because by the testimony of experience matter is broken by larger or smaller interstices, that is, has porosity."
+   }
   },
   {
    "id": "1825-body-049",
@@ -1249,17 +1875,45 @@
    "id": "1825-body-051",
    "question": "void",
    "text": "De",
-   "stance": "not_found",
+   "answer": "scattered",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He calls the spaces between molecules empty spaces (espaces vides), while saying that they are in general filled with water, air or some other fluid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "4",
+     "url": "https://viewer.onb.ac.at/109B27EC/20",
+     "read_from": "image",
+     "section": "Div. I, Porosité"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-047",
+     "kind": "premise",
+     "detail": "the pores are the empty spaces",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-052",
    "question": "void",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "He gives bodies interstices but does not say whether these are empty.",
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://viewer.onb.ac.at/103BA410/49",
+     "read_from": "image",
+     "section": "§23"
+    }
+   ]
   },
   {
    "id": "1825-body-053",
@@ -1299,17 +1953,51 @@
    "id": "1825-body-055",
    "question": "pores-filled",
    "text": "De",
-   "stance": "not_found",
+   "answer": "subtler-matter",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The pores are in general filled with water, air or some other fluid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "4",
+     "url": "https://viewer.onb.ac.at/109B27EC/20",
+     "read_from": "image",
+     "section": "Div. I, Porosité"
+    },
+    {
+     "page": "5",
+     "url": "https://viewer.onb.ac.at/109B27EC/21",
+     "read_from": "ocr",
+     "section": "Div. I, Porosité"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-047",
+     "kind": "premise",
+     "detail": "what fills the pores",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-056",
    "question": "pores-filled",
    "text": "Ba",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Air in the interstices of bodies appears only as an example; what fills the pores is not discussed in the pages read.",
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://viewer.onb.ac.at/103BA410/49",
+     "read_from": "image",
+     "section": "§23"
+    }
+   ]
   },
   {
    "id": "1825-body-057",
@@ -1392,17 +2080,49 @@
    "id": "1825-body-059",
    "question": "divisibility",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "He shows how far division reaches by experience, but does not say whether it goes on without end.",
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://viewer.onb.ac.at/109B27EC/21",
+     "read_from": "ocr",
+     "section": "Div. I, Divisibilité"
+    }
+   ]
   },
   {
    "id": "1825-body-060",
    "question": "divisibility",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "not-for-physics",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Whether division goes on without end, or how far it goes at all, cannot be settled by experience.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "experience cannot reach the question"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://viewer.onb.ac.at/103BA410/56",
+     "read_from": "image",
+     "section": "§32"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Ob die Theilbarkeit ins Unendliche gehe, oder überhaupt, wie weit sie gehe, läßt sich auf dem Wege der Erfahrung nicht ausmachen",
+    "from_image": true,
+    "translation": "Whether divisibility goes on to infinity, or in general how far it goes, cannot be settled by way of experience"
+   }
   },
   {
    "id": "1825-body-061",
@@ -1484,8 +2204,7 @@
    },
    "rests_on": [
     {
-     "question": "motion-persistence",
-     "answer": "persists-of-itself",
+     "claim": "1825-motion-006",
      "kind": "premise",
      "detail": "inactivity is what the first law and §21 constitute",
      "basis": "page"
@@ -1496,17 +2215,93 @@
    "id": "1825-body-063",
    "question": "matter-activity",
    "text": "De",
-   "stance": "not_found",
+   "answer": "passive",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Inertia is the want of any aptitude in bodies to make the least change in their own state; matter is passive of itself. Attraction between molecules is used, but not called a power of matter, in the pages read.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://viewer.onb.ac.at/109B27EC/21",
+     "read_from": "image",
+     "section": "Div. I, Inertie"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "On a donné le nom d'inertie à ce défaut d'aptitude qu'ont tous les corps d'apporter d'eux-mêmes le plus petit changement à leur état actuel.",
+    "from_image": true,
+    "translation": "The name of inertia has been given to the want of aptitude that all bodies have to make of themselves the least change in their present state."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-motion-007",
+     "kind": "premise",
+     "detail": "inertia: a body cannot change its own state",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-064",
    "question": "matter-activity",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "active",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Attraction and repulsion are fundamental forces; since cohesion cannot be explained otherwise, one takes refuge in forces thought of as belonging to matter, and attraction has always been regarded as originally proper to it. Inertia (§22) is kept as a general property.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the dynamic view of matter"
+    }
+   ],
+   "cites": [
+    {
+     "page": "7",
+     "url": "https://viewer.onb.ac.at/103BA410/41",
+     "read_from": "ocr",
+     "section": "§11"
+    },
+    {
+     "page": "14",
+     "url": "https://viewer.onb.ac.at/103BA410/48",
+     "read_from": "image",
+     "section": "§22"
+    },
+    {
+     "page": "25",
+     "url": "https://viewer.onb.ac.at/103BA410/59",
+     "read_from": "image",
+     "section": "§38"
+    },
+    {
+     "page": "26",
+     "url": "https://viewer.onb.ac.at/103BA410/60",
+     "read_from": "image",
+     "section": "§39"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "man nimmt daher zu Kräften seine Zuflucht, die als der Materie zugehörig gedacht werden.",
+    "from_image": true,
+    "translation": "one therefore takes refuge in forces that are thought of as belonging to matter."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-024",
+     "kind": "premise",
+     "detail": "the dynamic view preferred to atomism",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-065",
@@ -1587,17 +2382,63 @@
    "id": "1825-body-067",
    "question": "matter-principles",
    "text": "De",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "The preface leaves chemistry out of the course; the pages read name no first principles of bodies beyond their molecules.",
+   "cites": [
+    {
+     "page": "i-iv",
+     "url": "https://viewer.onb.ac.at/109B27EC/13",
+     "read_from": "ocr",
+     "section": "Préface"
+    }
+   ]
   },
   {
    "id": "1825-body-068",
    "question": "matter-principles",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "chemical-elements",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "Simple stuffs are those chemistry has not yet been able to decompose, and he lists them; their smallest parts may themselves be formed dynamically, but none can be divided further.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "what chemistry cannot decompose"
+    }
+   ],
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://viewer.onb.ac.at/103BA410/62",
+     "read_from": "ocr",
+     "section": "§42"
+    },
+    {
+     "page": "29",
+     "url": "https://viewer.onb.ac.at/103BA410/63",
+     "read_from": "ocr",
+     "section": "§43"
+    },
+    {
+     "page": "32",
+     "url": "https://viewer.onb.ac.at/103BA410/66",
+     "read_from": "ocr",
+     "section": "§49"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-body-024",
+     "kind": "premise",
+     "detail": "dynamically formed smallest parts",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-069",
@@ -1671,17 +2512,91 @@
    "id": "1825-body-071",
    "question": "imponderable-matters",
    "text": "De",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "leans",
    "part": "open",
-   "statement": "Despretz's first edition (Paris 1825) has not yet been read; Bruce is looking for a scan."
+   "statement": "Caloric is so subtle that every attempt to establish its materiality has failed, and its existence as a substance is still uncertain; of the two hypotheses he adopts the more convenient, a very subtle fluid that enters all bodies and in general swells them.",
+   "confidence": {
+    "level": "doubtful",
+    "printed": "l'existence du calorique comme substance est encore incertaine",
+    "translation": "the existence of caloric as a substance is still uncertain"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "the hypothesis of a fluid is the more convenient"
+    }
+   ],
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://viewer.onb.ac.at/109B27EC/69",
+     "read_from": "image",
+     "section": "Div. II, Calorique"
+    },
+    {
+     "page": "54",
+     "url": "https://viewer.onb.ac.at/109B27EC/70",
+     "read_from": "ocr",
+     "section": "Div. II, Calorique"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le calorique est tellement subtil, que toutes les recherches des physiciens, tendant à en constater la matérialité, ont été jusqu'aujourd'hui sans succès. Aussi l'existence du calorique comme substance est encore incertaine.",
+    "from_image": true,
+    "translation": "Caloric is so subtle that all the researches of physicists aimed at establishing its materiality have so far been without success. So the existence of caloric as a substance is still uncertain."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-fire-004",
+     "kind": "instance",
+     "detail": "caloric, taken as a subtle fluid, as the case of an imponderable matter",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-body-072",
    "question": "imponderable-matters",
    "text": "Ba",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "leans",
    "part": "open",
-   "statement": "Baumgartner's first edition (Vienna 1824) has not yet been read; Bruce is looking for a scan."
+   "statement": "There may be bodily stuffs we cannot recognise as such, because they have the needed properties too weakly or not at all; perhaps the principle of light, heat and electricity is of this kind.",
+   "confidence": {
+    "level": "possible",
+    "printed": "vielleicht",
+    "translation": "perhaps"
+   },
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://viewer.onb.ac.at/103BA410/44",
+     "read_from": "image",
+     "section": "§17"
+    },
+    {
+     "page": "11",
+     "url": "https://viewer.onb.ac.at/103BA410/45",
+     "read_from": "image",
+     "section": "§17"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Es kann allerdings körperliche Stoffe geben, die wir gar nicht als solche zu erkennen im Stande sind, weil sie die dazu erforderlichen Eigenschaften in einem zu geringen Grade oder gar nicht besitzen. Von der Art ist vielleicht das Prinzip des Lichtes, der Wärme, der Electricität.",
+    "from_image": true,
+    "translation": "There may indeed be bodily stuffs that we are not able to recognise as such at all, because they have the properties needed for it in too small a degree or not at all. Of this kind is perhaps the principle of light, of heat, of electricity."
+   },
+   "rests_on": [
+    {
+     "claim": "1825-body-028",
+     "kind": "same-agent",
+     "detail": "the principle of heat as the repulsive principle",
+     "basis": "page"
+    }
+   ]
   }
  ]
 }
