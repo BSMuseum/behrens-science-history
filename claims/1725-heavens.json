@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-23",
-   "by": "Claude Opus 5.6"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "coverage": "One text per region, on the heavens and what is in them: their matter, whether they change, what fills them, how many there are, what moves them, the sun and the fixed stars, new stars, comets, the marks on sun and moon, the moon's air, inhabitants, and the waters above the firmament. read_from records what was read: 'image' where the page image was read, 'ocr' where only the machine-read text was used. Every quotation is from an image. Wolff's chapter on the bodies of the world in general (II.1), left over from the topic of the world, is read here. Aler sends his reader from the disputation on the heavens to his general physics for their matter, incorruptibility and waters, and treats comets under the fiery meteors, so those passages were read too. Not covered: the order, distances and motions of the planets and the causes given for them in the chapters on the system (Pourchot II.i; Wolff II.6), Wolff on light, colour and warmth (II.2 §§121-131, except on the heavenly air), Pourchot's constellations, eclipses, distances and calendar, Clarke's geometry of orbits in detail, and the influence of the stars (Pourchot II.ii ch. VIII; Aler pp. 814-815; Rohault II.27), which goes to astrology.",
   "built_with": "Claude only",
@@ -2176,6 +2176,12 @@
      "kind": "premise",
      "detail": "'the sunspots show the same thing', that coarser matter is in the sun",
      "basis": "page"
+    },
+    {
+     "claim": "1725-elements-026",
+     "kind": "premise",
+     "detail": "fire such as ours needs sulphurous and nitrous parts, as was shown before, and so must the sun",
+     "basis": "page"
     }
    ]
   },
@@ -2274,6 +2280,12 @@
      "kind": "premise",
      "detail": "the sun is the centre of a vortex, whose turning drives the subtle matter to the middle",
      "basis": "page"
+    },
+    {
+     "claim": "1725-elements-042",
+     "kind": "premise",
+     "detail": "the grosser parts of the second element recede and leave the middle to the first",
+     "basis": "page"
     }
    ]
   },
@@ -2330,7 +2342,15 @@
     "lang": "en",
     "orig": "great Earths vehemently hot",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-elements-065",
+     "kind": "premise",
+     "detail": "the subtle matter has been shown to be fictitious",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-heavens-054",
@@ -4205,6 +4225,12 @@
      "claim": "1725-heavens-019",
      "kind": "premise",
      "detail": "they do not decay, and so need no nourishment",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-091",
+     "kind": "premise",
+     "detail": "the soul of the world was rejected before (num. 256-258)",
      "basis": "page"
     }
    ]

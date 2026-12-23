@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-23",
-   "by": "Claude Opus 5.6"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "coverage": "One text per region, on what the heavenly bodies do to things below, by what means, and whether the future can be read in them. Pourchot's chapter and Rohault's, with Samuel Clarke's one note to it, were read whole on the page images. Wolff's Physik has no section on the subject; it is under headings of its own in his companion volume on the purposes of natural things (R1 clause 11), §§34, 60-61, 64, 68 and 69, read whole, with Physik §236 on the dog days and pages from its account of the tides. Aler has two questions on it at the end of his disputation on the heavens, read whole; his defence of the stars' occult influences stands elsewhere, under sympathy and antipathy, and was found by a word search of the machine-read text. Every cited page was read on the image. Not covered: comets as portents (the heavens entry), the tides beyond the pages cited, Aler on action at a distance and on sympathy beyond the pages cited, Aler's De anima (a word search for the stars found nothing), Pourchot on palmistry, and magic.",
   "built_with": "Claude only",
@@ -934,6 +934,12 @@
      "claim": "1725-astrology-031",
      "kind": "premise",
      "detail": "their light works no noticeable change",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-heavens-014",
+     "kind": "premise",
+     "detail": "the influence was made up before men knew how like the earth the planets are (Physik §148)",
      "basis": "page"
     }
    ]
@@ -2130,6 +2136,14 @@
      "work": "wolff-teleologie-1724",
      "read_from": "image",
      "section": "§34"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-place-void-time-057",
+     "kind": "premise",
+     "detail": "matter is so fine (Physik §3) that small things might bring about changes",
+     "basis": "page"
     }
    ]
   },

@@ -23,7 +23,7 @@
   "coverage": "One text per region, on what an element is, how many there are, the chemists' principles, Descartes's three elements, the change of elements into one another, and how the elements came to be. Every cited page was read on the page image. Samuel Clarke's note to Rohault (pp. 117-118) is coded as separate positions and marked as his. Wolff has no chapter on the elements: two paragraphs of his first chapter (§§32-33) treat them, with three later passages. Not covered here, and left to their own topics: Pourchot's chapters on fire and air, and most of that on water; mixture, resolution and whether elements remain in mixed bodies; Aler on fiery meteors and on whether fire is light of itself; the chemists' gold.",
   "rests_on": {
    "date": "2026-12-23",
-   "by": "Claude Opus 5.6 (with the entry, from the cited pages)"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -397,6 +397,12 @@
      "kind": "premise",
      "detail": "an element must be a body",
      "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-068",
+     "kind": "premise",
+     "detail": "matter and form are the principles of bodies, and not bodies",
+     "basis": "page"
     }
    ]
   },
@@ -486,6 +492,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=96",
      "section": "I.1 §32",
      "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-place-void-time-057",
+     "kind": "premise",
+     "detail": "the finest specks that can be seen are themselves still very much compounded (§3)",
+     "basis": "page"
     }
    ]
   },
@@ -2220,6 +2234,12 @@
      "kind": "premise",
      "detail": "elements can be generated and destroyed, and whatever can be generated is made of matter and form",
      "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-020",
+     "kind": "premise",
+     "detail": "everything that can be generated is made of matter and form, and elements are generated",
+     "basis": "page"
     }
    ]
   },
@@ -2478,6 +2498,12 @@
      "claim": "1725-elements-061",
      "kind": "premise",
      "detail": "first matter is everywhere of one kind, and bodies differ only by the arrangement of its parts",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-034",
+     "kind": "premise",
+     "detail": "first matter is everywhere of one kind, \"ut diximus\", so what was in one element can turn up in another",
      "basis": "page"
     }
    ]
@@ -2892,6 +2918,12 @@
      "claim": "1725-gravity-030",
      "kind": "premise",
      "detail": "fire is contrary to earth by its lightness",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-032",
+     "kind": "premise",
+     "detail": "matter can be without form, as was proved before (num. 150)",
      "basis": "page"
     }
    ]

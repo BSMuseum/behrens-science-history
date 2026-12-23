@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-23",
-   "by": "Claude Opus 5.6"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "coverage": "One text per region, on the world as a whole: where it comes from, whether it could have been otherwise, whether there is one or could be more, whether a better one was possible, its bounds and shape, whether it began, whether reason can show it, and whether it could have been from eternity. read_from records what was read: 'image' where the page image was read, 'ocr' where only the machine-read text was used. Every quotation is from an image. Pourchot and Wolff treat most of these questions in their metaphysics, so passages of Pourchot's Metaphysics and fourth disputation (same volume) and of Wolff's Metaphysik (companion work, R1 clause 11) were read with the assigned chapters. Wolff's assigned chapter, Physik II.1, is on the kinds of heavenly bodies and is left to the topic of the heavens. Not covered: Wolff's Metaphysik between §594 and §700 and on evil (§§1056-1064) beyond the OCR; Pourchot's circles of the sphere (pp. 342-344); Aler's answers to objections beyond those cited.",
   "built_with": "Claude only",
@@ -986,7 +986,15 @@
     "orig": "Possunt dari plures alii mundi.",
     "from_image": true,
     "tr": "There can be several other worlds."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-gravity-039",
+     "kind": "premise",
+     "detail": "God could give the elements of another world a centre of their own to tend to",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-world-024",
@@ -1266,7 +1274,15 @@
     "orig": "daß die Welt eine unendliche Grösse hat, die wir so wenig mit unserer Vernunfft als mit unseren Sinnen ermessen können",
     "from_image": true,
     "tr": "that the world has an infinite size, which we can measure as little with our reason as with our senses"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-heavens-113",
+     "kind": "premise",
+     "detail": "the better the telescope, the more fixed stars are seen (§108)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-world-032",
@@ -1612,6 +1628,12 @@
      "kind": "premise",
      "detail": "the souls of an eternal human race would be actually infinite",
      "basis": "page"
+    },
+    {
+     "claim": "1725-place-void-time-072",
+     "kind": "premise",
+     "detail": "a creature's duration is the action that produces it, which settles that it exists now",
+     "basis": "page"
     }
    ]
   },
@@ -1815,7 +1837,15 @@
     "orig": "Weil aber nichts ohne zureichenden Grund geschehen kan; so muß auch einer vorhanden seyn, warum GOtt eine Welt der anderen vorgezogen.",
     "from_image": true,
     "tr": "But since nothing can happen without a sufficient reason, there must also be one why God preferred one world to another."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "instance",
+     "detail": "nothing can be without a sufficient reason (§30), and so neither can God's choice",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-world-048",
