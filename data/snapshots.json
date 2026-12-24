@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-20 (merge pass: the 1825 chemical elements published)",
+ "updated": "2026-12-23 (1625 texts chosen and topics proposed)",
  "grid": [
   "1250",
   "1300",
@@ -1341,6 +1341,355 @@
     "The rational soul: the last book of Sperling's physics on living things, where it is treated only as the form of man, the soul as a spirit being left to pneumatics; the last question of Goudin's physics, which proves it spiritual and immortal and leaves the separated soul to the metaphysics; a part of its own in Le Grand (IX, the mind), between the body and the senses (VIII) and the ethics (X); absent from Rohault.",
     "Magic: a chapter only in Sperling, in his general physics among the affections of the natural body, directly after the occult qualities that close his chapter on quality and before place and time; demonic magic is taught there as the privation of natural magic. Rohault, Goudin, Le Grand and Sennert have no section on it."
    ]
+  },
+  {
+   "id": "1625",
+   "window": "1610-1640",
+   "status": "texts chosen under R1 v9 (Bruce, 2026-12-23: Dupleix, Magirus, the Coimbra commentaries, Scribonius in Widdowes's English); topic list proposed in the same setup pull request and approved by its merge; no topic written yet",
+   "texts": {
+    "France": "dupleix-physique-1607",
+    "Protestant German lands": "magirus-physiologia-1624",
+    "Catholic German lands": [
+     "conimbricenses-physica-1625",
+     "conimbricenses-coelo-1618",
+     "conimbricenses-generatione-1600",
+     "conimbricenses-anima-1629"
+    ],
+    "British Isles": "scribonius-widdowes-1621"
+   },
+   "texts_note": "Counts are lower bounds from the USTC (docs/1625-candidates.md). France is not a tie. The other three are ties under R1 clause 5, settled by Bruce 2026-12-23: Magirus 11 over Bartholin 12 (a booklet on general physics only); Coimbra 3 over Rubio 3 and Eustachius 3; Scribonius-Widdowes 2 over Burgersdijk 2 and Scheibler 2. Prescribed use was not checked for any of them. Dupleix's edition is open: 1607 is read unless a scan nearer 1625 is found, and his Book VIII, on the soul, needs a scan of its own.",
+   "region_reading": "Geneva counts with the Protestant German lands (clause 1, Switzerland), as c. 1675. Danzig imprints of Keckermann are left out of both German counts; they change neither slot. Oberursel (Mas, 1618) is an issue of the Cologne printing.",
+   "level_reading": "Magirus and the Coimbra commentaries are university or college courses. Dupleix wrote a course of philosophy in French, and Widdowes Englished a Latin compendium; whether either was used in teaching is not known.",
+   "topic_source": "Proposed 2026-12-23. R1 clause 14(b): the topics of 1575 carried forward, plus new ones from the 1625 courses' own divisions. Where 1575 and 1675 name the same subject differently, the 1675 id is used, so the next snapshot continues it; 1575's intellect and appetite-will are joined as in 1675. Magic, a topic c. 1675, has no section in any of the four courses' contents and is left out. Divisions read from the contents, in machine-read text: Dupleix's table of chapters (Paris 1607), Magirus's Index capitum (Geneva 1611 and Frankfurt 1616), the Coimbra question index to De coelo and index of tractates to the Meteorologica (Cologne 1618), and Widdowes's contents (London 1631; the 1621 edition read has none, so its chapter numbers are to be confirmed). The Coimbra Physics, De generatione and De anima follow Aristotle's books and are given by book. Dupleix's folio numbers are those of the 1607 table. Every place is confirmed on the images when its entry is written.",
+   "topics": [
+    {
+     "id": "god-providence",
+     "title": "God, angels and demons",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk I ch. X-XI (whether spirits are corporeal; no mortal demons)",
+      "Protestant German lands": "No section found in the chapter index",
+      "Catholic German lands": "Physics VIII (the first mover), to be checked",
+      "British Isles": "ch. I (what God is; angels, their appearing and office)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "matter-form",
+     "title": "Matter and form",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk II ch. I-VII (matter, form and privation), from fol. 61",
+      "Protestant German lands": "I.2",
+      "Catholic German lands": "Physics I",
+      "British Isles": "To be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "causes",
+     "title": "Causes, nature, chance and fate (with monsters)",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk I ch. VI (the senses of 'nature'); Bk II ch. VIII-XI (four causes, fortune, chance, destiny); Bk III ch. I-III (nature defined)",
+      "Protestant German lands": "I.1, I.3",
+      "Catholic German lands": "Physics II",
+      "British Isles": "To be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "place-void-time",
+     "title": "The infinite, place, void and time",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk IV ch. I-XVI, from fol. 145",
+      "Protestant German lands": "I.7-10",
+      "Catholic German lands": "Physics III (the infinite), IV; VI (the continuum)",
+      "British Isles": "ch. II (a sentence on time and place), to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "motion",
+     "title": "Motion",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk III ch. IV-XI, XV, fol. 111-142",
+      "Protestant German lands": "I.4-6",
+      "Catholic German lands": "Physics III, V-VIII",
+      "British Isles": "ch. II (movers; six kinds of motion)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "world",
+     "title": "The world as a whole (one or many; created or eternal)",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk I ch. II-V (creation; one world; whether it will end, and by fire); Bk V ch. I-II",
+      "Protestant German lands": "II.1",
+      "Catholic German lands": "De coelo I; Physics VIII (eternity)",
+      "British Isles": "ch. I, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "heavens",
+     "title": "The heavens and the fixed stars (with the waters above the heavens)",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk V ch. III-VII, IX-XI, fol. 197-219",
+      "Protestant German lands": "II.2-5",
+      "Catholic German lands": "De coelo I-II",
+      "British Isles": "ch. III (the heavens; the firmament; stars in the Zodiac)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "system",
+     "title": "The sun, moon and planets, and the system of the world",
+     "source": "carried forward from 1575 (sun-moon-planets), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk V ch. VII-VIII (fixed stars and planets; the order of the planets), fol. 207-211",
+      "Protestant German lands": "II.6-7 (planets; eclipses); III.5 (earth), to be checked for the earth's rest",
+      "Catholic German lands": "De coelo II (the motions of the spheres; the earth's size, place and rest)",
+      "British Isles": "ch. III (each planet; eclipses); ch. IV (the earth unmoved)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "astrology",
+     "title": "The influence of the stars and astrology",
+     "source": "carried forward from 1575 (influence-stars), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk V, last ch. (whether the heavens act on lower bodies and on the soul), fol. 219",
+      "Protestant German lands": "II.4, II.6, to be checked",
+      "Catholic German lands": "De coelo II (whether and how the heavens act on the world below)",
+      "British Isles": "ch. III (the virtue and houses of the planets; conjunctions)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "To be checked (Bk VIII, the senses; Bk VII ch. IX, the rainbow)",
+      "Protestant German lands": "VI.7 (sight), to be checked",
+      "Catholic German lands": "De coelo II (the light of the stars; light and heat); De anima II",
+      "British Isles": "ch. II (simple and mixed colours)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "elements",
+     "title": "The elements and the first qualities",
+     "source": "carried forward from 1575 (elements-qualities), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk VI ch. I-II, IV-VII, XI, fol. 224-249",
+      "Protestant German lands": "III.1, III.6-7",
+      "Catholic German lands": "De coelo III-IV; De generatione II",
+      "British Isles": "ch. IV (the four elements)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "generation",
+     "title": "Generation, corruption, mixture and temperament",
+     "source": "carried forward from 1575 (generation-mixture), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk III ch. XII-XIV (the cycle of generation; growth); Bk VI ch. X, XII (transmutation; forms in the mixed body)",
+      "Protestant German lands": "III.9-12",
+      "Catholic German lands": "De generatione I-II",
+      "British Isles": "ch. IV (mixed bodies; temperature)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "fire",
+     "title": "Fire, heat and cold",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VI ch. III (elementary fire above the air); ch. V, VII",
+      "Protestant German lands": "III.2",
+      "Catholic German lands": "De coelo II (light, motion and heat); De generatione II; Meteorologica tract. XII (subterranean fires)",
+      "British Isles": "ch. II (heat and cold); ch. IV"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "air",
+     "title": "Air",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VI ch. VII (whether air is moist), to be checked",
+      "Protestant German lands": "III.3",
+      "Catholic German lands": "Meteorologica tract. I (the regions); De generatione II, to be checked",
+      "British Isles": "ch. IV (the regions of the air)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "water",
+     "title": "Water, the sea and springs",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VII ch. XVIII-XIX (springs and rivers; tides and saltness), fol. 303-309",
+      "Protestant German lands": "III.4; IV.7-8 (springs and rivers; the sea)",
+      "Catholic German lands": "Meteorologica tract. VIII-X (the sea and tides; springs and rivers; the qualities of waters)",
+      "British Isles": "ch. IV (the sea's salt, ebb and flow; floods and fountains)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "earth",
+     "title": "The earth and earthquakes",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VII ch. XI (burning mountains), XIII (earthquakes), fol. 283-295",
+      "Protestant German lands": "III.5; IV.10 (earthquakes)",
+      "Catholic German lands": "De coelo II (size, shape and place of the earth); Meteorologica tract. XI (earthquakes)",
+      "British Isles": "ch. IV (the earth and its compass; earthquake under the winds)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors (with comets and the Milky Way)",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk VII ch. I-X, XII, XV-XVII (comets, thunder, flames, haloes, rainbow, Milky Way, winds, rain and snow, prodigious rains, dew and ice)",
+      "Protestant German lands": "IV.1-6, IV.9",
+      "Catholic German lands": "Meteorologica tract. I-VII",
+      "British Isles": "ch. IV (thunder, lightning, clouds, false suns, rainbow, snow, hail, dew, wind); comets in ch. III"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "minerals",
+     "title": "Minerals, metals and stones",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VII ch. XX (minerals: metals, stones and middle minerals), fol. 309",
+      "Protestant German lands": "V.1-3 (metals; stones; precious juices of the earth)",
+      "Catholic German lands": "Meteorologica tract. XIII (metals); stones to be checked, else Eustachius 3, pt II",
+      "British Isles": "ch. VI (sulphur, quicksilver, metals, gems, salts, bitumens, earths)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magnet",
+     "title": "Occult qualities and the magnet",
+     "source": "new: Magirus's chapter on occult qualities; the 1675 id",
+     "sections": {
+      "France": "To be checked",
+      "Protestant German lands": "III.8 (occult qualities); V.2 (stones), to be checked",
+      "Catholic German lands": "Physics VII (mover and moved together), to be checked",
+      "British Isles": "ch. II (hid qualities, with the loadstone); ch. VI (the loadstone)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "soul",
+     "title": "Life, the soul in general and the vegetative powers",
+     "source": "carried forward from 1575 (soul-vegetative), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk VIII (La suite de la Physique), scan wanted",
+      "Protestant German lands": "VI.1-5 (opinions on the soul; its definition; the vegetative soul; life and death; the ages)",
+      "Catholic German lands": "De anima I, II",
+      "British Isles": "ch. V (the vegetative soul; nourishment; concoction)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "plants",
+     "title": "Plants",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VIII, to be checked",
+      "Protestant German lands": "V.4-6, V.16 (plants; zoophytes)",
+      "Catholic German lands": "No section found; Eustachius to be checked",
+      "British Isles": "ch. VII (trees, shrubs and herbs, with their virtues)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "animals",
+     "title": "Animals",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VIII, to be checked",
+      "Protestant German lands": "V.14 (the kinds of animals); VI.17 (motion from place to place)",
+      "Catholic German lands": "De anima III (the motive power), to be checked",
+      "British Isles": "The chapter on living creatures, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "body",
+     "title": "The human body (humours, spirits, parts, breathing, life and death)",
+     "source": "new: the 1675 id",
+     "sections": {
+      "France": "Bk VIII, to be checked",
+      "Protestant German lands": "V.7-13, V.15 (humours, spirits, parts; the forming of man in the womb)",
+      "Catholic German lands": "Parva naturalia (respiration; youth and age; life and death; length of life); Eustachius 3, pt III, on humours and health",
+      "British Isles": "The chapter on human creatures (the parts of the body)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "senses",
+     "title": "The outer senses and sensible qualities",
+     "source": "carried forward from 1575 (outer-senses), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk VIII, scan wanted",
+      "Protestant German lands": "VI.6-11",
+      "Catholic German lands": "De anima II",
+      "British Isles": "The chapter on human creatures (the senses); ch. II (taste)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "inner-senses",
+     "title": "The inner senses, memory, sleep and dreams",
+     "source": "carried forward from 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bk VIII, scan wanted",
+      "Protestant German lands": "VI.12-15 (inner senses; waking and sleep; dreams; divination by dreams)",
+      "Catholic German lands": "De anima III; Parva naturalia (memory; sleep and waking; dreams; divination by dreams)",
+      "British Isles": "To be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "rational-soul",
+     "title": "The rational soul, appetite and will",
+     "source": "carried forward from 1575 (intellect, appetite-will), under the 1675 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bk VIII, scan wanted",
+      "Protestant German lands": "VI.16, VI.18-20 (appetite; the essence of the rational soul; intellect; will)",
+      "Catholic German lands": "De anima III, with the treatise on the separated soul",
+      "British Isles": "To be checked"
+     },
+     "status": "planned"
+    }
+   ],
+   "topic_texts": {},
+   "sigla": {
+    "D": "dupleix-physique-1607",
+    "M": "magirus-physiologia-1624",
+    "Co": "conimbricenses-physica-1625",
+    "Co2": "conimbricenses-coelo-1618",
+    "Co3": "conimbricenses-generatione-1600",
+    "Co4": "conimbricenses-anima-1629",
+    "Eu": "eustachius-summa-1620",
+    "SW": "scribonius-widdowes-1621"
+   },
+   "boundary_notes": {
+    "commentary-form": "The Coimbra course prints Aristotle's text with explanation, then questions divided into articles. Its own positions are in the questions; an entry cites those, not the paraphrase of Aristotle.",
+    "scribonius-and-widdowes": "The dedication says the book is drawn from Scribonius and from D. W., so a passage may be the translator's own. An entry that rests on a striking passage checks it against Scribonius's Latin."
+   }
   },
   {
    "id": "1575",
