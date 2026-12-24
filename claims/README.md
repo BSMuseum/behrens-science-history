@@ -108,14 +108,14 @@ c. 1575 (window 1560-1590)
 | British Isles | empty under clause 7: Daneau, The wonderfull woorkmanship of the world (London 1578; second part 1580) has one edition | 1 | none | (supplementary) | IA bim_early-english-books-1475-1640_wonderfull-woorkmanship-_daneus-l_1578 |
 | Iberia (fallback under clause 8) | Soto OP, Super octo libros Physicorum | 7 (8) | Valerius (Low Countries) 8, tie broken by clause 5 | Salamanca 1582 | IA ARes312111, ARes312112 |
 
-c. 1625 (window 1610-1640). Counted in the USTC on 2026-12-23 (a title census and author searches), with the BnF catalogue for Dupleix; details in `texts.json` and `docs/1625-candidates.md`. Lower bounds. Three slots are ties under clause 5, settled by Bruce the same day.
+c. 1625 (window 1610-1640). Counted in the USTC on 2026-12-23 (a title census and author searches), with the BnF catalogue for Dupleix; details in `texts.json` and `docs/1625-candidates.md`. Lower bounds. The two German slots are ties under clause 5, settled by Bruce the same day. Britain was first counted as a tie at 2; an Oxford printing of Scheibler of 1628, found 2026-12-24, ended it, and Bruce chose him that day.
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
 |---|---|---|---|---|---|
 | France | Dupleix, La Physique | 10, perhaps 11 | Raconis 7, Eustachius 6 | Paris 1626 | Gallica bpt6k8703723n |
 | Protestant German lands | Magirus, Physiologiae peripateticae libri sex | 11 | Bartholin, Physicae generalis praecepta, 12 (a tie; general physics only) | Frankfurt 1624 | SLUB 469504943 |
 | Catholic German lands | Coimbra SJ, Commentarii (Physics, with the companion volumes, clause 11) | 3 (Cologne 1616, 1625, 1639) | Rubio SJ 3, Eustachius 3 (a tie) | Cologne: Physics 1625, De coelo with the Meteorologica 1618, De anima 1629; Mainz: De generatione 1600 | MDZ bsb10215611, bsb10482395, bsb10215631, bsb10215654, bsb11060650 |
-| British Isles | Scribonius, Naturall Philosophy, trans. Widdowes | 2 (London 1621, 1631) | Burgersdijk 2 (4 at Leiden), Scheibler 2 (a tie) | London 1621 | IA b30337483 |
+| British Isles | Scheibler, Philosophia compendiosa | 3 (Oxford 1628, 1631, 1639) | Scribonius, trans. Widdowes, 2 (London 1621, 1631; supplementary); Burgersdijk 2 (4 at Leiden) | Oxford 1628 | IA bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628 |
 
 c. 1675 (window 1660-1690)
 
@@ -196,6 +196,8 @@ R1 v3 (clauses 1-10) approved by Bruce on 2026-11-16, including Britain c. 1575 
 2026-11-28: clause 14 (topics follow questions, not disciplines; R1 v7), approved by Bruce. Prompted by the c. 1875 snapshot (Bruce: "Alchemy is a topic in our list. Eventually, the same question becomes nuclear physics... We need to be able to account for such things"). Candidate 1875 texts in `docs/1875-candidates.md`.
 
 2026-12-11: the c. 1575 topic list approved (Bruce): 17 topics from Titelmans's twelve books and Melanchthon's three, as proposed on 2026-11-28 in `data/snapshots.json`. Clause 11 approved in a wider form (R1 v8): an author's companion works count as parts of one course, so Toledo's, Soto's and Melanchthon's separate commentaries fill their cells outside the Physics where they exist.
+
+2026-12-24: Scheibler, Philosophia compendiosa (Oxford 1628), is the British text for the whole c. 1625 snapshot, in place of Scribonius in Widdowes's English (Bruce). A third Oxford printing in the window ended the tie (clause 5). Widdowes is supplementary, and fills a topic on which Scheibler has no section (clause 13); so far that is only the influence of the stars.
 
 ## Backfill status (1775)
 

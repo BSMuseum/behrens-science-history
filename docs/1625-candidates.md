@@ -1,6 +1,6 @@
 # c. 1625: candidate texts
 
-First pass 2026-12-23. Window 1610-1640 (R1 clause 4); first printed by 1625 (clause 12). Bruce chose the texts the same day.
+First pass 2026-12-23. Window 1610-1640 (R1 clause 4); first printed by 1625 (clause 12). Bruce chose the texts the same day, and changed the British one on 2026-12-24 (below).
 
 ## How the counts were made
 
@@ -18,7 +18,7 @@ An edition is a year and place of printing. Every count is a lower bound.
 | France | **Dupleix**, *La Physique*, alone or in the *Corps* or *Cours de philosophie*: Paris 1611, 1626, 1631, 1632; Lyon 1620; Rouen 1626, 1630, 1631, 1638, 1640 = 10; one of 1623 without place | Raconis 7; Eustachius 6; Rubio, Coimbra (Lyon) fewer |
 | Protestant German lands | **Magirus**: Frankfurt 1610, 1612, 1616, 1619, 1624; Wittenberg 1612 [=1613], 1618; Geneva 1611, 1621, 1629, 1638 = 11 | Bartholin, *Physicae generalis praecepta*, 12; his *Physicae specialis praecepta*, about 7; Keckermann 4-6; Dupleix (Geneva) 4; Sennert 3 |
 | Catholic German lands | **Coimbra**, Physics: Cologne 1616, 1625; the whole *Cursus*, 1639 = 3 | Rubio (Cologne 1610, 1616, 1629) 3; Eustachius (Cologne 1616, 1620, 1629) 3; Mas 2; Pereira 2 |
-| British Isles | **Scribonius**, trans. Widdowes: London 1621, 1631 = 2 | Burgersdijk (Oxford 1631, 1637) 2; Scheibler (Oxford 1631, 1639) 2; Magirus, Sennert, Eustachius 1 each |
+| British Isles | **Scheibler**: Oxford 1628, 1631, 1639 = 3 | Scribonius, trans. Widdowes (London 1621, 1631) 2; Burgersdijk (Oxford 1631, 1637) 2; Magirus, Sennert, Eustachius 1 each |
 
 ## Points the counts needed
 
@@ -27,6 +27,7 @@ An edition is a year and place of printing. Every count is a lower bound.
 - **The Coimbra count** rests on the collected edition of 1639. Without it the count is 2, and Rubio and Eustachius tie at 3.
 - **Burgersdijk** has 4 printings at Leiden and 2 at Oxford, so clause 5 gives him to the Low Countries.
 - **Eustachius** leads nowhere (third in France, tied in Cologne), so he is free to supply what the Coimbra course leaves out.
+- **Scheibler.** The USTC count had 1631 and 1639 only, a tie at 2 that went to Scribonius in Widdowes's English. The Internet Archive also has Oxford 1628 ("Editio quarta recognita"), found by three entry sessions on 2026-12-24. That makes 3 against 2, no tie under clause 5, and Bruce chose Scheibler for the whole snapshot. A copy of 1623 is at Dresden (clause 12). His physics is short, so many cells will be brief; Widdowes stays as a supplementary text.
 - **Failing clause 12:** Arriaga, *Cursus philosophicus* (Antwerp 1632); Sperling, *Institutiones physicae* (1639).
 
 ## Scans
@@ -40,7 +41,8 @@ An edition is a year and place of printing. Every count is a lower bound.
 - **Dupleix**, eight books (1626): I, creation, nature, the subject of physics, angels; II, principles, causes, fortune and destiny; III, nature, motion, generation and growth; IV, place, void, the infinite, time; V, the world and the heavens; VI, the elements; VII, meteors, waters, minerals and monsters; VIII, the soul, the senses, the understanding.
 - **Magirus**, six books: I, principles, motion, place, time; II, the world and the heavens; III, the elements, qualities, mixture; IV, meteors, the sea, earthquakes; V, metals, stones, plants, the parts of the body, animals, man; VI, the soul.
 - **Coimbra**, by Aristotle's books: Physics I-VIII; De coelo I-IV; Meteorologica in thirteen tractates (meteors in general, fiery meteors, comets, appearances, the rainbow, winds, watery concretions, the sea, springs and rivers, the qualities of waters, earthquakes, subterranean fires, metals); Parva naturalia; De generatione I-II; De anima I-III.
-- **Scribonius and Widdowes**, short chapters: God and angels; motion, qualities and colours; the heavens; the elements and meteors; the vegetative soul; minerals; plants; living creatures and man.
+- **Scheibler**, ten books on all of philosophy: III, metaphysics (with God and angels); IV, physics, thirty short chapters: principles, motion, place and time, the world, the heavens, the elements and qualities, mixture, meteors, metals and stones, plants, animals and the body, the soul; VI, astronomy; VII, optics.
+- **Scribonius and Widdowes** (supplementary), short chapters: God and angels; motion, qualities and colours; the heavens; the elements and meteors; the vegetative soul; minerals; plants; living creatures and man.
 
 ## The proposed topic list (26)
 
