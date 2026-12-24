@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-23",
-   "by": "GPT-6 (ChatGPT), Pourchot and Rohault-Clarke; Claude Opus 5.6, Wolff and Aler"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "coverage": "All four 1725 courses. Pourchot, Physics I, sect. IV, ch. I (pp. 251-260), IV (p. 268) and V (pp. 269-270), and Rohault-Clarke, Part I, ch. VIII-IX (pp. 27-37) and XII (pp. 57-78), read by GPT-6 from uploaded page images; Wolff, Physik I.1 (pp. 1-64) with I.2 §40, and Aler, tract. III, disp. II ch. II, III and IV (pp. 681-686, 690-694, 699-700, 703-704, 709-711, 716-720, 743-752, 768-786), read by Claude from the MDZ scans: in the machine-read text, with every page marked 'image' checked on the page image and the rest marked 'ocr'. Not covered: the rest of Aler's replies on the continuum (pp. 687-689, 695-698, 701-702, 705-708, 712-715), and Aler on one body in two places (pp. 752-769) and on the most perfect creature (pp. 736-743); Wolff's Metaphysik, where he treats place, time and simple things. The continuum section is in Aler's disp. II, outside the snapshot's assignment (disp. III-IV), and was read because the topic includes divisibility. Clarke's notes are coded apart from Rohault's text where they differ. Pourchot on the void and on whether God could make one was first coded as not taken up, since the chapters assigned here do not raise it; the merge pass of 2026-12-23 recoded both from Physics I, sect. II, ch. IV (pp. 230-233), as read for 1725-matter-form (claims 084 and 085).",
   "built_with": "GPT-6 (ChatGPT); Claude Opus 5.6",
@@ -780,7 +780,21 @@
     "lang": "en",
     "orig": "there must not only be a Vacuum in Nature, but that it is the far greatest Part",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-heavens-067",
+     "kind": "premise",
+     "detail": "comets cross the heavens every way without sensible resistance",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-gravity-052",
+     "kind": "premise",
+     "detail": "weight goes with the quantity of matter, so there must be a void (\"very evident from Gravity\")",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-place-void-time-015",
@@ -835,7 +849,15 @@
     "orig": "so wiederspricht der Satz von den leeren Räumlein in der Materie dem Satze des zureichenden Grundes",
     "tr": "so the doctrine of empty spaces in matter contradicts the principle of sufficient reason",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "premise",
+     "detail": "empty spaces contradict the principle of sufficient reason (Metaphysik §30)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-place-void-time-016",
@@ -931,6 +953,14 @@
      "url": "https://archive.org/details/b30408064/page/n276/mode/1up",
      "read_from": "image",
      "section": "sect. IV, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-matter-form-017",
+     "kind": "premise",
+     "detail": "body is an extended substance, and what is extended is solid and keeps others out",
+     "basis": "page"
     }
    ]
   },
@@ -1202,6 +1232,14 @@
      "url": "https://archive.org/details/b30408064/page/n295/mode/1up",
      "read_from": "image",
      "section": "propositions I-II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-matter-form-084",
+     "kind": "premise",
+     "detail": "the fixity of place cannot come from an empty space, since that is nothing at all, as was shown against the Epicureans",
+     "basis": "page"
     }
    ]
   },
@@ -2713,6 +2751,14 @@
      "read_from": "image",
      "section": "§6"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "premise",
+     "detail": "indivisible specks contradict the principle of sufficient reason (Metaphysik §30)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2960,6 +3006,18 @@
      "claim": "1725-motion-027",
      "kind": "premise",
      "detail": "one body moves another only by pressing its touching parts together",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-motion-082",
+     "kind": "premise",
+     "detail": "all matter is in constant motion, and a perfectly dense body could not be moved",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-035",
+     "kind": "premise",
+     "detail": "no two parts of matter are alike, and in a perfectly dense matter they would be",
      "basis": "page"
     }
    ]

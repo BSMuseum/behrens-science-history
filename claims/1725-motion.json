@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-23",
-   "by": "GPT-6 (ChatGPT), Pourchot and Rohault-Clarke; Claude Opus 5.6, Wolff and Aler"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "coverage": "All four 1725 courses. Pourchot, Physics I, sect. IV, ch. III, VI-IX, XII and XIV (pp. 263-286, 294-298, 303-309), and Rohault-Clarke, Part I, ch. X-XI and XIII-XV (pp. 38-56, 78-96), read by GPT-6 from uploaded page images; Wolff, Physik I.1 (pp. 1-64) with I.2 §40, and Aler, tract. III, disp. I (pp. 657-670), with the headed passages elsewhere in his general physics listed under 'texts', read by Claude from the MDZ scans in the machine-read text, with every page marked 'image' checked on the page image and the rest marked 'ocr'. Not covered: Wolff's rules of motion and impact, which are in his Metaphysik and Versuche; Aler on the acceleration of falling bodies and on heavy and light, which belong to gravity. Rohault's main text and Samuel Clarke's annotations are distinguished where they differ.",
   "built_with": "GPT-6 (ChatGPT); Claude Opus 5.6",
@@ -709,6 +709,12 @@
      "claim": "1725-motion-044",
      "kind": "premise",
      "detail": "The body continues moving because God, the first and proper cause, conserves the motion.",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-causes-043",
+     "kind": "premise",
+     "detail": "to be moved by the first cause is to be created by it in one place after another, as the Metaphysics showed",
      "basis": "page"
     }
    ]
@@ -1562,7 +1568,15 @@
     "orig": "Deus solus est vera & propria motus omnium causa effectrix",
     "from_image": true,
     "tr": "God alone is the true and proper efficient cause of all motion."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-043",
+     "kind": "premise",
+     "detail": "bodies need God's continued creation, and to move them is to conserve them in one place after another",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-motion-045",
@@ -2473,6 +2487,14 @@
      "read_from": "image",
      "section": "Part I, ch. XI"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-place-void-time-014",
+     "kind": "premise",
+     "detail": "because the world is full, a body in motion must push others round into its place",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2536,6 +2558,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10008320?page=382",
      "read_from": "ocr",
      "section": "§ III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-place-void-time-079",
+     "kind": "premise",
+     "detail": "as part of the universe a creature is inclined to the good of the whole, so water rises naturally to prevent a void",
+     "basis": "page"
     }
    ]
   },
@@ -2646,6 +2676,12 @@
      "kind": "premise",
      "detail": "all changes in a body come by motion, so what speed limits is their source",
      "basis": "page"
+    },
+    {
+     "claim": "1725-causes-050",
+     "kind": "premise",
+     "detail": "this moving force is the reason we ascribe a nature to bodies (Metaphysik §628)",
+     "basis": "page"
     }
    ]
   },
@@ -2679,6 +2715,12 @@
      "claim": "1725-motion-044",
      "kind": "premise",
      "detail": "God is the only true efficient cause of motion",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-causes-049",
+     "kind": "premise",
+     "detail": "a body has in its nature no power to move itself, as was noted where Aristotle's definition of nature was weighed",
      "basis": "page"
     }
    ]

@@ -23,7 +23,7 @@
   "coverage": "One text per region, on the arrangement of the sun, earth and planets, whether the earth moves and whether that may be taught as true, the arguments from Scripture, falling bodies, the turning of the earth and the size of the heavens, what carries the planets, the shape of their paths, and the yearly shift of the stars. Every cited page was read on the page image. Samuel Clarke's notes to Rohault are coded as separate positions and marked as his. Not covered: Pourchot's account of Ptolemy's circles (pp. 344-346) beyond the machine-read text, and his plates; Rohault II.6-13 and 16, on the hypothesis of a moving heaven and the distances of sun and moon, beyond the machine-read text; the number, order and matter of the heavens, comets, the nature and inhabitants of the planets, which belong to the entry on the heavens; weight at the equator as such, in the entry on gravity; the figure of the earth and the tides.",
   "rests_on": {
    "date": "2026-12-23",
-   "by": "Claude Opus 5.6 (with the entry, from the cited pages)"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -415,6 +415,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=304",
      "read_from": "image",
      "section": "II.6 §§177-178"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-heavens-010",
+     "kind": "premise",
+     "detail": "the moons of Jupiter and Saturn were set out before (§§106-107)",
+     "basis": "page"
     }
    ]
   },
@@ -963,6 +971,12 @@
      "kind": "premise",
      "detail": "a resting earth could not withstand the liquid of the vortex",
      "basis": "page"
+    },
+    {
+     "claim": "1725-motion-022",
+     "kind": "premise",
+     "detail": "the earth's rest has no force to resist, by the laws of motion explained before",
+     "basis": "page"
     }
    ]
   },
@@ -1485,6 +1499,14 @@
      "read_from": "image",
      "section": "II.25, Clarke's note"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-light-042",
+     "kind": "premise",
+     "detail": "light takes time, as was shown in the notes on Part I, ch. 27",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1655,6 +1677,12 @@
      "claim": "1725-system-002",
      "kind": "premise",
      "detail": "§171: the earth stands among bodies that go round the sun",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-heavens-014",
+     "kind": "premise",
+     "detail": "the planets are nothing but globes of earth (§148)",
      "basis": "page"
     }
    ]
@@ -1895,6 +1923,12 @@
      "claim": "1725-gravity-071",
      "kind": "premise",
      "detail": "bodies become lighter the nearer one comes to the line",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-gravity-038",
+     "kind": "premise",
+     "detail": "heaviness drives bodies toward the earth's centre (§83), so the effort to fly off works against it",
      "basis": "page"
     }
    ]

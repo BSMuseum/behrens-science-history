@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-23",
-   "by": "Claude Opus 5.6"
+   "by": "Claude Opus 5.6 (with the entry; dependency pass across the 1725 batch the same day)"
   },
   "coverage": "One text per region, on the principles of natural bodies: what a body is, first matter, substantial form, the origin and number of forms, privation, real accidents, and whether principles must be clear. read_from records what was read: 'image' where the page image was read, 'ocr' where only the machine-read text was used. Every quotation is from an image. Aler's disputations I-III were read in part: disp. I, ch. III (atoms and form) and ch. IV; disp. II, ch. I-III and VI-VIII; disp. III, ch. II § I and VI and ch. III § I, III and V. Not covered: his sections on negations (pp. 38-78), on union and the composite (disp. IV, pp. 307-365) and on nature and art (disp. V, left to causes and magic); Pourchot on the existence of bodies (sect. I, ch. II); Wolff's Metaphysik, on simple things and the essence of bodies.",
   "built_with": "Claude only",
@@ -863,6 +863,14 @@
      "read_from": "image",
      "section": "I.1 §§11-12"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-050",
+     "kind": "premise",
+     "detail": "the moving force is what is meant by a body's nature (Metaphysik §628)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1473,7 +1481,15 @@
     "orig": "In der Natur aber kan kein Cörper angetroffen werden/ da ein Theil dem andern ähnlich wäre",
     "tr": "But in nature no body can be found in which one part is like another",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-world-047",
+     "kind": "premise",
+     "detail": "the principle that no two things in nature are alike in essence confirms it (Metaphysik §589)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-matter-form-036",
@@ -2762,6 +2778,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=58",
      "read_from": "image",
      "section": "I.1 §§6-7"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "premise",
+     "detail": "indivisible specks contradict the principle of sufficient reason (Metaphysik §30)",
+     "basis": "page"
     }
    ]
   },
