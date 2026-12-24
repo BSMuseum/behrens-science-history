@@ -23,7 +23,7 @@
   "coverage": "Widened 2026-12-24 (docs/1825-worklist.md, topic 6): Francoeur (France) and Mayer's companion volume (Protestant German lands) replace Despretz and Fischer as the regional texts; those two stay as supplementary, with the claims that say something. Francoeur, Uranographie, 3rd ed. (Paris 1821; TIB 826383785, image = page + 29): every cited page was read on the page image, in the library's viewer. The library gives no access to its machine-read text, so the pages were found from the book's alphabetical table and by searching the machine-read text of the 5th edition (Paris 1837; IA bub_gb_3nQkAaZ1s2EC), which was used for finding only; a 'not taken up' for Francoeur therefore covers the pages read, not a word search of the 1821 text. Not read: the eclipses, the calendar, the satellites, Saturn's ring in detail, the history of the systems and the zodiacs in Part II, Part III. Mayer, Lehrbuch über die physische Astronomie, Theorie der Erde und Meteorologie (Göttingen 1805; MDZ bsb10061042, canvas = page + 12): the physical astronomy (§§1-72, pp. 1-84) read whole and the tides (§§112-114, pp. 133-139), in the machine-read text, with the images at pp. 22, 27, 29, 32, 34, 36, 45, 46, 72-78, 82-84 and 135; the whole volume's text searched for Bibel, Schöpfer, Aether, La Place and Pendel. EARLIER READING. Two of the four regional texts read; Despretz (France) and Baumgartner (Catholic German lands) not yet read (first editions out of reach; Bruce is looking for scans). Fischer has no section on the system of the world: his Einleitung §§7-8 put physical astronomy in applied natural science, outside the book, so his column holds only passing statements found by searching the MDZ text layer of both volumes (Kepler, Planet, Sonnensystem, Sternkunde, Astronomie, Weltkörper, Erdkugel, abgeplattet, Ebbe, Komet) and reading the pages found: vol. 1 pp. 3, 48-49, 101, 105-106, 108, 129, 287; vol. 2 pp. 104, 151 (MDZ bsb10707521, canvas = page + 40; bsb10707522, canvas = page + 8). Under R1 clauses 5, 13 and 14(d) the Protestant German cell should pass to another text; that choice is left to Bruce (pull request). Playfair, Outlines, vol. 2, 2nd ed. (Edinburgh 1816; IA outlinesofnatura02playrich, /page/n = page + 13, PDF page = page + 14): Part I Astronomy §§1-42 (fixed stars, daily motion, pp. 1-31), §§53-60 (figure of the earth, pp. 39-58), §§114-121 (sun's spots, zodiacal light, moon's phases, pp. 116-125), §§153-179 (planets, pp. 155-180), §§201-208 (comets), §§209-216 (aberration), §§226-231 (annual parallax, pp. 214-218); Part II Physical Astronomy §§236-242 (pp. 229-236), §§289-290 (pp. 288-290), §298 (p. 296), §§325-326 (obliquity, pp. 321-323), §§327-337 (tides, pp. 326-333), conclusion (pp. 339-341). Quotations from the images (IA PDF at 120 dpi; MDZ images); the rest from the IA and MDZ text layers. Not covered: refraction, geographical problems, the sun's apparent orbit and the calendar, the moon's motions and eclipses, the satellites in detail, the dimensions of the solar system, the lunar and planetary disturbances (§§245-288), precession.",
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.6 (Francoeur and Mayer coded with the widening; the others in the dependency pass of the same date)"
+   "by": "Claude Opus 5.6 (Francoeur and Mayer coded with the widening; the others in the dependency pass of the same date; links between the eight widened topics added in the merge pass of 2026-12-24)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -3644,6 +3644,12 @@
      "kind": "premise",
      "detail": "the once fluid earth could not keep the form of a sphere as soon as it turned on an axis (§29)",
      "basis": "page"
+    },
+    {
+     "claim": "1825-globe-097",
+     "kind": "premise",
+     "detail": "the flattening was inferred on the supposition that the earth was once fluid, as several geological facts seem to prove (§29)",
+     "basis": "page"
     }
    ]
   },
@@ -4491,9 +4497,9 @@
    "question": "obliquity-change",
    "text": "My",
    "answer": "yes",
-   "stance": "leans",
+   "stance": "holds",
    "part": "common",
-   "statement": "The obliquity changes by about 46″ in every hundred years, with a small inequality of nineteen years, the nutation; he does not say which way, and speaks of periodical changes. He puts it, with the precession, to the moon's action on the earth's spheroid.",
+   "statement": "The obliquity changes by about 46″ in every hundred years, with a small inequality of nineteen years, the nutation; he does not say there which way, and speaks of periodical changes, but in the theory of the earth he calls it a yearly decrease (§86). He puts it, with the precession, to the moon's action on the earth's spheroid.",
    "confidence": {
     "level": "asserted"
    },
@@ -4508,6 +4514,12 @@
      "page": "75",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10061042?page=87",
      "read_from": "image"
+    },
+    {
+     "page": "102",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10061042?page=114",
+     "read_from": "image",
+     "section": "§86"
     }
    ],
    "rests_on": [

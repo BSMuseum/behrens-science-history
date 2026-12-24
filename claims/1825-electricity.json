@@ -23,7 +23,7 @@
   "coverage": "Widened 2026-12-24 (docs/1825-worklist.md): Henry, The Elements of Experimental Chemistry, 10th ed. (London 1826), replaces Playfair as the British text; Playfair stays as supplementary with the two claims that say something. Henry vol. 1 ch. V (pp. 163-201) read whole in the Internet Archive's OCR, with the images at pp. 163-166, 170-174, 176, 182-195, 200 and 201; also pp. 19, 203, 247 and 477 and vol. 2 p. 425 on the images. Both volumes' text was searched for electricity, galvanism, magnet, lightning, thunder, clouds, meteoric, Leyden, Coulomb, Franklin, Ampère and Oersted; the preparations and analyses where a spark is only a tool were not read. Fischer vol. 2 pp. 67 and 117 were read on the images for the new question galvanism-electricity. EARLIER READING. Fischer vol. 2 (3rd ed., Berlin 1826; MDZ bsb10707522, canvas = page + 8): Section VI on electricity, chs. XXXVI-XL (pp. 1-82), read whole in the MDZ OCR, with the images at pp. 26, 64 and 70; and in Section VII on the magnet, ch. XLI §7 (p. 82) and ch. XLIII §§7-12 (pp. 111-119) on electricity and magnetism, in the OCR. Playfair vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Advertisement (p. vii), §§36-37 (p. 15, image), §§419-420 (p. 311), §429 (p. 317), §436 note (p. 323); vol. 2 (1816) p. 341 (the closing scholium), found by searching both volumes' text for electric, galvan, lightning, thunder and aurora. Not covered: Fischer's chs. XXXVIII-XXXIX in detail (the sphere of action and striking distance, the condenser, electrophorus and electrometers), read in the OCR only for the questions coded. Despretz, Traité élémentaire de physique, 1st ed. (Paris 1825; ONB 109B27EC, canvas = page + 16), read from the library's machine-read text (2026-12-22): electricity pp. 295-305, 374, 385-388, 392, 398-399, 411, 449, 489 and contents pp. 756-757; not read: the machines, the loss of electricity, distribution, electrophorus and condensers (pp. 306-373), the electroscopes, the pile's construction, electricity by pressure, chemistry and heat. Baumgartner, Die Naturlehre, 1st ed., part 2 (Vienna 1824; ONB 103BA429, canvas = page + 28), same way: §387 (p. 203), §§396-401 (pp. 207-209), §§427-430 (p. 222), §§463-468 (pp. 240-242) and contents pp. XVI-XX; not read: chapters 1-3, most of 4-7 and 8, magnetism and part 3 (meteorology, where lightning and atmospheric electricity are).",
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.6 (Henry coded with the widening; the others in the dependency pass across all 15 topics)"
+   "by": "Claude Opus 5.6 (Henry coded with the widening; the others in the dependency pass across all 15 topics; links between the eight widened topics added in the merge pass of 2026-12-24)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -2586,6 +2586,14 @@
      "read_from": "image",
      "section": "ch. V sect. VI"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-117",
+     "kind": "premise",
+     "detail": "whether electrical attraction is chemical affinity or a force of its own is left undetermined (p. 184)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2793,8 +2801,7 @@
    },
    "rests_on": [
     {
-     "question": "combination-cause",
-     "answer": "affinity",
+     "claim": "1825-elements-116",
      "kind": "premise",
      "detail": "electricity decomposes as a power superior in energy to chemical affinity, able to counteract or modify it (p. 184)",
      "basis": "page"

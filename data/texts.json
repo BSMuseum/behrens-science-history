@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-23 (1625 texts chosen)",
+ "updated": "2026-12-24 (1825 substitute texts read)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -2765,7 +2765,7 @@
   },
   {
    "id": "thenard-chimie-1821",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "Th",
    "author": {
@@ -2797,19 +2797,28 @@
      "repo": "IA",
      "id": "b29325481_0001",
      "url": "https://archive.org/details/b29325481_0001",
-     "note": "vol. 1, 3rd ed., Paris 1821; contents read from the OCR (affinity and the atomic theory, the imponderables, combustion, the simple bodies); offsets not checked"
+     "note": "vol. 1, 3rd ed., Paris 1821 (affinity and the atomic theory, the imponderables, combustion, the simple bodies, the metals, water); /page/n = page + 21 to p. 234 and + 23 from p. 236, where plates or tables are bound in (checked on the images at 2, 3, 4, 14, 21, 23, 24, 133, 137, 253-257, 274-277, 291, 331-341, 560 and 562); the Internet Archive's own page numbers are one leaf too high",
+     "link": "https://archive.org/details/b29325481_0001/page/n{n}/mode/1up"
     },
     {
      "repo": "IA",
      "id": "b29325481_0002",
      "url": "https://archive.org/details/b29325481_0002",
-     "note": "vol. 2, 1821"
+     "note": "vol. 2, 1821 (the oxides, earths included, and the salts); /page/n = page + 19 at pp. 2-4 and 8, + 21 at pp. 40, 297 and 377, changing after about p. 22 (checked on the images); the Internet Archive's own page numbers are one leaf too high",
+     "link": "https://archive.org/details/b29325481_0002/page/n{n}/mode/1up"
+    },
+    {
+     "repo": "IA",
+     "id": "b29325481_0004",
+     "url": "https://archive.org/details/b29325481_0004",
+     "note": "vol. 4, 1821 (analysis, with ch. IX on proportional numbers and the atomic theory, pp. 226-261); /page/n = page + 17 (checked on the images at pp. 251 and 258); vol. 3 is b29325481_0003, not opened",
+     "link": "https://archive.org/details/b29325481_0004/page/n{n}/mode/1up"
     }
    ]
   },
   {
    "id": "francoeur-uranographie-1821",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "Fr",
    "author": {
@@ -2832,15 +2841,16 @@
     "rule": "R1 v9, clauses 5, 12, 13 and 14(d); proposed 2026-12-24 for the cells the region's physics course leaves empty",
     "window": "1810-1840",
     "editions_in_window": 4,
-    "source": "BnF catalogue (SRU), 2026-12-24: 1812, 1821, 1828, 1837; lower bound",
-    "note": "For the system of the world. Rivals: Laplace, Exposition du système du monde (1813, 1824, 1835, 1836), not written as a course; Biot, Traité élémentaire d'astronomie physique (1810-11; 3rd from 1841), 1."
+    "source": "BnF catalogue (SRU), 2026-12-24: 1812, 1821, 1828, 1837; lower bound; the 1821 title page calls itself the 3rd, so at least one printing between 1812 and 1821 is missing from the count",
+    "note": "For the system of the world. Rivals: Laplace, Exposition du système du monde (1813, 1824, 1835, 1836), not written as a course; Biot, Traité élémentaire d'astronomie physique (1810-11; 3rd from 1841), 1. The 1837 edition (5th) differs on points that matter (it follows Herschel on the sun, where 1821 leaves the question open), so it does not stand in for 1821."
    },
    "scans": [
     {
      "repo": "TIB",
      "id": "826383785",
      "url": "https://goobi.tib.eu/viewer/ppnresolver?id=826383785",
-     "note": "Paris 1821 (from its Europeana record; the address answers, pages not opened)"
+     "note": "Paris 1821, title page 'Troisième édition, revue et considérablement augmentée'; image = page + 29 (checked on the images from p. 22 to p. 230), roman pages xi-xiv = images 14-17. The library runs an automatic browser check: the pages open in an ordinary browser but not for scripts, and the machine-read text is not public",
+     "link": "https://goobi.tib.eu/viewer/image/826383785/{image}/"
     },
     {
      "repo": "MDZ",
@@ -2855,11 +2865,12 @@
      "url": "https://archive.org/details/bub_gb_3nQkAaZ1s2EC",
      "note": "Paris 1837, title page read from the OCR; the fallback if the 1821 scan cannot be read"
     }
-   ]
+   ],
+   "edition": "3rd"
   },
   {
    "id": "aubuisson-geognosie-1819",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "Au",
    "author": {
@@ -2883,26 +2894,28 @@
     "window": "1810-1840",
     "editions_in_window": 2,
     "source": "BnF catalogue (SRU), 2026-12-24: 1819, and a new edition from 1828 (3 vols.)",
-    "note": "For the globe. The only French geology first printed by 1825 with two editions in the window; d'Omalius d'Halloy (1831) and Boubée (1833) fail clause 12. Whether it was written for teaching (clause 2) is to be read from its preface."
+    "note": "For the globe. The only French geology first printed by 1825 with two editions in the window; d'Omalius d'Halloy (1831) and Boubée (1833) fail clause 12. Clause 2: the preface does not call it a school text, but says it was written from Werner's lectures of 1800-1801 and twenty years of his own work (pp. xiv-xv) and addresses those beginning the science (pp. xxviii-xxxv)."
    },
    "scans": [
     {
      "repo": "IA",
      "id": "b29332217_0001",
      "url": "https://archive.org/details/b29332217_0001",
-     "note": "vol. 1, Strasbourg 1819; index read from the OCR; offsets not checked"
+     "note": "vol. 1, Strasbourg 1819; /page/n = page + 73 (checked on the images at 25 pages from p. 23 to p. 448), roman pages + 11 (p. xxx checked)",
+     "link": "https://archive.org/details/b29332217_0001/page/n{n}/mode/1up"
     },
     {
      "repo": "IA",
      "id": "b29332217_0002",
      "url": "https://archive.org/details/b29332217_0002",
-     "note": "vol. 2, 1819"
+     "note": "vol. 2, 1819; /page/n = page + 9 (checked on the images at pp. 602, 605 and 606)",
+     "link": "https://archive.org/details/b29332217_0002/page/n{n}/mode/1up"
     }
    ]
   },
   {
    "id": "mayer-naturlehre-1827",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "My",
    "author": {
@@ -2935,7 +2948,7 @@
      "id": "bsb11763629",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11763629",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb11763629?page={canvas}",
-     "note": "6th ed., Göttingen 1827, 678 canvases; canvas = page + 20 from the OCR page heads, not checked on the images"
+     "note": "6th ed., Göttingen 1827, 678 canvases; canvas = page + 20 (checked on the images at pp. 12-14 and 317-368)"
     },
     {
      "repo": "MDZ",
@@ -2948,7 +2961,7 @@
   },
   {
    "id": "mayer-physische-astronomie-1805",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "My",
    "author": {
@@ -2980,13 +2993,13 @@
      "id": "bsb10061042",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10061042",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb10061042?page={canvas}",
-     "note": "Göttingen 1805; preface read from the OCR (canvases 7-12); canvas = page + 12 from the OCR page heads, not checked on the images"
+     "note": "Göttingen 1805; canvas = page + 12 (checked on the images at more than 80 pages from p. 22 to p. 340), roman pages + 4 (pp. V and VII checked)"
     }
    ]
   },
   {
    "id": "henry-chemistry-1826",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "H",
    "author": {
@@ -3018,19 +3031,21 @@
      "repo": "IA",
      "id": "elementsofexperi01henruoft",
      "url": "https://archive.org/details/elementsofexperi01henruoft",
-     "note": "vol. 1, 10th ed., London 1826; contents read from the OCR; offsets not checked"
+     "note": "vol. 1, 10th ed., London 1826; /page/n = page + 29 (checked on the images at more than 30 pages from p. 19 to p. 518), roman pages + 5 (p. xi checked)",
+     "link": "https://archive.org/details/elementsofexperi01henruoft/page/n{n}/mode/1up"
     },
     {
      "repo": "IA",
      "id": "elementsofexper00henruoft",
      "url": "https://archive.org/details/elementsofexper00henruoft",
-     "note": "1826, the other volume; not opened"
+     "note": "vol. 2, 1826; /page/n = page + 13 (checked on the images at pp. 123, 153 and 425)",
+     "link": "https://archive.org/details/elementsofexper00henruoft/page/n{n}/mode/1up"
     }
    ]
   },
   {
    "id": "ferguson-brewster-1823",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "FB",
    "author": {
@@ -3062,19 +3077,21 @@
      "repo": "IA",
      "id": "b29329966_0001",
      "url": "https://archive.org/details/b29329966_0001",
-     "note": "vol. 1, Ferguson's lectures with Brewster's notes; contents read from the OCR; offsets not checked"
+     "note": "vol. 1, Ferguson's lectures with Brewster's notes, signed 'Ed.'; /page/n = page + 35 (checked on the images at more than 20 pages from p. 3 to p. 219), preface pp. vii-viii = n10-n11; the Internet Archive's own page numbers are one too low. Editor's preface dated Edinburgh, 25 November 1822",
+     "link": "https://archive.org/details/b29329966_0001/page/n{n}/mode/1up"
     },
     {
      "repo": "IA",
      "id": "b29329966_0002",
      "url": "https://archive.org/details/b29329966_0002",
-     "note": "vol. 2, Brewster's additions; contents read from the OCR; offsets not checked"
+     "note": "vol. 2, Brewster's additions; /page/n = page + 11 (checked on the images at 13 pages from p. 1 to p. 377), errata n411",
+     "link": "https://archive.org/details/b29329966_0002/page/n{n}/mode/1up"
     }
    ]
   },
   {
    "id": "bakewell-geology-1815",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1825",
    "siglum": "Bk",
    "author": {
@@ -3091,7 +3108,7 @@
    "region": "British Isles",
    "tradition": {
     "confession": "not checked",
-    "institution": "public lectures on geology (not checked)"
+    "institution": "public lectures on geology: the preface (p. vii) says he wrote because his hearers wanted an introductory treatise"
    },
    "genre": "textbook",
    "selection": {
@@ -3106,7 +3123,8 @@
      "repo": "IA",
      "id": "b21299821",
      "url": "https://archive.org/details/b21299821",
-     "note": "2nd ed., London 1815; title page read from the OCR; offsets not checked"
+     "note": "2nd ed., London 1815; /page/n = page + 29 (pp. 5-22), + 33 (p. 54), + 35 (pp. 136-320), + 41 (pp. 429-447), changing where plates are bound in (checked on the images)",
+     "link": "https://archive.org/details/b21299821/page/n{n}/mode/1up"
     },
     {
      "repo": "IA",

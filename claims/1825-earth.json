@@ -23,7 +23,7 @@
   "coverage": "Widened 2026-12-24 (docs/1825-worklist.md): Thenard, Mayer and Henry replace Despretz, Fischer and Playfair as the regional texts, which stay as supplementary with the claims that say something. The parts read are under each text; they were found from the contents pages and by searching each volume's machine-read text, and the pages marked 'image' were read on the page images. Not read: Thenard's extraction of metals (vol. 2 end), his vols. 3-4, Mayer's companion volume on the theory of the earth, Henry's separate metals and his minerals analysis. EARLIER READING. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which leaves chemistry out but sets out its results briefly: vol. 1 (MDZ bsb10707521, canvas = page + 40) I.II.2-5 and I.III.1-13 (pp. 12-21), the table of specific gravities VII.7 (pp. 56-57), the freezing of quicksilver (pp. 165, 173), lime and its carbonic acid XVIII (pp. 180-181), the oxyhydrogen flame XX (p. 215), oxygen and azote XXVII.3-4 (pp. 311-312); vol. 2 (bsb10707522, canvas = page + 8) XXXVI.8 (pp. 6-8, Davy's decomposition of the alkalis and earths). Found by searching both volumes' MDZ text for Metall, Erde, Kalkerde, Kieselerde, Platin, Quecksilber, Oxyd, Salz, Davy, phlogist, Alchem and Gold; read in the OCR, with the images at vol. 1 p. 311 and vol. 2 p. 8 for the two quotations (pp. 14 and 18 were viewed for the body entry). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §22 (p. 9), §315-316 (pp. 225-226), the climate of Siberia (p. 301); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich, /page/n = page + 13 assumed) §§308-309 (pp. 305-306), found by searching both volumes' text for metal, earth, mercury, platina, calx, oxide, phlogiston, salt, alkali, Davy, mineral and chemistry; read in the OCR. Despretz, Traité élémentaire de physique, 1st ed. (Paris 1825; ONB 109B27EC, canvas = page + 16), which leaves chemistry out (preface), read from the library's machine-read text (2026-12-23): the table of melting points (§78, pp. 92-93) and the chemical effects of the pile (§369, pp. 411-415), found by searching the volume for platine; the pile's chemical effects after p. 415 not read. Baumgartner, Die Naturlehre, 1st ed., part 1 (Vienna 1824; ONB 103BA410, canvas = page + 34), same way: §34 (p. 23) and ch. 2 B, the chemical make-up of bodies, §§41-51 (pp. 28-33), read whole; his heat section and physical geography were not read for this entry, and the library's search service did not answer for this volume. In a follow-up on Dec 23 the search service answered for parts 1 and 2 (part 1 only for some words): platina was found in part 2, §338 (p. 179; ONB 103BA429, canvas = page + 28), and the origin of veins read in part 3, §§165-166 (p. 94; ONB 103BA432, canvas = page + 22).",
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.6 (Thenard, Mayer and Henry coded with the widening; the others in the dependency pass of the same date)"
+   "by": "Claude Opus 5.6 (Thenard, Mayer and Henry coded with the widening; the others in the dependency pass of the same date; links between the eight widened topics added in the merge pass of 2026-12-24)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -1826,6 +1826,14 @@
      "read_from": "image",
      "section": "§129"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-093",
+     "kind": "same-agent",
+     "detail": "the six sections of the metals are founded on their affinity for oxygen (t. 1 p. 256)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2996,8 +3004,7 @@
    },
    "rests_on": [
     {
-     "question": "electric-chemistry",
-     "answer": "yes",
+     "claim": "1825-electricity-093",
      "kind": "premise",
      "detail": "from the powers of electrical decomposition it was 'a natural inference' that they might separate the elements of bodies that had resisted all other analysis (pp. 516-518)",
      "basis": "page"
@@ -3141,6 +3148,14 @@
      "read_from": "ocr",
      "section": "ch. IX"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-116",
+     "kind": "same-agent",
+     "detail": "one metal takes oxygen from the oxide of another because its affinity for oxygen is the stronger (p. 486)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -3182,6 +3197,14 @@
      "url": "https://archive.org/details/elementsofexperi01henruoft/page/n514/mode/1up",
      "read_from": "ocr",
      "section": "ch. IX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-114",
+     "kind": "instance",
+     "detail": "potassa and sulphuric acid are his general exemplification of chemical action, in which the qualities of both are destroyed (pp. 38-40)",
+     "basis": "page"
     }
    ]
   },
@@ -3323,6 +3346,14 @@
      "url": "https://archive.org/details/elementsofexperi01henruoft/page/n541/mode/1up",
      "read_from": "image",
      "section": "ch. IX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-elements-116",
+     "kind": "same-agent",
+     "detail": "a metal is oxidized when its affinity for oxygen is stronger than oxygen's for light, and fusion helps by overcoming cohesion (p. 483)",
+     "basis": "page"
     }
    ]
   },
