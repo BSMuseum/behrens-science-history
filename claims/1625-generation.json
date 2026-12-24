@@ -1,4 +1,5 @@
 {
+ "schema": "hos-claims/1",
  "entry": {
   "id": "1625-generation",
   "snapshot": "1625",
@@ -23,7 +24,13 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "DRAFT: three of the four texts. Magirus III.9-12 (Frankfurt 1624), pp. 254-284, all from the page images. Scheibler IV.3 and 14 (Oxford 1628), pp. 38-39 and 43-44, from the images. Coimbra De generatione (Mainz 1600), selected questions on I c. 4, 5, 9 and 10 and II c. 7, 8, 10 and 11, in the Munich machine-read text, with pp. 129, 130, 134, 264, 334, 351, 358, 363, 460 and 511 from the images. Not read: the Coimbra questions on the human soul, seed and conception, the humours and the ages, and Meteorologica IV. Dupleix III.12-14 and VI.10, 12 not yet read. Every quotation is from an image; abbreviations are expanded and long s is written s."
+  "coverage": "DRAFT: three of the four texts. Magirus III.9-12 (Frankfurt 1624), pp. 254-284, all from the page images. Scheibler IV.3 and 14 (Oxford 1628), pp. 38-39 and 43-44, from the images. Coimbra De generatione (Mainz 1600), selected questions on I c. 4, 5, 9 and 10 and II c. 7, 8, 10 and 11, in the Munich machine-read text, with pp. 129, 130, 134, 264, 334, 351, 358, 363, 460 and 511 from the images. Not read: the Coimbra questions on the human soul, seed and conception, the humours and the ages, and Meteorologica IV. Dupleix III.12-14 and VI.10, 12 not yet read. Every quotation is from an image; abbreviations are expanded and long s is written s.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image."
+  }
  },
  "texts": {
   "M": {
@@ -39,6 +46,62 @@
    "parts": "IV.3 and 14, pp. 38-39, 43"
   }
  },
+ "placement": [
+  {
+   "text": "M",
+   "where": "At the end of Book III, on the elements: action and contact, mixture, temperament, then simple generation and rotting, just before the imperfectly mixed bodies.",
+   "cites": [
+    {
+     "page": "254",
+     "url": "https://digital.slub-dresden.de/id469504943/258",
+     "read_from": "image",
+     "section": "III ch. 9"
+    },
+    {
+     "page": "277",
+     "url": "https://digital.slub-dresden.de/id469504943/281",
+     "read_from": "image",
+     "section": "III ch. 12"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "In Aristotle's order: generation, growth, action and mixture with the first book De generatione, temperament and the causes of generation with the second.",
+   "cites": [
+    {
+     "page": "42",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=62",
+     "read_from": "ocr",
+     "section": "De gen. I c. 4"
+    },
+    {
+     "page": "453",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=473",
+     "read_from": "ocr",
+     "section": "De gen. II c. 8 q. 1"
+    }
+   ]
+  },
+  {
+   "text": "Sc",
+   "where": "Generation among the six kinds of motion; mixture and temperament in one short chapter between the elements and the mixed bodies.",
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n37/mode/1up",
+     "read_from": "image",
+     "section": "IV De Physica, ch. 3"
+    },
+    {
+     "page": "43",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n42/mode/1up",
+     "read_from": "image",
+     "section": "IV De Physica, ch. 14"
+    }
+   ]
+  }
+ ],
  "claims": [
   {
    "id": "1625-generation-001",
@@ -54,7 +117,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -80,11 +144,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     }
    ],
    "cites": [
@@ -130,7 +196,7 @@
    "quote": {
     "lang": "la",
     "orig": "Generatio est mutatio substantiæ à non esse ad esse. Corruptio verò ab esse ad non esse.",
-    "tr": "Generation is a change of substance from not being to being; corruption, from being to not being.",
+    "translation": "Generation is a change of substance from not being to being; corruption, from being to not being.",
     "from_image": true
    }
   },
@@ -148,7 +214,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -180,7 +247,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -226,7 +294,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -240,7 +309,7 @@
    "quote": {
     "lang": "la",
     "orig": "generatio misti est interitus elementorum, quia eorum formæ intereunt, quatenus horum sunt formæ",
-    "tr": "the generation of the mixed body is the passing away of the elements, because their forms perish, in so far as they are the forms of these",
+    "translation": "the generation of the mixed body is the passing away of the elements, because their forms perish, in so far as they are the forms of these",
     "from_image": true
    }
   },
@@ -264,11 +333,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     }
    ],
    "cites": [
@@ -288,7 +359,7 @@
    "quote": {
     "lang": "la",
     "orig": "Semper vnius compositi substantialis productio cum alterius occasu, seu totali, seu partiali",
-    "tr": "The making of one substantial compound always goes with the passing away of another, whether whole or partial",
+    "translation": "The making of one substantial compound always goes with the passing away of another, whether whole or partial",
     "from_image": true
    },
    "rests_on": [
@@ -323,11 +394,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Empedocles",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "c. 494-c. 434 BC"
     }
    ],
    "cites": [
@@ -353,7 +426,7 @@
    "quote": {
     "lang": "la",
     "orig": "Mixtio est miscibilium alteratorum vnio.",
-    "tr": "Mixture is the union of miscible things that have been altered.",
+    "translation": "Mixture is the union of miscible things that have been altered.",
     "from_image": true
    },
    "rests_on": [
@@ -379,7 +452,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -433,7 +507,7 @@
    "quote": {
     "lang": "la",
     "orig": "Mistio est motus corporum minimorum, ad mutuum contactum vt fiat vnio.",
-    "tr": "Mixture is a motion of least bodies to mutual contact, so that a union may come about.",
+    "translation": "Mixture is a motion of least bodies to mutual contact, so that a union may come about.",
     "from_image": true
    }
   },
@@ -465,11 +539,13 @@
    "persons": [
     {
      "name": "Averroes",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1126-1198"
     },
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -501,7 +577,7 @@
    "quote": {
     "lang": "la",
     "orig": "Hæc Auerrois, eaque verissima est sententia, quam omnes fere recentiores Peripatetici sequuntur",
-    "tr": "This is the opinion of Averroes, and the truest, which almost all the more recent Peripatetics follow",
+    "translation": "This is the opinion of Averroes, and the truest, which almost all the more recent Peripatetics follow",
     "from_image": true
    },
    "rests_on": [
@@ -553,11 +629,13 @@
    "persons": [
     {
      "name": "Empedocles",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "c. 494-c. 434 BC"
     },
     {
      "name": "Avicenna",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "980-1037"
     }
    ],
    "cites": [
@@ -596,11 +674,13 @@
    "persons": [
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     },
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -659,19 +739,23 @@
    "persons": [
     {
      "name": "Averroes",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1126-1198"
     },
     {
      "name": "Jean Fernel",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1497-1558"
     },
     {
      "name": "Arcangelo Mercenario",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "d. 1585"
     },
     {
      "name": "Marcantonio Zimara",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "c. 1460-1532"
     }
    ],
    "cites": [
@@ -691,7 +775,7 @@
    "quote": {
     "lang": "la",
     "orig": "darem consilium, vt Rhabarbarum sumerent ad purgandam choleram, vti minori stomacho disputent",
-    "tr": "I would advise them to take rhubarb to purge their bile, so that they may dispute with less spleen",
+    "translation": "I would advise them to take rhubarb to purge their bile, so that they may dispute with less spleen",
     "from_image": true
    }
   },
@@ -709,11 +793,13 @@
    "persons": [
     {
      "name": "Avicenna",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "980-1037"
     },
     {
      "name": "Empedocles",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "c. 494-c. 434 BC"
     }
    ],
    "cites": [
@@ -753,7 +839,7 @@
    "quote": {
     "lang": "la",
     "orig": "Corpora illa, quæ miscentur, sunt elementa, quæ etiam in misto manent, sed refracta.",
-    "tr": "The bodies that are mixed are the elements, which also remain in the mixed body, but broken.",
+    "translation": "The bodies that are mixed are the elements, which also remain in the mixed body, but broken.",
     "from_image": true
    }
   },
@@ -777,7 +863,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Duns Scotus",
@@ -865,11 +952,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     }
    ],
    "cites": [
@@ -895,7 +984,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -963,7 +1053,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -1011,7 +1102,7 @@
    "quote": {
     "lang": "la",
     "orig": "Temperamentum est elementorum congrua et proportionalis constitutio in mixto.",
-    "tr": "Temperament is the fitting and proportioned constitution of the elements in the mixed body.",
+    "translation": "Temperament is the fitting and proportioned constitution of the elements in the mixed body.",
     "from_image": true
    }
   },
@@ -1029,11 +1120,13 @@
    "persons": [
     {
      "name": "Avicenna",
-     "role": "followed"
+     "role": "followed",
+     "dates": "980-1037"
     },
     {
      "name": "Jean Fernel",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1497-1558"
     }
    ],
    "cites": [
@@ -1065,15 +1158,18 @@
    "persons": [
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     },
     {
      "name": "Jean Fernel",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1497-1558"
     },
     {
      "name": "Galen",
-     "role": "followed"
+     "role": "followed",
+     "dates": "129–c. 216"
     }
    ],
    "cites": [
@@ -1119,7 +1215,8 @@
    "persons": [
     {
      "name": "Avicenna",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "980-1037"
     }
    ],
    "cites": [
@@ -1161,15 +1258,18 @@
    "persons": [
     {
      "name": "Averroes",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1126-1198"
     },
     {
      "name": "Galen",
-     "role": "followed"
+     "role": "followed",
+     "dates": "129–c. 216"
     },
     {
      "name": "Arcangelo Mercenario",
-     "role": "reported"
+     "role": "reported",
+     "dates": "d. 1585"
     }
    ],
    "cites": [
@@ -1216,15 +1316,18 @@
    "persons": [
     {
      "name": "Averroes",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1126-1198"
     },
     {
      "name": "Avicenna",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "980-1037"
     },
     {
      "name": "Jean Fernel",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1497-1558"
     }
    ],
    "cites": [
@@ -1244,7 +1347,7 @@
    "quote": {
     "lang": "la",
     "orig": "Non repugnat dari per naturam, in toto aliquo mixto inanimato temperamentum ad pondus.",
-    "tr": "It is not against nature that in some whole lifeless mixed body there should be a temperament by weight.",
+    "translation": "It is not against nature that in some whole lifeless mixed body there should be a temperament by weight.",
     "from_image": true
    }
   },
@@ -1270,7 +1373,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -1308,7 +1412,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Richard Swineshead",
@@ -1316,7 +1421,8 @@
     },
     {
      "name": "William Heytesbury",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "c. 1313-c. 1372"
     }
    ],
    "cites": [
@@ -1364,7 +1470,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -1390,15 +1497,18 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Domingo de Soto",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1494-1560"
     },
     {
      "name": "Agostino Nifo",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "c. 1473-1538"
     }
    ],
    "cites": [
@@ -1440,15 +1550,18 @@
    "persons": [
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     },
     {
      "name": "Albert the Great",
-     "role": "followed"
+     "role": "followed",
+     "dates": "c. 1200-1280"
     },
     {
      "name": "Averroes",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1126-1198"
     }
    ],
    "cites": [
@@ -1480,11 +1593,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Jacopo Zabarella",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1533-1589"
     }
    ],
    "cites": [
@@ -1592,11 +1707,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     },
     {
      "name": "Duns Scotus",
@@ -1680,11 +1797,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Jacopo Zabarella",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1533-1589"
     },
     {
      "name": "Thomas Erastus",
@@ -1692,7 +1811,8 @@
     },
     {
      "name": "Arcangelo Mercenario",
-     "role": "reported"
+     "role": "reported",
+     "dates": "d. 1585"
     }
    ],
    "cites": [
@@ -1730,7 +1850,7 @@
    "quote": {
     "lang": "la",
     "orig": "Putrefactio itaque est corruptio caloris naturalis & proprii, in vnoquoque humido, ab alieno calore, scilicet ambientis.",
-    "tr": "Rotting, then, is the corruption of the natural and proper heat in anything moist by a foreign heat, namely that of the surroundings.",
+    "translation": "Rotting, then, is the corruption of the natural and proper heat in anything moist by a foreign heat, namely that of the surroundings.",
     "from_image": true
    }
   },
@@ -1764,11 +1884,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Jacopo Zabarella",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1533-1589"
     }
    ],
    "cites": [
@@ -1803,7 +1925,8 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
@@ -1891,11 +2014,13 @@
    "persons": [
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     },
     {
      "name": "Albert the Great",
-     "role": "followed"
+     "role": "followed",
+     "dates": "c. 1200-1280"
     }
    ],
    "cites": [
@@ -1929,11 +2054,13 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Averroes",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1126-1198"
     }
    ],
    "cites": [
@@ -1997,15 +2124,18 @@
    "persons": [
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     },
     {
      "name": "Julius Caesar Scaliger",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1484–1558"
     },
     {
      "name": "Guillaume Rondelet",
-     "role": "opposed"
+     "role": "opposed",
+     "dates": "1507-1566"
     }
    ],
    "cites": [
@@ -2037,11 +2167,13 @@
    "persons": [
     {
      "name": "Thomas Aquinas",
-     "role": "followed"
+     "role": "followed",
+     "dates": "1225–1274"
     },
     {
      "name": "Aristotle",
-     "role": "followed"
+     "role": "followed",
+     "dates": "384-322 BC"
     }
    ],
    "cites": [
