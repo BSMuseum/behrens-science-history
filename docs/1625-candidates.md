@@ -29,15 +29,15 @@ An edition is a year and place of printing. Every count is a lower bound.
 - **Eustachius** leads nowhere (third in France, tied in Cologne), so he is free to supply what the Coimbra course leaves out.
 - **Failing clause 12:** Arriaga, *Cursus philosophicus* (Antwerp 1632); Sperling, *Institutiones physicae* (1639).
 
-## Scans still wanted
+## Scans
 
-1. **Dupleix, *La Physique*: found.** Paris: Claude Sonnius, 1626, part 2 of the *Cours de philosophie* (Gallica bpt6k8703723n; found by Bruce, 2026-12-23). Gallica asks for a human check on each page, so it is read from a downloaded PDF. The Rouen 1626 volumes at the Internet Archive (bub_gb_JRVEGZbXzGEC, bub_gb_U4oHNqxJJe8C, bub_gb_Vh1jz6kb8kIC) hold the ethics and the metaphysics only.
-2. **Dupleix, Book VIII**, if the 1626 volume lacks it: *La suite de la Physique, contenant la cognoissance de l'ame*. The soul, the senses, the inner senses and the rational soul depend on it, and perhaps plants, animals and the body.
-3. **Coimbra, *De coelo*, Cologne 1631** (Halle), one year nearer than 1618.
+- **Dupleix, *La Physique*:** Paris: Claude Sonnius, 1626, part 2 of the *Cours de philosophie* (Gallica bpt6k8703723n; found by Bruce, 2026-12-23). It holds all eight books. Gallica asks for a human check on each page, so sessions read it from the PDF Bruce downloaded, which has to be attached or staged from his computer. PDF page = printed page + 74.
+- The Paris 1607 scan (IA BIUSante_41213) has Books I-VII only and an earlier plan. The Rouen 1626 volumes at the Internet Archive (bub_gb_JRVEGZbXzGEC, bub_gb_U4oHNqxJJe8C, bub_gb_Vh1jz6kb8kIC) hold the ethics and the metaphysics.
+- **Still wanted:** Coimbra, *De coelo*, Cologne 1631 (Halle), one year nearer than 1618.
 
 ## The courses' divisions
 
-- **Dupleix**, seven books and an eighth printed apart: I, physics, the world's creation and end, spirits; II, principles, causes, fortune and destiny; III, nature and motion; IV, place, void, the infinite, time; V, the world and the heavens; VI, the elements; VII, meteors, waters and minerals; VIII, the soul.
+- **Dupleix**, eight books (1626): I, creation, nature, the subject of physics, angels; II, principles, causes, fortune and destiny; III, nature, motion, generation and growth; IV, place, void, the infinite, time; V, the world and the heavens; VI, the elements; VII, meteors, waters, minerals and monsters; VIII, the soul, the senses, the understanding.
 - **Magirus**, six books: I, principles, motion, place, time; II, the world and the heavens; III, the elements, qualities, mixture; IV, meteors, the sea, earthquakes; V, metals, stones, plants, the parts of the body, animals, man; VI, the soul.
 - **Coimbra**, by Aristotle's books: Physics I-VIII; De coelo I-IV; Meteorologica in thirteen tractates (meteors in general, fiery meteors, comets, appearances, the rainbow, winds, watery concretions, the sea, springs and rivers, the qualities of waters, earthquakes, subterranean fires, metals); Parva naturalia; De generatione I-II; De anima I-III.
 - **Scribonius and Widdowes**, short chapters: God and angels; motion, qualities and colours; the heavens; the elements and meteors; the vegetative soul; minerals; plants; living creatures and man.
