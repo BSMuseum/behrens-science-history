@@ -22,8 +22,8 @@
   },
   "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): inertia §6 (pp. 5-6), motion §8 (p. 7), the curvilinear motion and the parallelogram (pp. 16-17), centrifugal force §20 (p. 18), machines and the lever §§31-33 (pp. 30-32), the table of contents (p. 753), and p. 1 and p. 623 for single points. Baumgartner, Die Naturlehre, part 1 (Vienna 1824; ONB 103BA410, canvas = page + 34): inertia §§22-23 (pp. 14-15), statics §§52-59 (pp. 34-36), the lever §§96-98 (p. 57), dynamics §§278-285 (pp. 163-167), central motion §§322-323 (p. 186), impact §§330-335 (pp. 191-194) and the table of contents. Both read 2026-12-21 in the Austrian National Library's viewer from the library's machine-read text only (no page images; no quotations from them); found by the library's word search, which was also used for the searches named in the not_taken_up claims (réaction, choc; Gegenwirkung, Centrifugalkraft, Schwungkraft, Centralkraft, Momente). Despretz's pp. 9-15 and 19-30 (fall, pendulum) and Baumgartner's other statics and §§287-321 (continuous forces, fall, pendulum) were not read; they belong to the gravity topic. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): ch. IV, the mathematical theory of motion (pp. 21-30), ch. V, the physical laws of motion and moving forces (pp. 30-44), ch. X, statics (pp. 83-87), ch. XIII, curved motions and central forces (pp. 99-106), ch. XV, impact (pp. 120-128); from the images at pp. 22, 33, 34, 38, 42, 44, 87, 104 and 122, the rest from the MDZ text layer. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): introduction §§38-40 (pp. 16-17), Dynamics §§43-103 (pp. 19-57), Mechanics, the lever §§123-128 (pp. 68-71); from the images (the IA PDF) at pp. 19, 24, 26-28, 33, 35, 43-45, 56-57 and 69-70, the rest from the IA text. Not covered: falling bodies, projectiles, the pendulum and the inclined plane (left to the gravity topic), the other simple machines, friction and rotation; Playfair's central forces are in his second volume (physical astronomy), not read here. Searched Fischer's vol. 1 text layer for vis viva, living force and perfectly hard bodies, with no hits.",
   "rests_on": {
-   "date": "2026-12-21",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages; Despretz and Baumgartner added 2026-12-21)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -330,6 +330,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/22",
      "read_from": "ocr",
      "section": "§6"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-world-056",
+     "kind": "premise",
+     "detail": "the planets, moving in the void, keep their first speeds, the chief example of inertia in motion (§6)",
+     "basis": "page"
     }
    ]
   },
@@ -920,10 +928,9 @@
      "basis": "page"
     },
     {
-     "question": "penetration",
-     "answer": "never",
+     "claim": "1825-body-001",
      "kind": "premise",
-     "detail": "the conflict of impenetrability and persistence",
+     "detail": "neither body can go on without penetrating the other, impenetrability belonging to every body (V.11)",
      "basis": "page"
     }
    ]

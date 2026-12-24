@@ -22,9 +22,8 @@
   },
   "coverage": "Fischer vol. 2 (3rd ed., Berlin 1826; MDZ bsb10707522, canvas = page + 8): Section VI on electricity, chs. XXXVI-XL (pp. 1-82), read whole in the MDZ OCR, with the images at pp. 26, 64 and 70; and in Section VII on the magnet, ch. XLI §7 (p. 82) and ch. XLIII §§7-12 (pp. 111-119) on electricity and magnetism, in the OCR. Playfair vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Advertisement (p. vii), §§36-37 (p. 15, image), §§419-420 (p. 311), §429 (p. 317), §436 note (p. 323); vol. 2 (1816) p. 341 (the closing scholium), found by searching both volumes' text for electric, galvan, lightning, thunder and aurora. Not covered: Fischer's chs. XXXVIII-XXXIX in detail (the sphere of action and striking distance, the condenser, electrophorus and electrometers), read in the OCR only for the questions coded. Despretz, Traité élémentaire de physique, 1st ed. (Paris 1825; ONB 109B27EC, canvas = page + 16), read from the library's machine-read text (2026-12-22): electricity pp. 295-305, 374, 385-388, 392, 398-399, 411, 449, 489 and contents pp. 756-757; not read: the machines, the loss of electricity, distribution, electrophorus and condensers (pp. 306-373), the electroscopes, the pile's construction, electricity by pressure, chemistry and heat. Baumgartner, Die Naturlehre, 1st ed., part 2 (Vienna 1824; ONB 103BA429, canvas = page + 28), same way: §387 (p. 203), §§396-401 (pp. 207-209), §§427-430 (p. 222), §§463-468 (pp. 240-242) and contents pp. XVI-XX; not read: chapters 1-3, most of 4-7 and 8, magnetism and part 3 (meteorology, where lightning and atmospheric electricity are).",
   "rests_on": {
-   "date": "2026-12-19",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)",
-   "thin": "cross-topic links not coded: when this entry was written the 1825 topics it rests on were not yet on main; they were merged together on 2026-12-19. The links are to be added in the widening that reads Despretz and Baumgartner, which reopens this entry; remove this note then"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -779,6 +778,20 @@
      "read_from": "ocr",
      "section": "§354"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-020",
+     "kind": "premise",
+     "detail": "the rod works because the storm cloud is electric (§354)",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-electricity-032",
+     "kind": "premise",
+     "detail": "the cloud parts the rod's electricity, drives the like into the ground and draws the opposite to the point (§354)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1334,6 +1347,14 @@
      "read_from": "ocr",
      "section": "§357"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-032",
+     "kind": "premise",
+     "detail": "in contact, as in every way of raising electricity, both fluids are produced at once (§357)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1461,6 +1482,14 @@
      "read_from": "ocr",
      "section": "§286, 7°"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-007",
+     "kind": "premise",
+     "detail": "the pressure of the air holds the electricity on the surface; under the air pump it is lost (§286, 7°)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1527,6 +1556,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707522?page=23",
      "read_from": "ocr",
      "section": "XXXVI.16"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-042",
+     "kind": "premise",
+     "detail": "burning consists in rapid oxidation (XX.3), which electricity makes possible at a low temperature; the oxidation, not the spark, gives the heat",
+     "basis": "page"
     }
    ]
   },
@@ -1693,6 +1730,14 @@
      "url": "https://viewer.onb.ac.at/103BA429/270",
      "read_from": "ocr",
      "section": "§468"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-009",
+     "kind": "premise",
+     "detail": "the electric principle can be judged only when the nature of light and heat is better settled (§468)",
+     "basis": "page"
     }
    ]
   },

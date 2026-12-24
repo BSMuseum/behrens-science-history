@@ -22,8 +22,8 @@
   },
   "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): Division II, de la chaleur, pp. 53-54, 63-66 and 90, and from the last division the sources of heat, flame and animal heat, pp. 712, 715-716, 722 and 729, with the table of contents (pp. 754-755, 761-762); the expansions (p. 67), the capacities and radiation chapters (pp. 160-205, but for p. 160) and pp. 736-749 were not read at first, the library's text service failing or the session's credit running short; pp. 160, 736-738, 740, 744 and 748 (capacities; respiration and his animal-heat experiments, §§767-769) were read in a follow-up on Dec 23. Baumgartner, Die Naturlehre (Vienna 1824), part 2 (ONB 103BA429, canvas = page + 28): Section II, von der Wärme, §§280-356 (pp. 149-189), read at pp. 149-150, 158-159, 162, 179-181, 183-184 and 186-189 with the table of contents (pp. XIII-XVI); part 1 (ONB 103BA410, canvas = page + 34) for the expansions (p. 132; contents p. XV). Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section III, on heat, chs. XVII-XX (pp. 155-222), read whole from the MDZ text layer, with the images at pp. 156, 191, 196, 216, 217 and 218. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13): Aerostatics, Sect. I, Of Heat, §§313-335 (pp. 223-242), read whole from the IA text, with the images at pp. 223, 224, 229, 232, 233, 234, 240, 241 and 242; §34 (p. 14) and Pneumatics §§393-396 (pp. 291-292) read for the questions coded. Not covered: the heat of gases and steam (air topic), the steam engine (Playfair §§355-360), the temperature of the globe and climate (globe and meteors topics), Fischer's tables of expansions and melting points beyond the questions coded.",
   "rests_on": {
-   "date": "2026-12-18",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -399,6 +399,12 @@
      "claim": "1825-fire-037",
      "kind": "premise",
      "detail": "heat obeys the same laws as light, so both may be vibrations (§355)",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-light-013",
+     "kind": "premise",
+     "detail": "on the vibration view of light, which optics favours most, heat-matter cannot explain the tie of heat to light; heat is then taken for like vibrations (§§354-356)",
      "basis": "page"
     }
    ]
@@ -1842,6 +1848,14 @@
      "vol": "2",
      "section": "§§355-356"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-light-013",
+     "kind": "same-agent",
+     "detail": "heat and light as vibrations of one ether, heat with the longer waves (§§355-356)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2188,7 +2202,7 @@
    "id": "1825-fire-054",
    "question": "absolute-zero",
    "text": "P",
-   "answer": "yes",
+   "answer": "all-heat-lost",
    "stance": "holds",
    "part": "common",
    "statement": "From the capacities of water and ice and the 140 degrees that become latent in melting, the beginning of the scale of heat, the point to which mercury would sink if it lost all its heat, can be determined: taking the capacities as 10 to 9, it lies 1408° below Fahrenheit's zero, 1440° below the freezing of water, assuming the capacity of ice unchanged however far it is cooled.",
@@ -2805,6 +2819,62 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Not asked in the pages read; combustibles are said to take up oxygen, without the weight of the calx."
+  },
+  {
+   "id": "1825-fire-082",
+   "question": "chemical-heat",
+   "text": "F",
+   "answer": "bound-heat-freed",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Every chemical mixture gives heat or cold. Small changes can be put down to a change of specific heat, but the great heat of burning is far too strong for that, so one is 'forced to assume' that much bound heat-matter is set free. Whether it lay in the oxygen, in the combustible or in both is not easy to decide; usually the oxygen is taken as the source, but gunpowder and fulminating gold hold theirs solid, so it probably comes from both.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the heat is too great to come from a lessened specific heat"
+    },
+    {
+     "kind": "observation",
+     "detail": "fulminating gold and silver and gunpowder hold their oxygen solid before they are kindled"
+    }
+   ],
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=248",
+     "read_from": "image",
+     "section": "XIX.13"
+    },
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=255",
+     "read_from": "ocr",
+     "section": "XX.4"
+    },
+    {
+     "page": "216",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=256",
+     "read_from": "ocr",
+     "section": "XX.4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-001",
+     "kind": "premise",
+     "detail": "the heat set free is heat-matter bound in the bodies (XX.4)",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-fire-018",
+     "kind": "premise",
+     "detail": "bodies hold heat-matter bound, above all the airs (XX.4)",
+     "basis": "page"
+    }
+   ]
   }
  ]
 }

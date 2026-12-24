@@ -22,8 +22,8 @@
   },
   "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), vol. 1 (MDZ bsb10707521, canvas = page + 40): I.II.5 note and I.III.1-14 (pp. 14-21), the chapter on the material variety of bodies; VIII.5 (p. 65), the kinds of attraction; IX.6-7 (pp. 82-83), atoms; XXI.10 and XXI.15 note (pp. 230, 234), water's porosity and chemical equilibrium (Berzelius). Found by searching the MDZ text of both volumes for Verwandtschaft, Affinität, Mischung, Grundstoff, Atom, Berzelius, Dalton, bestimmte Verhältnisse, Gold and Alchemie; vol. 2 (bsb10707522) has no further passage on the topic. Read in the OCR, with the images at pp. 14, 18, 21, 65, 82-83 and 234 (pp. 21, 65 and 234 for the three quotations). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §§17-18 and 22 (pp. 7-9); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich) the conclusion of the physical astronomy (p. 341). Found by searching both volumes' text for chemical, affinity, element, atom, corpuscle, Dalton and proportion; read in the OCR, §22 and §§17-18 from the images (body entry). Not covered: the regions' chemistry texts, which under clause 14(d) may take these cells (see the pull request). Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): no chemistry (preface); pp. 167-168 (§150, Dulong and Petit) and 716-717 (§761, chemical combination as a source of heat) read in the ONB OCR for this entry; pp. 411-413 (§369, the pile's chemical effects) from the earth and water entries; the library's text searched for affinité, atomes, proportions, combinent and alchimistes. Baumgartner, Die Naturlehre (Vienna 1824), part 1 (ONB 103BA410, canvas = page + 34), §§41-51: pp. 29-32 read in the ONB OCR for this entry, p. 28 (§42) from the earth entry (it failed to load here); p. 22 (§32), pp. 13-15 (§§21-23), p. 7 (§11) and p. 122 (§213) from the body, gravity and water entries. Despretz and Baumgartner added 2026-12-23.",
   "rests_on": {
-   "date": "2026-12-20",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -705,10 +705,10 @@
    "id": "1825-elements-021",
    "question": "combining-proportions",
    "text": "F",
-   "answer": "fixed-and-multiple",
+   "answer": "fixed",
    "stance": "holds",
    "part": "common",
-   "statement": "The laws of chemical equilibrium are still for the most part very obscure, though much has lately been discovered, above all by Berzelius in Stockholm: most chemical compounds arise only in quite definite quantitative proportions of their constituents, which cannot be fixed a priori; and bringing the constituents together in the right proportions is not enough without further conditions. Water takes a definite quantity of oxygen and hydrogen, one quart of oxygen gas to two of hydrogen. Fischer says nothing of multiple proportions; the code's second clause is not in the text (see the pull request).",
+   "statement": "The laws of chemical equilibrium are still for the most part very obscure, though much has lately been discovered, above all by Berzelius in Stockholm: most chemical compounds arise only in quite definite quantitative proportions of their constituents, which cannot be fixed a priori; and bringing the constituents together in the right proportions is not enough without further conditions. Water takes a definite quantity of oxygen and hydrogen, one quart of oxygen gas to two of hydrogen. Fischer says nothing of multiple proportions.",
    "confidence": {
     "level": "asserted",
     "printed": "die meisten chemischen Verbindungen",
@@ -920,6 +920,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/428",
      "read_from": "ocr",
      "section": "§369"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-072",
+     "kind": "instance",
+     "detail": "the parting of water is the first of the pile's decompositions (§369)",
+     "basis": "page"
     }
    ]
   },

@@ -22,8 +22,8 @@
   },
   "coverage": "All four regional texts read. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16, checked on the images at pp. 3-6 and 53): preface (pp. i-iv, machine-read text), Division I pp. 1-7, the air pp. 37-38, caloric pp. 53-54, change of state pp. 89-90, densities p. 205 and the table of contents (pp. 753-755). Baumgartner, Die Naturlehre nach ihrem gegenwärtigen Zustande, part 1 (Vienna 1824; ONB 103BA410, canvas = page + 34, checked on the images at pp. 10-15, 22 and 25-26): preface, Einleitung §§1, 10-16 (pp. 3-9), §§17-51 (pp. 10-33) and §§81-84 (pp. 50-51). Both read in the Austrian National Library's viewer (Austrian Books Online), from the page images and the library's OCR; read 2026-12-21. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40, checked on the images at pp. 8-11, 13-14, 18, 21, 45, 65 and 82-83): introduction §§10-12 (p. 5), Section I chs. I-III (pp. 7-21), weight and density VI.2-3 (p. 45), cohesion VIII.1-5 (pp. 61-65), the inner structure of solids IX.4-7 (pp. 80-83), melting XVIII (p. 182); the rest from the MDZ text layer. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, leaf = page + 14 from the scan's page_numbers.json): introduction §§15-30 (pp. 7-13), first law of motion §60 (p. 27), heat §313 (p. 223) and the caloric hypothesis §335 (pp. 240-241); every cited page read from the page images (the IA PDF). Searched Fischer's vol. 1 text layer for atoms, Dalton, pores, empty space and cohesion; Playfair's for impenetrability, porosity, Boscovich, atoms, cohesion, caloric and repulsion. Inertia as a law of motion is left to the motion topic, heat to the heat topic.",
   "rests_on": {
-   "date": "2026-12-21",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages; Despretz and Baumgartner added 2026-12-21)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -503,6 +503,14 @@
      "read_from": "ocr",
      "section": "Densités"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-011",
+     "kind": "premise",
+     "detail": "density is judged by the weights of equal volumes, weight being the pull on every part of the matter (§204, referring to §7)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -535,6 +543,12 @@
      "claim": "1825-body-048",
      "kind": "premise",
      "detail": "masses differ from volumes because of the interstices",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-gravity-012",
+     "kind": "premise",
+     "detail": "the body that weighs more in the same volume is pictured as holding more matter, weight being the measure of mass (§§81-82)",
      "basis": "page"
     }
    ]
