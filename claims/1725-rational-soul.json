@@ -1,0 +1,3739 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1725-rational-soul",
+  "snapshot": "1725",
+  "topic": "rational-soul",
+  "title": "The rational soul",
+  "site": {
+   "page": "c-1725",
+   "view": "#rational-soul"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-24",
+   "by": "Claude",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "rests_on": {
+   "date": "2026-12-24",
+   "by": "Claude"
+  },
+  "coverage": "Three regional texts. France is filled from Pourchot's Metaphysics, part of the chosen course, which the plan marked to be checked; Protestant Germany from Wolff's Metaphysik (2nd ed., Halle 1722), a companion work under R1 clause 11, marked by 'work' in the citations. The British Isles are blank under clause 13: Rohault has no section, as in 1675, and Keill and 's Gravesande have none by their chapter headings. Read: Pourchot, Metaphysics II, sect. III, ch. I-VI (pp. 163-186) and Physics I, sect. II, ch. III (pp. 225-226). Wolff, Metaphysik ch. 3 (the soul from experience) and ch. 5 (its essence) in the machine-read text, for the sections cited, with §§1 and 285-288; Physik IV.4 §425. Aler, De anima, disp. IV (pp. 163-256), and disp. I for the soul's infusion, presence, equality and powers (pp. 45-121). Not covered: Pourchot's chapter on habits (pp. 183-186) and his Ethics on freedom; Wolff on pleasure, the passions, the arts of the understanding and the souls of beasts; Aler's replies to the Jansenists' texts (pp. 196-203) and his chapters on the acts of the will, habits and speech, except as cited. read_from is 'image' where the page image was read, 'ocr' where only the machine-read text was used. Every quotation is from an image; long s is printed as s.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-24",
+   "by": "Claude (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image."
+  }
+ },
+ "texts": {
+  "Po": {
+   "text": "pourchot-institutiones-1733",
+   "parts": "Metaphysics II, sect. III, De Mente humana, ch. I-VI (pp. 163-186); Physics I, sect. II, ch. III (pp. 225-226). IA b30408064, /page/n = page + 25."
+  },
+  "W": {
+   "text": "wolff-physik-1725",
+   "parts": "Physik IV.4 §425 (pp. 695-696), MDZ bsb11109183, canvas = page + 36; with a companion work (R1 clause 11), marked by 'work' in the citations: the Metaphysik (2nd ed., Halle 1722), ch. 3 and ch. 5, MDZ bsb11274142, canvas = page + 36."
+  },
+  "A2": {
+   "text": "aler-anima-1724",
+   "parts": "De anima, disp. IV, De anima rationali (pp. 163-256), and disp. I (pp. 45-121). MDZ bsb10008321, canvas = page + 14."
+  }
+ },
+ "claims": [
+  {
+   "id": "1725-rational-soul-001",
+   "question": "soul-separable",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The rational soul outlives the body and can exist apart from it. Its state then is not violent to it: it loses the perfection of being joined to a body but gains a nobler way of working.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a spiritual substance subsisting by itself"
+    }
+   ],
+   "cites": [
+    {
+     "page": "166",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=180",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "173",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=187",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-002",
+   "question": "soul-separable",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The human mind is really distinct from the body. It is a thinking substance rightly conceived without anything extended, and what is clearly and distinctly conceived apart God can keep apart.",
+   "confidence": {
+    "level": "certain",
+    "printed": "certissimum est, etiam certitudine metaphysica",
+    "translation": "most certain, even with metaphysical certainty"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "what can exist without a body is distinct from it"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://archive.org/details/b30408064/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-026",
+     "kind": "premise",
+     "detail": "the mind is a thinking substance, conceived without extension",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-003",
+   "question": "soul-separable",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "When the parts of the body go asunder the soul is not destroyed: the body contributes nothing at all to its workings.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "561",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=597",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §922"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-036",
+     "kind": "premise",
+     "detail": "the body adds nothing to the working of the soul",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-009",
+     "kind": "premise",
+     "detail": "a simple thing does not go asunder",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-004",
+   "question": "mind-from-matter",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "The soul understands universals and spirits and can come to know every body, so it cannot itself be a body or tied to one as its organ.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "what knows all bodies can have the nature of none"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Tertullian",
+     "dates": "c. 155-c. 220",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=178",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-005",
+   "question": "mind-from-matter",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Thoughts cannot come from the body. However a body is divided, moved or shaped, it will never of itself bring forth a thought. The ideas of thought and of extension shut each other out, so the Epicureans are wrong to make both modes of one bodily substance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the clear ideas of thought and extension exclude each other"
+    },
+    {
+     "kind": "refutation",
+     "detail": "against the Epicureans"
+    }
+   ],
+   "cites": [
+    {
+     "page": "163",
+     "url": "https://archive.org/details/b30408064/page/n188/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    },
+    {
+     "page": "164",
+     "url": "https://archive.org/details/b30408064/page/n189/mode/1up",
+     "read_from": "ocr",
+     "section": "Metaphysics II, sect. III, ch. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-006",
+   "question": "mind-from-matter",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "No body can think, whatever its structure and motion, and God cannot give matter a power to think, since the essence of a thing cannot be shared with another: iron cannot be made gold as well.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "what does not follow from the essence of body cannot be given to it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "457",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=493",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §741"
+    },
+    {
+     "page": "458",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=494",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §742"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-007",
+   "question": "form-divisible",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "The rational soul is indivisible. It has no integral parts, and informs the whole body though it is not spread out with it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "97",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=111",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    },
+    {
+     "page": "165",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=179",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-008",
+   "question": "form-divisible",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "The substantial form of man is a true substance, spiritual and simple, and undivided; for that reason it is not handed on from parents by any division of itself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-009",
+   "question": "form-divisible",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Since no body and nothing put together of parts can think, the soul must be a simple thing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "458",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=494",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §742"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so muß die Seele ein einfaches Ding seyn",
+    "tr": "so the soul must be a simple thing",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-006",
+     "kind": "premise",
+     "detail": "no body and nothing compound can think",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-010",
+   "question": "soul-immortal",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The rational soul is immortal and incorruptible by its own nature, and remains after death to receive the reward or punishment due to it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Gen. 1; Matt. 10:28"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "see the grounds of immortality"
+    }
+   ],
+   "cites": [
+    {
+     "page": "166",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=180",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-085",
+     "kind": "premise",
+     "detail": "spiritual, created and subsisting by itself",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-011",
+   "question": "soul-immortal",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Human minds do not perish when they are set free from the body. It is certain by faith, a foundation of the Christian faith, and it can also be shown by reason.",
+   "confidence": {
+    "level": "certain",
+    "printed": "fide certum est",
+    "translation": "it is certain by faith"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Matt. 10; John 12:25"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "the mind subsists apart from the body and its life is thought"
+    }
+   ],
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://archive.org/details/b30408064/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-002",
+     "kind": "premise",
+     "detail": "a substance wholly distinct from the body does not need it in order to subsist",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-044",
+     "kind": "premise",
+     "detail": "it always thinks, and its life is thought",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-012",
+   "question": "soul-immortal",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The soul keeps the state of its person after the death of the body, and so it is immortal. The souls of beasts are not, though they too cannot decay.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "564",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=600",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §926"
+    },
+    {
+     "page": "565",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=601",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §926"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-087",
+     "kind": "premise",
+     "detail": "what cannot decay is immortal if it keeps the state of a person",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-013",
+   "question": "immortality-provable",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "He proves it by reason as well as by Scripture: from the soul's being spiritual and created, from the inborn desire of happiness, and from the reward and punishment that this life leaves unpaid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=182",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "169",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=183",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-014",
+   "question": "immortality-provable",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The immortality of the human mind can be demonstrated by many arguments, as the Lateran Council urged philosophers to do. That the mind lives as long as it exists is metaphysically certain. That it goes on existing is only physically certain, for God could withdraw his influx.",
+   "confidence": {
+    "level": "certain",
+    "printed": "demonstrari potest",
+    "translation": "can be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "fifth Lateran Council, session 8"
+    },
+    {
+     "kind": "consensus",
+     "detail": "the agreement of nations"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "the mind is distinct from the body"
+    }
+   ],
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://archive.org/details/b30408064/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/b30408064/page/n193/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Multis argumentis demonstrari potest humanae mentis immortalitas.",
+    "tr": "The immortality of the human mind can be demonstrated by many arguments.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-015",
+   "question": "immortality-provable",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "He gives it as a conclusion of his doctrine of the soul: the soul is simple, so it cannot decay; it keeps its distinct thoughts, so it knows itself to be the same person; so it is immortal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "564",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=600",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§925-926"
+    },
+    {
+     "page": "565",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=601",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §926"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-016",
+   "question": "soul-annihilable",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "God alone is immortal by essence. He could annihilate the soul, absolutely speaking, if he wished, but has decreed to keep it for ever.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "1 Tim. 6:16"
+    }
+   ],
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=181",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-017",
+   "question": "soul-annihilable",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Bodies, human minds and angels alike would go back to nothing if God withdrew his influx for a single moment. As he has ordered things, he keeps for ever what he has once made.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://archive.org/details/b30408064/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-043",
+     "kind": "instance",
+     "detail": "things last only while God goes on willing them",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-018",
+   "question": "soul-annihilable",
+   "text": "W",
+   "part": "common",
+   "stance": "leans",
+   "answer": "yes",
+   "statement": "A simple thing cannot decay; it can cease only by being annihilated. That God could do it to a soul is implied, not said in this place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "561",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=597",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §922"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Die Seele aber als ein einfaches Wesen kan nicht anders als durch Vernichtung aufhören",
+    "tr": "But the soul, as a simple being, cannot cease otherwise than by annihilation",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-009",
+     "kind": "premise",
+     "detail": "the soul is a simple being",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-019",
+   "question": "will-free",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Fallen man has free will, and by it differs from brutes, children, drunkards and madmen, who act without compulsion but not freely. Without it there would be no merit, and advice, threats and commands would be idle.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "cited p. 193-194"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "merit and demerit suppose freedom"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Cornelius Jansen",
+     "dates": "1585-1638",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=207",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "195",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=209",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-020",
+   "question": "will-free",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "All philosophers grant that free will is placed in the will. Particular goods do not draw it of necessity, so it can take one before others, or take or leave a single one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "182",
+     "url": "https://archive.org/details/b30408064/page/n207/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-021",
+   "question": "will-free",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The soul has in itself the ground of the actions we call free: the thoughts that serve it as motives come from itself, and it inclines by its own power to what pleases it. Freedom is its power to choose, of two equally possible things, the one that pleases it most.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "314",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=350",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§518-519"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=351",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §519"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-022",
+   "question": "soul-powers",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "intellect-and-will",
+   "statement": "The soul has an intellect, the power of knowing, and a will, a rational appetite or inclination to the good grasped by reason. Where there is intellect there is will.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "177",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=191",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=203",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-023",
+   "question": "soul-powers",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "intellect-and-will",
+   "statement": "The mind has two chief faculties, intellect and will. Memory, imagination and reason are allied to the intellect.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "172",
+     "url": "https://archive.org/details/b30408064/page/n197/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    },
+    {
+     "page": "181",
+     "url": "https://archive.org/details/b30408064/page/n206/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-024",
+   "question": "soul-powers",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "intellect-and-will",
+   "statement": "What sets the soul of man above the souls of beasts is understanding, reason, will and freedom, and what has understanding and a free will is called a spirit. All of them come from one power.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "545",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=581",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §892"
+    },
+    {
+     "page": "548",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=584",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §896"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-025",
+   "question": "rational-soul-definition",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "form-of-man",
+   "statement": "The rational soul is the act of a physical, organic body that has intellectual life in potency. Taken by itself it can also be described as an incomplete spiritual substance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle’s definition of the soul, narrowed to man"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "163",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=177",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Actus corporis physici organici, potentiâ vitam intellectivam habentis",
+    "tr": "The act of a physical organic body having intellectual life in potency",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-026",
+   "question": "rational-soul-definition",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "thinking-substance",
+   "statement": "Human mind, human spirit and rational soul are names of one thing: a spiritual and thinking substance, created in the image and likeness of God. Augustine's definition, a substance sharing in reason and fitted to rule a body, comes to the same; recent philosophers are right to call it a thinking substance joined to a human body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "163",
+     "url": "https://archive.org/details/b30408064/page/n188/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    },
+    {
+     "page": "165",
+     "url": "https://archive.org/details/b30408064/page/n190/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "est substantia quaedam spiritalis, & cogitans, ad imaginem & similitudinem Dei creata",
+    "tr": "is a certain spiritual and thinking substance, created in the image and likeness of God",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-005",
+     "kind": "premise",
+     "detail": "thoughts cannot come from the body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-027",
+   "question": "rational-soul-definition",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "representing-power",
+   "statement": "The soul is a simple thing with a single power, that of representing the world to itself according to the place of its body in the world. This power is its essence and its nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "462",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=498",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §753"
+    },
+    {
+     "page": "463",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=499",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §755"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "hat die Seele eine Krafft sich die Welt vorzustellen nach dem Stande ihres Cörpers in der Welt",
+    "tr": "the soul has a power of representing the world to itself according to the place of its body in the world",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-009",
+     "kind": "premise",
+     "detail": "a simple thing has one power",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-060",
+     "kind": "premise",
+     "detail": "all its changes come from one power",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-028",
+   "question": "rational-soul-definition",
+   "text": "W",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "thinking-substance",
+   "statement": "The Cartesians went wrong in placing the soul's essence in thoughts it is conscious of, as if there could be nothing in it that it is not aware of. By the soul he means the thing in us that is conscious of itself and of other things, but that is where he starts, not all there is in it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "104",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=140",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§192-193"
+    },
+    {
+     "page": "105",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=141",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §194"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-029",
+   "question": "soul-in-physics",
+   "text": "A2",
+   "part": "place",
+   "stance": "holds",
+   "answer": "in-metaphysics",
+   "statement": "The books on the soul stand in the third volume with the metaphysics, and their running heads read 'Metaphysics'. The rational soul is the fourth and last disputation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "163",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=177",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-030",
+   "question": "soul-in-physics",
+   "text": "Po",
+   "part": "place",
+   "stance": "holds",
+   "answer": "form-only",
+   "statement": "The mind belongs to the part of metaphysics called pneumatology, the science of spirits. The physics takes it up only as the substantial form of man.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "163",
+     "url": "https://archive.org/details/b30408064/page/n188/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    },
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-031",
+   "question": "soul-in-physics",
+   "text": "W",
+   "part": "place",
+   "stance": "holds",
+   "answer": "in-metaphysics",
+   "statement": "Man is body and soul in perfect harmony, but what goes on in the soul does not belong in the physics. He treats it in the Metaphysik, first from experience, then from its essence.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "695",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=731",
+     "read_from": "ocr",
+     "section": "Physik IV.4 §425"
+    },
+    {
+     "page": "696",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=732",
+     "read_from": "ocr",
+     "section": "Physik IV.4 §425"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-032",
+   "question": "mind-body-union",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "as-form",
+   "statement": "The soul is joined to the body as its form: it makes the living man, and informs the whole body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "97",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=111",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    },
+    {
+     "page": "163",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=177",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-025",
+     "kind": "premise",
+     "detail": "the soul is the act of the organic body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-033",
+   "question": "mind-body-union",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "mutual-dependence",
+   "statement": "The rational soul is the substantial form of man, as Clement V defined. But its informing the body seems to consist chiefly in this, that certain thoughts of the mind follow on certain motions of the body, and the other way round.",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur",
+    "translation": "seems"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Clement V and the Council of Vienne"
+    }
+   ],
+   "cites": [
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    },
+    {
+     "page": "226",
+     "url": "https://archive.org/details/b30408064/page/n251/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Quae informatio in eo maximè consistere videtur, quòd certos corporis motus certae mentis cogitationes subsequantur, & vicissim.",
+    "tr": "This informing seems to consist chiefly in this, that certain thoughts of the mind follow on certain motions of the body, and the other way round.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-035",
+     "kind": "premise",
+     "detail": "the law God has set between the mind and the body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-034",
+   "question": "mind-body-union",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "harmony-only",
+   "statement": "Experience shows only that thoughts in the soul and motions in the body occur together, not that either works on the other. What joins them is their agreement: each does its own part, and the two keep in step.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "we perceive the agreement, not the working"
+    }
+   ],
+   "cites": [
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=359",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§529-534"
+    },
+    {
+     "page": "472",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=508",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §765"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-036",
+     "kind": "premise",
+     "detail": "the agreement set up beforehand",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-035",
+   "question": "mind-body-cause",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "occasion",
+   "statement": "The motions of the brain do not cause thoughts, and have no likeness to them. The Author of nature has fixed a law between body and mind, by which certain perceptions follow on the occasion of certain motions, much as we ourselves tie thoughts to words that are nothing like the things they mean, such as 'house'.",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur",
+    "translation": "seems"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "words and the things they call to mind"
+    }
+   ],
+   "cites": [
+    {
+     "page": "173",
+     "url": "https://archive.org/details/b30408064/page/n198/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    },
+    {
+     "page": "226",
+     "url": "https://archive.org/details/b30408064/page/n251/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "ea lex ab Auctore naturae corpus inter & mentem sancita sit, ut ex occasione quorumdam corporis motuum, quaedam animi perceptiones sequantur",
+    "tr": "that law has been established by the Author of nature between body and mind, that on the occasion of certain motions of the body certain perceptions of the mind follow",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-038",
+     "kind": "instance",
+     "detail": "God alone is properly the efficient cause; creatures give the occasion",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-036",
+   "question": "mind-body-cause",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "harmony",
+   "statement": "The soul does its own part by itself, and the body likewise has its changes by itself, and God has fitted the two series together beforehand. This is the explanation Leibniz gave and named the pre-established harmony. The senses would show us the same world if there were none, and the body would move just as it does if it had no soul, though we should not be aware of it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "it can be understood from the essence of each, without miracles"
+    },
+    {
+     "kind": "refutation",
+     "detail": "the two other accounts break the laws of motion"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Gottfried Wilhelm Leibniz",
+     "dates": "1646-1716",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "472",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=508",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §765"
+    },
+    {
+     "page": "474",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=510",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §768"
+    },
+    {
+     "page": "476",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=512",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §773"
+    },
+    {
+     "page": "479",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=515",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §780"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "daß die Seele das ihre vor sich thut, und der Cörper gleichfalls seine Veränderungen vor sich hat",
+    "tr": "that the soul does its own part by itself, and the body likewise has its changes by itself",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-027",
+     "kind": "premise",
+     "detail": "the soul represents the world by its own power",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-037",
+     "kind": "premise",
+     "detail": "neither works on the other",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-038",
+     "kind": "premise",
+     "detail": "nor does God work each change",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-037",
+   "question": "mind-body-cause",
+   "text": "W",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "natural-influence",
+   "statement": "A natural influence of soul and body on each other was assumed without any ground, and few now hold it. It is also against nature: the same moving force is always kept in the world, but if the soul moved the body a motion would arise with no motion before it, and the force would grow.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "experience does not show it"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "the rules of motion keep the same moving force in the world"
+    }
+   ],
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=502",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §761"
+    },
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=503",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §762"
+    },
+    {
+     "page": "468",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=504",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §762"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-038",
+   "question": "mind-body-cause",
+   "text": "W",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "occasion",
+   "statement": "Descartes made God work the thoughts on the occasion of the motions and the motions on the occasion of the wishes. Most now agree with him, but it needs perpetual miracles, and it breaks the laws of motion as much as natural influence does: God would have to change the direction of the fine matter in the brain, and the direction is conserved as well as the force.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the same direction is conserved, as well as the same force"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "469",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=505",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§763-764"
+    },
+    {
+     "page": "470",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=506",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §764"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "GOtt aber würcket alles in allen beyden",
+    "tr": "but God works everything in both",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-039",
+   "question": "mind-body-cause",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "Not asked in this form. The organs serve the soul as ministers, and the soul moves the body as its form.",
+   "cites": [
+    {
+     "page": "165",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=179",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-040",
+   "question": "mind-affected-by-body",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "instrument-only",
+   "statement": "The soul depends on the organs only as on servants that must first supply it with images. When the imagination is disordered the soul understands nothing, but the soul itself suffers nothing and is not touched by the diseases that spoil the organs.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a man whose eyes could look only into a fountain sees nothing when it is troubled"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=179",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=185",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Hinc fit, ut, turbatâ imaginativâ facultate, anima nihil intelligat",
+    "tr": "Hence it comes about that when the imagination is disordered the soul understands nothing",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-055",
+     "kind": "premise",
+     "detail": "it takes its species from the images",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-041",
+   "question": "mind-affected-by-body",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "instrument-only",
+   "statement": "In lethargy, frenzy and drunkenness it is not the mind that ails but the brain, the mind's instrument, and it is the brain that must be cured.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "170",
+     "url": "https://archive.org/details/b30408064/page/n195/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "non mens ipsa, sed cerebrum laborat, quod est ipsius mentis instrumentum",
+    "tr": "it is not the mind itself that ails but the brain, which is the mind’s instrument",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-042",
+   "question": "mind-affected-by-body",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "in-step",
+   "statement": "Understanding grows with the body and weakens in illness, and this has been taken for proof that the body works on the soul. It shows only that the two agree. The body contributes nothing to what the soul does.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "322",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=358",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §532"
+    },
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=359",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §532"
+    },
+    {
+     "page": "476",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=512",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §773"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-036",
+     "kind": "premise",
+     "detail": "the harmony of soul and body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-043",
+   "question": "always-thinks",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Joined to the body the soul understands only by the images the imagination offers. When these fail or are disordered it understands nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "165",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=179",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-055",
+     "kind": "premise",
+     "detail": "no understanding without species from the senses",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-044",
+   "question": "always-thinks",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The mind always thinks, though it does not always attend to its thought. If it ceased to think it would cease to live, and so to exist. In infants, too, it is aware, though it does not turn back upon itself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "its nature lies in thought"
+    }
+   ],
+   "cites": [
+    {
+     "page": "163",
+     "url": "https://archive.org/details/b30408064/page/n188/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    },
+    {
+     "page": "165",
+     "url": "https://archive.org/details/b30408064/page/n190/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "imò semper cogitat, licèt cogitationem suam, non semper percipiat, hoc est, ad eam non attendat",
+    "tr": "indeed it always thinks, though it does not always perceive its thought, that is, does not attend to it",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-026",
+     "kind": "premise",
+     "detail": "its nature lies in thought",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-045",
+   "question": "always-thinks",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "dark-perceptions",
+   "statement": "In sound sleep the soul still has sensations, but dark and indistinct ones, of which it is not conscious; and thought, in the usual sense of the word, needs consciousness. So properly speaking it does not then think. Those who say it thinks in sleep mean only sensation without consciousness, and differ from him in words.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "488",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=524",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §795"
+    },
+    {
+     "page": "489",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=525",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§796-797"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Und daher dencket sie eigentlich zu reden nicht, ob sie gleich empfindet",
+    "tr": "And therefore, properly speaking, it does not think, although it senses",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-028",
+     "kind": "premise",
+     "detail": "there can be something in the soul of which it is not conscious",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-046",
+   "question": "innate-ideas",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "none",
+   "statement": "Joined to the body, our mind understands nothing except through species received from things sensed. Nothing is in the intellect that was not first in the sense.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "177",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=191",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=193",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "mens nostra in statu conjunctionis cum corpore nihil intelligit, nisi per species à sensibilibus acceptas",
+    "tr": "our mind, in the state of being joined to the body, understands nothing except through species received from sensible things",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-047",
+   "question": "innate-ideas",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "some-ideas",
+   "statement": "Some ideas are born with us and at hand whenever the mind attends: those of being, and so of God, of unity, truth and beauty, of spirit and of body. We do not make them and they cannot come through the senses. The saying that nothing is in the intellect that was not first in the sense holds only of sensible qualities.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the Platonists and Augustine"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "no creature contains the idea of infinite being"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "175",
+     "url": "https://archive.org/details/b30408064/page/n200/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    },
+    {
+     "page": "176",
+     "url": "https://archive.org/details/b30408064/page/n201/mode/1up",
+     "read_from": "ocr",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Extant in nobis ideae quaedam innatae.",
+    "tr": "There are in us certain innate ideas.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-050",
+     "kind": "premise",
+     "detail": "ideas come to the mind from God alone",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-048",
+   "question": "innate-ideas",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "all-ideas",
+   "statement": "The images and concepts of bodily things do not come into the soul from outside. It has them all in itself already and unfolds them in an order that agrees with the body. Aristotle's wax tablet, and Locke's opinion that the concepts of bodies come from outside, rest on appearance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "John Locke",
+     "dates": "1632-1704",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "500",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=536",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §819"
+    },
+    {
+     "page": "501",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=537",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §820"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so kommen die Bilder und Begriffe der cörperlichen Dinge nicht von aussen hinein, sondern die Seele hat sie in der That schon in sich",
+    "tr": "so the images and concepts of bodily things do not come in from outside, but the soul in fact has them already in itself",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-036",
+     "kind": "premise",
+     "detail": "the soul brings forth its sensations by its own power, in harmony with the body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-049",
+   "question": "idea-maker",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "agent-intellect",
+   "statement": "The agent intellect, helped by the images in the imagination, makes the intelligible species, and the intellect with these brings forth the act of understanding.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=192",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=193",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-052",
+     "kind": "premise",
+     "detail": "the agent intellect makes the species",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-050",
+   "question": "idea-maker",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "from-god",
+   "statement": "The mind does not make its ideas, for it would have to know the thing already in order to picture it; objects cannot send them in, for no such power is seen in created things. They come from God alone, some at once and some on the occasion of motions in the body. The mind's attention is a kind of natural prayer that obtains them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "by elimination: not from itself, not from objects"
+    },
+    {
+     "kind": "authority",
+     "detail": "Augustine and Thomas on God as the light of minds"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "174",
+     "url": "https://archive.org/details/b30408064/page/n199/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    },
+    {
+     "page": "175",
+     "url": "https://archive.org/details/b30408064/page/n200/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Non aliunde humana mens ideis rerum informatur, quàm à Deo.",
+    "tr": "The human mind is furnished with the ideas of things from nowhere but God.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-038",
+     "kind": "instance",
+     "detail": "God alone is properly a cause; created things give occasions",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-051",
+   "question": "idea-maker",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "own-force",
+   "statement": "The soul brings forth its sensations and concepts by its own power, and only seems to suffer from the body. In sensing it shows itself an active thing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "500",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=536",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§818-819"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-027",
+     "kind": "premise",
+     "detail": "it has a power of representing the world",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-052",
+   "question": "agent-intellect",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "There must be an agent intellect. The images in the imagination are bodily and cannot act on a spiritual intellect unless something makes intelligible species with their help.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=192",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=193",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-053",
+   "question": "agent-intellect",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "yes",
+   "statement": "There seems to be no agent intellect in us. Before it made its likenesses it would either perceive the things, and so have no need of a likeness, or not perceive them, and so be unable to picture them. Our intellect is passive.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Non videtur",
+    "translation": "there seems not"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "it would have to know the thing before picturing it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "172",
+     "url": "https://archive.org/details/b30408064/page/n197/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    },
+    {
+     "page": "173",
+     "url": "https://archive.org/details/b30408064/page/n198/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Non videtur extare in nobis intellectus agens.",
+    "tr": "There seems to be no agent intellect in us.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-054",
+   "question": "agent-intellect",
+   "text": "W",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "Not taken up in the parts read.",
+   "cites": [
+    {
+     "page": "500",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=536",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §819"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-055",
+   "question": "intellect-needs-body",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "images",
+   "statement": "In this life the proper object of the intellect is the nature of material things. Whatever it understands, even spiritual and divine things, it understands after the manner of material things or draws from them. It needs the bodily organs not to understand with but to supply the images.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=179",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "177",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=191",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-046",
+     "kind": "premise",
+     "detail": "species come only from sensible things",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-056",
+   "question": "intellect-needs-body",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "The mind knows many things by itself, without turning to images in the brain; Augustine divided what is known into what the mind perceives by the senses and what it perceives by itself. The mind has its power of thinking not from the body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://archive.org/details/b30408064/page/n196/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "173",
+     "url": "https://archive.org/details/b30408064/page/n198/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-047",
+     "kind": "premise",
+     "detail": "many things are in the intellect that were not first in the sense",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-057",
+   "question": "intellect-needs-body",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "The body contributes nothing to the soul's thoughts. But our understanding is never wholly pure: beside its distinctness there always remains much that is indistinct and dark.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "153",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=189",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §285"
+    },
+    {
+     "page": "476",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=512",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §773"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-036",
+     "kind": "premise",
+     "detail": "the body adds nothing to the sensations",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-058",
+   "question": "powers-distinct",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The powers of the soul are really distinct from the soul, and from one another where their objects differ in kind. Those who say that one soul is called intellect as it understands and will as it wills are wrong.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, Augustine and John of Damascus"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "powers are qualities, and so accidents"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "116",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=130",
+     "read_from": "image",
+     "section": "De anima, disp. I"
+    },
+    {
+     "page": "121",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=135",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-059",
+   "question": "powers-distinct",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Intellect and will are nothing but the mind itself, called by one name as it perceives and by the other as it wills.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "against the Thomists"
+    }
+   ],
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://archive.org/details/b30408064/page/n196/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "181",
+     "url": "https://archive.org/details/b30408064/page/n206/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "nihil aliud sint, quàm ipsa mens",
+    "tr": "are nothing other than the mind itself",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-060",
+   "question": "powers-distinct",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "There is only one power in the soul, from which all its changes come. The senses, imagination, memory, understanding, appetite and will are not different powers, any more than a flame has separate powers of lighting, warming and burning.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the one power of a flame"
+    }
+   ],
+   "cites": [
+    {
+     "page": "458",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=494",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§744-745"
+    },
+    {
+     "page": "459",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=495",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§746-747"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Und also ist in der Seele nur eine einige Krafft, von der alle ihre Veränderungen herkommen",
+    "tr": "And so there is in the soul only one single power, from which all its changes come",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-009",
+     "kind": "premise",
+     "detail": "several powers cannot be in a simple thing",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-061",
+   "question": "mind-better-known",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Joined to the body, the mind has no species of itself. It understands everything, even spiritual things, after the manner of material things or by drawing it from them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "177",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=191",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=193",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-055",
+     "kind": "premise",
+     "detail": "the proper object of the intellect is material",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-062",
+   "question": "mind-better-known",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The mind knows itself by nature, since it cannot think without being aware of it. It is surer of its own existence than of the existence of bodies, which it can still doubt. Malebranche grants it only an inner feeling of itself; Pourchot thinks it more likely that it has a clear idea of itself too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    },
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165",
+     "url": "https://archive.org/details/b30408064/page/n190/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. I"
+    },
+    {
+     "page": "180",
+     "url": "https://archive.org/details/b30408064/page/n205/mode/1up",
+     "read_from": "ocr",
+     "section": "Metaphysics II, sect. III, ch. IV"
+    },
+    {
+     "page": "181",
+     "url": "https://archive.org/details/b30408064/page/n206/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-044",
+     "kind": "premise",
+     "detail": "it is conscious of its own thinking",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-063",
+   "question": "mind-better-known",
+   "text": "W",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "The book opens with the proof that we are: we are conscious of ourselves and of other things, and no one can doubt or deny it without being conscious of it. He does not compare the certainty of the mind with that of bodies there.",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=37",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §1"
+    },
+    {
+     "page": "2",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=38",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §1"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-064",
+   "question": "soul-seat",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "everywhere-alike",
+   "statement": "The soul is whole in the whole body and whole in every part of it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "93",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=107",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    },
+    {
+     "page": "97",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=111",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-032",
+     "kind": "premise",
+     "detail": "it is the form of the whole body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-065",
+   "question": "soul-seat",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "brain",
+   "statement": "The soul is not spread through the body by its substance but by its power. Most probably it is joined to the chief part of the brain, where all the nerves end; which part that is, is very uncertain. From there it can move the farthest parts by means of the animal spirits, and is moved by them in turn. In that sense it is whole in the whole and whole in each part.",
+   "confidence": {
+    "level": "probable",
+    "printed": "probabilissimum sit",
+    "translation": "it is most probable"
+   },
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    },
+    {
+     "page": "226",
+     "url": "https://archive.org/details/b30408064/page/n251/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-008",
+     "kind": "premise",
+     "detail": "simple, so not spread out by its substance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-066",
+   "question": "soul-seat",
+   "text": "W",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "No seat of the soul is asked for in the sections read. The soul represents the world according to the place of its body.",
+   "cites": [
+    {
+     "page": "462",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=498",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §753"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-067",
+   "question": "soul-origin",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "created",
+   "statement": "The rational soul is created by God and poured into the body. Its creation is one reason why it cannot perish.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Gen. 1-2: God breathed into man the breath of life"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=62",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    },
+    {
+     "page": "166",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=180",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "168",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=182",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-068",
+   "question": "soul-origin",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "created",
+   "statement": "The soul is not drawn out of matter, since no spirit can arise from a body, and not handed on by the parents, since it is simple and undivided. It is produced by God alone, by creation. Parents are the cause of the child's body only.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Zech. 12:1"
+    },
+    {
+     "kind": "authority",
+     "detail": "Aristotle: it comes from outside and is divine"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    },
+    {
+     "page": "226",
+     "url": "https://archive.org/details/b30408064/page/n251/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "per solam creationem à Deo producitur",
+    "tr": "it is produced by God by creation alone",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-008",
+     "kind": "premise",
+     "detail": "simple and undivided",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-069",
+   "question": "soul-origin",
+   "text": "W",
+   "part": "dispute",
+   "stance": "leans",
+   "answer": "pre-existing",
+   "statement": "It seems that the souls of men and beasts were once in a state like sleep, with only dark perceptions, before they came into this body. Being simple they cannot arise in the course of nature.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Es hat aber das Ansehen",
+    "translation": "it has the look, it seems"
+   },
+   "cites": [
+    {
+     "page": "551",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=587",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §900"
+    },
+    {
+     "page": "552",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=588",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §900"
+    },
+    {
+     "page": "560",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=596",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §921"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-009",
+     "kind": "premise",
+     "detail": "simple things do not arise by nature",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-070",
+   "question": "rational-soul-when",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "organs-formed",
+   "statement": "All agree that it is poured in as soon as the body is marked out with the organs fit for a human child, not at conception. The commoner opinion puts this at about the fortieth day in males and the eightieth in females.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Communior tamen est opinio",
+    "translation": "the commoner opinion is"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, Fernel; the old law"
+    },
+    {
+     "kind": "observation",
+     "detail": "Fernel’s fetus of forty days, already formed"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=62",
+     "read_from": "ocr",
+     "section": "De anima, disp. I"
+    },
+    {
+     "page": "50",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=64",
+     "read_from": "image",
+     "section": "De anima, disp. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-071",
+   "question": "rational-soul-when",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "organs-formed",
+   "statement": "God has chosen to hide from us when it is created. It is most probable that this is done as soon as the organic parts of the body are unfolded so that they can be seen and told apart.",
+   "confidence": {
+    "level": "probable",
+    "printed": "probabilissimum sit",
+    "translation": "it is most probable"
+   },
+   "cites": [
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-072",
+   "question": "rational-soul-when",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "before-birth-in-germ",
+   "statement": "The body comes from the transformation of a little animal, as he promises to prove elsewhere, and the soul was fitted to that little body before. In that state its sensations have little clearness; when the child's body is formed they reach a greater degree.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "563",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=599",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §925"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-069",
+     "kind": "premise",
+     "detail": "souls were there before, in a sleep-like state",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-073",
+   "question": "will-indifference",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Freedom needs an active and immediate indifference: with all that is required for acting in place, the will can act or not act. A merely passive indifference is Luther's condemned opinion. The power to do contrary things is not needed; it is enough to be able to love or not to love.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=206",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=207",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Libertas à necessitate dicitur libertas indifferentiae, seu electionis.",
+    "tr": "Freedom from necessity is called freedom of indifference, or of choice.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-074",
+   "question": "will-indifference",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The will is bound of necessity only to the good in general. No particular good compels it, so it can take one before another, or take or leave a single one, and this cannot be understood without a certain indifference.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "181",
+     "url": "https://archive.org/details/b30408064/page/n206/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    },
+    {
+     "page": "182",
+     "url": "https://archive.org/details/b30408064/page/n207/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "sine indifferentia quadam",
+    "tr": "without a certain indifference",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-075",
+   "question": "will-indifference",
+   "text": "W",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "yes",
+   "statement": "Those are wrong who explain freedom as a power of choosing either of two contradictory things without a motive for the one rather than the other. Reason and experience both speak against such a power.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "sufficient-reason",
+     "detail": "nothing is without a sufficient ground"
+    },
+    {
+     "kind": "observation",
+     "detail": "no such choice is met with"
+    }
+   ],
+   "cites": [
+    {
+     "page": "310",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=346",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §511"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Es irren demnach diejenigen, welche die Freyheit erklären durch ein Vermögen aus zwey wiedersprechenden Dingen eines so wohl als das andere zu erwehlen",
+    "tr": "Accordingly those are wrong who explain freedom by a power of choosing one as well as the other of two contradictory things",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "instance",
+     "detail": "everything must have a sufficient ground",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-077",
+     "kind": "premise",
+     "detail": "the will does not move without a motive",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-076",
+   "question": "will-equal-goods",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The will can choose either of two equal goods, and even prefer the lesser good to the greater. The reason is the nature of the will itself: 'the will stands for a reason'. Men find this freedom in themselves, as Medea did: I see the better and approve it, and follow the worse.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "men find it in themselves"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "the will is by nature a choosing power"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Gabriel Vásquez",
+     "dates": "1549-1604",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "205",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=219",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-073",
+     "kind": "premise",
+     "detail": "it can determine itself, with everything needed in place",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-077",
+   "question": "will-equal-goods",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "As long as the motives on both sides weigh the same, the will cannot decide, like a balance with equal weights. If a man takes one of two like ducats there is a motive, though a hidden one. Nor can anyone prefer what he knows to be worse.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "sufficient-reason",
+     "detail": "the balance and the will both need a sufficient ground"
+    },
+    {
+     "kind": "analogy",
+     "detail": "a balance"
+    }
+   ],
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=343",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §508"
+    },
+    {
+     "page": "308",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=344",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §510"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=351",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §521"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "instance",
+     "detail": "everything must have a sufficient ground",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-078",
+   "question": "will-equal-goods",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "Not taken up here; he refers to his Ethics for a fuller account of freedom.",
+   "cites": [
+    {
+     "page": "182",
+     "url": "https://archive.org/details/b30408064/page/n207/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-079",
+   "question": "freedom-from-necessity",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "from-necessity",
+   "statement": "Freedom from compulsion is not enough for free will; freedom from necessity is required. The opinion of Jansen and Baius, who asked only for the first, has been condemned. Brutes, children and madmen also act without compulsion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the condemnation by Innocent X; the Church Fathers against the astrologers"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "merit belongs only to acts that are not necessary"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Cornelius Jansen",
+     "dates": "1585-1638",
+     "role": "opposed"
+    },
+    {
+     "name": "Michael Baius",
+     "dates": "1513-1589",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=207",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=208",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "195",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=209",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-080",
+   "question": "freedom-from-necessity",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "from-necessity",
+   "statement": "Every act of the will is free from compulsion, but not every one is free from natural necessity. Free will, or freedom of choice, shuts out all necessity, inner as well as outer. So we are not free in our love of happiness, but are free in our choice of particular goods.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "182",
+     "url": "https://archive.org/details/b30408064/page/n207/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-081",
+   "question": "freedom-from-necessity",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "motives-certain",
+   "statement": "Motives make an act certain but not necessary. Once I have resolved to buy the book it is certain that I shall, yet not buying it stays possible in itself. That a man who knows the better must choose it is a kind of necessity, but not one against freedom, since he is not compelled. Without it there would be no certainty in morals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "313",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=349",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §517"
+    },
+    {
+     "page": "315",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=351",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §521"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "wird es gewiß, daß ich das Buch kauffe; aber nicht nothwendig",
+    "tr": "it becomes certain that I buy the book, but not necessary",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-077",
+     "kind": "premise",
+     "detail": "the will follows the weightier motive",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-082",
+   "question": "judgment-seat",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "intellect",
+   "statement": "Assent and dissent are acts of the intellect. In merely probable matters the will must determine it to assent, but the intellect is not itself free.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "187",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=201",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "196",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=210",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-058",
+     "kind": "premise",
+     "detail": "intellect and will are distinct powers",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-083",
+   "question": "judgment-seat",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "will",
+   "statement": "To judge is to affirm or deny, to assent or dissent, and that is an act of the will, not of the intellect. All judgment is voluntary, and often it is free. It is strange that the Schools give judgment to the intellect when they all place free choice in the will.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "perception comes to us against our will, assent does not"
+    }
+   ],
+   "cites": [
+    {
+     "page": "182",
+     "url": "https://archive.org/details/b30408064/page/n207/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. V"
+    },
+    {
+     "page": "183",
+     "url": "https://archive.org/details/b30408064/page/n208/mode/1up",
+     "read_from": "ocr",
+     "section": "Metaphysics II, sect. III, ch. V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-074",
+     "kind": "premise",
+     "detail": "free choice belongs to the will",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-084",
+   "question": "judgment-seat",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "intellect",
+   "statement": "To judge is to represent to oneself two things as belonging together or not belonging together. It is a work of the understanding.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "154",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=190",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§287-288"
+    },
+    {
+     "page": "155",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=191",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §288"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-085",
+   "question": "immortality-ground",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "spiritual-created",
+   "statement": "The soul is a spiritual substance, not made of contrary elements and not dependent on any body, so nothing can corrupt it. It is created, like first matter, and what is created is not destroyed by nature. It is a form that subsists by itself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=182",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "169",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=183",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-067",
+     "kind": "premise",
+     "detail": "it is created",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-004",
+     "kind": "premise",
+     "detail": "it is spiritual",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-086",
+   "question": "immortality-ground",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "thought-conserved",
+   "statement": "What subsists and lives apart from the body is immortal. The mind subsists, being wholly distinct from the body, and it lives, since its life is thought and it always thinks. God keeps in being what he has once made; if he keeps the matter of the body, the mind is no worse off.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "God’s order of keeping what he has made"
+    }
+   ],
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://archive.org/details/b30408064/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "168",
+     "url": "https://archive.org/details/b30408064/page/n193/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-002",
+     "kind": "premise",
+     "detail": "wholly distinct from the body",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-044",
+     "kind": "premise",
+     "detail": "it always thinks, and its life is thought",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-087",
+   "question": "immortality-ground",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "same-person",
+   "statement": "Not to decay is not yet to be immortal, for matter and the souls of beasts do not decay either. The soul of man is immortal because it remembers, and knows that it is the same that was before in this or that state, and so stays the same person.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "564",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=600",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §926"
+    },
+    {
+     "page": "565",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=601",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §§926-927"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Denn das unverwesliche ist unsterblich, wenn es den Zustand einer Person beständig behält.",
+    "tr": "For what cannot decay is immortal if it constantly keeps the state of a person.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-009",
+     "kind": "premise",
+     "detail": "simple, so it cannot decay",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-090",
+     "kind": "premise",
+     "detail": "it keeps its distinct thoughts after death",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-088",
+   "question": "separated-soul-knowing",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "intellectual-memory",
+   "statement": "The separated soul cannot sense, but it understands more perfectly than in life. It keeps the species it gained and remembers what it did, and God pours in others, by which it knows all natural things, though only in a general and confused way. By its own knowledge it does not know what happens here, though the blessed do.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "174",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=188",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "175",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=189",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "176",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=190",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-089",
+   "question": "separated-soul-knowing",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "intellect-and-will",
+   "statement": "The separated mind thinks, since it has its power of thinking not from the body. It knows itself, God and very many other things, and can make its thoughts known to other minds. If God wills it can even feel pain or gladness without a body, or on the occasion of motions in some other matter, as the damned may in fire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://archive.org/details/b30408064/page/n196/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-056",
+     "kind": "premise",
+     "detail": "it does not think by means of the body",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-rational-soul-035",
+     "kind": "premise",
+     "detail": "feelings need only an occasion fixed by God",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-090",
+   "question": "separated-soul-knowing",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "clearer-thoughts",
+   "statement": "Some thought that souls sleep until they are joined to the body again. But as the soul gained clearness in the great change of the body's formation, so there is no reason to doubt that at death it keeps its distinct thoughts and gains still greater clearness. How this happens and how long it takes we cannot say for now.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the change in the soul when the body is formed"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Ludwig Philipp Thümmig",
+     "dates": "1697-1728",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "562",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=598",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §925"
+    },
+    {
+     "page": "563",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=599",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §925"
+    },
+    {
+     "page": "564",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=600",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §925"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-072",
+     "kind": "premise",
+     "detail": "its perceptions grew clearer when the body was formed",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-091",
+   "question": "souls-unequal",
+   "text": "A2",
+   "part": "open",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "All human souls are equal in substantial perfection. Not even God can make individuals of one lowest species unequal in substance; if he did, they would be of different species. A better disposition of the body makes only an accidental difference.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Cajetan",
+     "dates": "1469-1534",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "107",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=121",
+     "read_from": "image",
+     "section": "De anima, disp. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-092",
+   "question": "souls-unequal",
+   "text": "W",
+   "part": "open",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Not every degree of the representing power makes an essential difference. If it did, one man's soul would differ in essence from another's, and even from itself after some time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "547",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=583",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §895"
+    },
+    {
+     "page": "548",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=584",
+     "read_from": "ocr",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §895"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-093",
+   "question": "intellect-will-rank",
+   "text": "A2",
+   "part": "open",
+   "stance": "holds",
+   "answer": "intellect",
+   "statement": "The intellect is simply nobler than the will: it is the first property of the soul, the will follows from it, and the true is a nobler object than the good.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "John Duns Scotus",
+     "dates": "c. 1266-1308",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=203",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Intellectus est simpliciter nobilior voluntate.",
+    "tr": "The intellect is simply nobler than the will.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-rational-soul-094",
+   "question": "separation-violent",
+   "text": "A2",
+   "part": "open",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Separation is not violent to the soul, which gains a better way of knowing, though death is violent to the man.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "173",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=187",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "174",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=188",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-088",
+     "kind": "premise",
+     "detail": "the separated soul understands more perfectly",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-095",
+   "question": "separation-violent",
+   "text": "Po",
+   "part": "open",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "The separated soul is not in a violent state. The blessed soul above all has such joy in God that its separation from the body is almost nothing to it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "170",
+     "url": "https://archive.org/details/b30408064/page/n195/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "171",
+     "url": "https://archive.org/details/b30408064/page/n196/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-096",
+   "question": "aristotle-soul-immortal",
+   "text": "Po",
+   "part": "open",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Many have found Aristotle doubtful on the immortality of the mind, but he taught that the mind comes from outside and is divine. Pomponazzi and those who think that it can be held only by faith are wrong to appeal to him.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pietro Pomponazzi",
+     "dates": "1462-1525",
+     "role": "opposed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "170",
+     "url": "https://archive.org/details/b30408064/page/n195/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "171",
+     "url": "https://archive.org/details/b30408064/page/n196/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-097",
+   "question": "everything-has-cause",
+   "text": "W",
+   "part": "why",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The balance and the will are alike in this, that both must have a sufficient ground: while the weights are equal there is no ground why the balance should tip to the right rather than the left.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "308",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=344",
+     "read_from": "image",
+     "work": "wolff-metaphysik-1722",
+     "section": "Metaphysik §510"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "same-agent",
+     "detail": "the principle of sufficient reason",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-098",
+   "question": "faith-test",
+   "text": "Po",
+   "part": "why",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "He takes from councils and popes both the task, to prove the soul immortal (the fifth Lateran Council), and a doctrine, that the soul is the form of man (Clement V).",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Lateran V; Clement V"
+    }
+   ],
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://archive.org/details/b30408064/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Metaphysics II, sect. III, ch. III"
+    },
+    {
+     "page": "225",
+     "url": "https://archive.org/details/b30408064/page/n250/mode/1up",
+     "read_from": "image",
+     "section": "Physics I, sect. II, ch. III"
+    }
+   ]
+  },
+  {
+   "id": "1725-rational-soul-099",
+   "question": "faith-test",
+   "text": "A2",
+   "part": "why",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "That the will needs only freedom from compulsion is refused because it has been condemned, and passive indifference because it was condemned in Luther.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Innocent X; the condemnation of Luther"
+    }
+   ],
+   "cites": [
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=207",
+     "read_from": "image",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=208",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  }
+ ]
+}
