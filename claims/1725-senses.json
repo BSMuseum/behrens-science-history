@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.6"
+   "by": "Claude Opus 5.6; dependency pass across all 27 topics, Claude Opus 5.6, 2026-12-24 (coded 2026-12-24)"
   },
   "coverage": "Four regional texts, read in machine-read text, with every quoted page and most of the pages that carry an argument read on the page image. Pourchot: Physics III, sect. III, ch. II and VI-X, and Physics I, sect. V, ch. I and VI; his ch. XI-XII, on glasses, only skimmed. Wolff: Physik IV.4 whole, Physiologie part I ch. 5 whole, Metaphysik §§219-223 and 747-777; he refers back to Physiologie §86 on the tongue, which was not read. Aler: De anima disp. III, cap. I and III, except n. 360 to the end of cap. III, only skimmed. Rohault-Clarke: I.23 art. 1-12, I.24-25, I.28-32 and I.35; I.33-34, on glasses, not read. Light and colour are in the light entry, heat and cold in the fire entry, the pineal gland as the seat of the soul in the body entry; sound and hearing are left to the sound topic. read_from: 'image' where the page image was read, 'ocr' where only machine-read text was used.",
   "built_with": "Claude only",
@@ -2142,6 +2142,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=495",
      "read_from": "ocr",
      "section": "§747"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-060",
+     "kind": "premise",
+     "detail": "the changes in the soul do not come from different powers (§ 745)",
+     "basis": "page"
     }
    ]
   },
