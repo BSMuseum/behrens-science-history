@@ -22,9 +22,8 @@
   },
   "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which leaves chemistry out but sets out its results briefly: vol. 1 (MDZ bsb10707521, canvas = page + 40) I.II.2-5 and I.III.1-13 (pp. 12-21), the table of specific gravities VII.7 (pp. 56-57), the freezing of quicksilver (pp. 165, 173), lime and its carbonic acid XVIII (pp. 180-181), the oxyhydrogen flame XX (p. 215), oxygen and azote XXVII.3-4 (pp. 311-312); vol. 2 (bsb10707522, canvas = page + 8) XXXVI.8 (pp. 6-8, Davy's decomposition of the alkalis and earths). Found by searching both volumes' MDZ text for Metall, Erde, Kalkerde, Kieselerde, Platin, Quecksilber, Oxyd, Salz, Davy, phlogist, Alchem and Gold; read in the OCR, with the images at vol. 1 p. 311 and vol. 2 p. 8 for the two quotations (pp. 14 and 18 were viewed for the body entry). Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13) §2 (pp. 1-2), §22 (p. 9), §315-316 (pp. 225-226), the climate of Siberia (p. 301); vol. 2, 2nd ed. (1816; outlinesofnatura02playrich, /page/n = page + 13 assumed) §§308-309 (pp. 305-306), found by searching both volumes' text for metal, earth, mercury, platina, calx, oxide, phlogiston, salt, alkali, Davy, mineral and chemistry; read in the OCR. Despretz, Traité élémentaire de physique, 1st ed. (Paris 1825; ONB 109B27EC, canvas = page + 16), which leaves chemistry out (preface), read from the library's machine-read text (2026-12-23): the table of melting points (§78, pp. 92-93) and the chemical effects of the pile (§369, pp. 411-415), found by searching the volume for platine; the pile's chemical effects after p. 415 not read. Baumgartner, Die Naturlehre, 1st ed., part 1 (Vienna 1824; ONB 103BA410, canvas = page + 34), same way: §34 (p. 23) and ch. 2 B, the chemical make-up of bodies, §§41-51 (pp. 28-33), read whole; his heat section and physical geography were not read for this entry, and the library's search service did not answer for this volume. In a follow-up on Dec 23 the search service answered for parts 1 and 2 (part 1 only for some words): platina was found in part 2, §338 (p. 179; ONB 103BA429, canvas = page + 28), and the origin of veins read in part 3, §§165-166 (p. 94; ONB 103BA432, canvas = page + 22). Not covered: the regions' chemistry and mineralogy texts, which under clause 14(d) may take these cells (see the pull request).",
   "rests_on": {
-   "date": "2026-12-19",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)",
-   "thin": "cross-topic links not coded: when this entry was written the 1825 topics it rests on were not yet on main; they were merged together on 2026-12-19. The links are to be added in the widening that reads Despretz and Baumgartner, which reopens this entry; remove this note then"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -370,6 +369,13 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=57",
      "read_from": "ocr",
      "section": "III.8"
+    },
+    {
+     "page": "181",
+     "vol": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=221",
+     "read_from": "ocr",
+     "section": "XVIII"
     }
    ],
    "quote": {
@@ -377,7 +383,15 @@
     "orig": "Diese Hoffnung ist, seit der Erscheinung der ersten Ausgabe, schon sehr in Erfüllung gegangen, indem Davy vermittelst der Volta'schen Säule, von welcher im letzten Capitel dieses Abschnitts die Rede ist, die feuerbeständigen Alkalien und Erden zersetzt, und uns in ihren metallähnlichen Grundlagen eine ganz neue, sehr merkwürdige Art von Stoffen kennen gelehrt hat.",
     "from_image": true,
     "translation": "This hope has, since the first edition appeared, already been largely fulfilled, in that Davy, by means of the Voltaic pile, of which the last chapter of this section speaks, has decomposed the fixed alkalis and earths, and has made known to us in their metal-like bases a wholly new, very remarkable kind of stuffs."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1825-electricity-070",
+     "kind": "premise",
+     "detail": "Davy's decomposition of the earths by the Voltaic pile shows them compounds of a metal-like base and oxygen (XVIII, p. 181, referring to XL.9)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-earth-010",
@@ -425,6 +439,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/430",
      "read_from": "ocr",
      "section": "§369"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-072",
+     "kind": "premise",
+     "detail": "the pile unveiled the nature of the earths and oxides (§369)",
+     "basis": "page"
     }
    ]
   },
@@ -756,6 +778,14 @@
      "read_from": "ocr",
      "section": "§369"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-072",
+     "kind": "instance",
+     "detail": "the parting of the metallic oxides is one of the pile's decompositions (§369)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -848,6 +878,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/431",
      "read_from": "ocr",
      "section": "§369"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-072",
+     "kind": "instance",
+     "detail": "the parting of salts into acid and base is one of the pile's decompositions (§369)",
+     "basis": "page"
     }
    ]
   },

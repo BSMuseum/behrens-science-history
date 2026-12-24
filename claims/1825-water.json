@@ -22,8 +22,8 @@
   },
   "coverage": "All four regional texts read. Despretz and Baumgartner added 2026-12-21 from their first editions in the Austrian National Library's viewer, read from the library's machine-read text only (no page images): Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16), §§39-52 (pp. 37-48), §369 (pp. 411-412), §§547-550 (pp. 671-675) and the table of contents; Baumgartner, Die Naturlehre (Vienna 1824), Part I (ONB 103BA410, canvas = page + 34) §§147-150, 167-169, 190-201 (pp. 106-107, 110, 113-114 read), 213, 350, 363-366, 370-371, and Part III (ONB 103BA432, canvas = page + 22) §§207-211 and 221-222. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed., vol. 1 (Berlin 1827; MDZ bsb10707521, canvas = page + 40): Section IV, liquid bodies, chs. XXI-XXVI (pp. 223-317), read whole from the MDZ text layer, with the images at pp. 224, 225, 236, 240, 247, 249, 253, 278, 291 and 303. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, IA PDF page = page + 14): Hydrostatics §§247-282 (pp. 168-193) and Hydraulics §§283-299 (pp. 194-210), read from the IA text, with the images at pp. 168, 171, 172, 184, 188, 190, 193, 194 and 208. Not covered: Fischer's ch. VII on specific gravity (body topic), the ethers and spirits of wine (XXI.11-14), heat and the change of state (heat topic), sound in water (sound topic); Playfair's conduit pipes, canals, waves and hydraulic engines (§§288-296, pp. 199-222), read only for the questions coded.",
   "rests_on": {
-   "date": "2026-12-21",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages; Despretz and Baumgartner added 2026-12-21)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -1216,6 +1216,12 @@
      "kind": "premise",
      "detail": "the outflow speed is found from the speed of free fall, c = √(4g·NI) (XII.4; the gravity topic)",
      "basis": "page"
+    },
+    {
+     "claim": "1825-motion-013",
+     "kind": "premise",
+     "detail": "the motions of the two outflows are as mass and speed together (V.7), which gives the speeds as the square roots of the heights",
+     "basis": "page"
     }
    ]
   },
@@ -1340,6 +1346,14 @@
      "url": "https://viewer.onb.ac.at/103BA410/243",
      "read_from": "ocr",
      "section": "§§364-366"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-016",
+     "kind": "premise",
+     "detail": "the water leaves as fast as if it had fallen from the surface to the opening (§366)",
+     "basis": "page"
     }
    ]
   },
@@ -1578,6 +1592,14 @@
      "read_from": "ocr",
      "section": "§369"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-072",
+     "kind": "instance",
+     "detail": "the parting of water is the first of the pile's decompositions (§369)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1752,7 +1774,15 @@
     "orig": "Allein eine Menge Versuche, welche seit der Mitte des vorigen Jahrhunderts, besonders in Frankreich, angestellt worden, zeigen, daß alle diese Gesetze unsicher sind.",
     "from_image": true,
     "translation": "But a great many experiments made since the middle of the last century, especially in France, show that all these laws are unsure."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1825-motion-029",
+     "kind": "premise",
+     "detail": "the motion a body gives the fluid it loses itself, by the doctrine of the communication of motion (ch. XV)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-water-042",

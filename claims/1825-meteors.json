@@ -27,8 +27,8 @@
   },
   "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which has no section on meteorology and sends it to physical earth-description: vol. 1 (MDZ bsb10707521, canvas = page + 40) XXIII.4 (p. 320, the barometer and the weather), XXVII.2 (p. 310), XXXII (p. 385), XXXIII.10-16 and XXXIV.1-2, 9-10 (pp. 396-404, 410-411, evaporation and hygrometry), XXXV.5-11 (pp. 421-427, motions of the air); vol. 2 (bsb10707522, canvas = page + 8) XXXVI.14 (p. 20), XL.1 (pp. 65-66, the thunderstorm), XLIX.19 (p. 256, rainbow, halos, mock suns). Found by searching both volumes' MDZ text for Meteor, Wolke, Nebel, Regen, Schnee, Hagel, Thau, Wind, Gewitter, Blitz, Donner, Nordlicht, Sternschnuppe, Feuerkugel, Regenbogen, Höfe, Nebensonne, Hygrometer and Wetter; read in the OCR, with the images at vol. 1 p. 404 and vol. 2 p. 65 for the quotations. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13, checked on the images at pp. 316 and 323), Pneumatics sect. 3, 'Air as the vehicle of Heat and Moisture' §§401, 415-437 (pp. 295, 305-323: Wind, Rain, snow, hail, dew, meteoric stones) and Aerostatics §343 (pp. 250-251); vol. 2 (1816) searched for the same words and for rainbow, halo, aurora and refraction (only astronomical refraction found). Read in the OCR, with the images at pp. 316 and 323 for the quotations. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16): the meteorology chapter §§551-565 (pp. 676-691; p. 691 did not load at first and was read in a follow-up on Dec 23), dew §§182-185 (pp. 187-191; pp. 189-190 likewise read on Dec 23), the rolling of thunder (p. 644) and the rainbow (pp. 549-550), found from the contents (p. 761) and the library's text search; read in the OCR. Baumgartner, Die Naturlehre, Part III (Vienna 1824; ONB 103BA432, canvas = page + 22), Section III, Meteorology, §§275-406, found from the contents (pp. XII-XVI); the pages listed under texts were read in the OCR, the rest of the section only in the contents.",
   "rests_on": {
-   "date": "2026-12-23",
-   "by": "Claude Opus 5.5 (Fischer and Playfair with the entry; Despretz and Baumgartner from the cited pages)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -262,7 +262,15 @@
     "lang": "en",
     "orig": "If, therefore, large portions of the atmosphere, of different temperatures, and saturated, or nearly saturated, with humidity, be driven against one another by contrary winds, the consequence must be a precipitation of humidity, or the formation of clouds. This simple and ingenious theory of the formation of clouds, was a discovery of the late Dr Hutton.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1825-air-050",
+     "kind": "premise",
+     "detail": "the air's power to dissolve humidity grows faster than its temperature (§§425-426)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-meteors-003",
@@ -410,6 +418,20 @@
      "read_from": "ocr",
      "section": "XXXV.11"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-017",
+     "kind": "premise",
+     "detail": "heat strengthens the expansive force of air, so a warmed mass spreads and starts the current (XXXV.8)",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-water-009",
+     "kind": "premise",
+     "detail": "the lighter warm air must rise through the heavier cold air 'by hydrostatic laws' (XXXV.8)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -475,6 +497,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/707",
      "read_from": "ocr",
      "section": "§§563-564"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-019",
+     "kind": "premise",
+     "detail": "heated air grows lighter and rises, and colder air takes its place (§563)",
+     "basis": "page"
     }
    ]
   },
@@ -562,6 +592,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=442",
      "read_from": "ocr",
      "section": "XXXIV.1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-air-049",
+     "kind": "premise",
+     "detail": "the vapour over water reaches in air the same greatest expansive force as in empty space (XXXIII.10)",
+     "basis": "page"
     }
    ]
   },
@@ -693,7 +731,15 @@
     "orig": "Es ist kaum glaublich, daß sich noch eine andere Art nachweisen lasse, wie die Luft mit Wasser übersättigt werden könnte. Auch scheint es, daß die hier erörterten Arten völlig hinreichend sind, die Entstehung aller Arten von wäßrigen Erscheinungen im Luftkreise (Nebel, Wolken, Regen, Schnee, Thau, Reif ꝛc.) zu erklären. Aber die weitere Ausführung hievon gehört nicht in die mechanische Naturlehre, sondern in die physicalische Erdbeschreibung.",
     "from_image": true,
     "translation": "It is hardly believable that any other way could be shown in which the air could be oversaturated with water. It also seems that the ways discussed here are entirely sufficient to explain the origin of all kinds of watery appearances in the atmosphere (fog, clouds, rain, snow, dew, hoarfrost, etc.). But the further account of this belongs not in mechanical natural philosophy but in physical earth-description."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1825-meteors-010",
+     "kind": "premise",
+     "detail": "evaporation never stops and the vapour has a greatest density for each temperature; past it the surplus separates (XXXIV.1-2)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1825-meteors-015",
@@ -1098,13 +1144,21 @@
      "read_from": "ocr",
      "section": "§§297-298"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-fire-025",
+     "kind": "premise",
+     "detail": "rising warm air gains heat capacity as it expands (§297)",
+     "basis": "page"
+    }
    ]
   },
   {
    "id": "1825-meteors-030",
    "question": "barometer-weather",
    "text": "F",
-   "answer": "general-guide",
+   "answer": "through-winds",
    "stance": "leans",
    "part": "dispute",
    "statement": "The barometer came to be called a weather-glass 'rather innocently'. No direct connection between the barometer and the weather can be shown by theory or experience, but an indirect one can, through the winds: north winds always bring a higher, south winds a lower reading (Leopold von Buch). The variations are small at the equator and on high mountains and grow toward the poles, about which physical geography must inform.",
@@ -1269,6 +1323,12 @@
      "kind": "premise",
      "detail": "the surface air flows from the poles to the equator because heat is unequally spread",
      "basis": "page"
+    },
+    {
+     "claim": "1825-world-014",
+     "kind": "premise",
+     "detail": "the trade wind follows from the rotation of the earth on its axis (§416)",
+     "basis": "page"
     }
    ]
   },
@@ -1314,6 +1374,12 @@
      "kind": "instance",
      "detail": "the experiment of the room's two currents 'leads naturally' to the explanation of the east wind",
      "basis": "page"
+    },
+    {
+     "claim": "1825-world-009",
+     "kind": "premise",
+     "detail": "the air from the poles has less of the earth's turning from west to east than the equator it reaches (§563)",
+     "basis": "page"
     }
    ]
   },
@@ -1335,6 +1401,14 @@
      "url": "https://viewer.onb.ac.at/103BA432/221",
      "read_from": "ocr",
      "section": "§§314-315"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-world-017",
+     "kind": "premise",
+     "detail": "air from higher latitudes has less of the earth's motion from west to east and lags behind (§314)",
+     "basis": "page"
     }
    ]
   },
@@ -2071,6 +2145,12 @@
      "kind": "premise",
      "detail": "the crack is made by the electric spark of the lightning",
      "basis": "page"
+    },
+    {
+     "claim": "1825-sound-021",
+     "kind": "premise",
+     "detail": "the rolling of thunder comes partly from the sound's reflection by clouds and mountains (§366)",
+     "basis": "page"
     }
    ]
   },
@@ -2733,6 +2813,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/704",
      "read_from": "ocr",
      "section": "§561"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-magnet-026",
+     "kind": "same-agent",
+     "detail": "the arcs and rays keep to the magnetic meridian and the free needle's direction, signs of a hidden tie with the earth's magnetism (§561)",
+     "basis": "page"
     }
    ]
   },

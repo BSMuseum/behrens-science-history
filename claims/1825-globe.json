@@ -27,8 +27,8 @@
   },
   "coverage": "Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which has no section on the earth as a globe and sends it to physical earth-description (Introduction §7): vol. 1 (MDZ bsb10707521, canvas = page + 40) Einl. 7-8 (p. 3), XIV.4 (p. 108, flattened figure), XIV.12 (pp. 116-118, pendulum, Maskelyne), XXI.3 (p. 224, sea water), XXII.3 (p. 247, groundwater and springs), XXVI.1 (pp. 287-288, tides sent to physical geography), XXIX (p. 329); vol. 2 (bsb10707522) searched, with its index. Found by searching both volumes' MDZ text for Erde, Erdkugel, Erdkörper, Erdbeschreibung, abgeplattet, Pendel, Ebbe, Fluth, Quellen, Grundwasser, Meer, Salz, Vulkan, Erdbeben, Gebirge, Versteinerung, Geologie and Bergwerk; read in the OCR. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13), Pneumatics §§431-434 (pp. 318-321, springs and rivers); vol. 2, 2nd ed. (1816; IA outlinesofnatura02playrich, /page/n = page + 13), Astronomy Part I sect. 3, Figure of the Earth (pp. 39-58), Physical Astronomy sect. 6, Figure of the Earth §§299-310 (pp. 296-307), and sect. 8, the Tides §§327-340 (pp. 326-335). Both volumes searched for volcano, earthquake, strata, fossil, mineral, salt, deluge, interior, igneous and aqueous. Read in the OCR. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16), which has no section on the globe: the earth's inner heat after the temperatures of climates (§§571-572, pp. 700-703), and the figure of the earth from the gravity pages (§29, p. 28, read for the gravity entry); found from the contents (p. 761) and the library's text search (volcans, marées, flux, aplatissement, aplatie); read in the OCR. Baumgartner, Die Naturlehre, Part III (Vienna 1824; ONB 103BA432, canvas = page + 22): the figure of the earth in the physical astronomy (§§96-98, pp. 49-50) and Section II, physical geography (§§133-274), found from the contents (pp. VIII-XII): size and density (§§134-137, p. 79), the solid land and its rocks (§§142-147, pp. 82-83), volcanoes and earthquakes (§§157-162, pp. 90, 92), veins and organic remains (§§166-170, pp. 94-96), springs (§§207-211, pp. 139-140, read for the water entry), the salt of the sea and the tides (§§255-259, pp. 161-163) and the changes of the earth (§§265-271, pp. 166-170); read in the OCR. Pp. 162 and 170, which did not load at first, were read in a follow-up on Dec 23; §§272-274 were not read.",
   "rests_on": {
-   "date": "2026-12-23",
-   "by": "Claude Opus 5.5 (with the widening, from the cited pages)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -224,6 +224,14 @@
      "read_from": "ocr",
      "section": "XIV.12"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-033",
+     "kind": "premise",
+     "detail": "the flying-off force of the rotation explains both the flattening and the lessened gravity (XIV.4)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -283,6 +291,14 @@
      "url": "https://archive.org/details/outlinesofnatura02playrich/page/n317/mode/1up",
      "read_from": "ocr",
      "section": "§306"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-034",
+     "kind": "premise",
+     "detail": "the centrifugal force lightens the columns toward the equator, which must lengthen to balance those of the axis (§298)",
+     "basis": "page"
     }
    ]
   },
@@ -400,6 +416,14 @@
      "read_from": "ocr",
      "section": "§338"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-026",
+     "kind": "same-agent",
+     "detail": "the tides are among the facts explained by the one principle of mutual gravitation (§337, conclusion)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -496,6 +520,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10707521?page=287",
      "read_from": "ocr",
      "section": "XXII.3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-water-005",
+     "kind": "premise",
+     "detail": "ground water stands at the river's level because connected waters stand at one height (XXII.3)",
+     "basis": "page"
     }
    ]
   },
@@ -1040,6 +1072,14 @@
      "url": "https://viewer.onb.ac.at/103BA432/112",
      "read_from": "ocr",
      "section": "§158"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-electricity-041",
+     "kind": "premise",
+     "detail": "one source of the volcanic heat is the electricity raised by the contact of the earth's unlike constituents (§158)",
+     "basis": "page"
     }
    ]
   },
@@ -1826,6 +1866,12 @@
      "kind": "premise",
      "detail": "the measured ellipticity is less than a homogeneous fluid earth would have",
      "basis": "page"
+    },
+    {
+     "claim": "1825-gravity-039",
+     "kind": "premise",
+     "detail": "the attraction of Schehallien gives the earth a mean density nearly double that of the mountain's rocks (§305)",
+     "basis": "page"
     }
    ]
   },
@@ -1901,6 +1947,14 @@
      "url": "https://viewer.onb.ac.at/103BA432/101",
      "read_from": "ocr",
      "section": "§§135-137"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-041",
+     "kind": "premise",
+     "detail": "the plumb-line drawn aside at Schehallien gives the earth's mean density (§135)",
+     "basis": "page"
     }
    ]
   },

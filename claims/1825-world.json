@@ -22,8 +22,8 @@
   },
   "coverage": "Two of the four regional texts read; Despretz (France) and Baumgartner (Catholic German lands) not yet read (first editions out of reach; Bruce is looking for scans). Fischer has no section on the system of the world: his Einleitung §§7-8 put physical astronomy in applied natural science, outside the book, so his column holds only passing statements found by searching the MDZ text layer of both volumes (Kepler, Planet, Sonnensystem, Sternkunde, Astronomie, Weltkörper, Erdkugel, abgeplattet, Ebbe, Komet) and reading the pages found: vol. 1 pp. 3, 48-49, 101, 105-106, 108, 129, 287; vol. 2 pp. 104, 151 (MDZ bsb10707521, canvas = page + 40; bsb10707522, canvas = page + 8). Under R1 clauses 5, 13 and 14(d) the Protestant German cell should pass to another text; that choice is left to Bruce (pull request). Playfair, Outlines, vol. 2, 2nd ed. (Edinburgh 1816; IA outlinesofnatura02playrich, /page/n = page + 13, PDF page = page + 14): Part I Astronomy §§1-42 (fixed stars, daily motion, pp. 1-31), §§53-60 (figure of the earth, pp. 39-58), §§114-121 (sun's spots, zodiacal light, moon's phases, pp. 116-125), §§153-179 (planets, pp. 155-180), §§201-208 (comets), §§209-216 (aberration), §§226-231 (annual parallax, pp. 214-218); Part II Physical Astronomy §§236-242 (pp. 229-236), §§289-290 (pp. 288-290), §298 (p. 296), §§325-326 (obliquity, pp. 321-323), §§327-337 (tides, pp. 326-333), conclusion (pp. 339-341). Quotations from the images (IA PDF at 120 dpi; MDZ images); the rest from the IA and MDZ text layers. Not covered: refraction, geographical problems, the sun's apparent orbit and the calendar, the moon's motions and eclipses, the satellites in detail, the dimensions of the solar system, the lunar and planetary disturbances (§§245-288), precession.",
   "rests_on": {
-   "date": "2026-12-18",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (dependency pass across all 15 topics; first coded with the entry)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -621,6 +621,20 @@
      "read_from": "ocr",
      "section": "§112"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-light-008",
+     "kind": "premise",
+     "detail": "the aberration is explained by the successive propagation of light joined with the earth's motion (§§111-112)",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-world-113",
+     "kind": "premise",
+     "detail": "the eastward fall of bodies is the direct proof of the rotation (§86)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1131,6 +1145,14 @@
      "read_from": "ocr",
      "section": "§§121-122"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-world-021",
+     "kind": "premise",
+     "detail": "the ellipses with the sun in one focus require a centripetal force as the inverse square of the distance (§119)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1263,6 +1285,14 @@
      "url": "https://viewer.onb.ac.at/109B27EC/44",
      "read_from": "ocr",
      "section": "§30"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-031",
+     "kind": "premise",
+     "detail": "the pendulum's increase of gravity toward the poles, larger than rotation alone gives, proves the equatorial diameter the greater (§28)",
+     "basis": "page"
     }
    ]
   },
@@ -2305,6 +2335,14 @@
      "url": "https://viewer.onb.ac.at/103BA432/185",
      "read_from": "ocr",
      "section": "§258"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-gravity-024",
+     "kind": "instance",
+     "detail": "the swelling of the sea comes from the difference of the moon's and sun's attraction (§§258-259)",
+     "basis": "page"
     }
    ]
   },
