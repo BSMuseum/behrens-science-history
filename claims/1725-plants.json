@@ -1,0 +1,2046 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1725-plants",
+  "snapshot": "1725",
+  "topic": "plants",
+  "title": "Plants",
+  "site": {
+   "page": "c-1725",
+   "view": "#plants"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "rests_on": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+  },
+  "coverage": "Three regional texts. The British Isles are blank under R1 clause 13: Rohault has no section on plants (as in 1675), and Keill and 's Gravesande, next in the count, have none by their chapter headings (not checked again in this session). Read: Pourchot's section on plants whole (pp. 428-438) in the machine-read text, with the drug descriptions of ch. V only skimmed; Wolff's Physik IV.1-2 whole in the MDZ machine-read text; the Physiologie part II ch. 1-2 and 7 in the machine-read text, ch. 3-6 (root, stem, leaves, buds) not read; Aler's disp. II whole in the machine-read text. read_from 'image' where the page image was read, 'ocr' where only machine-read text was used. Every quotation is from an image.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image; none rests on the machine-read text."
+  }
+ },
+ "texts": {
+  "Po": {
+   "text": "pourchot-institutiones-1733",
+   "parts": "Physics III, 'De corporibus viventibus', preface and sect. I, 'De Vegetabilibus, seu Plantis', ch. I-VI (pp. 428-438): the vegetative soul and life; the origin of plants; their parts and anatomy; nutrition and growth; their virtues and analysis; their diseases and death. IA b30408064, /page/n = page + 25 (read on the images at pp. 429-431 and 434)."
+  },
+  "W": {
+   "text": "wolff-physik-1725",
+   "parts": "Physik IV.1, 'Von dem Wachsthume der Pflantzen', §§384-402 (pp. 610-649), and IV.2, 'Von dem Leben und Tode der Pflantzen und Erzeugung ihres gleichen', §§403-407 (pp. 649-658), MDZ bsb11109183, canvas = page + 36 (read on the images at pp. 641, 652 and 655); with the Physiologie (Frankfurt and Leipzig 1725), a companion work (R1 clause 11), marked by 'work' in the citations: part II, 'Von dem Gebrauche der Theile in den Pflantzen', ch. 1-2 §§214-224 (pp. 609-621) and ch. 7 'Von den Blumen und dem Saamen' §§257-266 (pp. 727-746), MDZ bsb10044803, canvas = page + 42 in part II (read on the images at pp. 612 and 733)."
+  },
+  "A2": {
+   "text": "aler-anima-1724",
+   "parts": "De anima, disp. II, 'De Animâ vegetativâ', cap. I-V (pp. 125-134): the vegetative powers in general; nutrition; growth; generation; the soul of plants. MDZ bsb10008321, canvas = page + 14 (read on the images at pp. 126, 131 and 133)."
+  }
+ },
+ "placement": [
+  {
+   "text": "Po",
+   "where": "Physics III, on living bodies: the first of five sections, after a preface on the three kinds of soul; the vegetable is called 'botanica', and the virtues of plants, their chemical analysis and the drugs from them take a chapter. The rational soul was left to the Metaphysics; the animals and the human body follow.",
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://archive.org/details/b30408064/page/n453/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, preface and sect. I"
+    }
+   ]
+  },
+  {
+   "text": "W",
+   "where": "Physik, Part IV, 'Von den Pflantzen, Thieren und Menschen': the first two chapters, on the growth of plants and on their life, death and generation, before the nourishment of men and beasts. The Physiologie, on the use of the parts, gives plants its second part, after men and beasts, beginning with God's purposes for them.",
+   "cites": [
+    {
+     "page": "610",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=646",
+     "read_from": "ocr",
+     "section": "IV.1 §384"
+    },
+    {
+     "page": "609",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=651",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 1 §214"
+    }
+   ]
+  },
+  {
+   "text": "A2",
+   "where": "De anima, in the volume headed Metaphysica: the second of four disputations, on the vegetative soul, between the soul in general and the sensitive soul; plants get the last chapter, on whether they live a sensitive life.",
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=139",
+     "read_from": "ocr",
+     "section": "disp. II"
+    },
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=147",
+     "read_from": "ocr",
+     "section": "disp. II, cap. V"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1725-plants-001",
+   "question": "growth-all-parts",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Growth in a living thing takes place by taking food in and spreading it through inner passages into every part in due proportion, as in trees, beasts and men; stones are said to grow only by laying parts on the outside. A plant grows whenever the particles of its nourishing juice come in greater store and cling one to another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "soft, open-pored trees such as the willow grow fast, hard ones such as the oak slowly; trees hardly grow in winter"
+    }
+   ],
+   "cites": [
+    {
+     "page": "434-435",
+     "url": "https://archive.org/details/b30408064/page/n459/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-002",
+   "question": "growth-all-parts",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A tree's parts come from the buds, each of which holds a shoot in small; they are made larger because the juice drawn into them drives their particles apart, and when its watery part has gone off, the solid matter it carried stays and unites with the substance of the tree. Every year a new ring of fibres and a new pith are laid between bark and wood.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "his own observations of buds breaking from the pith, with the magnifying glass"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Marcello Malpighi",
+     "dates": "1628-1694",
+     "role": "opposed",
+     "note": "saw the pith between the fibres but did not see that it is new pith"
+    }
+   ],
+   "cites": [
+    {
+     "page": "646-649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=682",
+     "read_from": "ocr",
+     "section": "IV.1 §402"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-003",
+   "question": "growth-all-parts",
+   "text": "A2",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The augmentative power is that by which a living thing gains a greater quantity from food, joining new matter to itself; growth is a conversion of food into new organic parts, which carries on the work begun by generation. Fire grows only improperly, by laying matter beside matter, not by taking it within.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the living thing begins small from the seed and must reach the quantity due to it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=140",
+     "read_from": "ocr",
+     "section": "disp. II, cap. I, n. 272"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=143",
+     "read_from": "ocr",
+     "section": "disp. II, cap. II-III, nn. 278-280"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-004",
+   "question": "plants-feel",
+   "text": "Po",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Vegetables live by the vegetative soul and life alone, by which they are nourished, grow and generate; they do not move from place to place and do not feel.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://archive.org/details/b30408064/page/n453/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-005",
+   "question": "plants-feel",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Plants stay where they grow and have no power to move themselves from their place, though their parts are movable enough for the wind to stir them. What men and beasts have and plants lack is senses, with members in which changes go on when the soul feels.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "God meant plants to stay in one place, yet not to stand unmoved"
+    }
+   ],
+   "cites": [
+    {
+     "page": "611",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=653",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 1 §216"
+    },
+    {
+     "page": "695",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=731",
+     "read_from": "ocr",
+     "section": "IV.4 §424"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-006",
+   "question": "plants-feel",
+   "text": "A2",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Plants do not live a sensitive life but a vegetative one only, against Plato, Empedocles and Anaxagoras, who gave them a dull, sleeping sense, and the Pythagoreans. Cut with iron, they give no sign of pain by drawing together as even the least perfect animals do; their bodies are too earthy and dense for sense; they have no sense organs; and they were never held to be animals. That a vine weeps when cut is the vegetative soul dispensing juice meant for the part cut away.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, De generatione animalium V.1 and De plantis; Augustine"
+    },
+    {
+     "kind": "observation",
+     "detail": "no sign of pain when cut"
+    },
+    {
+     "kind": "refutation",
+     "detail": "the vine's tears and the cucumber's turning from oil"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "opposed",
+     "note": "Timaeus"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=147",
+     "read_from": "image",
+     "section": "disp. II, cap. V, n. 291"
+    },
+    {
+     "page": "134",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=148",
+     "read_from": "ocr",
+     "section": "disp. II, cap. V, n. 293"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Plantæ non vivunt vitâ sensitivâ, sed vegetativâ tantùm.",
+    "from_image": true,
+    "tr": "Plants do not live a sensitive life, but a vegetative one only."
+   }
+  },
+  {
+   "id": "1725-plants-007",
+   "question": "vegetative-offices",
+   "text": "Po",
+   "answer": "three",
+   "stance": "holds",
+   "part": "common",
+   "statement": "By vegetation three functions are meant, nutrition, growth and generation, so three faculties are commonly given to the vegetative soul, the nutritive, the augmentative and the generative; he treats generation with the origin of plants and the other two with their nourishment.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "commonly given in the Schools"
+    }
+   ],
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-008",
+   "question": "vegetative-offices",
+   "text": "A2",
+   "answer": "three",
+   "stance": "holds",
+   "part": "common",
+   "statement": "There are three chief species of vegetative power, the nutritive, the augmentative and the generative, as is common and as experience shows in a tree, which feeds itself, grows and produces its like: the vegetative soul is wholly taken up with the living substance, whose keeping, perfecting and propagation these serve.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a tree feeds itself, grows and produces its like"
+    },
+    {
+     "kind": "consensus",
+     "detail": "the common view"
+    }
+   ],
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=139",
+     "read_from": "ocr",
+     "section": "disp. II, cap. I, n. 270"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=140",
+     "read_from": "ocr",
+     "section": "n. 270"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-009",
+   "question": "vegetative-offices",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "He gives no soul and so no works of a soul; what all plants have in common, he says, is that they are nourished, grow for a time, bear seed by which their like is begotten, and die.",
+   "cites": [
+    {
+     "page": "610",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=646",
+     "read_from": "ocr",
+     "section": "IV.1 §384"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-010",
+   "question": "food-pure-element",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "He says the root draws the nourishing juice, carried up by the earth's warmth, and that vapour risen from the earth climbs the plant; he does not ask whether a pure element could feed it.",
+   "cites": [
+    {
+     "page": "432",
+     "url": "https://archive.org/details/b30408064/page/n457/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. III"
+    },
+    {
+     "page": "433",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-011",
+   "question": "food-pure-element",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Plants grow from water more than from earth, as van Helmont's willow, Boyle's repetition and Woodward's sprigs of mint in water show, and most of the water they take up they give off again. But water alone will not do: the earth must give salty, above all nitrous, and oily particles, which is why dung, ash and saltpetre make it fruitful; and rain water is not pure but carries such matter from the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "van Helmont's willow: 169 lb gained, the earth lighter by 2 oz"
+    },
+    {
+     "kind": "experiment",
+     "detail": "Woodward's mint in spring, rain and Thames water"
+    },
+    {
+     "kind": "observation",
+     "detail": "earth loses its fruitfulness and is dunged"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jan Baptist van Helmont",
+     "dates": "1580-1644",
+     "role": "credited"
+    },
+    {
+     "name": "Robert Boyle",
+     "dates": "1627-1691",
+     "role": "credited",
+     "note": "The Sceptical Chymist"
+    },
+    {
+     "name": "John Woodward",
+     "dates": "1665-1728",
+     "role": "credited",
+     "note": "Philosophical Transactions no. 253"
+    },
+    {
+     "name": "Pierre Le Lorrain de Vallemont",
+     "dates": "1649-1721",
+     "role": "credited",
+     "note": "on saltpetre"
+    }
+   ],
+   "cites": [
+    {
+     "page": "626-630",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=662",
+     "read_from": "ocr",
+     "section": "IV.1 §§392-393"
+    },
+    {
+     "page": "631-634",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=667",
+     "read_from": "ocr",
+     "section": "IV.1 §394"
+    },
+    {
+     "page": "635-637",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=671",
+     "read_from": "ocr",
+     "section": "IV.1 §§395-396"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-012",
+   "question": "food-pure-element",
+   "text": "A2",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Aristotle requires that food be a mixed substance, living in potency, partly like and partly unlike what it feeds; that it be mixed excludes the pure elements, whatever is said of the salamander and the bird of paradise, though it may be said that the elements today are not pure.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "what acts by alterative qualities must be in the same genus as what it acts on"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=141",
+     "read_from": "ocr",
+     "section": "disp. II, cap. II, n. 275"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-013",
+   "question": "leaf-use",
+   "text": "Po",
+   "answer": "prepare-food",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The juice is percolated and cleared of its crude parts in the leaves, and what comes back down to feed the root is juice worked up there. So trees stripped of their leaves to feed silkworms, as mulberries are, sometimes die; and grapes do not ripen on a vine whose leaves are torn off in summer, though they ripen if the leaves are only drawn aside.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "mulberry trees stripped for silkworms"
+    },
+    {
+     "kind": "experiment",
+     "detail": "vine leaves removed or only drawn aside"
+    }
+   ],
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. III"
+    },
+    {
+     "page": "434",
+     "url": "https://archive.org/details/b30408064/page/n459/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. IV, prop. II"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-014",
+   "question": "leaf-use",
+   "text": "W",
+   "answer": "prepare-food",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The leaves, like the bark and the pith, are full of the bladder-like matter, the utriculi, which does the work of a stomach; so the leaves too are a workshop in which the nourishing juice is prepared, and the bud draws its best food from them. Rain and dew are also drawn in through the leaves.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a ring of bark removed: the twig above withers"
+    },
+    {
+     "kind": "observation",
+     "detail": "withered leaves revive in water"
+    }
+   ],
+   "cites": [
+    {
+     "page": "640",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=676",
+     "read_from": "ocr",
+     "section": "IV.1 §399"
+    },
+    {
+     "page": "641",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=677",
+     "read_from": "image",
+     "section": "IV.1 §399"
+    },
+    {
+     "page": "639",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=675",
+     "read_from": "ocr",
+     "section": "IV.1 §398"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so siehet man / daß auch in ihnen die Werckstat ist / darinnen der Nahrungs-Safft zubereitet wird.",
+    "from_image": true,
+    "tr": "so one sees that in them too is the workshop in which the nourishing juice is prepared."
+   }
+  },
+  {
+   "id": "1725-plants-015",
+   "question": "leaf-use",
+   "text": "A2",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The disputation on the vegetative soul does not take up the parts of plants.",
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=143",
+     "read_from": "ocr",
+     "section": "disp. II, cap. II"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-016",
+   "question": "sap-circulation",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The juice moves not only from the root into the trunk and branches but also from the branches back through the trunk into the root, as Major maintained and Perrault and Mariotte confirmed. A tree planted upside down, its branches in the earth, and a plant set in water leaves downward, keep fresh and grow; so the sap tubes carry juice either way, and it goes wherever the tubes hold less.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "inverted lime trees (Constantijn Huygens, Leeuwenhoek) and inverted twigs in water"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Johann Daniel Major",
+     "dates": "1634-1693",
+     "role": "credited"
+    },
+    {
+     "name": "Claude Perrault",
+     "dates": "1613-1688",
+     "role": "credited",
+     "note": "De la circulation de la sève"
+    },
+    {
+     "name": "Edme Mariotte",
+     "dates": "c. 1620-1684",
+     "role": "credited",
+     "note": "Essai de la végétation des plantes"
+    },
+    {
+     "name": "Constantijn Huygens",
+     "dates": "1596-1687",
+     "role": "reported",
+     "note": "the lime planted upside down, letter to Leeuwenhoek 1686"
+    }
+   ],
+   "cites": [
+    {
+     "page": "644-646",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=680",
+     "read_from": "ocr",
+     "section": "IV.1 §401"
+    },
+    {
+     "page": "616-617",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=658",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 2 §223"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-017",
+   "question": "sap-circulation",
+   "text": "A2",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The plant draws the juice from the earth with its roots, and the juice, flowing into the little tubes, is spread through the whole plant to feed each part; nothing is said of its coming back.",
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=143",
+     "read_from": "ocr",
+     "section": "disp. II, cap. II, n. 277"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-018",
+   "question": "plants-breathe",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Besides the tubes that carry juice the wood has air tubes, filled with air, best seen in the vine. The spongy bark of the root and the leaves are full of air, which goes out as water is drawn in, so that water and air change places; and a plant must have a free supply of pure air so that it can transpire. He does not call this breathing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a root in water cleared of air, under the air pump, gives off bubbles"
+    },
+    {
+     "kind": "observation",
+     "detail": "the air tubes in a cross-section of young vine wood"
+    }
+   ],
+   "cites": [
+    {
+     "page": "614",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=650",
+     "read_from": "ocr",
+     "section": "IV.1 §388"
+    },
+    {
+     "page": "617-618",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=653",
+     "read_from": "ocr",
+     "section": "IV.1 §390"
+    },
+    {
+     "page": "637-639",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=673",
+     "read_from": "ocr",
+     "section": "IV.1 §§397-398"
+    },
+    {
+     "page": "652",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=688",
+     "read_from": "ocr",
+     "section": "IV.2 §405"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-019",
+   "question": "plants-breathe",
+   "text": "A2",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not raised in the disputation on the vegetative soul.",
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=143",
+     "read_from": "ocr",
+     "section": "disp. II, cap. II"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-020",
+   "question": "spontaneous-generation",
+   "text": "Po",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "All plants arise from seed. The common run of the Schools holds that the earth has a quality by which it brings forth plants of itself, without seed, since earth dug from deep places and left to the air puts out the plants of its own soil; but that opinion has no probability, for no one who looks at the fibres, utricles and passages of a plant will think so fine a work can come from the crude mass of earth without a miracle in each. Plants that spring where no one sowed come from seeds carried by birds, the wind and the air, or long asleep in the ground. Malpighi shut earth from a deep place in a glass vessel covered so that air and rain could get in but no seed: nothing grew.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the work of a plant's organs cannot come from crude earth without a miracle"
+    },
+    {
+     "kind": "experiment",
+     "detail": "Malpighi's covered vessel of deep earth"
+    },
+    {
+     "kind": "scripture",
+     "detail": "Genesis 1:11 and 2:4-5"
+    },
+    {
+     "kind": "authority",
+     "detail": "Augustine, De Trinitate III; Lucretius II"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Marcello Malpighi",
+     "dates": "1628-1694",
+     "role": "credited"
+    },
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Lucretius",
+     "dates": "c. 99-55 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "430",
+     "url": "https://archive.org/details/b30408064/page/n455/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. II, prop."
+    },
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "ch. II, objections"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Plantæ omnes ortum habent ex semine.",
+    "from_image": true,
+    "tr": "All plants have their origin from seed."
+   }
+  },
+  {
+   "id": "1725-plants-021",
+   "question": "soul-needed",
+   "text": "A2",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "That plants live by a vegetative soul is plain from what was said in the first disputation; the vegetative soul is the act or form of an organic body having vegetative life in potency, and the soul is said univocally of it and of the sensitive and the intellective soul.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle's definition of the soul"
+    }
+   ],
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=139",
+     "read_from": "ocr",
+     "section": "disp. II, n. 268"
+    },
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=147",
+     "read_from": "image",
+     "section": "disp. II, cap. V, n. 291"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Plantas vivere animâ vegetativâ, constat ex dictis passim",
+    "from_image": true,
+    "tr": "That plants live by a vegetative soul is plain from what has been said throughout"
+   }
+  },
+  {
+   "id": "1725-plants-022",
+   "question": "soul-needed",
+   "text": "Po",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The vegetative soul, which Aristotle defines as the cause of a thing's growing and being nourished, seems to be nothing but a certain spirituous and mobile substance, by which the body is stirred within and the juice spread through tubes and passages. It is a fine body like the subtle matter that runs through all bodies, gathered in the plant's canals so that it can drive the juice; besides the organic body and this spirit nothing more is required.",
+   "confidence": {
+    "level": "probable",
+    "printed": "nihil aliud esse videtur",
+    "translation": "seems to be nothing other"
+   },
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    },
+    {
+     "page": "432",
+     "url": "https://archive.org/details/b30408064/page/n457/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Quæ quidem causa, ut modò diximus, nihil aliud esse videtur, quàm spirituosa quædam, mobilisque substantia, quâ corpus ipsum intus agitatur, ac succus nutritius in omnes partes per tubulos & meatus quosdam à Naturâ comparatos diffunditur",
+    "from_image": true,
+    "tr": "This cause, as we said just now, seems to be nothing other than a certain spirituous and mobile substance, by which the body itself is stirred within and the nourishing juice spread into every part through certain tubes and passages provided by nature"
+   },
+   "rests_on": [
+    {
+     "claim": "1725-matter-form-040",
+     "kind": "same-agent",
+     "basis": "entry",
+     "detail": "in plants and beasts the form is a subtle, active substance called soul"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-023",
+   "question": "soul-needed",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A plant lives while it stays fresh and goes on growing, that is, while the food it takes in can be turned into a fit juice and move unhindered from part to part; its life consists in that state. The juice is itself a part of the plant's body, as the fluids are of an animal's. No soul is named.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "ocr",
+     "section": "IV.2 §403"
+    },
+    {
+     "page": "614",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=656",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 2 §221"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-024",
+   "question": "powers-from-essence",
+   "text": "A2",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "There are three chief vegetative powers, nutritive, augmentative and generative, with four servants, the attractive, retentive, concoctive and expulsive. The three are distinct from the disposition of the organs, which is not active of itself; from the soul, since a substance does not work without a concurring accidental power; from the innate heat, a quality too simple to form so many parts, and many vegetative things are cold rather than hot; and really from one another, since their acts and objects differ. The four servants are not really distinct from them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a substance is not operative without a concurring accidental power"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "powers are distinguished by their acts and objects"
+    },
+    {
+     "kind": "observation",
+     "detail": "trees and sea fish are cold, not hot"
+    }
+   ],
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=139",
+     "read_from": "ocr",
+     "section": "disp. II, cap. I, nn. 269-270"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=140",
+     "read_from": "image",
+     "section": "cap. I, nn. 270-272"
+    },
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=141",
+     "read_from": "ocr",
+     "section": "cap. I, n. 273"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Tres primariæ potentiæ vegetativæ distinguuntur imprimis ab organorum dispositione.",
+    "from_image": true,
+    "tr": "The three chief vegetative powers are distinct, first of all, from the disposition of the organs."
+   }
+  },
+  {
+   "id": "1725-plants-025",
+   "question": "powers-from-essence",
+   "text": "Po",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The nutritive faculty is nothing but the vegetative soul itself, the active substance that carries the juice; the augmentative faculty is not, as the Arab physicians would have it, an entity distinct from the parts of the living body, but nothing besides those parts as the juice clings in them, so that it is improperly said to turn the food into the plant's substance; and the seminal or generative faculty is not to be distinguished from the seed and the spirit it holds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "nothing is needed beyond the seed and its spirit"
+    }
+   ],
+   "cites": [
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. II"
+    },
+    {
+     "page": "433",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. IV"
+    },
+    {
+     "page": "435",
+     "url": "https://archive.org/details/b30408064/page/n460/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-plants-022",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the nutritive faculty is the vegetative soul, the active substance"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-026",
+   "question": "powers-from-essence",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The chapters on plants speak of parts and juice, not of powers.",
+   "cites": [
+    {
+     "page": "649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "ocr",
+     "section": "IV.2 §403"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-027",
+   "question": "seed-preformed",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Sun, rain and the earth's vapour can stir a motion or fermentation in the ground, but unless there is a seed in which the plant is already formed, whose parts that fermentation slowly unfolds, no fermentation or motion will ever give a plant its origin. The germ holds the plant as in a compendium; after Grew it has two parts, the radicle and the plume, and the two lobes of the seed feed it as the yolk feeds the chick. Perhaps the seed of the mistletoe lies hidden in the oak, and seeds in other plants, until the needed dispositions come.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the rudiments of the plant are seen in the seed alone, by eye or microscope"
+    },
+    {
+     "kind": "authority",
+     "detail": "Grew, Anatomy of Plants ch. 1"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nehemiah Grew",
+     "dates": "1641-1712",
+     "role": "followed",
+     "note": "Anatomy of Plants"
+    }
+   ],
+   "cites": [
+    {
+     "page": "430",
+     "url": "https://archive.org/details/b30408064/page/n455/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. II"
+    },
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "ch. II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "nisi semen adsit, in quo jam conformata sit planta, cujus partes hac fermentatione paulatim evolvantur, nunquam hujusmodi fermentatio, vel motus ulli plantæ dabit originem.",
+    "from_image": true,
+    "tr": "unless there is a seed in which the plant is already formed, whose parts are slowly unfolded by this fermentation, no such fermentation or motion will ever give any plant its origin."
+   }
+  },
+  {
+   "id": "1725-plants-028",
+   "question": "seed-preformed",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A seed holds not only a little plant in small but also its first food, and the flower holds the seed in small; every bud holds a shoot in small. Since the little plants have an inner structure, not only an outward shape, it is not seen how they could arise from the inner motions of the juice or from parts separated from it, and it is more credible that they were there in small before. Of the two opinions, that they lie one inside another, as Malebranche holds, and that they come into the plant with the juice from air and earth, as Fabri, Perrault and Sturm hold, the first has the greater probability, since nothing explains why only plantlets of its own kind would enter each plant.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "an inner structure cannot come from the motion of a juice"
+    },
+    {
+     "kind": "refutation",
+     "detail": "grafting shows that a stock does not make plantlets of its own kind only"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "followed",
+     "note": "Recherche de la vérité I.6"
+    },
+    {
+     "name": "Honoré Fabri",
+     "dates": "1607-1688",
+     "role": "opposed"
+    },
+    {
+     "name": "Claude Perrault",
+     "dates": "1613-1688",
+     "role": "opposed",
+     "note": "Essais de physique"
+    },
+    {
+     "name": "Johann Christoph Sturm",
+     "dates": "1635-1703",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "646",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=682",
+     "read_from": "ocr",
+     "section": "IV.1 §402"
+    },
+    {
+     "page": "652",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=688",
+     "read_from": "image",
+     "section": "IV.2 §406"
+    },
+    {
+     "page": "655-657",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=691",
+     "read_from": "ocr",
+     "section": "IV.2 §407"
+    },
+    {
+     "page": "727",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=769",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 7 §257"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Ordentlicher Weise werden die Pflantzen aus Saamen erzeuget: denn der Saame hält nicht allein ein Pflänzlein im kleinen in sich / sondern auch zugleich die erste Nahrung",
+    "from_image": true,
+    "tr": "In the ordinary way plants are begotten from seed: for the seed holds not only a little plant in small, but at the same time its first food"
+   }
+  },
+  {
+   "id": "1725-plants-029",
+   "question": "seed-preformed",
+   "text": "A2",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Seed is made of two things, a spirit and a thoroughly concocted humour. The spirit has a formative or plastic power, an impression derived from the form of the living thing; the humour is the matter from which that craftsman power shapes the nobler parts of the thing to be begotten, the spermatic parts, while a less perfect humour flowing in serves for the rest: in plants the juice of the earth taken into the seed through its pores.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "131",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=145",
+     "read_from": "image",
+     "section": "disp. II, cap. IV, n. 283"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Spiritui inest vis formativa, seu plastica, ùt impressio quædam derivata à formâ viventis.",
+    "from_image": true,
+    "tr": "In the spirit there is a formative or plastic power, as an impression derived from the form of the living thing."
+   },
+   "rests_on": [
+    {
+     "question": "soul-temperament",
+     "answer": "form",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the plastic power is an impression from the begetter's substantial form"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-030",
+   "question": "spontaneous-generation",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Everything that grows from the earth comes forth small from seed, or from roots that take the place of seed; plants keep their kind by seed, root or other parts. Seed is made in great quantity because in woods and meadows plants must sow themselves, and most seed is lost.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "610",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=652",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 1 §215"
+    },
+    {
+     "page": "611",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=653",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "§217"
+    },
+    {
+     "page": "652",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=688",
+     "read_from": "ocr",
+     "section": "IV.2 §406"
+    },
+    {
+     "page": "734-735",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=776",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 7 §260"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-plants-028",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "it is no wonder a plant grows from seed, since the seed holds a plant in small"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-031",
+   "question": "spontaneous-generation",
+   "text": "A2",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "The disputation on the vegetative soul treats generation as the begetting of a like thing and does not ask whether plants come from lifeless matter. Aler's Physica, which treats the question, was not read for this entry.",
+   "cites": [
+    {
+     "page": "130",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=144",
+     "read_from": "ocr",
+     "section": "disp. II, cap. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-032",
+   "question": "sap-circulation",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "That the nourishing juice goes round in plants is now the received opinion of the physicists, confirmed by observations and experiments: it rises from the roots, is worked up in the leaves and pith, and flows back down, for the roots cannot be fed by the crude juice they take from the earth. Trees stripped of leaves die; spurge bound tight swells above the band; and a hornbeam sawn through below where it had grown into its neighbour put out shoots between the cut and the join, which could be fed only by juice coming down.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "trees stripped of leaves for silkworms"
+    },
+    {
+     "kind": "experiment",
+     "detail": "a band on spurge; a hornbeam sawn through below its join with another"
+    }
+   ],
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. IV"
+    },
+    {
+     "page": "434",
+     "url": "https://archive.org/details/b30408064/page/n459/mode/1up",
+     "read_from": "image",
+     "section": "ch. IV, prop. II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Interim de respiratione plantarum, deque succi nutritii in illis circuitu nullus jam dubitandi locus.",
+    "from_image": true,
+    "tr": "Meanwhile there is now no room to doubt the breathing of plants and the going round of the nourishing juice in them."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-plants-013",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the juice must come back worked up in the leaves to feed the roots"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-033",
+   "question": "kind-change",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "There is no doubt at all that by the fruitfulness of the soil and by cultivation seeds are sometimes changed into a nobler species; and in turn they can degenerate, by the fault of the soil or the farmer's neglect, as Virgil says when barley sown in the furrows gives way to darnel and barren oats.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Minimè autem dubitandum",
+    "translation": "There is no doubt at all"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Virgil, Georgics I and Eclogue 5"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Virgil",
+     "dates": "70-19 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Minimè autem dubitandum, quin soli fœcunditate & culturâ in nobiliorem quandoque speciem mutentur semina.",
+    "from_image": true,
+    "tr": "There is no doubt at all that by the fruitfulness of the soil and by cultivation seeds are sometimes changed into a nobler species."
+   }
+  },
+  {
+   "id": "1725-plants-034",
+   "question": "kind-change",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A seed brings forth a plant of the same kind as the one that bore it. The apricot kernel that grows into a Morelle tree is no exception: apricots and Morellen are of one kind, the apricot having come from the Morelle only by repeated grafting and budding, since otherwise the apricot could not have kept itself from the beginning. Trees are improved by grafting; he is sure the finest apricots could be had from the poorest Morellen by grafting again and again on wild stocks.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "if God made an apricot tree first, its kernels would have turned it into Morellen"
+    }
+   ],
+   "cites": [
+    {
+     "page": "734-735",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=776",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 7 §260"
+    },
+    {
+     "page": "736-739",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=778",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "§261"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-035",
+   "question": "kind-change",
+   "text": "A2",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the disputation on the vegetative soul.",
+   "cites": [
+    {
+     "page": "130",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=144",
+     "read_from": "ocr",
+     "section": "disp. II, cap. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-036",
+   "question": "sap-rise",
+   "text": "Po",
+   "answer": "heat-and-pores",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "What force drives the juice round is not yet clear among the botanists, but many think it probable that its finer part is carried up through the woody fibres by the vortical motion of the aethereal substance, helped by the spring of the air mixed with the juice and shut in the spiral vessels, which the sun's heat expands so that they press on the fibres. A mechanical structure of the fibres must then be conceived that makes the ascent easy and the descent hard, the fibrils inclined like the iron hairs in the magnet on Huygens's hypothesis, or like feathers, scales and roof tiles; there are no valves, since a willow branch planted upside down still sprouts.",
+   "confidence": {
+    "level": "probable",
+    "printed": "probabile multis videtur",
+    "translation": "it seems probable to many"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the iron hairs in the magnet on Huygens's hypothesis; feathers, scales and tiles"
+    },
+    {
+     "kind": "experiment",
+     "detail": "a willow branch planted upside down sprouts"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Christiaan Huygens",
+     "dates": "1629-1695",
+     "role": "followed",
+     "note": "the hypothesis of the magnet"
+    },
+    {
+     "name": "Marcello Malpighi",
+     "dates": "1628-1694",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. IV"
+    },
+    {
+     "page": "433-434",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-matter-form-064",
+     "kind": "same-agent",
+     "basis": "entry",
+     "detail": "the vortical motion of the aethereal substance, the finest matter"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-037",
+   "question": "plants-breathe",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Plants breathe in their own way, for air is drawn into them and given out again: mixed with the juice and expanded by heat it rises through the woody fibres, and taken into the tracheae it swells them so that they press the fibres and drive the juice up; it goes out when the woody tubes and spiral vessels sink and shrink. Since all animals need air, no living body is without its own kind of breathing. Malpighi holds that nothing lives without breathing, in water or on land.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "all animals breathe"
+    },
+    {
+     "kind": "authority",
+     "detail": "Malpighi on the spiral vessels"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Marcello Malpighi",
+     "dates": "1628-1694",
+     "role": "followed",
+     "note": "Anatome plantarum"
+    }
+   ],
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://archive.org/details/b30408064/page/n458/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. III"
+    },
+    {
+     "page": "434",
+     "url": "https://archive.org/details/b30408064/page/n459/mode/1up",
+     "read_from": "image",
+     "section": "ch. IV, prop. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Plantæ suo modo respirant.",
+    "from_image": true,
+    "tr": "Plants breathe in their own way."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-plants-036",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the air is drawn in with the juice and swells the tracheae, 'as was just set out'"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-038",
+   "question": "sap-rise",
+   "text": "W",
+   "answer": "heat-and-pores",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The bladders in bark and leaves and the air tubes among the sap tubes are full of air, which warmth expands; so the bladders are pressed and their juice squeezed between bark and wood and into the tubes, and the juice in the tubes is pushed on. The very fine tubes and bladders also suck it up, as water climbs in fine glass tubes. That is why the sap does not rise in a cold winter and comes back as soon as the February sun is warm by day.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "water rises in fine glass tubes"
+    },
+    {
+     "kind": "observation",
+     "detail": "the sap stays down in winter and rises with the first warm days"
+    }
+   ],
+   "cites": [
+    {
+     "page": "643-644",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=679",
+     "read_from": "ocr",
+     "section": "IV.1 §400"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-plants-018",
+     "kind": "premise",
+     "basis": "page",
+     "detail": "the air in the bladders and air tubes, expanded by warmth, presses the juice"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-039",
+   "question": "sap-rise",
+   "text": "A2",
+   "answer": "vital-attraction",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Since the food is distant from the parts it must be drawn to them, and the power that does this is the attractive, one of the four servants of the vegetative powers; in plants the roots draw the earth's juice, the earth being their stomach and intestines.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=140",
+     "read_from": "ocr",
+     "section": "disp. II, cap. I, n. 270"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=143",
+     "read_from": "ocr",
+     "section": "cap. II, n. 277"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-040",
+   "question": "plant-sexes",
+   "text": "W",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Some compare the seed vessel to the womb, the threads round it to the male member and their dust to male seed, so that the dust makes the seed fruitful. In the Physik he doubts this very much, since the young plants could come into the seed with the juice as easily as into the dust, and proposes a test with tulips whose threads are removed before they open; in the Physiologie he finds that the dust, or some of it, seems to be carried down the style into the seed and that the conjecture gains a very great probability from the likeness of the generation of men and beasts, though it deserves further inquiry, and Verdries saw no plantlets in the dust under the microscope.",
+   "confidence": {
+    "level": "probable",
+    "printed": "gewinnet doch die Muthmassung eine sehr grosse Wahrscheinlichkeit",
+    "translation": "the conjecture gains a very great probability"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the generation of men and beasts; nature loves likeness"
+    },
+    {
+     "kind": "experiment",
+     "detail": "a proposed test on tulips"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Johann Melchior Verdries",
+     "role": "credited",
+     "note": "professor at Giessen; Acta Eruditorum 1724; life dates not checked"
+    }
+   ],
+   "cites": [
+    {
+     "page": "654-655",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=690",
+     "read_from": "image",
+     "section": "IV.2 §407"
+    },
+    {
+     "page": "731-733",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=773",
+     "work": "wolff-physiologie-1725",
+     "read_from": "image",
+     "section": "part II, ch. 7 §259"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so zweiffele noch gar sehr / ob die Sache auch ihre Richtigkeit hat und mit der Erfahrung übereinstimmen wird.",
+    "from_image": true,
+    "tr": "so I still doubt very much whether the matter is right and will agree with experience."
+   }
+  },
+  {
+   "id": "1725-plants-041",
+   "question": "plant-sexes",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Following Aristotle, a male and a female power is in each plant, unlike the animals; yet in hemp and some other plants male and female are distinguished, though the seed by which the kind is spread comes only from the plant so far called the male.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, De generatione animalium I.23"
+    },
+    {
+     "kind": "observation",
+     "detail": "hemp"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "430",
+     "url": "https://archive.org/details/b30408064/page/n455/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. II, cor."
+    },
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. II"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-042",
+   "question": "plant-sexes",
+   "text": "A2",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Among the arguments for giving plants sense he reports that trees named male and female embrace one another to be fruitful; his reply ascribes such workings to the vegetative faculty and to sympathy and antipathy, without saying whether plants have sexes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "134",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=148",
+     "read_from": "ocr",
+     "section": "disp. II, cap. V, n. 293"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-043",
+   "question": "seed-matter",
+   "text": "A2",
+   "answer": "from-food",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Seed is made from the purest part of the nourishing juice, worked up for generation, as Aristotle and Thomas teach: what a living thing is made from must be living only in potency. The seed of plants does not come away from the flowers, leaves and shoots but is formed from the nourishing juice, and so it is in animals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, De generatione animalium I.19; Thomas Aquinas"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "what is made must not be already actually living"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=146",
+     "read_from": "ocr",
+     "section": "disp. II, cap. IV, n. 289"
+    },
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=147",
+     "read_from": "ocr"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-044",
+   "question": "seed-matter",
+   "text": "A2",
+   "answer": "from-all-parts",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "Seed is not something come away from every part of the living thing, against Hippocrates, Democritus, Epicurus and the Stoics: so many small parts would make one large one, the crocodile lays a tiny egg, maimed parents beget whole offspring, and children would be twins or have double members.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "maimed parents beget whole young; the crocodile's small egg"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460-370 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460-370 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "131",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=145",
+     "read_from": "ocr",
+     "section": "disp. II, cap. IV, nn. 284-285"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-045",
+   "question": "moon-effects",
+   "text": "Po",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "What is commonly observed of the moon's phases or its aspects with other planets in sowing, grafting and pruning does not bear on the matter, as many found by careful trial some years ago.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "trials made some years before"
+    }
+   ],
+   "cites": [
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. II"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-046",
+   "question": "mixt-qualities",
+   "text": "Po",
+   "answer": "particles",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The virtues of plants lie deep in fine, insensible particles that dissection and inspection cannot show. Physicists hoped chemical analysis would reveal them, but salts, oils and the other elements drawn off do not show their virtues, and the gain has been less than was hoped. Ipecacuanha stops a flux because it absorbs the acid humour whose particles hold open the mouths of the vessels; jalap purges water by its sharp, penetrating particles; rhubarb is thought to purge bile perhaps because it dyes with the yellow colour of what it drives out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the chemists' analysis has not shown the virtues"
+    },
+    {
+     "kind": "observation",
+     "detail": "the remedies in use"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nicolas Lemery",
+     "dates": "1645-1715",
+     "role": "followed",
+     "note": "the distillation of guaiacum, Cours de chymie"
+    },
+    {
+     "name": "Guy-Crescent Fagon",
+     "dates": "1638-1718",
+     "role": "reported",
+     "note": "thesis on tobacco, Paris 1699"
+    }
+   ],
+   "cites": [
+    {
+     "page": "435",
+     "url": "https://archive.org/details/b30408064/page/n460/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. V"
+    },
+    {
+     "page": "436-437",
+     "url": "https://archive.org/details/b30408064/page/n461/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. V"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-047",
+   "question": "explanation-standard",
+   "text": "Po",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The juice's course is explained by the subtle matter, the spring of the air and a mechanical structure of the fibres; the virtues of plants by the figure and motion of their particles; growth by particles clinging one to another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "434",
+     "url": "https://archive.org/details/b30408064/page/n459/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. IV"
+    },
+    {
+     "page": "435",
+     "url": "https://archive.org/details/b30408064/page/n460/mode/1up",
+     "read_from": "ocr",
+     "section": "ch. IV-V"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-048",
+   "question": "explanation-standard",
+   "text": "W",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Feeding, growth, life and death are explained by the structure of the parts, the water and air they take in, the warmth that expands the air and the motions of salts and oils in the juice, like chemical solutions not yet determined more exactly.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "642",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=678",
+     "read_from": "ocr",
+     "section": "IV.1 §399"
+    },
+    {
+     "page": "643-644",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=679",
+     "read_from": "ocr",
+     "section": "IV.1 §400"
+    },
+    {
+     "page": "649-650",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "ocr",
+     "section": "IV.2 §§403-404"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-049",
+   "question": "explanation-standard",
+   "text": "A2",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The vegetative works are done by powers that are accidental qualities distinct from the soul, the organs and the innate heat; the vine's flight from the laurel and its hatred of the cabbage, and the embrace of male and female trees, are ascribed to the vegetative faculty and to sympathy and antipathy.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=140",
+     "read_from": "ocr",
+     "section": "disp. II, cap. I, n. 271"
+    },
+    {
+     "page": "134",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=148",
+     "read_from": "ocr",
+     "section": "disp. II, cap. V, n. 293"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-050",
+   "question": "final-causes",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Since a plant's essence lies in the way it is put together from its parts, and that is the means by which God reaches his purposes in natural things, it was God's purpose in their structure that plants should grow for a set time, be nourished, stay in one place and beget their like; his chief purpose, which holds the ground of the rest, is that they keep their kind as long as the earth lasts. Every part of the flower must add something to the seed, since no part is there for nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "God's purposes reached through the structure of the parts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "610-612",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=652",
+     "work": "wolff-physiologie-1725",
+     "read_from": "image",
+     "section": "part II, ch. 1 §§215-218"
+    },
+    {
+     "page": "731",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=773",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part II, ch. 7 §259"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so können wir wohl die Haupt-Absicht / welche GOtt bey der Zusammensetzung der Pflantzen aus ihren verschiedenen Theilen gehabt / darinnen suchen / daß sie ihr Geschlechte / so lange die Erde dauret / erhalten sollen.",
+    "from_image": true,
+    "tr": "so we may well seek the chief purpose that God had in putting plants together from their different parts in this, that they should keep their kind as long as the earth lasts."
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-032",
+     "kind": "instance",
+     "basis": "page",
+     "detail": "God's purposes known from how one thing is for another, here the parts of plants (Met. §1032 cited)"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-051",
+   "question": "final-causes",
+   "text": "A2",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The generative power keeps the kind by producing a like individual, and nature intends to generate its like; when the young are unlike the parent it is because contrary dispositions kept nature from reaching its end.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "nature works for an end"
+    }
+   ],
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=140",
+     "read_from": "ocr",
+     "section": "disp. II, cap. I, n. 270"
+    },
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=146",
+     "read_from": "ocr",
+     "section": "disp. II, cap. IV, n. 288"
+    }
+   ]
+  },
+  {
+   "id": "1725-plants-052",
+   "question": "final-causes",
+   "text": "Po",
+   "stance": "not_taken_up",
+   "part": "why",
+   "statement": "He gives the Schools' definition of the generative faculty, which produces its like for the keeping of the kind, and refers the origin of plants to the Creator's will; he does not argue from ends in the chapters read.",
+   "cites": [
+    {
+     "page": "431",
+     "url": "https://archive.org/details/b30408064/page/n456/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. II"
+    }
+   ]
+  }
+ ]
+}
