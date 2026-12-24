@@ -7,7 +7,7 @@ First pass 2026-12-23. Window 1610-1640 (R1 clause 4); first printed by 1625 (cl
 - **The USTC**, read through its website. First a census of every record from 1610 to 1640 matching *physicae, physices, physicum, physique, physico, physicorum, physica, philosophiae naturalis, philosophia naturalis, naturall philosophy, naturalis scientiae, cursus philosophicus, summa philosophiae, totius philosophiae* or *universam philosophiam*: 1,694 records. Disputations, theses, orations and programmes were dropped by title.
 - Then a search by author for the leading courses. The USTC matches whole words only, so a name in another spelling is missed. Searches for Velcurio, for Du Moulin's physics and for Melanchthon's *Initia doctrinae physicae* found no printing in the window; Pereira, Toledo and Burgersdijk were found under other spellings.
 - **The BnF catalogue** (SRU) for Dupleix.
-- **Not reached:** K10plus and the ESTC from the workspace; Gallica, which blocked the browser.
+- **Not reached:** K10plus and the ESTC from the workspace; Gallica, which asks for a human check.
 
 An edition is a year and place of printing. Every count is a lower bound.
 
@@ -31,8 +31,8 @@ An edition is a year and place of printing. Every count is a lower bound.
 
 ## Scans still wanted
 
-1. **Dupleix, *La Physique*, nearer 1625** (Paris 1626 or 1632, Sonnius). The 1607 printing is outside the window. The Rouen 1626 volumes at the Internet Archive (bub_gb_JRVEGZbXzGEC, bub_gb_U4oHNqxJJe8C, bub_gb_Vh1jz6kb8kIC) hold the ethics and the metaphysics only.
-2. **Dupleix, Book VIII**, *La suite de la Physique, contenant la cognoissance de l'ame*. The soul, the senses, the inner senses and the rational soul depend on it, and perhaps plants, animals and the body.
+1. **Dupleix, *La Physique*: found.** Paris: Claude Sonnius, 1626, part 2 of the *Cours de philosophie* (Gallica bpt6k8703723n; found by Bruce, 2026-12-23). Gallica asks for a human check on each page, so it is read from a downloaded PDF. The Rouen 1626 volumes at the Internet Archive (bub_gb_JRVEGZbXzGEC, bub_gb_U4oHNqxJJe8C, bub_gb_Vh1jz6kb8kIC) hold the ethics and the metaphysics only.
+2. **Dupleix, Book VIII**, if the 1626 volume lacks it: *La suite de la Physique, contenant la cognoissance de l'ame*. The soul, the senses, the inner senses and the rational soul depend on it, and perhaps plants, animals and the body.
 3. **Coimbra, *De coelo*, Cologne 1631** (Halle), one year nearer than 1618.
 
 ## The courses' divisions

@@ -112,7 +112,7 @@ c. 1625 (window 1610-1640). Counted in the USTC on 2026-12-23 (a title census an
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
 |---|---|---|---|---|---|
-| France | Dupleix, La Physique | 10, perhaps 11 | Raconis 7, Eustachius 6 | Paris 1607, unless a scan nearer 1625 is found | IA BIUSante_41213 (Books I-VII) |
+| France | Dupleix, La Physique | 10, perhaps 11 | Raconis 7, Eustachius 6 | Paris 1626 | Gallica bpt6k8703723n |
 | Protestant German lands | Magirus, Physiologiae peripateticae libri sex | 11 | Bartholin, Physicae generalis praecepta, 12 (a tie; general physics only) | Frankfurt 1624 | SLUB 469504943 |
 | Catholic German lands | Coimbra SJ, Commentarii (Physics, with the companion volumes, clause 11) | 3 (Cologne 1616, 1625, 1639) | Rubio SJ 3, Eustachius 3 (a tie) | Cologne: Physics 1625, De coelo with the Meteorologica 1618, De anima 1629; Mainz: De generatione 1600 | MDZ bsb10215611, bsb10482395, bsb10215631, bsb10215654, bsb11060650 |
 | British Isles | Scribonius, Naturall Philosophy, trans. Widdowes | 2 (London 1621, 1631) | Burgersdijk 2 (4 at Leiden), Scheibler 2 (a tie) | London 1621 | IA b30337483 |
