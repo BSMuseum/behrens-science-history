@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "IN PROGRESS: Dupleix not yet read (the 1626 scan was out of reach). Read from the page images: Magirus III ch. 3, pp. 208-219; Scheibler IV ch. 10, pp. 41-42; Coimbra Meteorologica cols. 7-8, De coelo cols. 473-474, 529-530 and 541-544, De respiratione cols. 59-60, De generatione p. 401. Read in machine-read text only: Meteorologica cols. 1-6, De generatione pp. 400 and 402, De respiratione cols. 55-58.",
+  "coverage": "Read from the page images: Dupleix VI chs. VII-IX, pp. 279-287, and VII ch. II, pp. 305-308, with pp. 346, 349, 355, 357 and 361; Magirus III ch. 3, pp. 208-219; Scheibler IV ch. 10, pp. 41-42; Coimbra Meteorologica cols. 7-8, De coelo cols. 473-474, 529-530 and 541-544, De respiratione cols. 59-60, De generatione p. 401. Read in machine-read text only: Meteorologica cols. 1-6, De generatione pp. 400 and 402, De respiratione cols. 55-58. Whether air is moister than water, and antiperistasis as a rule, are in the entries on the elements and on fire. Abbreviations are expanded and long s is written s in quotations.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -33,6 +33,10 @@
   }
  },
  "texts": {
+  "D": {
+   "text": "dupleix-physique-1626",
+   "parts": "Book VI chs. VII-IX, pp. 279-287; Book VII ch. II, pp. 305-308 (PDF page = page + 74; Gallica view = page + 72, inferred)"
+  },
   "M": {
    "text": "magirus-physiologia-1624",
    "parts": "Book III ch. 3, 'De Aere', pp. 209-217 (SLUB image = page - 12, in the gathering bound out of order)"
@@ -47,6 +51,30 @@
   }
  },
  "placement": [
+  {
+   "text": "D",
+   "where": "In two books. Its moisture and its weight come in Book VI, on the elements; its three regions in Book VII, on the meteors, because that is where the meteors form.",
+   "cites": [
+    {
+     "page": "279",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f351.item",
+     "read_from": "image",
+     "section": "VI ch. VII"
+    },
+    {
+     "page": "285",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f357.item",
+     "read_from": "image",
+     "section": "VI ch. IX"
+    },
+    {
+     "page": "305",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f377.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ]
+  },
   {
    "text": "M",
    "where": "Third of the chapters of Book III on the elements, between fire and water: theorems first, then a commentary on four points in them.",
@@ -1814,6 +1842,636 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Not mentioned."
+  },
+  {
+   "id": "1625-air-056",
+   "question": "air-place",
+   "text": "D",
+   "answer": "over-water-and-earth",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The air reaches from what surrounds us, our buildings and the tallest trees, up to the hollow surface of the elementary fire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "305",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f377.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "306",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f378.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "fire-sphere",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "the sphere of fire is the upper bound he gives the air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-057",
+   "question": "air-qualities",
+   "text": "D",
+   "answer": "hot-and-moist",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Air is moist and hot by nature. It dries wet sheets only by accident, through its heat, and never well without the sun or the winds. Water wets more, but because its matter is grosser and not because it is moister.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "281",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f353.item",
+     "read_from": "image",
+     "section": "VI ch. VII"
+    },
+    {
+     "page": "307",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f379.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a sturdy coward hits harder than a brave man who is frail"
+    },
+    {
+     "kind": "authority",
+     "detail": "Jean Fernel"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean Fernel",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "l'eau humecte plus que l'air, non pas qu'elle soit plus humide, mais parce qu'elle est d'vne matiere plus grossiere",
+    "translation": "water wets more than air, not because it is moister, but because it is of a grosser matter",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-air-058",
+   "question": "air-regions",
+   "text": "D",
+   "answer": "three-regions",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The air has three regions, like three storeys of a house. The lowest reaches to the tops of the tallest trees and is warmed by the rays thrown back from the ground. The middle one, which is cold, reaches to about the tops of the highest mountains. The highest runs from there to the fire, and is hot from its nearness and from the turning of the heavens.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "305",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f377.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "306",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f378.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "307",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f379.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "the common opinion"
+    }
+   ],
+   "quote": {
+    "orig": "selon la commune opinion se diuise en trois regions, c'est à dire en trois diuerses demeures, comme qui diuiseroit vne maison en trois diuers estages",
+    "translation": "according to the common opinion it is divided into three regions, that is to say into three different dwellings, as one might divide a house into three different storeys",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "fire-sphere",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "the nearness of the fire heats the highest region",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-059",
+   "question": "elements-pure",
+   "text": "D",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Mists of vapours and earthy exhalations thicken and trouble the air near us, and winds clear it and purge it of infection. (That no element is pure he argues in Book VI, coded in the entry on the elements.)",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "361",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f433.item",
+     "read_from": "image",
+     "section": "VII ch. XVII"
+    },
+    {
+     "page": "346",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f418.item",
+     "read_from": "image",
+     "section": "VII ch. XII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "mists, and the winds that sweep them away"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-060",
+   "question": "unnatural-lasting",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised as a rule. He says that the cold of the middle air is accidental and not natural, and does not ask how it can last."
+  },
+  {
+   "id": "1625-air-061",
+   "question": "middle-air-cold",
+   "text": "D",
+   "answer": "truly-cold",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The middle region is really cold, though by accident. Its cold is extreme: it puts out the heat of the vapours that arrive there, and freezes clouds and rain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f379.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "355",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f427.item",
+     "read_from": "image",
+     "section": "VII ch. XV"
+    },
+    {
+     "page": "357",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f429.item",
+     "read_from": "image",
+     "section": "VII ch. XV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "snow and hail are made there"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-062",
+   "question": "middle-region-cold",
+   "text": "D",
+   "answer": "hemmed-by-heat",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The cold is there by antiperistasis. Heat holds the lowest air and the highest, and cold, flying from its stronger contrary, is driven into the middle, where it gathers all its force. So vapours that climb there thicken.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "307",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f379.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "308",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f380.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a weak enemy who shuts himself up in a fortress"
+    },
+    {
+     "kind": "authority",
+     "detail": "the poet du Bartas"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Guillaume de Salluste du Bartas",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "orig": "le froid fuyant le chaud son contraire plus fort qui occupe les deux extremités de l'air est contraint de gagner le milieu où il se serre & bande de toutes ses forces pour sa defense",
+    "translation": "cold, flying from heat, its stronger contrary, which holds the two ends of the air, is forced to make for the middle, where it draws itself together and strains with all its strength for its defence",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "antiperistasis",
+     "answer": "yes",
+     "kind": "instance",
+     "detail": "the cold of the middle air is his first case of the rule",
+     "basis": "page"
+    },
+    {
+     "claim": "1625-air-057",
+     "kind": "premise",
+     "detail": "air is hot by nature, so its cold must come by accident",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-063",
+   "question": "mountains-above-weather",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The clouds, thunder and rain, or most of them, form below the highest summits, such as Olympus, the Caucasus, Athos and the peak of Tenerife. Letters written in ashes on such summits have been found whole long after. He lives near the Pyrenees and has no doubt of it.",
+   "confidence": {
+    "level": "certain",
+    "printed": "ie n'en doute aucunement",
+    "translation": "I have no doubt of it whatever"
+   },
+   "cites": [
+    {
+     "page": "306",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f378.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "letters written in ashes on a summit, found whole long afterwards"
+    },
+    {
+     "kind": "observation",
+     "detail": "from a high peak one sees clouds gather, and lightning, rain and hail fall, below"
+    },
+    {
+     "kind": "authority",
+     "detail": "Plutarch, Aristotle and Pomponius Mela, in the margin"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Plutarch",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    },
+    {
+     "name": "Pomponius Mela",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "orig": "d'ordinaire on void cela par experience qu'estant sur la cime d'vne haute montagne les nuages se condensent au dessoubs, le tonnerre y éclate, les esclairs y brillent, le foudre, la pluye & la gresle fondent sur les valées",
+    "translation": "it is commonly seen by experience, when one is on the summit of a high mountain, that the clouds thicken below, the thunder bursts there, the lightnings flash there, and the thunderbolt, the rain and the hail pour down on the valleys",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-air-064",
+   "question": "elements-weigh-in-place",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Every element but fire weighs in its own place. If water runs out of a vessel the air comes down to fill it, and water rises less readily than it falls. A diver does not feel the water above him, nor a man the full bucket while it is under water, only because the parts of water are so well joined that they hold one another up. He knows that very learned men are on both sides.",
+   "confidence": {
+    "level": "probable",
+    "printed": "il me semble que l'axiome du Philosophe ... ne peut estre infirmé par ces secondes experiences",
+    "translation": "it seems to me that the Philosopher's axiom ... cannot be weakened by these second experiences"
+   },
+   "cites": [
+    {
+     "page": "284",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f356.item",
+     "read_from": "image",
+     "section": "VI ch. VIII"
+    },
+    {
+     "page": "285",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f357.item",
+     "read_from": "image",
+     "section": "VI ch. IX"
+    },
+    {
+     "page": "286",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f358.item",
+     "read_from": "image",
+     "section": "VI ch. IX"
+    },
+    {
+     "page": "287",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f359.item",
+     "read_from": "image",
+     "section": "VI ch. IX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "air comes down as water is poured out, and water comes down where earth is taken away"
+    },
+    {
+     "kind": "authority",
+     "detail": "Aristotle's rule that every element but fire is heavy in its own place"
+    },
+    {
+     "kind": "refutation",
+     "detail": "the diver, and the bucket drawn from a well"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    },
+    {
+     "name": "Themistius",
+     "role": "opposed"
+    },
+    {
+     "name": "Ptolemy",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "l'eau en son lieu naturel est si bien vnie & coniointe en toutes ses parties qu'elles s'entretiennent & soustiennent les vnes les autres",
+    "translation": "water in its natural place is so well united and joined in all its parts that they keep and hold one another up",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "levity",
+     "answer": "some-light",
+     "kind": "premise",
+     "detail": "air and water share in both extremes, and fire alone is light everywhere",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-065",
+   "question": "air-weight",
+   "text": "D",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Air is light only by comparison with water and earth. In its own place it is heavy rather than light, since it comes down to fill whatever is emptied below it. He names no way to measure its weight.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "284",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f356.item",
+     "read_from": "image",
+     "section": "VI ch. VIII"
+    },
+    {
+     "page": "285",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f357.item",
+     "read_from": "image",
+     "section": "VI ch. IX"
+    },
+    {
+     "page": "286",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f358.item",
+     "read_from": "image",
+     "section": "VI ch. IX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "air comes down as water is poured out"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-air-064",
+     "kind": "instance",
+     "detail": "air is one of the elements that weigh in their own places",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-066",
+   "question": "inflated-skin",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up. His experience of the weight of air is the emptying of a vessel of water."
+  },
+  {
+   "id": "1625-air-067",
+   "question": "air-height",
+   "text": "D",
+   "answer": "to-fire",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The air reaches up to the hollow of the elementary fire, 'vast beyond the reach of sight'. He gives no measure.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "305",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f377.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "306",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f378.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "fire-sphere",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "the fire bounds the air above",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-068",
+   "question": "air-regions-change",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He says nothing of their size. He has them exchange their heat and cold with the seasons."
+  },
+  {
+   "id": "1625-air-069",
+   "question": "upper-air-turned",
+   "text": "D",
+   "answer": "heavens",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The heavens drag round with them the fire that touches them and the air next to it, down to the mountains, whose solid mass stands against the motion as strong buildings stand against a storm. This heats the highest air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "306",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f378.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    },
+    {
+     "page": "307",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f379.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "strong buildings in a storm"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "daily-motion",
+     "answer": "first-mobile",
+     "kind": "premise",
+     "detail": "the turning of the heavens is what drags the fire and the air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-070",
+   "question": "air-breathing",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the chapters read on the air."
+  },
+  {
+   "id": "1625-air-071",
+   "question": "air-pestilence",
+   "text": "D",
+   "answer": "air-corrupted",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Breath shut up in the earth, which only free air could cleanse, rots there, and when an earthquake lets it out it infects our air. When soldiers opened a chest long closed in the temple of Apollo at Seleucia, under Marcus Antoninus, an air so corrupt came out that a third of men and beasts were thought to have died of it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "349",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f421.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the chest in the temple of Apollo at Seleucia"
+    }
+   ]
+  },
+  {
+   "id": "1625-air-072",
+   "question": "air-spring",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "No spring of the air is mentioned in the chapters read."
+  },
+  {
+   "id": "1625-air-073",
+   "question": "middle-air-winter",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "In winter things change over. The sun strikes the ground aslant, the cold that had hidden in the bowels of the earth comes back to the surface, and heat, now the weaker, takes its place below or flies up. So the lowest air is cold and the middle air is warmed, by the same antiperistasis.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "308",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f380.item",
+     "read_from": "image",
+     "section": "VII ch. II"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "spring and deep well water is cool in summer and lukewarm in winter"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "antiperistasis",
+     "answer": "yes",
+     "kind": "instance",
+     "detail": "the same rule with the parts exchanged",
+     "basis": "page"
+    }
+   ]
   }
  ]
 }
