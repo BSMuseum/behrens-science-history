@@ -46,7 +46,9 @@ Not proposed: work and energy (no division in any of the four; vis viva and the 
 
 K10plus, VD 19, Jisc Library Hub, the British Library, HathiTrust, Gallica and the Austrian National Library's viewer, and the Internet Archive's download hosts for some items. Google Books refused requests. The first editions of Despretz (1825) and Baumgartner (1824) could not be opened, and the offsets of the four scans are not yet checked on the images.
 
-## Substitute texts for the empty cells (proposed 2026-12-24)
+## Substitute texts for the empty cells (accepted with #190, 2026-12-23)
+
+The order of work is in [`1825-worklist.md`](1825-worklist.md).
 
 Where a region's physics course has no section on a topic, the 1825 entries hold its passing statements. This is the proposal for those cells. The rule applied: the region's most-reprinted qualifying text of any field that treats the topic in a section of its own (R1 clauses 5, 13 and 14(d)), first printed by 1825 (clause 12), with companion volumes counted as one course (clause 11). A cell the physics course does treat is not reopened.
 
@@ -72,4 +74,4 @@ Points behind the choices:
 
 ### Fischer and Mayer: the count has changed
 
-The setup of 2026-12-18 gave each 3 editions and settled the tie for Fischer on prescribed use. Mayer's prefaces show a 5th edition (August 1823) between the 4th (1820) and the 6th (1827), so he has 4. Fischer's 3 are 75% of that, below the 80% that makes a tie, and by clause 5 Mayer would lead the region. Fischer is read in all fifteen entries. Whether to keep him as a recorded exception or to change the text is Bruce's decision; nothing here changes it.
+The setup of 2026-12-18 gave each 3 editions and settled the tie for Fischer on prescribed use. Mayer's prefaces show a 5th edition (August 1823) between the 4th (1820) and the 6th (1827), so he has 4. Fischer's 3 are 75% of that, below the 80% that makes a tie, and by clause 5 Mayer would lead the region. Fischer is read in all fifteen entries. **Decided (Bruce, 2026-12-23): Fischer stays, as a recorded exception to clause 5,** because he is already read throughout the snapshot. Mayer supplies only the cells Fischer leaves empty.
