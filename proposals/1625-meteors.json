@@ -113,6 +113,61 @@
    "drawn_from": [
     "1625-meteors:open"
    ]
+  },
+  {
+   "id": "thunder-first",
+   "theme": "air and water",
+   "status": "persistent",
+   "wording": "In the cloud itself, does the thunder come before the lightning?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the exhalation breaks the cloud with a noise and then takes fire"
+    },
+    {
+     "code": "no",
+     "label": "No: the lightning comes first, or the two together"
+    }
+   ],
+   "drawn_from": [
+    "1625-meteors:open"
+   ],
+   "parent": "thunder-cause"
+  },
+  {
+   "id": "lightning-spares",
+   "theme": "air and water",
+   "status": "persistent",
+   "wording": "Why can lightning break bones or melt a sword and leave the skin or the scabbard whole?",
+   "answers": [
+    {
+     "code": "strikes-resistance",
+     "label": "Its fire is so fine that it passes through what yields and spends its force on what resists"
+    }
+   ],
+   "drawn_from": [
+    "1625-meteors:open"
+   ],
+   "parent": "lightning"
+  },
+  {
+   "id": "freezing-cause",
+   "theme": "air and water",
+   "status": "persistent",
+   "wording": "What makes water freeze?",
+   "answers": [
+    {
+     "code": "cold-alone",
+     "label": "Cold alone"
+    },
+    {
+     "code": "cold-and-exhalations",
+     "label": "Cold, with earthy exhalations mixed in the water; quite pure water would never freeze"
+    }
+   ],
+   "drawn_from": [
+    "1625-meteors:open"
+   ]
   }
  ],
  "answers": {
@@ -222,8 +277,19 @@
   ],
   "honey-manna": [
    "1625-meteors:open"
+  ],
+  "echo-cause": [
+   "1625-meteors:open"
+  ],
+  "moon-spots": [
+   "1625-meteors:open"
   ]
  },
- "texts_notes": "magirus-physiologia-1624: SLUB image = page + 4 at pp. 289-398; page numbers misprinted at 293 (299), 322 (312) and 325 (315). conimbricenses-coelo-1618: Meteorologica canvas = (odd column + 617) / 2, checked at cols. 9-10, 17-20, 27-32, 37-38, 47-48, 51-52, 59-60 and 67-68. scheibler-compendiosa-1628: /page/n = page - 1 at pp. 43-46 and page + 1 at pp. 72-75.",
- "notes": "Entry in progress: Dupleix still to be read. The antiperistasis, air-regions, heavens-change, stars-sublunar, influence-mode and light-time items in rests_on are placeholders for claims in open pull requests (#210, #212, #213, #216, #217)."
+ "texts_notes": "magirus-physiologia-1624: SLUB image = page + 4 at pp. 289-398; page numbers misprinted at 293 (299), 322 (312) and 325 (315). conimbricenses-coelo-1618: Meteorologica canvas = (odd column + 617) / 2, checked at cols. 9-10, 17-20, 27-32, 37-38, 47-48, 51-52, 59-60 and 67-68. scheibler-compendiosa-1628: /page/n = page - 1 at pp. 43-46 and page + 1 at pp. 72-75. dupleix-physique-1626: PDF page = page + 74, read from the running heads at every page of pp. 279-375 (p. 344 is an unnumbered plate). Gallica view = page + 72, inferred.",
+ "home": "Topic row: 'Meteors, comets and the Milky Way', Read the entry; add one to the count in the status line.",
+ "page_title": "Meteors, Comets and the Milky Way c. 1625",
+ "snapshot": "1625 meteors: first cut. Sections as read: D VII chs. I, III-X, XII and XIV-XVII, pp. 301-304, 309-336, 339-346 and 351-362; M IV.1-6 and 9; Co Meteorologica tract. I-VII, cols. 1-76; Sc IV.15-18, pp. 43-46, and VII.10, pp. 74-75.",
+ "texts": [],
+ "cites": "D(page) for Dupleix 1626: Gallica view = page + 72.",
+ "notes": "(1) 1625-system-062 (#211) has Dupleix not taking up moon-spots. He does, in VII ch. VIII, pp. 329-330 (dense-and-rare, after Averroes): coded here as 1625-meteors, moon-spots. The merge pass should drop 1625-system-062 or turn it into this claim, and correct that entry's page if it says he is silent. (2) echo-cause is coded here because 1625 has no topic on sound and the plan gives Dupleix's chapter to meteors. (3) Placeholders in rests_on (antiperistasis, middle-region-cold, heavens-change, daily-motion, fixed-stars, moon-light, colours-apparent, coldest-element, spontaneous-generation, sympathy-real) are for claims in open pull requests."
 }
