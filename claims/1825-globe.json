@@ -23,7 +23,7 @@
   "coverage": "Widened 2026-12-24 (docs/1825-worklist.md): d'Aubuisson replaces Despretz and Mayer's companion volume replaces Fischer as the regional texts; Bakewell stands beside Playfair, who keeps the figure of the earth, the tides and the springs and what he says on fluidity and change. Despretz and Fischer stay as supplementary with the claims that say something. The parts read are under each text; they were found from the contents and index and by searching the machine-read text, and the pages marked 'image' were read on the page images. Not read: d'Aubuisson's descriptions of the several rocks and most of vol. 2, his chapters on mountain chains and structure, his section on earthquakes before p. 203; Mayer's pages on rivers and lakes; Bakewell's chapters on single rocks, coal, veins and English geology. The origin of metal veins, which all three treat, was left to the earth entry. EARLIER READING. Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27), which has no section on the earth as a globe and sends it to physical earth-description (Introduction §7): vol. 1 (MDZ bsb10707521, canvas = page + 40) Einl. 7-8 (p. 3), XIV.4 (p. 108, flattened figure), XIV.12 (pp. 116-118, pendulum, Maskelyne), XXI.3 (p. 224, sea water), XXII.3 (p. 247, groundwater and springs), XXVI.1 (pp. 287-288, tides sent to physical geography), XXIX (p. 329); vol. 2 (bsb10707522) searched, with its index. Found by searching both volumes' MDZ text for Erde, Erdkugel, Erdkörper, Erdbeschreibung, abgeplattet, Pendel, Ebbe, Fluth, Quellen, Grundwasser, Meer, Salz, Vulkan, Erdbeben, Gebirge, Versteinerung, Geologie and Bergwerk; read in the OCR. Playfair, Outlines of Natural Philosophy, vol. 1, 3rd ed. (Edinburgh 1819; IA outlinesofnatura01playrich, /page/n = page + 13), Pneumatics §§431-434 (pp. 318-321, springs and rivers); vol. 2, 2nd ed. (1816; IA outlinesofnatura02playrich, /page/n = page + 13), Astronomy Part I sect. 3, Figure of the Earth (pp. 39-58), Physical Astronomy sect. 6, Figure of the Earth §§299-310 (pp. 296-307), and sect. 8, the Tides §§327-340 (pp. 326-335). Both volumes searched for volcano, earthquake, strata, fossil, mineral, salt, deluge, interior, igneous and aqueous. Read in the OCR. Despretz, Traité élémentaire de physique (Paris 1825; ONB 109B27EC, canvas = page + 16), which has no section on the globe: the earth's inner heat after the temperatures of climates (§§571-572, pp. 700-703), and the figure of the earth from the gravity pages (§29, p. 28, read for the gravity entry); found from the contents (p. 761) and the library's text search (volcans, marées, flux, aplatissement, aplatie); read in the OCR. Baumgartner, Die Naturlehre, Part III (Vienna 1824; ONB 103BA432, canvas = page + 22): the figure of the earth in the physical astronomy (§§96-98, pp. 49-50) and Section II, physical geography (§§133-274), found from the contents (pp. VIII-XII): size and density (§§134-137, p. 79), the solid land and its rocks (§§142-147, pp. 82-83), volcanoes and earthquakes (§§157-162, pp. 90, 92), veins and organic remains (§§166-170, pp. 94-96), springs (§§207-211, pp. 139-140, read for the water entry), the salt of the sea and the tides (§§255-259, pp. 161-163) and the changes of the earth (§§265-271, pp. 166-170); read in the OCR. Pp. 162 and 170, which did not load at first, were read in a follow-up on Dec 23; §§272-274 were not read.",
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.6 (d'Aubuisson, Mayer and Bakewell coded with the widening; the others in the dependency pass of the same date)"
+   "by": "Claude Opus 5.6 (d'Aubuisson, Mayer and Bakewell coded with the widening; the others in the dependency pass of the same date; links between the eight widened topics added in the merge pass of 2026-12-24)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -2943,6 +2943,14 @@
      "read_from": "ocr",
      "section": "§114"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1825-world-121",
+     "kind": "premise",
+     "detail": "high water comes after the moon's passage because the earth turns from west to east while the water lags (§114)",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -3887,6 +3895,12 @@
      "claim": "1825-globe-101",
      "kind": "premise",
      "detail": "the sea stood where there is now land, and the animals lived where their bones lie (§§85-86)",
+     "basis": "page"
+    },
+    {
+     "claim": "1825-world-154",
+     "kind": "premise",
+     "detail": "the slow decrease of the obliquity is not enough to have made the north warm, so he passes to a new axis (§86)",
      "basis": "page"
     }
    ]
