@@ -1,6 +1,165 @@
 {
  "questions": [
   {
+   "id": "life-prolonged",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Could a living thing be kept alive without end if food made good what it loses?",
+   "parent": "life-heat-moisture",
+   "names": [
+    "la: humidum radicale",
+    "la: humidum primigenium"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: what food puts back is worse than what was lost"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:common"
+   ]
+  },
+  {
+   "id": "life-ages",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Into how many ages is a man's life divided?",
+   "names": [
+    "la: aetatum discrimina"
+   ],
+   "answers": [
+    {
+     "code": "three",
+     "label": "Three, childhood, youth and old age, with lesser ages inside them"
+    },
+    {
+     "code": "seven",
+     "label": "Seven (Solon, Hippocrates)"
+    },
+    {
+     "code": "four",
+     "label": "Four, like the seasons (Pythagoras)"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:common"
+   ]
+  },
+  {
+   "id": "growth-power-lost",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "When a living thing stops growing, has it lost the power to grow?",
+   "parent": "vegetative-offices",
+   "names": [
+    "la: vis auctrix"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: the power remains, idle or weaker"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:common"
+   ]
+  },
+  {
+   "id": "generation-nutrition-one",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the power by which a living thing begets its like the same as the power by which it feeds itself?",
+   "parent": "vegetative-offices",
+   "names": [
+    "la: potentia generans, potentia nutriens"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: one power with different works"
+    },
+    {
+     "code": "no",
+     "label": "No: two powers really distinct"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:dispute"
+   ]
+  },
+  {
+   "id": "seed-ensouled",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is the soul of the offspring already in the seed?",
+   "names": [
+    "la: semen"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: the seed contains it"
+    },
+    {
+     "code": "in-potency",
+     "label": "No: the seed is alive only in potency"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:dispute"
+   ]
+  },
+  {
+   "id": "nutrition-unbroken",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is a living thing nourished without a pause as long as it lives?",
+   "parent": "vegetative-offices",
+   "names": [],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: even beasts that hide all winter feed on stored juices"
+    },
+    {
+     "code": "no",
+     "label": "No: the nourishing power sometimes rests (Averroes)"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:open"
+   ]
+  },
+  {
+   "id": "longer-lived-sex",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Which lives longer, the male or the female?",
+   "names": [],
+   "answers": [
+    {
+     "code": "male",
+     "label": "The male, because he has more heat"
+    },
+    {
+     "code": "female",
+     "label": "The female"
+    }
+   ],
+   "drawn_from": [
+    "1625-soul:open"
+   ]
+  },
+  {
    "id": "embryo-souls",
    "theme": "life",
    "status": "persistent",
@@ -239,12 +398,17 @@
     "code": "four-with-vital",
     "label": "Four: these three and a vital soul seated in the heart's heat (the physicians, after Plato)"
    }
+  ],
+  "life-definition": [
+   {
+    "code": "soul-abiding",
+    "label": "The abiding of the soul in the body with its heat (Aristotle, On respiration)"
+   }
   ]
  },
  "drawn_from": {
   "soul-kinds": [
-   "1625-soul:common",
-   "1625-soul:dispute"
+   "1625-soul:common"
   ],
   "organic-body": [
    "1625-soul:common"
@@ -268,7 +432,7 @@
    "1625-soul:common"
   ],
   "soul-number-man": [
-   "1625-soul:dispute"
+   "1625-soul:common"
   ],
   "forms-plurality": [
    "1625-soul:dispute"
@@ -280,7 +444,7 @@
    "1625-soul:dispute"
   ],
   "beast-soul-perishes": [
-   "1625-soul:dispute"
+   "1625-soul:common"
   ],
   "soul-immortal": [
    "1625-soul:dispute"
@@ -292,10 +456,10 @@
    "1625-soul:dispute"
   ],
   "soul-temperament": [
-   "1625-soul:dispute"
+   "1625-soul:common"
   ],
   "entelechy-meaning": [
-   "1625-soul:dispute"
+   "1625-soul:common"
   ],
   "powers-from-essence": [
    "1625-soul:dispute"
@@ -304,10 +468,11 @@
    "1625-soul:dispute"
   ],
   "rational-soul-when": [
+   "1625-soul:dispute",
    "1625-soul:open"
   ],
   "blood-alive": [
-   "1625-soul:open"
+   "1625-soul:dispute"
   ],
   "living-nobler": [
    "1625-soul:open"
@@ -315,18 +480,39 @@
   "automata-alive": [
    "1625-soul:open"
   ],
+  "generation-chief": [
+   "1625-soul:common"
+  ],
+  "vital-heat": [
+   "1625-soul:open"
+  ],
   "soul-in-physics": [
    "1625-soul:place"
   ],
   "explanation-standard": [
    "1625-soul:why"
+  ],
+  "longest-complexion": [
+   "1625-soul:common"
+  ],
+  "soul-separable": [
+   "1625-soul:common"
+  ],
+  "spontaneous-generation": [
+   "1625-soul:common"
+  ],
+  "life-definition": [
+   "1625-soul:dispute"
+  ],
+  "growth-all-parts": [
+   "1625-soul:open"
   ]
  },
  "texts": [],
- "texts_notes": "dupleix-physique-1626: PDF page = printed page + 74 holds on every page from 389 to 431. Slips in the print: p. 401 margin has 'Plut li. 17' for the organs of plants, perhaps Pliny's Natural History; p. 410 numbers its second section XVI for XV; p. 419 margin sends the reader to Book 3 ch. 2 for the ways of being in a place, which is Book IV ch. II, p. 161; p. 425 has 'divisible' where the sense needs 'indivisible'.",
- "snapshot": "1625 soul: in progress; Dupleix read (Book VIII chs. I-IX), the other three texts to read.",
- "home": "No change until the entry page is written.",
+ "texts_notes": "dupleix-physique-1626: PDF page = printed page + 74 holds on every page from 389 to 431. Slips in the print: p. 401 margin has 'Plut li. 17' for the organs of plants, perhaps Pliny's Natural History; p. 410 numbers its second section XVI for XV; p. 419 margin sends the reader to Book 3 ch. 2 for the ways of being in a place, which is Book IV ch. II, p. 161; p. 425 has 'divisible' where the sense needs 'indivisible'. magirus-physiologia-1624: SLUB image = page + 4 at pp. 548-636 (p. 596 is misprinted 569, p. 627 617, p. 635 653). conimbricenses-anima-1629: canvas = (odd column + 21) / 2 at cols. 57-178, read from the running heads. conimbricenses-coelo-1618, Parva naturalia: canvas = (odd column + 781) / 2 at cols. 69-101. scheibler-compendiosa-1628: /page/n = page - 1 at pp. 33-34; the second pp. 47 and 48 are /page/n48 and n49.",
+ "snapshot": "1625 soul: written. Sections as read: D Bk VIII ch. I-IX, pp. 389-432 (p. 432 not seen); M VI.1-5, pp. 554-633; Co De anima II cc. 1, 3 and 4, cols. 57-174, with the Parva naturalia, cols. 69-101; Sc IV.25-26, pp. 47 bis-48 bis, and III.23, pp. 33-34.",
+ "home": "Topic row: 'Life, the soul in general and the vegetative powers', Read the entry; add one to the count in the status line.",
  "page_title": "Life and the Soul c. 1625",
- "cites": "none new: Dupleix's DX helper is in tools/cites-place-1625.py",
- "notes": "growth-all-parts on 1625-soul's embryo-part-of-mother claim is a placeholder for 1625-generation-074 (#215). In the other direction, 1625-generation-075's placeholder for life-heat-moisture = yes can point to 1625-soul-007. For later topics, from the pages read here. Human body: kinds of spirits and what they are (p. 398); humours, nails and hair not true parts (p. 420); heart and brain compared (pp. 422-425); why children eat more, and old age (p. 428); the liver as the seat of nourishment (p. 430). Plants: their organs (p. 401), cuttings and grafts (p. 416). Senses: no feeling in the bones (p. 420). Animals and the rational soul: beasts can never understand (p. 412); the heart as the source of anger and desire (p. 425)."
+ "cites": "A(col) for Coimbra De anima and P(col) for the Parva naturalia: see texts_notes.",
+ "notes": "(1) The placeholders 1625-matter-form-046 (soul-separable) and 1625-motion-047 (life-definition), both Coimbra, are replaced here by claims of this entry. (2) 1625-matter-form-047 has Scheibler as not taking up soul-origin in the physics chapters; in his metaphysics (III.23, p. 34) he does, and it is coded here. (3) stars-lifespan is a question of the open 1625-astrology branch (#212), so no claim is made on it here. 1625-astrology-046 codes the page of Magirus used here (616). 1625-astrology-047 has Coimbra only reporting the influence of Saturn, but the commentary on the length of life (cols. 98-99) holds in its own voice that the stars at birth and over the region bear on it: a claim to add in the dependency pass. (4) 1625-generation-064 left growth-all-parts for Magirus to this entry. (5) vital-heat: Magirus leans to a heat that is not fire at p. 587, but holds one kind of heat in III (1625-elements-102). (6) Magirus VI.4-5 and the Coimbra Parva naturalia share many sentences almost word for word; see the entry. (8) Dupleix: growth-all-parts on 1625-soul's embryo-part-of-mother claim is a placeholder for 1625-generation-074 (#215). In the other direction, 1625-generation-075's placeholder for life-heat-moisture = yes can point to 1625-soul-007. For later topics, from the pages read here. Human body: kinds of spirits and what they are (p. 398); humours, nails and hair not true parts (p. 420); heart and brain compared (pp. 422-425); why children eat more, and old age (p. 428); the liver as the seat of nourishment (p. 430). Plants: their organs (p. 401), cuttings and grafts (p. 416). Senses: no feeling in the bones (p. 420). Animals and the rational soul: beasts can never understand (p. 412); the heart as the source of anger and desire (p. 425). (7) forms-plurality for Coimbra is asserted at col. 121 and argued in De generatione I c. 4 q. 21, not read."
 }
