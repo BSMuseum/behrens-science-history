@@ -13,7 +13,7 @@
   "encoded": {
    "date": "2026-12-24",
    "by": "Claude Opus 5.6",
-   "from": "new reading; DRAFT, Dupleix still to be read"
+   "from": "new reading, with the entry; DRAFT, Dupleix's chapter on mixture (VI ch. XII) still to be read"
   },
   "verification": {
    "status": "unverified",
@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "DRAFT: three of the four texts. Magirus III.9-12 (Frankfurt 1624), pp. 254-284, all from the page images. Scheibler IV.3 and 14 (Oxford 1628), pp. 38-39 and 43-44, from the images. Coimbra De generatione (Mainz 1600), selected questions on I c. 4, 5, 9 and 10 and II c. 7, 8, 10 and 11, in the Munich machine-read text, with pp. 129, 130, 134, 264, 334, 351, 358, 363, 460 and 511 from the images. Not read: the Coimbra questions on the human soul, seed and conception, the humours and the ages, and Meteorologica IV. Dupleix III.12-14 and VI.10, 12 not yet read. Every quotation is from an image; abbreviations are expanded and long s is written s.",
+  "coverage": "DRAFT: Dupleix on mixture (VI ch. XII, pp. 292-300) is not yet read, and his cells that depend on it are not_found. Magirus III.9-12 (Frankfurt 1624), pp. 254-284, all from the page images. Scheibler IV.3 and 14 (Oxford 1628), pp. 38-39 and 43-44, from the images. Coimbra De generatione (Mainz 1600), selected questions on I c. 4, 5, 9 and 10 and II c. 7, 8, 10 and 11, in the Munich machine-read text, with pp. 129, 130, 134, 264, 334, 351, 358, 363, 460 and 511 from the images. Not read: the Coimbra questions on the human soul, seed and conception, the humours and the ages, and Meteorologica IV. Dupleix III.12-14, pp. 141-152, every page from the images; p. 380 is cited from the entry on causes. His VI.10, pp. 287-290, on the change of the elements, was read for and is coded in the entry on the elements. The making of chyle and blood and the four humours (pp. 148-150) are left to the entry on the human body. Every quotation is from an image; abbreviations are expanded and long s is written s.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -33,6 +33,10 @@
   }
  },
  "texts": {
+  "D": {
+   "text": "dupleix-physique-1626",
+   "parts": "Book III chs. XII-XIV, pp. 141-152 (PDF page = page + 74; Gallica view = page + 72, inferred). Book VI ch. XII, pp. 292-300, not yet read; ch. X, pp. 287-290, is in the entry on the elements"
+  },
   "M": {
    "text": "magirus-physiologia-1624",
    "parts": "III.9-12, pp. 254-284"
@@ -47,6 +51,24 @@
   }
  },
  "placement": [
+  {
+   "text": "D",
+   "where": "Generation and growth among the kinds of motion, at the end of Book III. Mixture is left for Book VI, after the elements.",
+   "cites": [
+    {
+     "page": "141",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f213.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    },
+    {
+     "page": "144",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f216.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    }
+   ]
+  },
   {
    "text": "M",
    "where": "At the end of Book III, on the elements: action and contact, mixture, temperament, then simple generation and rotting, just before the imperfectly mixed bodies.",
@@ -849,7 +871,7 @@
    "text": "Co",
    "answer": "yes",
    "stance": "holds",
-   "part": "dispute",
+   "part": "open",
    "statement": "In every mixed body all four elements are present by their qualities. That does not mean that all four came together to make it: three often do, and sometimes the matter of a single element is enough.",
    "confidence": {
     "level": "asserted"
@@ -897,7 +919,7 @@
    "question": "mixt-all-elements",
    "text": "M",
    "stance": "not_taken_up",
-   "part": "dispute",
+   "part": "open",
    "statement": "Not asked in the chapters read. Mixed bodies are perfect or imperfect by how firmly the elements have joined."
   },
   {
@@ -905,7 +927,7 @@
    "question": "mixt-all-elements",
    "text": "Sc",
    "stance": "not_taken_up",
-   "part": "dispute",
+   "part": "open",
    "statement": "Not asked. Imperfectly mixed bodies are those in which fire, air or water rules."
   },
   {
@@ -1112,7 +1134,7 @@
    "text": "M",
    "answer": "four-tempered",
    "stance": "holds",
-   "part": "dispute",
+   "part": "common",
    "statement": "The qualities agree in one, which Avicenna calls the temperament, but this is no fifth or wholly new quality. Fernel was wrong to think that the others are abolished; they are only weakened.",
    "confidence": {
     "level": "asserted"
@@ -1150,7 +1172,7 @@
    "text": "Co",
    "answer": "four-tempered",
    "stance": "holds",
-   "part": "dispute",
+   "part": "common",
    "statement": "Temperament is a quality and not a relation, and it is the four first qualities themselves brought to a certain temper. One simple quality could not heat and cool, dry and moisten; and a living thing would have no contraries in it to make it ill and old.",
    "confidence": {
     "level": "asserted"
@@ -1207,7 +1229,7 @@
    "text": "Co",
    "answer": "fifth-quality",
    "stance": "rejects",
-   "part": "dispute",
+   "part": "common",
    "statement": "Avicenna makes temperament a fifth, simple quality, which he calls complexion, born of the action of the four and different from them.",
    "confidence": {
     "level": "asserted"
@@ -1239,7 +1261,7 @@
    "question": "temperament-quality",
    "text": "Sc",
    "stance": "not_taken_up",
-   "part": "dispute",
+   "part": "common",
    "statement": "Not asked."
   },
   {
@@ -1789,7 +1811,7 @@
    "text": "M",
    "answer": "outside-heat",
    "stance": "holds",
-   "part": "dispute",
+   "part": "open",
    "statement": "Rotting is the corruption of a moist body's own natural heat by a foreign heat, that of what surrounds it. The outer heat opens the body and draws out the inner; the moist then parts from the dry and runs off, and in the end dung and earth are left. The foreign heat may be in the body itself, as vapours are. The nature of rotting, he says, is a matter of 'very grave controversies' in his time.",
    "confidence": {
     "level": "asserted"
@@ -1859,7 +1881,7 @@
    "question": "putrefaction-cause",
    "text": "Co",
    "stance": "not_taken_up",
-   "part": "dispute",
+   "part": "open",
    "statement": "Not taken up as a question in the commentary on De generatione; it belongs to Meteorologica IV, not checked."
   },
   {
@@ -1867,7 +1889,7 @@
    "question": "putrefaction-cause",
    "text": "Sc",
    "stance": "not_taken_up",
-   "part": "dispute",
+   "part": "open",
    "statement": "Not taken up in the chapters read."
   },
   {
@@ -2250,6 +2272,611 @@
      "section": "IV De Physica, ch. 14"
     }
    ]
+  },
+  {
+   "id": "1625-generation-071",
+   "question": "generation-corruption",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The ordinary course set in all nature is that nothing perishes without something else being born, and nothing is born without something else perishing. The exceptions are only seeming. We think it beneath us to count the seed that perishes when a child is born, or the carrion that comes of a dead man. With rain, dew and frost we do not know the cause: they are made of vapours, which perish as they form, and when they vanish they turn back into air or water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "141",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f213.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    },
+    {
+     "page": "142",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f214.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    },
+    {
+     "page": "143",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f215.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est impossible qu'vne chose se corrompe & meure, qu'vne autre ne s'engendre & renaisse : ny au contraire qu'vne chose s'engendre & naisse qu'vne autre ne se corrompe & meure",
+    "translation": "it is impossible for one thing to be corrupted and die without another being engendered and reborn, or on the other hand for one thing to be engendered and born without another being corrupted and dying",
+    "from_image": true
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "all things in the world can perish, and so can be kept in being only by a continual succession of one from another"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-072",
+   "question": "generation-vs-alteration",
+   "text": "D",
+   "answer": "new-substantial-form",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Generation and corruption concern the whole being of a thing, the one to set it up and the other to destroy it, and they happen in an instant. The other motions take time and touch only accidents: growth the quantity, alteration some quality, transport the place. The birth of a man, an animal or a plant is generation simply. When a vicious man becomes virtuous or a cold body is heated, that is generation only 'in some respect', or rather the change of one accident into another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f215.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    },
+    {
+     "page": "144",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f216.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-motion-006",
+     "kind": "premise",
+     "detail": "generation and corruption happen in an instant, the other motions in time, 'as I have said before'",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-073",
+   "question": "alteration-nature",
+   "text": "D",
+   "answer": "new-quality",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Alteration is the change of some quality, as when a cold body is heated: one accident is changed into another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f215.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    },
+    {
+     "page": "144",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f216.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-074",
+   "question": "growth-all-parts",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "True growth is of all the parts of the body together, not of some after others or without the others. The like parts, such as flesh, bone and sinew, are fed, and so the unlike parts, such as an arm, grow too. In this growth differs from swelling, fat and fleshiness, for the bones, sinews and veins of fat people do not grow. A member that does not grow has a disease, atrophy. The food enters by the pores, once three concoctions have made it a subtle liquor. It does not force its way through the parts of the body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "145",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f217.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    },
+    {
+     "page": "146",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f218.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    },
+    {
+     "page": "151",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f223.item",
+     "read_from": "image",
+     "section": "III ch. XIV"
+    },
+    {
+     "page": "152",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f224.item",
+     "read_from": "image",
+     "section": "III ch. XIV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "bones, sinews and veins do not grow in people who are swollen or fat"
+    },
+    {
+     "kind": "observation",
+     "detail": "if food passed through the parts of the body by penetration, we should feel it as pain, as when we are pierced"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-075",
+   "question": "growth-ends",
+   "text": "D",
+   "answer": "surplus-food",
+   "stance": "holds",
+   "part": "open",
+   "statement": "While a living body is young its natural heat boils in it. It has a great appetite and takes more food than it needs to keep up its radical moisture, and the surplus makes the like parts grow. Once it has reached its proper size, food serves only to keep the moisture up. More than that makes it stout and fat but not tall. In the last years food cannot make good what is lost, and the body wastes until death puts out the heat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "146",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f218.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    },
+    {
+     "page": "147",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f219.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il a vn grand appetit & prend plus d'aliment & nourriture qu'il ne luy en faut pour la conseruation de l'humide radical, & le surplus sert d'accroissement à toutes les parties homogenées du corps",
+    "translation": "it has a great appetite and takes more food and nourishment than it needs for keeping up the radical moisture, and the surplus serves for the growth of all the like parts of the body",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "life-heat-moisture",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "natural heat lives on the radical moisture as a lamp on its oil, 'therefore' the young body takes more than its upkeep needs",
+     "basis": "page"
+    },
+    {
+     "claim": "1625-generation-076",
+     "kind": "premise",
+     "detail": "food stops making it grow once it has its set natural size",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-076",
+   "question": "size-limits",
+   "text": "D",
+   "answer": "living-only",
+   "stance": "leans",
+   "part": "open",
+   "statement": "All things that grow have a set and determined size, or they would grow to infinity. He says this of growing things and does not speak of others here.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f219.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "otherwise they would grow to infinity"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-077",
+   "question": "growth-by-addition",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Growth comes about by the coming and joining of some matter from outside, which is nothing else than the food by which the body is fed and made larger.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "151",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f223.item",
+     "read_from": "image",
+     "section": "III ch. XIV"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-078",
+   "question": "growth-same-thing",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "What grows is the same thing afterwards as it was before, while what is generated is not. So when one drop of water becomes ten of air, or ten of air one of water, that is not growth or shrinking but generation and corruption. What grows is the matter of the body. What makes it grow is its form, the vegetative soul in a tree.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "151",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f223.item",
+     "read_from": "image",
+     "section": "III ch. XIV"
+    },
+    {
+     "page": "152",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f224.item",
+     "read_from": "image",
+     "section": "III ch. XIV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ce qui croist est la mesme chose apres l'accroissement qu'elle estoit auant iceluy. Ainsi l'homme demeure tousiours homme, & l'arbre arbre apres son accroissement.",
+    "translation": "what grows is the same thing after its growth as it was before it. So man always remains man, and a tree a tree, after its growth.",
+    "from_image": true
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-generation-072",
+     "kind": "premise",
+     "detail": "in generation the thing is not the same as it was before",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-079",
+   "question": "concoction-cause",
+   "text": "D",
+   "answer": "own-heat",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Concoction, according to the physicians, is a change of substance into a better state of nature, made by means of the natural heat. It changes not only the qualities but the substance itself of the thing. Food must be cooked so three times, in three places, before it becomes the substance of an animal. Plants turn their juice into themselves with less ado.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f219.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    },
+    {
+     "page": "148",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f220.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean Fernel",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-080",
+   "question": "corpse-same",
+   "text": "D",
+   "answer": "new-form",
+   "stance": "leans",
+   "part": "open",
+   "statement": "When a man dies, his corruption is followed by the generation of a carrion. People do not trouble to say so because such things are vile in their mouths. He does not say whether the flesh and bones are the same.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f214.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-081",
+   "question": "stars-sublunar",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The sun and the other stars draw up the vapours from which rain, dew and frost are generated. In his chapter on monsters he adds that the aspects of the stars can cause disease, famine, floods and monstrous births.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f215.item",
+     "read_from": "image",
+     "section": "III ch. XII"
+    },
+    {
+     "page": "380",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f452.item",
+     "read_from": "image",
+     "section": "VII ch. XXI"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-082",
+   "question": "explanation-standard",
+   "text": "D",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Explains generation by the being of the thing, and growth by the natural heat, the radical moisture and the soul, which is the form of the living body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "146",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f218.item",
+     "read_from": "image",
+     "section": "III ch. XIII"
+    },
+    {
+     "page": "152",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f224.item",
+     "read_from": "image",
+     "section": "III ch. XIV"
+    }
+   ]
+  },
+  {
+   "id": "1625-generation-083",
+   "question": "mixture-nature",
+   "text": "D",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-084",
+   "question": "temperament-origin",
+   "text": "D",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-085",
+   "question": "reaction",
+   "text": "D",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-086",
+   "question": "like-on-like",
+   "text": "D",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-087",
+   "question": "spontaneous-generation",
+   "text": "D",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-088",
+   "question": "elements-in-mixt",
+   "text": "D",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-089",
+   "question": "mixt-all-elements",
+   "text": "D",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-090",
+   "question": "water-in-wine",
+   "text": "D",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-091",
+   "question": "temperament-quality",
+   "text": "D",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-092",
+   "question": "temperament-weight",
+   "text": "D",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-093",
+   "question": "resolution-first-matter",
+   "text": "D",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-094",
+   "question": "combustion",
+   "text": "D",
+   "stance": "not_found",
+   "part": "dispute",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-095",
+   "question": "putrefaction-cause",
+   "text": "D",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
+  },
+  {
+   "id": "1625-generation-096",
+   "question": "same-individual-returns",
+   "text": "D",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Not yet read: his chapter on whether the elements' forms remain in mixed bodies (VI ch. XII, pp. 292-300) is still to come. The chapters on generation and growth do not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": []
   }
  ]
 }
