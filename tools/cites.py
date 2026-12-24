@@ -185,22 +185,22 @@ def GT(page, rf="unknown", section=None):  # Goudin t. 2, Bologna 1686
 # + 26 and + 42, one leaf late throughout. Pages outside the checked ranges raise rather than guess.
 
 # Pourchot, Institutiones philosophicae, 4th ed., Lyon 1733 (IA b30408064): /page/n = page + 25 throughout (ranges
-# gathered from the first eleven 1725 entries, merge pass of 2026-12-23).
-POURCHOT = [(87, 154, 25), (208, 310, 25), (313, 322, 25), (341, 372, 25), (421, 424, 25), (450, 450, 25), (771, 773, 25)]
+# gathered from the 1725 entries, merge passes of 2026-12-23 and 2026-12-24).
+POURCHOT = [(87, 186, 25), (208, 334, 25), (338, 372, 25), (393, 489, 25), (497, 501, 25), (771, 773, 25)]
 def PO(page, rf="unknown", section=None):
     n = _ranged("PO", _first(page), POURCHOT)
     return _cite(page, f"{IA}b30408064/page/n{n}/mode/1up", rf, section)
 
 # Rohault, System of Natural Philosophy, trans. John Clarke, with Samuel Clarke's notes, London 1723, vol. 1
-# (IA b30535529_0001): /page/n = page + 41 (pp. 19-118, 196-232).
-ROHAULT_CLARKE1 = [(19, 118, 41), (196, 232, 41)]
+# (IA b30535529_0001): /page/n = page + 41 (pp. 17-131, 151-168, 183-285).
+ROHAULT_CLARKE1 = [(17, 131, 41), (151, 168, 41), (183, 285, 41)]
 def RC(page, rf="unknown", section=None):
     n = _ranged("RC", _first(page), ROHAULT_CLARKE1)
     return _cite(page, f"{IA}b30535529_0001/page/n{n}/mode/1up", rf, section)
 
-# The same, vol. 2, Parts II-IV (IA rohaultssystemn02clargoog): /page/n = page + 5 (pp. 3-17, 40-113). R2 is the
+# The same, vol. 2, Parts II-IV (IA rohaultssystemn02clargoog): /page/n = page + 5 (pp. 3-17, 23, 40-242, 248-292). R2 is the
 # same helper under the name some 1725 entries used.
-ROHAULT_CLARKE2 = [(3, 17, 5), (40, 113, 5)]
+ROHAULT_CLARKE2 = [(3, 17, 5), (23, 23, 5), (40, 242, 5), (248, 292, 5)]
 def RC2(page, rf="unknown", section=None):
     n = _ranged("RC2", _first(page), ROHAULT_CLARKE2)
     return _cite(page, f"{IA}rohaultssystemn02clargoog/page/n{n}/mode/1up", rf, section, vol="2")
@@ -231,12 +231,18 @@ def WT(page, rf="unknown", section=None):
                  "wolff-teleologie-1724")
 
 # Aler, Philosophia tripartita, vol. 2, Physica, Cologne 1715 (MDZ bsb10008320): canvas = page + 12, the same at
-# every page checked from p. 16 to p. 864.
-ALER_PHYSICA = [(16, 864, 12)]
+# every page checked from p. 16 to p. 886.
+ALER_PHYSICA = [(16, 886, 12)]
 def AL(page, rf="unknown", section=None):
     return _cite(page, f"{MDZ}bsb10008320?page={_ranged('AL', _first(page), ALER_PHYSICA)}", rf, section)
 
-# Aler, vol. 3, De anima, Cologne 1724 (MDZ bsb10008321): canvas = page + 14 (pp. 143-145).
-ALER_ANIMA = [(143, 145, 14)]
+# Aler, vol. 3, De anima, Cologne 1724 (MDZ bsb10008321): canvas = page + 14 (pp. 6-256).
+ALER_ANIMA = [(6, 256, 14)]
 def AA(page, rf="unknown", section=None):
     return _cite(page, f"{MDZ}bsb10008321?page={_ranged('AA', _first(page), ALER_ANIMA)}", rf, section)
+
+# Wolff, Vernuenfftige Gedancken von dem Gebrauche der Theile (Physiologie), Frankfurt and Leipzig 1725 (MDZ
+# bsb10044803): canvas = page + 40 (part I, pp. 1-16), + 42 (pp. 292-746, parts I and II). The step between was not located.
+WOLFF_PHYSIOLOGIE = [(1, 16, 40), (292, 746, 42)]
+def WG(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10044803?page={_ranged('WG', _first(page), WOLFF_PHYSIOLOGIE)}", rf, section)
