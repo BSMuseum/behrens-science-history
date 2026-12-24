@@ -181,6 +181,81 @@
    "drawn_from": [
     "1625-water:open"
    ]
+  },
+  {
+   "id": "tides-cause-known",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Is the cause of the tides fully known?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No; part of it escapes us, and it is better to own our ignorance"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1625-water:open"
+   ],
+   "parent": "tides-cause"
+  },
+  {
+   "id": "winter-tides-cause",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Why are the tides stronger in winter than in summer?",
+   "answers": [
+    {
+     "code": "watery-signs",
+     "label": "The moon, or the sun, is then passing through the watery signs of the zodiac, which strengthen her power"
+    }
+   ],
+   "drawn_from": [
+    "1625-water:open"
+   ],
+   "parent": "spring-tides-cause"
+  },
+  {
+   "id": "aristotle-euripus",
+   "theme": "earth",
+   "status": "local",
+   "wording": "Did Aristotle die because he could not explain the tides?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: of weariness over the question, or by throwing himself into the Euripus"
+    },
+    {
+     "code": "no",
+     "label": "No: he died of illness"
+    }
+   ],
+   "drawn_from": [
+    "1625-water:open"
+   ]
+  },
+  {
+   "id": "sea-salter-where",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Is the sea salter at the top or at the bottom?",
+   "answers": [
+    {
+     "code": "top",
+     "label": "At the top"
+    },
+    {
+     "code": "bottom",
+     "label": "At the bottom"
+    }
+   ],
+   "drawn_from": [
+    "1625-water:open"
+   ],
+   "parent": "sea-salt"
   }
  ],
  "answers": {
@@ -282,6 +357,10 @@
   ]
  },
  "texts": [],
- "texts_notes": "magirus-physiologia-1624: SLUB image = page - 12 at pp. 218-223, page + 4 at pp. 369-379 (read from the running heads; p. 377 is misprinted). conimbricenses-coelo-1618, Meteorologica: canvas = (odd column + 617) / 2 at cols. 77-120.",
- "notes": "IN PROGRESS. (1) Magirus holds two opposed answers on springs: Book III ch. 4 (p. 222) follows Aristotle, 'quem nos sequimur'; Book IV ch. 7 (p. 370) rejects him for the sea. (2) A further case of the borrowing noted in #208 and #210-#212: Magirus IV.7 th. 14-15 and 17-18 (pp. 370-371) repeat Coimbra Meteorologica cols. 96-97 and 100-101 nearly word for word, and IV.8 th. 3 and 15-16 repeat cols. 77 and 116. (3) The 1625 earth entry should take earth-water-globe from Magirus p. 220 and Scheibler p. 42."
+ "texts_notes": "magirus-physiologia-1624: SLUB image = page - 12 at pp. 218-223, page + 4 at pp. 369-379 (read from the running heads; p. 377 is misprinted). conimbricenses-coelo-1618, Meteorologica: canvas = (odd column + 617) / 2 at cols. 77-120. dupleix-physique-1626: PDF page = page + 74, read from the running heads at every page of pp. 279-375 (p. 344 is an unnumbered plate). Gallica view = page + 72, inferred.",
+ "home": "Topic row: 'Water, the sea and springs', Read the entry; add one to the count in the status line.",
+ "page_title": "Water, the Sea and Springs c. 1625",
+ "snapshot": "1625 water: first cut. Sections as read: D VII chs. XVIII-XIX, pp. 362-370; M III.4, pp. 217-224, and IV.7-8, pp. 368-380; Co Meteorologica tract. VIII-X, cols. 77-120; Sc IV.11, p. 42, and IV.17, p. 45.",
+ "cites": "D(page) for Dupleix 1626: Gallica view = page + 72.",
+ "notes": "(1) Magirus holds two opposed answers on springs: Book III ch. 4 (p. 222) follows Aristotle, 'quem nos sequimur'; Book IV ch. 7 (p. 370) rejects him for the sea. (2) A further case of the borrowing noted in #208 and #210-#212: Magirus IV.7 th. 14-15 and 17-18 (pp. 370-371) repeat Coimbra Meteorologica cols. 96-97 and 100-101 nearly word for word, and IV.8 th. 3 and 15-16 repeat cols. 77 and 116. (3) Dupleix p. 292 (land and sea one globe; God confined the sea) is coded in 1625-earth. (4) Dependency pass due: placeholders moon-effects, magnet-attracts, meteor-matter and fiery-meteors (Dupleix)."
 }

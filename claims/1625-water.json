@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "IN PROGRESS: Dupleix (VI ch. IX, pp. 285-286; VII chs. XVIII-XIX, pp. 363-369) not yet read, because the 1626 scan was out of reach. Read from the page images: Magirus III ch. 4, pp. 218 and 220-223, and IV chs. 7-8, pp. 369-379; Coimbra Meteorologica cols. 77-78, 81-106 and 109-120; Scheibler IV ch. 11, p. 42, and ch. 17, p. 45. Read in machine-read text only: Magirus pp. 217, 219, 224, 368 and 380; Coimbra cols. 79-80 (the different seas) and 107-108 (rivers). Water as an element, cold and moist, is coded in the entry on the elements. Whether earth and sea make one globe is left to the entry on the earth. Abbreviations are expanded and long s is written s in quotations.",
+  "coverage": "Read from the page images: Dupleix VII chs. XVIII-XIX, pp. 362-370, with pp. 292, 334, 338 and 339; Magirus III ch. 4, pp. 218 and 220-223, and IV chs. 7-8, pp. 369-379; Coimbra Meteorologica cols. 77-78, 81-106 and 109-120; Scheibler IV ch. 11, p. 42, and ch. 17, p. 45. Read in machine-read text only: Magirus pp. 217, 219, 224, 368 and 380; Coimbra cols. 79-80 (the different seas) and 107-108 (rivers). Water as an element, cold and moist, is coded in the entry on the elements. Whether earth and sea make one globe is left to the entry on the earth. Abbreviations are expanded and long s is written s in quotations. That water weighs in its own place (Dupleix VI ch. IX) is in the entry on air.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -32,6 +32,24 @@
    "result": "Every quotation was transcribed from the page image."
   },
   "placement": [
+   {
+    "text": "D",
+    "where": "At the end of Book VII, on the meteors: springs, rivers and the sea come after dew and ice, as the last of the watery impressions, and before the minerals. Water as an element is in Book VI.",
+    "cites": [
+     {
+      "page": "362",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f434.item",
+      "read_from": "image",
+      "section": "VII ch. XVIII"
+     },
+     {
+      "page": "364",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f436.item",
+      "read_from": "image",
+      "section": "VII ch. XIX"
+     }
+    ]
+   },
    {
     "text": "M",
     "where": "In two places: water as an element in Book III, with a first account of springs, and springs and the sea in Book IV among the watery meteors that arise within the earth.",
@@ -98,6 +116,10 @@
   ]
  },
  "texts": {
+  "D": {
+   "text": "dupleix-physique-1626",
+   "parts": "Book VII chs. XVIII-XIX, pp. 362-370, with pp. 292, 334 and 338-339 (PDF page = page + 74; Gallica view = page + 72, inferred)"
+  },
   "M": {
    "text": "magirus-physiologia-1624",
    "parts": "Book III ch. 4, 'De Aqua', pp. 217-224 (SLUB image = page - 12); Book IV chs. 7-8, on springs and rivers and on the sea, pp. 368-380 (image = page + 4)"
@@ -3385,6 +3407,1023 @@
      "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n44/mode/1up",
      "read_from": "image",
      "section": "IV ch. 17"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-101",
+   "question": "tides-cause",
+   "text": "D",
+   "answer": "moon-influence",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The common conclusion is that the tide must be put down chiefly to the moon. He holds it certain that she has great power over the sea, and that other causes work with her which we do not know.",
+   "confidence": {
+    "level": "certain",
+    "printed": "tres-certain & manifeste",
+    "translation": "most certain and manifest"
+   },
+   "cites": [
+    {
+     "page": "365",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f437.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "the common conclusion, with Cicero, Pliny, Plutarch and Averroes in the margin"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Guillaume de Salluste du Bartas",
+     "role": "followed"
+    },
+    {
+     "name": "Cicero",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "role": "followed"
+    },
+    {
+     "name": "Plutarch",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "role": "followed"
+    },
+    {
+     "name": "Claude Duret",
+     "role": "reported"
+    }
+   ],
+   "quote": {
+    "orig": "quoy qu'il soit tres-certain & manifeste que la Lune a beaucoup de pouuoir sur tous les corps inferieurs & mesmement sur la mer: si est-ce que nous ignorons les vrayes & particulieres causes qui sont concurrentes en cela auec elle",
+    "translation": "although it is most certain and manifest that the moon has much power over all lower bodies, and even over the sea, yet we do not know the true and particular causes that work together with her in this",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "moon-effects",
+     "answer": "yes",
+     "kind": "instance",
+     "detail": "the sea is one of the lower bodies she has power over",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-102",
+   "question": "tides-follow-moon",
+   "text": "D",
+   "stance": "undecided",
+   "part": "dispute",
+   "statement": "The common account has the sea swell while the moon climbs from the horizon to the meridian and fall while she sinks, twice in her round. But the waters do not in fact rise when the moon does. The tide comes an hour later each day, and the moon, he says, does not. He finds the one reply that is made irrelevant and leaves the doubt standing.",
+   "confidence": {
+    "level": "doubtful"
+   },
+   "cites": [
+    {
+     "page": "365",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f437.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "366",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f438.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "367",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f439.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "between": [
+    "with-moon"
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the tide is an hour later each day"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Guillaume de Salluste du Bartas",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "orig": "chaque iour la marée retarde d'vne heure: non fait pas la Lune",
+    "translation": "each day the tide is an hour late: the moon is not",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-water-103",
+   "question": "tides-moon-how",
+   "text": "D",
+   "answer": "hidden-quality",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "The moon drags the waters along with her and makes them swell. Her power is the same on every sea, but not every sea is fit to receive it, just as the magnet draws iron and no other metal. He does not name the power.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "365",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f437.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "367",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f439.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the magnet, which draws iron and no other metal"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "magnet-attracts",
+     "answer": "iron-only",
+     "kind": "premise",
+     "detail": "that a power works only on what is disposed to it, he shows from the magnet",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-104",
+   "question": "spring-tides-cause",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not speak of full and new moon. He asks why tides are stronger in winter."
+  },
+  {
+   "id": "1625-water-105",
+   "question": "seas-without-tides",
+   "text": "D",
+   "answer": "place-water-stars",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The Mediterranean and the Red Sea have no tide to speak of, and others keep hours of their own: five and seven at the mouth of the Garonne, two and two at Cambay. One can say that the moon acts alike on all of them and that they are not equally disposed to take her impressions. In the end he calls this answer, with all the others, rather flimsy.",
+   "confidence": {
+    "level": "doubtful",
+    "printed": "toutes les raisons que i'ay iusqu'icy raportées sur ce subjet me semblent assez fresles",
+    "translation": "all the reasons I have so far reported on this subject seem to me rather flimsy"
+   },
+   "cites": [
+    {
+     "page": "366",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f438.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "367",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f439.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the unequal hours of the tide on different coasts"
+    },
+    {
+     "kind": "analogy",
+     "detail": "the sun draws vapours everywhere, and yet some lands have no rain"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-water-103",
+     "kind": "premise",
+     "detail": "seas differ as bodies do before a magnet",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-106",
+   "question": "tides-in-springs",
+   "text": "D",
+   "answer": "sea-channels",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Several rivers and lakes have a tide, whether by communication with the sea or from the lie of the underground channels they run through. He tells too of springs with a tide, and of a small raised tomb in the churchyard of Saint-Seurin at Bordeaux, which he has often seen: it is full of water at full moon, and rises and falls with her.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "369",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f441.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the tomb at Bordeaux, seen by himself and many others"
+    }
+   ],
+   "quote": {
+    "orig": "où il y a vn petit tombeau esleué, lequel est plein d'eau à la pleine Lune, & croist & diminue infalliblement auec elle",
+    "translation": "where there is a small raised tomb, which is full of water at the full moon, and grows and shrinks with her without fail",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-water-107",
+   "question": "euripus-cause",
+   "text": "D",
+   "answer": "winds",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Euripus, which he calls a river, is said to ebb and flow seven times a day. Or rather, as Livy says, it stirs in the manner of the wind, and keeps no fixed hours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Livy"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Livy",
+     "role": "followed"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-108",
+   "question": "final-causes",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "The sea sends the waters back underground so that they may flow again and water the earth. God drew the sea back from the face of the land for our good and that of many animals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "363",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f435.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    },
+    {
+     "page": "292",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f364.item",
+     "read_from": "image",
+     "section": "VI ch. XI"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "the watering of the earth, and dry land for men and animals"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-109",
+   "question": "springs-origin",
+   "text": "D",
+   "answer": "sea-underground",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Holy Scripture settles it. All the rivers run into the sea, the sea does not swell, and they return to the place they came from to flow again. The sea sends them back by channels under the earth. Seneca knew it too, and the poets meant it when they called the Ocean the father of all waters.",
+   "confidence": {
+    "level": "certain",
+    "printed": "pour couper broche à toutes doubtes & difficultez",
+    "translation": "to cut short all doubts and difficulties"
+   },
+   "cites": [
+    {
+     "page": "363",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f435.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Ecclesiastes 1"
+    },
+    {
+     "kind": "authority",
+     "detail": "Seneca, and the poets on the Ocean"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Seneca",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "orig": "pour couper broche à toutes doubtes & difficultez sur ce subjet, il se faut tenir à ce que l'oracle diuin nous a enseigné, disant que tous les fleuues entrent dans la mer sans que la mer s'enfle aucunement pour cela",
+    "translation": "to cut short all doubts and difficulties on this subject, we must hold to what the divine oracle has taught us, saying that all the rivers go into the sea without the sea's swelling at all for it",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-world-081",
+     "kind": "premise",
+     "detail": "what Scripture says of nature settles the question",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-110",
+   "question": "springs-origin",
+   "text": "D",
+   "answer": "condensed-vapour",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Some springs and streams, and now and then a river, do come from air and vapours that the constant cold underground turns to water. But he cannot be persuaded, with Aristotle, that all of them do. The whole earth would have to be hollow, big with such vapours, and making water without a pause on every side.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "362",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f434.item",
+     "read_from": "image",
+     "section": "VII ch. XVII"
+    },
+    {
+     "page": "363",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f435.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the quantity of water in all the rivers and lakes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "ie ne me le puis persuader. Car si cela estoit, attendu la grande quantité des fleuues, riuieres, lacs, ruisseaux, estangs, & fontaines, il faudroit que la terre fût toute creuse",
+    "translation": "I cannot be persuaded of it. For if that were so, considering the great quantity of streams, rivers, lakes, brooks, ponds and springs, the earth would have to be entirely hollow",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-water-111",
+   "question": "rain-reaches-springs",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Rain is not mentioned in his chapter on springs."
+  },
+  {
+   "id": "1625-water-112",
+   "question": "springs-rise",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He has the sea send its water back by underground channels and does not ask how it climbs."
+  },
+  {
+   "id": "1625-water-113",
+   "question": "springs-fresh",
+   "text": "D",
+   "answer": "filtered",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Though they come from the sea, springs and rivers are fresh because they leave their salt and sharpness behind as they run through the veins of the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "363",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f435.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-water-109",
+     "kind": "premise",
+     "detail": "the question arises because the springs come from the sea",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-114",
+   "question": "sea-origin",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not raised in the chapters read. He says in Book VI that God confined the sea and drew it back from the land."
+  },
+  {
+   "id": "1625-water-115",
+   "question": "sea-salt",
+   "text": "D",
+   "answer": "burnt-exhalation",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Aristotle's account is the one received. The sun draws up thick exhalations from the ground under the sea. They are too gross to rise, stay at the surface, are burnt there by the sun and mix with the vapours of the sea itself. Burnt things are always sharp and salt, like lye made from ashes, and urine when the humours are burnt.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "369",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f441.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "370",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f442.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "lye from ashes, and urine"
+    },
+    {
+     "kind": "authority",
+     "detail": "Aristotle"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    },
+    {
+     "name": "Empedocles",
+     "role": "opposed"
+    },
+    {
+     "name": "Jean Bodin",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "Ces raisons, quoy que salées, ont semblé fades à Bodin, tant il auoit le goust depraué à sauourer la doctrine d'Aristote",
+    "translation": "These reasons, although salty, seemed insipid to Bodin, so depraved was his taste for savouring the doctrine of Aristotle",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "meteor-matter",
+     "answer": "earth-exhalations",
+     "kind": "premise",
+     "detail": "the same exhalations that make the meteors, too gross to rise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-116",
+   "question": "sea-salt",
+   "text": "D",
+   "answer": "salt-beds",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "He had set aside the view that mountains of salt in the sea make it salt. But he would not quite give the lie to those who hold it. It seems to him very likely that there are such mountains, since there are some on land, and they may add much to the saltness.",
+   "confidence": {
+    "level": "probable",
+    "printed": "cela me semble fort vray-semblable",
+    "translation": "that seems to me very likely"
+   },
+   "cites": [
+    {
+     "page": "369",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f441.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "370",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f442.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "there are salt mountains on land"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-117",
+   "question": "sea-not-overflowing",
+   "text": "D",
+   "answer": "returns-underground",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The sea does not swell with all the rivers it takes in, because it sends them back by channels under the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "363",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f435.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Ecclesiastes 1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-water-109",
+     "kind": "instance",
+     "detail": "one circuit explains both the springs and the level of the sea",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-118",
+   "question": "sea-higher",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-119",
+   "question": "sea-current",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-120",
+   "question": "sea-current-cause",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-121",
+   "question": "sea-diminishing",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-122",
+   "question": "deluge-universal",
+   "text": "D",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "open",
+   "statement": "In his chapter on the rainbow he speaks of God's promise that rains would bring no more floods and universal deluges upon the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "334",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f406.item",
+     "read_from": "image",
+     "section": "VII ch. IX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 9"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-123",
+   "question": "deluge-natural",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-124",
+   "question": "hot-springs-cause",
+   "text": "D",
+   "answer": "underground-fire",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Hot springs run through sulphurous ground that takes fire easily. Its finest exhalations come out into the hollows of the earth, take fire and heat the water, and from this come natural baths. Waters that run through sulphur and bitumen are hot.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "339",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f411.item",
+     "read_from": "image",
+     "section": "VII ch. XI"
+    },
+    {
+     "page": "364",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f436.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "fiery-meteors",
+     "answer": "inflammable-exhalations",
+     "kind": "same-agent",
+     "detail": "subtle exhalations that take fire, as in the burning mountains",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-125",
+   "question": "water-tastes-source",
+   "text": "D",
+   "answer": "ground-passed",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Waters take new qualities from the ground they pass through, as liquids keep the smell of their vessels. Through nitre they are salt; past gold mines, nourishing; past silver, savoury; past iron, binding; through clay and mud, sweet, fat and flat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "363",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f435.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    },
+    {
+     "page": "364",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f436.item",
+     "read_from": "image",
+     "section": "VII ch. XVIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "liquids keep the smell of the vessel"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-126",
+   "question": "water-good-signs",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-127",
+   "question": "marvellous-waters",
+   "text": "D",
+   "stance": "reports",
+   "part": "open",
+   "statement": "He passes on stories of springs that ebb and flow, throw back heavy loads, are cold by day and hot by night, or light torches that are out and put out those that are lit. In Babylon one takes fire in the sun's rays. None is stranger to him than the tomb he has seen at Bordeaux.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "338",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f410.item",
+     "read_from": "image",
+     "section": "VII ch. XI"
+    },
+    {
+     "page": "369",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f441.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Strabo, Pliny and Plutarch"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Strabo",
+     "role": "reported"
+    },
+    {
+     "name": "Pliny the Elder",
+     "role": "reported"
+    },
+    {
+     "name": "Plutarch",
+     "role": "reported"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-128",
+   "question": "nile-source",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-129",
+   "question": "nile-flood",
+   "text": "D",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised in the chapters read."
+  },
+  {
+   "id": "1625-water-130",
+   "question": "tides-cause-known",
+   "text": "D",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing has so taxed the brains of philosophers, and what they say is imagination and conjecture rather than strong and sure reasons. We should do better to own our ignorance frankly than to rack our brains, and to draw profit from it, by learning our weakness and the power of the author of nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "365",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f437.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "369",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f441.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "other",
+     "detail": "the four doubts he has gone through, and the weakness of the answers"
+    }
+   ],
+   "quote": {
+    "orig": "aurons plustost fait d'accorder ingenuement nostre ignorance, que de nous alembiquer le cerueau à la recherche d'icelles",
+    "translation": "we shall have done sooner to grant our ignorance frankly than to distil our brains in the search for them",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-water-102",
+     "kind": "premise",
+     "detail": "the doubt about the hour of the tide is the one nobody has resolved",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-131",
+   "question": "winter-tides-cause",
+   "text": "D",
+   "answer": "watery-signs",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The doubt is that tides are greater in winter, though the moon is always the same. One can answer that in winter she passes through watery signs and is strengthened by them, being herself very moist. He later calls this answer flimsy with the rest.",
+   "confidence": {
+    "level": "possible",
+    "printed": "on peut respondre",
+    "translation": "one can answer"
+   },
+   "cites": [
+    {
+     "page": "366",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f438.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "367",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f439.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    },
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-water-101",
+     "kind": "premise",
+     "detail": "the moon is the chief cause, and the season changes her strength",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-132",
+   "question": "winter-tides-cause",
+   "text": "Co",
+   "answer": "watery-signs",
+   "stance": "holds",
+   "part": "open",
+   "statement": "At certain points of the moon the sea swells more in winter than in summer, chiefly because the sun is then passing through the watery signs, which help the moon's power.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10215631?page=351",
+     "read_from": "image",
+     "section": "Meteorologica tract. VIII",
+     "work": "conimbricenses-coelo-1618"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-133",
+   "question": "aristotle-euripus",
+   "text": "D",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Dreamers have long put it about that Aristotle threw himself into the Euripus, saying that if Aristotle could not take in the Euripus, the Euripus should take in Aristotle. All the good authors who wrote his life say that he died of illness, and nothing of so great a folly or of a spite so unworthy of so fine a soul.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "368",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f440.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the good authors who wrote his life"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "reported"
+    }
+   ],
+   "quote": {
+    "orig": "Si Aristote ne peut comprendre l'Euripe, l'Euripe prendra Aristote.",
+    "translation": "If Aristotle cannot comprehend the Euripus, the Euripus will take Aristotle.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-water-134",
+   "question": "aristotle-euripus",
+   "text": "M",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Caelius Rhodiginus writes that the question of the tide so tormented Aristotle that he died of weariness over it. Magirus passes this on and does not judge it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "377",
+     "url": "https://digital.slub-dresden.de/id469504943/381",
+     "read_from": "image",
+     "section": "IV ch. 8"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Caelius Rhodiginus",
+     "role": "reported"
+    }
+   ]
+  },
+  {
+   "id": "1625-water-135",
+   "question": "sea-salter-where",
+   "text": "D",
+   "answer": "top",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Even if there are mountains of salt in the sea, it need not be salter at the bottom. The finest of the salt is drawn up and burnt at the surface by the sun's rays, so the water at the top is always salter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "370",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f442.item",
+     "read_from": "image",
+     "section": "VII ch. XIX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-water-115",
+     "kind": "premise",
+     "detail": "the salt is made at the surface, where the sun burns the exhalations",
+     "basis": "page"
     }
    ]
   }
