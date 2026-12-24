@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "IN PROGRESS: Dupleix VII ch. XX, pp. 370-375 (PDF pp. 444-449), not yet read, because the 1626 scan was out of reach. Everything else was read on the page images: Magirus V chs. 1-3, pp. 398-432; Coimbra, Meteorologica tract. XIII, cols. 137-142, and Physics II c. 1 q. 6-7, cols. 275-280; Eustachius, pp. 159-163; Scheibler, pp. 46-47. The magnet (Magirus pp. 418, 425-426) is left to the entry on occult qualities and the magnet; quicklime (p. 430) is in the entry on fire. In quotations abbreviations are expanded, the long s is written s, and capitals at the start of a clause follow the page.",
+  "coverage": "Read from the page images: Dupleix VII ch. XX, pp. 370-375. NOT SEEN: his p. 376, the end of the chapter, on precious stones and the middle minerals (PDF page 450), which was outside the extract used; two cells are not_found for that reason. Also read on the page images: Magirus V chs. 1-3, pp. 398-432; Coimbra, Meteorologica tract. XIII, cols. 137-142, and Physics II c. 1 q. 6-7, cols. 275-280; Eustachius, pp. 159-163; Scheibler, pp. 46-47. The magnet (Magirus pp. 418, 425-426) is left to the entry on occult qualities and the magnet; quicklime (p. 430) is in the entry on fire. In quotations abbreviations are expanded, the long s is written s, and capitals at the start of a clause follow the page.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -35,7 +35,7 @@
  "texts": {
   "D": {
    "text": "dupleix-physique-1626",
-   "parts": "Book VII ch. XX (metals, stones and middle minerals), pp. 370-375: NOT YET READ"
+   "parts": "Book VII ch. XX (metals, stones and middle minerals), pp. 370-375 (PDF page = page + 74; Gallica view = page + 72, inferred). The chapter's last page, p. 376, has not been seen"
   },
   "M": {
    "text": "magirus-physiologia-1624",
@@ -56,6 +56,24 @@
   }
  },
  "placement": [
+  {
+   "text": "D",
+   "where": "A chapter near the end of Book VII, on the meteors. Minerals are not meteors, he says, but they are made of the same exhalations and vapours, and having gone down into the caves of the earth for the springs one should not come up without seeing its treasures.",
+   "cites": [
+    {
+     "page": "371",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f443.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ]
+  },
   {
    "text": "M",
    "where": "At the head of Book V, on perfectly mixed bodies. Metals, stones and earths are the lifeless ones, between the meteors of Book IV, which are imperfectly mixed, and plants and animals.",
@@ -134,12 +152,33 @@
    "id": "1625-minerals-001",
    "question": "mineral-classes",
    "text": "D",
+   "answer": "stones-gems-metals-middle",
+   "stance": "holds",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "There are three chief kinds of minerals: metals, stones, and a third, middle kind that has no name of its own and takes in many quite different things, such as sulphur, alum, vitriol, arsenic, salt, crystal and glass. Precious stones are among the stones.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "371",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f443.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ]
   },
   {
    "id": "1625-minerals-002",
@@ -256,12 +295,42 @@
    "id": "1625-minerals-006",
    "question": "metals-origin",
    "text": "D",
+   "answer": "exhalations",
+   "stance": "holds",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "Minerals are made chiefly of the same exhalations and vapours as meteors, but are not themselves meteors or imperfect mixtures. Shut in the bowels of the earth, these fumes are set and frozen by the cold, next to stones and other hard bodies.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "371",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f443.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "meteor-matter",
+     "answer": "earth-exhalations",
+     "kind": "same-agent",
+     "detail": "the exhalations and vapours that make the meteors also make the minerals",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-007",
@@ -394,12 +463,21 @@
    "id": "1625-minerals-011",
    "question": "metals-agent",
    "text": "D",
+   "answer": "heavens-heat-cold",
+   "stance": "holds",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "Cold squeezes the vapours and turns them first to water. The heat of the sun, which reaches into the bowels of the earth, turns the exhalations to a kind of burnt earth. The two mix and set together.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ]
   },
   {
    "id": "1625-minerals-012",
@@ -538,12 +616,9 @@
    "id": "1625-minerals-016",
    "question": "metals-place",
    "text": "D",
+   "stance": "not_taken_up",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "He says only that metals form in the bowels of the earth, next to stones and other hard bodies."
   },
   {
    "id": "1625-minerals-017",
@@ -669,12 +744,9 @@
    "id": "1625-minerals-021",
    "question": "stones-live",
    "text": "D",
+   "stance": "not_taken_up",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised on pp. 370-375. The chapter ends on p. 376, which has not been seen for this entry."
   },
   {
    "id": "1625-minerals-022",
@@ -819,12 +891,9 @@
    "id": "1625-minerals-026",
    "question": "minerals-grow",
    "text": "D",
+   "stance": "not_taken_up",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised on pp. 370-375. The chapter ends on p. 376, which has not been seen for this entry."
   },
   {
    "id": "1625-minerals-027",
@@ -904,12 +973,35 @@
    "id": "1625-minerals-031",
    "question": "stones-origin",
    "text": "D",
+   "answer": "coagulated-earth",
+   "stance": "leans",
    "part": "common",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "Stones come of the same causes as metals, exhalations and vapours in the bowels of the earth, thickened by cold and baked and dried by heat. But they have much more earth in them than water, so they cannot be melted or drawn out with the hammer, only split, broken and ground to powder. He does not speak of anything that glues them.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "stones break under the hammer and do not melt"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-006",
+     "kind": "instance",
+     "detail": "stones have the same matter as metals, in other proportions",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-032",
@@ -1018,12 +1110,50 @@
    "id": "1625-minerals-036",
    "question": "metal-composition",
    "text": "D",
+   "answer": "moist-and-earthy",
+   "stance": "holds",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "A metal is nothing but water set and thickened by cold, with some part of earth. That water has the larger share is easily judged, because metals melt in heat. If they were earthy they would harden in the fire, as earth does. And what heat melts must have been set by cold, since contrary effects must have contrary causes.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "metals melt in the fire, and earth hardens in it"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "contrary effects must have contrary causes"
+    }
+   ],
+   "quote": {
+    "orig": "lesquels par ce moyen ne sont autre chose que de l'eau prise & condensée par le froid auec quelque partie terrestre",
+    "translation": "which in this way are nothing other than water set and thickened by the cold with some earthy part",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-minerals-006",
+     "kind": "premise",
+     "detail": "the vapours give the water and the exhalations the earth",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-037",
@@ -1261,12 +1391,9 @@
    "id": "1625-minerals-042",
    "question": "gold-making",
    "text": "D",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "He does not ask whether art can make gold. He mocks the chemists over drinkable gold, and reports their view that metals turn into one another."
   },
   {
    "id": "1625-minerals-043",
@@ -1445,12 +1572,26 @@
    "id": "1625-minerals-047",
    "question": "metal-transmutation",
    "text": "D",
+   "stance": "reports",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "The name 'metal' may come from the Greek for 'one beside another', because metals are found together, or, according to the chemists, because they are changed one into another. He gives the chemists' reason without judging it.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the chemists",
+     "role": "reported"
+    }
+   ]
   },
   {
    "id": "1625-minerals-048",
@@ -1546,12 +1687,41 @@
    "id": "1625-minerals-052",
    "question": "metals-species",
    "text": "D",
+   "answer": "in-kind",
+   "stance": "leans",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "He counts the metals as so many species. They differ in worth by their matter: those with more water that are also very solid, as gold and silver, are better than those with more earth, above all copper and iron, which leave a great deal of dross in the fire.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "374",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f446.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the dross that copper and iron leave in the fire"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-036",
+     "kind": "premise",
+     "detail": "metals are of water and earth, and more water makes the nobler metal",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-053",
@@ -1686,12 +1856,46 @@
    "id": "1625-minerals-057",
    "question": "metals-number",
    "text": "D",
+   "answer": "six",
+   "stance": "holds",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "The naturalists do not agree. Some count nine, some seven, to match the planets, and some five. To remove all scruple he would stop at what Holy Scripture settles: gold, silver, copper, tin, lead and iron.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "374",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f446.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "the six metals named in Scripture"
+    }
+   ],
+   "quote": {
+    "orig": "pour oster tout scrupule ie me voudrois arrester à ce qui en est determiné en l'escriture saincte : qui en met six especes",
+    "translation": "to remove all scruple I would stop at what is settled in Holy Scripture, which gives six species of them",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-world-081",
+     "kind": "premise",
+     "detail": "what Scripture says of nature settles the question",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-058",
@@ -1814,12 +2018,30 @@
    "id": "1625-minerals-062",
    "question": "quicksilver-metal",
    "text": "D",
+   "stance": "undecided",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "It is not among the six metals he takes from Scripture. Yet he treats it with them, as very watery and 'less set and thickened than any other', and only then says 'so much for the metals'.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "374",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f446.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "between": [
+    "yes",
+    "class-apart"
+   ]
   },
   {
    "id": "1625-minerals-063",
@@ -1908,12 +2130,35 @@
    "id": "1625-minerals-067",
    "question": "metal-definition",
    "text": "D",
+   "answer": "fusible-ductile",
+   "stance": "holds",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "Metals melt and can be drawn out with the hammer. Stones cannot, because they have more earth than water.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-036",
+     "kind": "premise",
+     "detail": "metals melt because they are mostly water",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-068",
@@ -2047,12 +2292,33 @@
    "id": "1625-minerals-072",
    "question": "minerals-forming",
    "text": "D",
+   "answer": "yes",
+   "stance": "leans",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "He does not put the question, but speaks throughout of minerals as things that are being engendered in the bowels of the earth.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "311",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f383.item",
+     "read_from": "image",
+     "section": "VII ch. III"
+    },
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ]
   },
   {
    "id": "1625-minerals-073",
@@ -2155,11 +2421,31 @@
    "id": "1625-minerals-077",
    "question": "metals-planets",
    "text": "D",
+   "answer": "yes",
+   "stance": "rejects",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "Those who count seven metals match them to the seven planets: gold to the sun, silver to the moon, copper to Venus, tin to Jupiter, iron to Mars, lead to Saturn and quicksilver to Mercury. The Platonists brought in the comparison, and it is prettier than it is true.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "374",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f446.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the Platonists",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "Laquelle analogie a esté introduite par les Platoniciens auec plus de gentillesse & subtilité que de verité",
+    "translation": "This analogy was brought in by the Platonists with more prettiness and subtlety than truth",
+    "from_image": true
    }
   },
   {
@@ -2225,12 +2511,29 @@
    "id": "1625-minerals-082",
    "question": "gem-origin",
    "text": "D",
+   "answer": "mostly-water",
+   "stance": "leans",
    "part": "dispute",
-   "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
+   "statement": "Precious stones are more watery than other stones. The sentence goes on to say that they dissolve, and breaks off at the foot of p. 375. The next page has not been seen.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-031",
+     "kind": "instance",
+     "detail": "gems are stones with a larger share of water",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-minerals-083",
@@ -2336,12 +2639,9 @@
    "id": "1625-minerals-087",
    "question": "gem-virtue-source",
    "text": "D",
-   "part": "dispute",
    "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "part": "dispute",
+   "statement": "Not on pp. 370-375. The chapter ends on p. 376, which has not been seen for this entry."
   },
   {
    "id": "1625-minerals-088",
@@ -2451,12 +2751,9 @@
    "id": "1625-minerals-092",
    "question": "gem-virtues",
    "text": "D",
-   "part": "common",
    "stance": "not_found",
-   "statement": "Dupleix's chapter on metals, stones and middle minerals (VII.20, pp. 370-375) has not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "part": "common",
+   "statement": "Not on pp. 370-375. The chapter ends on p. 376, which has not been seen for this entry."
   },
   {
    "id": "1625-minerals-093",
@@ -3395,6 +3692,271 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10045710?page=187",
      "read_from": "image",
      "section": "Part 3, pt II tract. III disp. 2 q. 4-5"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-120",
+   "question": "metal-composition",
+   "text": "D",
+   "answer": "sulphur-mercury",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "The chemists say that metals are made of sulphur and quicksilver, because the two are found beside metals in mines and metals can be resolved into them. But they are not always found there; and by that reasoning the stones that lie beside metals would be their matter too. If metals do resolve into sulphur and quicksilver, these resolve in turn into vapours and burnt exhalations, which are therefore the first matter of metals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "neighbours in the mine are not ingredients"
+    },
+    {
+     "kind": "refutation",
+     "detail": "what comes out of metals can itself be resolved further"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the chemists",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "leurs raisons sont aussi trompeuses que la pluspart de leurs auteurs",
+    "translation": "their reasons are as deceitful as most of their authors",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-minerals-006",
+     "kind": "premise",
+     "detail": "vapour and exhalation are the first matter, and sulphur and quicksilver come of them",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-121",
+   "question": "quicksilver-liquid",
+   "text": "D",
+   "answer": "moisture",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Quicksilver is very watery. It is almost nothing but water set by some small earthy part, pure and fine. Cold did not set it, or it would be firmer, nor heat, or it would be hard and solid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "set by cold it would be firmer, set by heat harder"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-036",
+     "kind": "instance",
+     "detail": "it has the matter of metals with the least earth",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-122",
+   "question": "quicksilver-drops",
+   "text": "D",
+   "answer": "flees-dry",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Quicksilver is an enemy of the dry, and because of its fineness it cannot settle on dry things. He speaks of its running off and not of its drops.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-121",
+     "kind": "premise",
+     "detail": "it flees the dry because it is almost all moisture",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-123",
+   "question": "explanation-standard",
+   "text": "D",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Explains metals and stones by their shares of water and earth and by what heat and cold do to them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "372",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f444.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "374",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f446.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "first-qualities",
+     "answer": "four-tangible",
+     "kind": "premise",
+     "detail": "heat, cold, moisture and dryness do all the work in his account of minerals",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-124",
+   "question": "gold-drinkable",
+   "text": "D",
+   "answer": "no",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Gold is so thoroughly cooked that it can be made liquid only with much art. That is why the chemists blow their furnaces in vain in search of drinkable gold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the chemists",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "les Chimistes soufflent en vain à la recherche de l'or potable",
+    "translation": "the chemists blow in vain in search of drinkable gold",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-minerals-125",
+     "kind": "premise",
+     "detail": "the same thorough cooking makes gold solid, heavy and hard to melt",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-125",
+   "question": "gold-heavy-cause",
+   "text": "D",
+   "answer": "close-solid",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Gold's weight seems to show that it is earthy, and the easy melting of lead and tin that they are watery. He answers that gold is heavy by the solidity of its matter, which is cooked to the utmost, and not by its kind. Lead is heavy because it is very earthy, and yet it melts easily, as tin does, because it is badly cooked and loosely mixed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "374",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f446.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    },
+    {
+     "page": "375",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f447.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the objection from the weight of gold and the melting of lead"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-052",
+     "kind": "premise",
+     "detail": "gold must not be earthy, since the best metals are those with most water",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-minerals-126",
+   "question": "molten-metal-dry",
+   "text": "D",
+   "answer": "dry-part",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Melted metals do not wet the bodies they run over as water, wine or oil would, because they have something of the dry in them that prevents it. For the same reason they do not soak up any liquid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "373",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f445.item",
+     "read_from": "image",
+     "section": "VII ch. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-minerals-036",
+     "kind": "premise",
+     "detail": "there is an earthy, dry part mixed with the water of metals",
+     "basis": "page"
     }
    ]
   }
