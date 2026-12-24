@@ -1,0 +1,426 @@
+{
+ "entry": "1625-fire",
+ "made": {
+  "date": "2026-12-24",
+  "by": "Claude Opus 5.6"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (in part)",
+  "claims/README.md (in part)",
+  "data/questions.json (questions on fire, heat, cold and burning)",
+  "data/texts.json (the 1625 texts)",
+  "data/snapshots.json (1625, on main and in #209)",
+  "claims/1675-fire.json (questions, stances, statements)",
+  "claims/1575-elements-qualities.json (in part)",
+  "claims/1625-elements.json in #214, which reads chapters next to and overlapping this topic's (questions, stances, statements)",
+  "claims of #210, #212 and #213 that mention heat or fire",
+  "proposals files of #202-#214"
+ ],
+ "predictions": [
+  {
+   "question": "fire-sphere",
+   "text": "D",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "a chapter title on elementary fire above the air, in an Aristotelian course"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "Peripatetic; the elements entry has him defending fire against Cardano"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "De coelo gives fire a depth up to the moon"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "the elements entry already quotes him on the hollow of the moon"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "D",
+   "stance": "holds",
+   "answer": "too-rare",
+   "p": 0.85,
+   "why": "VI ch. X calls it pure, rare and simple"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "M",
+   "stance": "holds",
+   "answer": "too-rare",
+   "p": 0.8,
+   "why": "standard answer to Cardano"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "too-rare",
+   "p": 0.85,
+   "why": "standard answer, as in Toledo"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "very short text"
+  },
+  {
+   "question": "fire-nature",
+   "text": "D",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.95,
+   "why": "Aristotelian"
+  },
+  {
+   "question": "fire-nature",
+   "text": "M",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.97,
+   "why": "Aristotelian"
+  },
+  {
+   "question": "fire-nature",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.97,
+   "why": "Aristotelian"
+  },
+  {
+   "question": "fire-nature",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.97,
+   "why": "Aristotelian"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "D",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "heat in the sovereign degree"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "definition of fire"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "greatest heat belongs to fire"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "Sc",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.96,
+   "why": "definition of fire"
+  },
+  {
+   "question": "flame-nature",
+   "text": "M",
+   "stance": "holds",
+   "answer": "impure-fire",
+   "p": 0.55,
+   "why": "Aristotle: flame is burning smoke; the code nearest is fire mixed with exhalation"
+  },
+  {
+   "question": "flame-nature",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "impure-fire",
+   "p": 0.5,
+   "why": "as Magirus"
+  },
+  {
+   "question": "flame-nature",
+   "text": "D",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "chapters are on the element"
+  },
+  {
+   "question": "flame-nature",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "too short"
+  },
+  {
+   "question": "fire-food",
+   "text": "D",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "says our fire needs fuel but perhaps not what the food is"
+  },
+  {
+   "question": "fire-food",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "may only say elemental fire needs no food"
+  },
+  {
+   "question": "antiperistasis",
+   "text": "D",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "commonplace; cellars and stomachs"
+  },
+  {
+   "question": "antiperistasis",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "commonplace; Magirus likes physicians' examples"
+  },
+  {
+   "question": "antiperistasis",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "De generatione I has a question on it"
+  },
+  {
+   "question": "antiperistasis",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "p": 0.7,
+   "why": "short text"
+  },
+  {
+   "question": "cellars-warm",
+   "text": "D",
+   "stance": "holds",
+   "answer": "antiperistasis",
+   "p": 0.5,
+   "why": "likely example, perhaps under springs"
+  },
+  {
+   "question": "cellars-warm",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "antiperistasis",
+   "p": 0.5,
+   "why": "the usual example, though the Jesuits may prefer exhalations"
+  },
+  {
+   "question": "fire-light-same",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.75,
+   "why": "light is a quality with no contrary, heat has one"
+  },
+  {
+   "question": "fire-light-same",
+   "text": "M",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.55,
+   "why": "not everything that shines is fire"
+  },
+  {
+   "question": "fire-light-same",
+   "text": "D",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "belongs to his Book VIII"
+  },
+  {
+   "question": "fire-in-bodies",
+   "text": "D",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "a question of the atomists"
+  },
+  {
+   "question": "fire-in-bodies",
+   "text": "M",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "but Scaliger against Cardano on the flint might bring it in"
+  },
+  {
+   "question": "fire-in-bodies",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "a question for the seventeenth century"
+  },
+  {
+   "question": "fire-weight",
+   "text": "M",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.75,
+   "why": "fire is simply light"
+  },
+  {
+   "question": "fire-weight",
+   "text": "D",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.75,
+   "why": "fire is light absolutely"
+  },
+  {
+   "question": "fire-weight",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.85,
+   "why": "fire has no heaviness"
+  },
+  {
+   "question": "heat-expands",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.65,
+   "why": "heat makes things rare"
+  },
+  {
+   "question": "heat-expands",
+   "text": "D",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "heat makes things rare"
+  },
+  {
+   "question": "heat-expands",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "rarefying is what heat does of itself"
+  },
+  {
+   "question": "heat-measure",
+   "text": "D",
+   "stance": "not_taken_up",
+   "p": 0.95,
+   "why": "no thermometer in a course first printed in 1603"
+  },
+  {
+   "question": "heat-measure",
+   "text": "M",
+   "stance": "not_taken_up",
+   "p": 0.97,
+   "why": "author died in 1596"
+  },
+  {
+   "question": "heat-measure",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "p": 0.97,
+   "why": "written in the 1590s"
+  },
+  {
+   "question": "flame-air",
+   "text": "M",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "may mention ventilation of flame"
+  },
+  {
+   "question": "volcano-cause",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "kindled-sulphur",
+   "p": 0.85,
+   "why": "a tract on subterranean fires; sulphur and bitumen are the usual food"
+  },
+  {
+   "question": "central-fire",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.55,
+   "why": "the centre belongs to earth, though hell-fire may be placed there"
+  }
+ ],
+ "expected": [
+  {
+   "text": "All four hold a region of fire just below the moon, and argue from the lightness of fire and from comets or rising flames",
+   "p": 0.85
+  },
+  {
+   "text": "Cardano is the named opponent in at least two of the texts, for denying the element of fire or its sphere",
+   "p": 0.8
+  },
+  {
+   "text": "At least two texts explain why the fire above does not burn up the world: its rarity, or the balance of the other elements",
+   "p": 0.8
+  },
+  {
+   "text": "Fire above is said to turn with the heaven, shown by comets, in at least two texts",
+   "p": 0.75
+  },
+  {
+   "text": "Our fire is distinguished from elemental fire, as mixed and in need of food, in at least three texts",
+   "p": 0.85
+  },
+  {
+   "text": "The Coimbra commentary asks how motion and light make heat, and explains friction by the rarefying of the air",
+   "p": 0.7
+  },
+  {
+   "text": "The Coimbra tract on underground fires names Etna and Vesuvius and joins them to purgatory or hell",
+   "p": 0.6
+  },
+  {
+   "text": "The sharpest dispute is over how heat comes from the heavens, which are not themselves hot",
+   "p": 0.4
+  },
+  {
+   "text": "At least one text cites the salamander, as an animal that lives in fire, and doubts it",
+   "p": 0.6
+  },
+  {
+   "text": "Scheibler takes his definition of fire from Magirus nearly word for word",
+   "p": 0.75
+  },
+  {
+   "text": "At least four questions new to the registry will be needed",
+   "p": 0.8
+  },
+  {
+   "text": "No text mentions a recent observation (telescope, new star, parallax of comets) against the sphere of fire",
+   "p": 0.75
+  }
+ ]
+}
