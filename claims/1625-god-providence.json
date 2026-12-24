@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "Three regional texts; the Protestant German lands are blank under R1 clause 13. Magirus has no section on God or angels (searched in the machine-read text of the Geneva 1611 printing; God as universal cause and providence come up in passing in I.3, which belongs to the entry on causes). Neither has the runner-up, Bartholin (chapter index of his Enchiridion physicum, 1625, machine-read), and none was found in Keckermann (Systema physicum, 1610, searched in the machine-read text). Read: Dupleix I ch. VIII, pp. 39-47, wholly from the page images. Widdowes 1621, pp. 1-2, wholly from the images, set beside Scribonius's Latin (London 1583), Book I pp. 1-3, images. Coimbra, Physics VIII: c. 2 q. V, c. 5 q. unica art. 1, c. 6 q. I, c. 10 q. I-III, found in the MDZ machine-read text; every column cited was read from the images. The Coimbra questions on creation and the eternity of the world (VIII c. 2 q. I-IV, VI-VII) go to the entry on the world.",
+  "coverage": "Three regional texts and two supplementary; the Protestant German lands are blank under R1 clause 13. Magirus has no section on God or angels (searched in the machine-read text of the Geneva 1611 printing; God as universal cause and providence come up in passing in I.3, which belongs to the entry on causes). Neither has the runner-up, Bartholin (chapter index of his Enchiridion physicum, 1625, machine-read), and none was found in Keckermann (Systema physicum, 1610, searched in the machine-read text). Read: Dupleix I ch. VIII, pp. 39-47, wholly from the page images. Scheibler (Oxford 1628), pp. 25, 26, 32, 33, 36 and 38 from the images, the rest searched for God, angels and demons in poor machine-read text; he was added 2026-12-24, when he became the British text of the snapshot, and the entry was first written with Widdowes in that place. Widdowes 1621, pp. 1-2, wholly from the images, set beside Scribonius's Latin (London 1583), Book I pp. 1-3, images. Coimbra, Physics VIII: c. 2 q. V, c. 5 q. unica art. 1, c. 6 q. I, c. 10 q. I-III, found in the MDZ machine-read text; every column cited was read from the images. The Coimbra questions on creation and the eternity of the world (VIII c. 2 q. I-IV, VI-VII) go to the entry on the world.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -41,9 +41,14 @@
    "text": "conimbricenses-physica-1625",
    "parts": "Part 2, Physics VIII (numbered by columns, two to a canvas; canvas = (odd column + 41) / 2 as far as col. 458, + 49 at cols. 511-524): c. 2 q. V, cols. 388-393; c. 5 q. unica, cols. 443-446; c. 6 q. I, cols. 453-458; c. 10 q. I-III, cols. 511-524"
   },
+  "Sc": {
+   "text": "scheibler-compendiosa-1628",
+   "parts": "Book III, De Metaphysica, chs. 21-22 (God; angels), pp. 32-33, with chs. 8 and 27 (pp. 26, 36); Book IV, De Physica, ch. 2 (God as efficient cause and end), p. 38 (Oxford 1628, IA, /page/n = page - 1)"
+  },
   "SW": {
    "text": "scribonius-widdowes-1621",
-   "parts": "Opening section, pp. 1-2 (IA /page/n = page + 11)"
+   "parts": "Opening section, pp. 1-2 (IA /page/n = page + 11)",
+   "role": "supplementary"
   },
   "SL": {
    "text": "scribonius-rerum-1583",
@@ -91,6 +96,30 @@
      "url": "https://archive.org/details/b30337483/page/n12/mode/1up",
      "read_from": "image",
      "section": "opening section"
+    }
+   ]
+  },
+  {
+   "text": "Sc",
+   "where": "In the metaphysics, not the physics: God and the angels are the first two of the three incorporeal substances, before the separated soul. The physics names God only as the efficient cause of natural bodies and his glory as their end",
+   "cites": [
+    {
+     "page": "32",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n31/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    },
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 22"
+    },
+    {
+     "page": "38",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n37/mode/1up",
+     "read_from": "image",
+     "section": "IV ch. 2"
     }
    ]
   }
@@ -1829,6 +1858,409 @@
    "stance": "not_taken_up",
    "part": "dispute",
    "statement": "He speaks of the devil's help to magicians, and says nothing of a compact."
+  },
+  {
+   "id": "1625-god-providence-070",
+   "question": "god-body",
+   "text": "Sc",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A spirit is a substance without matter or form, and God, the angels and the rational soul are such substances.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "32",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n31/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    }
+   ],
+   "quote": {
+    "orig": "Spiritus est substantia materiæ et formæ expers. Tales substantiæ sunt Deus, Angeli, anima Rationalis.",
+    "translation": "A spirit is a substance without matter and form. Such substances are God, the angels, the rational soul.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-god-providence-071",
+   "question": "angel-bodies",
+   "text": "Sc",
+   "answer": "none",
+   "stance": "holds",
+   "part": "common",
+   "statement": "An angel is an incorporeal substance, a spirit that understands, immaterial by its own nature; so it is not made of matter and properly has no quantity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 22"
+    }
+   ],
+   "quote": {
+    "orig": "Angelus est substantia incorporea sive spiritus intelligens, immortalis, & per naturam suam immaterialis",
+    "translation": "An angel is an incorporeal substance, or a spirit that understands, immortal, and immaterial by its own nature",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-god-providence-072",
+   "question": "world-origin",
+   "text": "Sc",
+   "answer": "created",
+   "stance": "holds",
+   "part": "common",
+   "statement": "God creates all things, and creation is one of the actions called supernatural.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    },
+    {
+     "page": "36",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n35/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 27"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-073",
+   "question": "apparition-bodies",
+   "text": "Sc",
+   "answer": "borrowed-or-illusory",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Although angels are immaterial, they can appear in bodies. He does not say what the bodies are.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 22"
+    }
+   ],
+   "quote": {
+    "orig": "Immateriales etsi Angeli sint, apparere tamen possunt in corporibus.",
+    "translation": "Although angels are immaterial, they can nevertheless appear in bodies.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-god-providence-074",
+   "question": "god-change",
+   "text": "Sc",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "God is unchangeable.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-075",
+   "question": "god-everywhere",
+   "text": "Sc",
+   "answer": "everywhere",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "God is present everywhere; as an infinite being he is bounded by no limits of essence, place or quantity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n25/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 8"
+    },
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-076",
+   "question": "devil-shape",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-077",
+   "question": "god-beyond-heavens",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-078",
+   "question": "beyond-world",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-079",
+   "question": "soul-transmigration",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-080",
+   "question": "lycanthropy",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-081",
+   "question": "lycanthropy-cause",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-082",
+   "question": "demon-powers",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-083",
+   "question": "angels-office",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-084",
+   "question": "devils-origin",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He does not tell of a fall. Angels are good or bad by an accidental goodness or malice, and the bad ones are called demons.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 22"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-085",
+   "question": "first-mover",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "why",
+   "statement": "Not raised; God is named as the efficient cause of the natural body and his glory as its end.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n37/mode/1up",
+     "read_from": "image",
+     "section": "IV ch. 2"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-086",
+   "question": "god-one",
+   "text": "Sc",
+   "answer": "one",
+   "stance": "holds",
+   "part": "why",
+   "statement": "There is one infinite being and it is God alone, for there are not several infinite beings.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n25/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 8"
+    }
+   ],
+   "quote": {
+    "orig": "Tale ens est Deus, isque solus. Neque enim dantur plura entia infinita.",
+    "translation": "Such a being is God, and he alone. For there are not several infinite beings.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-god-providence-087",
+   "question": "god-free",
+   "text": "Sc",
+   "answer": "free",
+   "stance": "holds",
+   "part": "why",
+   "statement": "God is most free.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-088",
+   "question": "god-power-infinite",
+   "text": "Sc",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "God is infinite and almighty.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n25/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 8"
+    },
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    }
+   ]
+  },
+  {
+   "id": "1625-god-providence-089",
+   "question": "providence",
+   "text": "Sc",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "God creates, orders and keeps all things.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 21"
+    }
+   ],
+   "quote": {
+    "orig": "Deus est ens primum infinitum, omnipræsens, immutabile, æternum, omnisapiens, omnipotens omniscium, liberrimum, omnes res creans, ordinans & conseruans.",
+    "translation": "God is the first being, infinite, present everywhere, unchangeable, eternal, all-wise, almighty, all-knowing, most free, creating, ordering and keeping all things.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-god-providence-090",
+   "question": "god-provable",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "why",
+   "statement": "Not raised in the pages read."
+  },
+  {
+   "id": "1625-god-providence-091",
+   "question": "angel-knowledge",
+   "text": "Sc",
+   "answer": "limited",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The angels' understanding is limited: they cannot know all our thoughts or everything to come.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 22"
+    }
+   ],
+   "quote": {
+    "orig": "Intelligentia Angelorum est limitata. Neque enim possunt vel quasvis nostras cogitationes, vel quævis futura cognoscere.",
+    "translation": "The understanding of angels is limited. For they cannot know either all our thoughts or all things to come.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-god-providence-092",
+   "question": "angel-immortality",
+   "text": "Sc",
+   "answer": "by-gift",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The angels are immortal not by their own nature but by grace, on sufferance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n32/mode/1up",
+     "read_from": "image",
+     "section": "III ch. 22"
+    }
+   ],
+   "quote": {
+    "orig": "Immortalitas tribuitur Angelis non ex natura ipsorum, sed ex gratia ex precariò.",
+    "translation": "Immortality is ascribed to angels not from their own nature, but by grace, on sufferance.",
+    "from_image": true
+   }
   }
  ]
 }
