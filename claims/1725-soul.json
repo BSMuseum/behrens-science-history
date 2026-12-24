@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.5"
+   "by": "Claude Opus 5.5; dependency pass across all 27 topics, Claude Opus 5.6, 2026-12-24 (coded 2026-12-24)"
   },
   "coverage": "Three regional texts, on what life is, whether plants and beasts live by a soul, what a beast’s soul is, whether it is divided and whether it perishes, the kinds of soul, and whether man has one. The British Isles are blank: Rohault’s Part IV, ‘Of the Animated or Living Body’, opens (ch. I, vol. 2, read in the machine-read text) by restricting the animated body to animals and then to the human body, as in 1675, and has no section on life or the soul in general. Keill and ’s Gravesande, next in the count, have no such section by their chapter headings (as reported for the causes entry); their machine-read texts could not be fetched in this session, so this was not checked again. Wolff’s course is read in three volumes under R1 clause 11: the Physik (W), the Metaphysik (2nd ed., 1722) and the Physiologie (1725), the last two marked by ‘work’ in the citations. Aler is read in his third volume, De anima (1724; siglum A2). Read: Pourchot, Physics III, the preface and sect. I, ch. I (pp. 428-429), and sect. II, ch. I (pp. 438-445). Wolff, Physik IV.2 §§403-404 (pp. 649-650), IV.4 §§424-425 (pp. 695-696), IV.6 §§454-456 (pp. 745-748); Metaphysik ch. 5 §§888-903 and 920-925 (pp. 544-553, 560-562); Physiologie part I, ch. I §1 (pp. 1-2). Aler, De anima, disp. I (pp. 5-124) in the machine-read text, with the passages cited, and disp. IV pp. 168-169. Not covered: Pourchot’s chapters on the origin, kinds and death of animals and on the plants beyond ch. I, and his Metaphysics on the rational soul; Wolff’s Metaphysik on the soul in general (§§727-887); Aler’s objections and replies beyond the conclusions, and his disputations on the vegetative and sensitive souls. Whether beasts reason and how they reach their ends (instinct), which Pourchot argues at length in the same chapter (pp. 443-445), are left to the entry on animals and the souls of brutes. read_from is ‘image’ where the page image was read, ‘ocr’ where only the machine-read text was used. Every quotation is from an image; long s is printed as s.",
   "built_with": "Claude only",
@@ -1152,6 +1152,12 @@
      "kind": "premise",
      "detail": "plants live by the motion of their juice",
      "basis": "page"
+    },
+    {
+     "claim": "1725-animals-027",
+     "kind": "premise",
+     "detail": "beasts have no understanding and no reason (§ 869)",
+     "basis": "page"
     }
    ]
   },
@@ -1276,6 +1282,14 @@
      "work": "wolff-metaphysik-1722",
      "read_from": "ocr",
      "section": "ch. 5 §§890-892"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-animals-027",
+     "kind": "premise",
+     "detail": "beasts have no understanding and no reason (§ 869)",
+     "basis": "page"
     }
    ]
   },

@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages); dependency pass across all 27 topics, Claude Opus 5.6, 2026-12-24 (coded 2026-12-24)"
   },
   "coverage": "Three regional texts. The British Isles are blank under R1 clause 13: Rohault has no section on animals (as in 1675); Keill and 's Gravesande, next in the count, were not checked again in this session (the blank rests on their chapter headings as reported for 1725-causes, 1725-soul and 1725-plants). Read: Pourchot's section on animals whole (pp. 438-455) in the machine-read text, with the quoted pages on the images; Wolff's Physik IV.4 §§424-425, IV.5 §§434-438 and IV.6 whole in the MDZ machine-read text, his Metaphysik §§869-872 and 888-903, and the Physiologie part I ch. 1; Aler's De anima disp. III cap. I §§ IV-VII and cap. II, disp. I nn. 53 and 170, and the page on brutes in disp. IV, and his Physica nn. 378-384 and the page on magic (p. 381). Not read: Aler's Physica on generation and corruption, so his teaching on how perfect animals are generated is not found; Wolff's Physiologie part I ch. 2-6; the senses themselves (Aler disp. III cap. I §§ I-III, Wolff IV.4), left to the senses topic; nourishment and breathing (Wolff IV.3, IV.5 §437), left to the human body. Life and the soul in general, and whether the soul of a beast perishes, are in the entry on the soul.",
   "built_with": "Claude only",
@@ -1105,7 +1105,15 @@
     "orig": "Derowegen kan man auch ihnen keine Vernunfft zuschreiben.",
     "from_image": true,
     "tr": "Therefore one cannot ascribe reason to them either."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-rational-soul-036",
+     "kind": "premise",
+     "detail": "the voices of beasts show what they represent, since soul and body are in constant harmony (§ 765)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-animals-028",

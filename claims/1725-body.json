@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages); dependency pass across all 27 topics, Claude Opus 5.6, 2026-12-24 (coded 2026-12-24)"
   },
   "coverage": "Four regional texts. Read: Pourchot's sections III-V on man in the machine-read text, with the senses (sect. III, ch. VI-XII) left to the senses topic and the bones, muscles by name and inner senses only skimmed; Wolff's Physik IV.3 whole, IV.5 §§434-438 and IV.6 §§452-456, and the Physiologie part I ch. 4 §§109-122 and ch. 5 §174, in the MDZ machine-read text; Aler's De anima, searched whole in the machine-read text for the blood, chyle, heart, lungs, spirits, muscles, sleep and disease, with the passages found read (disp. I nn. 126-143; disp. II nn. 271-278); Rohault-Clarke Part IV in the machine-read text, with chapters XIX (sleep), XXIII-XXIV (excrements, hunger and thirst) only skimmed. Not read: the rest of Wolff's Physiologie part I (ch. 2-3 and most of ch. 4-5), which goes over the same parts by their uses; Aler's Physica, which has no section on the body by its index. read_from: 'image' where Claude read the page image, 'ocr' where only machine-read text was used. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -1222,6 +1222,14 @@
      "url": "https://archive.org/details/rohaultssystemn02clargoog/page/n278/mode/1up",
      "read_from": "ocr",
      "section": "IV.18 art. 1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-air-101",
+     "kind": "premise",
+     "detail": "shown in the first part of the treatise",
+     "basis": "page"
     }
    ]
   },
@@ -2862,6 +2870,14 @@
      "work": "wolff-physiologie-1725",
      "read_from": "ocr",
      "section": "part I, ch. 4 §122"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-causes-085",
+     "kind": "premise",
+     "detail": "everything has its sufficient ground (§ 30 Met.)",
+     "basis": "page"
     }
    ]
   }

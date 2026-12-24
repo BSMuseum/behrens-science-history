@@ -22,8 +22,8 @@
   },
   "coverage": "One text per region, on the winds, vapours and clouds, rain, dew, snow and hail, lightning and thunder, the other fires in the air, the rainbow, rings and mock suns, and the northern light. Every cited page was read on the page image. Samuel Clarke's notes to Rohault are coded as separate positions and marked as his; one of them, on the barometer and the cause of rain, stands in vol. 1. Not covered: Wolff's chapter on the weather of the four seasons (III.4, pp. 308-337), and his Versuche, to which he refers for his experiments; the names and points of the winds; the effects of lightning told in Pourchot (p. 398), Aler (pp. 834-835) and Wolff (§§326-331); ice (Aler p. 842); Rohault on the inverted and the complete rainbow (pp. 243-246) beyond the machine-read text. Comets, which Aler counts among the fiery meteors, are in the entry on the heavens; earthquakes and metals, his earthy meteors, belong to the earth and to minerals; the weight and spring of the air and the barometer itself to air.",
   "rests_on": {
-   "date": "2026-12-23",
-   "by": "Claude Opus 5.6 (with the entry, from the cited pages)"
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.6 (with the entry, from the cited pages); dependency pass across all 27 topics, Claude Opus 5.6, 2026-12-24 (coded 2026-12-23)"
   },
   "built_with": "Claude only",
   "quote_check": {
@@ -1103,7 +1103,15 @@
     "orig": "Sed nullum certius ad eam prænoscendam adhiberi potest criterium, quàm quod ex Barometro petitur",
     "from_image": true,
     "tr": "But no surer test can be used to foreknow it than the one that is taken from the barometer"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-air-070",
+     "kind": "premise",
+     "detail": "“de quo antea dictum est”, of the barometer",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-meteors-030",
@@ -1359,6 +1367,12 @@
      "claim": "1725-astrology-052",
      "kind": "same-agent",
      "detail": "the heaviness toward the moon moves the air also",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-fire-112",
+     "kind": "premise",
+     "detail": "the sun’s light warms the earth, the air and the clouds (§ 130)",
      "basis": "page"
     }
    ]
@@ -2064,7 +2078,15 @@
     "orig": "Die Dünste sind kleine Bläselein/ die leichter seyn als die Lufft",
     "from_image": true,
     "tr": "The vapours are small bubbles that are lighter than the air"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-air-085",
+     "kind": "premise",
+     "detail": "the air is denser below and thinner higher up (§ 189)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-meteors-057",
@@ -2887,7 +2909,15 @@
     "orig": "so wollen wir lieber die Sache noch im Zweiffel lassen/ als daß wir uns übereilen solten/ und/ was bloß eine Wahrscheinlichkeit hat/ nicht für gewis ausgeben",
     "from_image": true,
     "tr": "so we would rather leave the matter still in doubt than be hasty, and not give out as certain what has only a likelihood"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-fire-020",
+     "kind": "premise",
+     "detail": "the warm exhalations must hold matter of heat (§ 71)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-meteors-083",
@@ -3389,7 +3419,15 @@
     "orig": "Ideoque utilis est sonus campanarum ad arcendam nubem, priusquam accesserit: sed ubi jam campanili, seu clocario incumbit, non sine periculo pulsantur æramenta campana",
     "from_image": true,
     "tr": "And so the sound of bells is useful to keep off a cloud before it has come; but when it already lies over the bell tower, the bells are not rung without danger"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-sound-031",
+     "kind": "premise",
+     "detail": "“sonus, quem in aëris fremitu … positum diximus”: the sound of the bells shakes the cloud",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-meteors-097",

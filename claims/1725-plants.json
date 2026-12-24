@@ -22,7 +22,7 @@
   },
   "rests_on": {
    "date": "2026-12-24",
-   "by": "Claude Opus 5.5 (with the entry, from the cited pages)"
+   "by": "Claude Opus 5.5 (with the entry, from the cited pages); dependency pass across all 27 topics, Claude Opus 5.6, 2026-12-24 (coded 2026-12-24)"
   },
   "coverage": "Three regional texts. The British Isles are blank under R1 clause 13: Rohault has no section on plants (as in 1675), and Keill and 's Gravesande, next in the count, have none by their chapter headings (not checked again in this session). Read: Pourchot's section on plants whole (pp. 428-438) in the machine-read text, with the drug descriptions of ch. V only skimmed; Wolff's Physik IV.1-2 whole in the MDZ machine-read text; the Physiologie part II ch. 1-2 and 7 in the machine-read text, ch. 3-6 (root, stem, leaves, buds) not read; Aler's disp. II whole in the machine-read text. read_from 'image' where the page image was read, 'ocr' where only machine-read text was used. Every quotation is from an image.",
   "built_with": "Claude only",
@@ -1641,7 +1641,15 @@
     "orig": "so zweiffele noch gar sehr / ob die Sache auch ihre Richtigkeit hat und mit der Erfahrung übereinstimmen wird.",
     "from_image": true,
     "tr": "so I still doubt very much whether the matter is right and will agree with experience."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1725-causes-005",
+     "kind": "premise",
+     "detail": "the dust of the flower cannot be there for nothing (§ 1049 Met.)",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-plants-041",
@@ -1990,6 +1998,12 @@
      "kind": "instance",
      "basis": "page",
      "detail": "God's purposes known from how one thing is for another, here the parts of plants (Met. §1032 cited)"
+    },
+    {
+     "claim": "1725-causes-005",
+     "kind": "premise",
+     "detail": "no part can be there for nothing (§ 1049 Met.)",
+     "basis": "page"
     }
    ]
   },
