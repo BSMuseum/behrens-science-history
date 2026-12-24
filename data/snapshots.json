@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-23 (1625 texts chosen and topics proposed)",
+ "updated": "2026-12-24 (1825 substitute texts read and folded)",
  "grid": [
   "1250",
   "1300",
@@ -258,14 +258,14 @@
   {
    "id": "1825",
    "window": "1810-1840",
-   "status": "texts chosen under R1 (setup pull request #115, merged 2026-12-19); all 15 topics published (14 on 2026-12-19, the chemical elements on 2026-12-20), from all four texts (Fischer and Playfair first; Despretz and Baumgartner added 2026-12-21 to 2026-12-23, read in their first editions in the Austrian National Library's viewer, from its machine-read text); texts for topics outside physics are counted as each topic is written (clause 14)",
+   "status": "texts chosen under R1 (setup pull request #115, merged 2026-12-19); all 15 topics published (14 on 2026-12-19, the chemical elements on 2026-12-20) and read in a text for every region: Fischer and Playfair first, Despretz and Baumgartner added 2026-12-21 to 2026-12-23 (read in their first editions in the Austrian National Library's viewer, from its machine-read text), and the substitute texts of topic_texts added 2026-12-24 for the eight topics where a region's physics course has no section (pull requests #192, #193, #195-#199 and #201)",
    "texts": {
     "France": "despretz-traite-1825",
     "Protestant German lands": "fischer-lehrbuch-1827",
     "Catholic German lands": "baumgartner-naturlehre-1824",
     "British Isles": "playfair-outlines-1819"
    },
-   "texts_note": "These are the regions' physics courses. Under R1 clause 14(d) each topic still takes the most-reprinted qualifying text in the region that treats it in a section of its own, whatever its field; where a course has no section on a topic, clause 5 and clause 13 pass it to the next course in the region's count (for Britain, whose course stops at mechanics, fluids, heat, sound and astronomy, that is probably Ferguson's Lectures as edited by Brewster, to be checked topic by topic). Counts are first-pass lower bounds (texts.json, docs/1825-candidates.md), so a close runner-up may still change a pick; the Protestant German slot was set up as a tie (Fischer 3, Mayer 3), but a 5th edition of Mayer (preface August 1823) makes it Mayer 4, Fischer 3 (docs/1825-candidates.md, 2026-12-24); Fischer stays as a recorded exception to clause 5 (Bruce, 2026-12-23). The substitute texts are read in the order of docs/1825-worklist.md.",
+   "texts_note": "These are the regions' physics courses. Under R1 clause 14(d) each topic still takes the most-reprinted qualifying text in the region that treats it in a section of its own, whatever its field; where a course has no section on a topic, clause 5 and clause 13 pass it to the next course in the region's count (for Britain, whose course stops at mechanics, fluids, heat, sound and astronomy, this is Ferguson's Lectures as edited by Brewster for light and the magnet, Henry's chemistry for electricity, earth and the elements, and Bakewell's geology for part of the globe). Counts are first-pass lower bounds (texts.json, docs/1825-candidates.md), so a close runner-up may still change a pick; the Protestant German slot was set up as a tie (Fischer 3, Mayer 3), but a 5th edition of Mayer (preface August 1823) makes it Mayer 4, Fischer 3 (docs/1825-candidates.md, 2026-12-24); Fischer stays as a recorded exception to clause 5 (Bruce, 2026-12-23). The substitute texts were read on 2026-12-24 (docs/1825-worklist.md); topic_texts names them.",
    "region_reading": "No new reading needed: the four texts were printed in Paris, Berlin, Vienna and Edinburgh. The German line follows the state of printing, as for 1775 (Prussia Protestant, Austria Catholic).",
    "level_reading": "The 1875 reading is applied (proposed again for Bruce's confirmation): only courses for the upper classes of secondary schools, the collèges royaux, the lyceums and the universities are counted. Left out: books for children and beginners, among them Marcet's Conversations on Natural Philosophy ('adapted to the comprehension of young pupils', London 1819 and many later printings) and Joyce's Scientific Dialogues ('for the instruction and entertainment of young people'), which outnumber the British university courses.",
    "topic_source": "Proposed 2026-12-18. R1 clause 14(b): the thirteen 1775 topics carried forward, plus new topics from the 1825 texts' own divisions, read from the tables of contents: Despretz, Traité élémentaire de physique, 2nd ed. (Paris 1827; IA traitlmentaired00despgoog), preface, six divisions: matter, motion and simple machines; heat, gases, vapours and hygrometry; the atmosphere, barometer, densities, pumps and steam engines; electricity, galvanism, magnetism and electrodynamic phenomena; acoustics and optics; meteorology, the temperatures of the globe and the sources of heat (chemistry left out); Baumgartner, Die Naturlehre, 4th ed. (Vienna 1832; MDZ bsb10130652, canvases 15-18, OCR): Part I ponderable matter (bodies in general with their chemical differences; equilibrium of forces, gravity, machines, cohesion, liquids, gases and vapours; motion of solids, liquids and gases; sound), Part II imponderable matter (light, heat, magnetism, electricity), Part III phenomena on the large scale (physical astronomy, physical geography, meteorology); Fischer, Lehrbuch der mechanischen Naturlehre, 3rd ed. (Berlin 1826-27; MDZ bsb10707521-22), eight sections: bodies in general, solids, heat, liquids, gases, electricity, the magnetic force, light; Playfair, Outlines of Natural Philosophy (Edinburgh, vol. 1 3rd ed. 1819, vol. 2 2nd ed. 1816; IA), contents: properties of matter, dynamics, mechanics, hydrostatics, hydraulics, aerostatics (heat), pneumatics (sound, heat and moisture, wind, rain), astronomy and physical astronomy.",
@@ -291,8 +291,8 @@
     {
      "id": "world",
      "title": "The system of the world",
-     "source": "carried forward from 1775; in Baumgartner's Part III (physical astronomy) and Playfair's second volume; Despretz and Fischer leave astronomy out of physics",
-     "status": "published 2026-12-19 (site c. 1825, #world), from all four texts (Despretz and Baumgartner added 2026-12-21); Fischer and Despretz have no section on the topic and their columns hold their passing statements until Bruce decides on a clause 13/14(d) text"
+     "source": "carried forward from 1775; Francoeur's treatise of astronomy, the first part of Mayer's companion volume, Baumgartner's Part III and Playfair's second volume; Despretz and Fischer leave astronomy out of physics",
+     "status": "published 2026-12-19 (site c. 1825, #world); widened 2026-12-24 with Francoeur (France) and Mayer's companion volume (Protestant German lands), Baumgartner and Playfair unchanged; Despretz and Fischer supplementary"
     },
     {
      "id": "water",
@@ -316,37 +316,37 @@
      "id": "light",
      "title": "Light and colours",
      "source": "carried forward from 1775",
-     "status": "published 2026-12-19 (site c. 1825, #light), from all four texts (Despretz and Baumgartner added 2026-12-22); Playfair has no optics and his column holds his passing statements until Bruce decides on a British text (clauses 5, 13, 14(d))"
+     "status": "published 2026-12-19 (site c. 1825, #light); Ferguson, ed. Brewster (British Isles), added 2026-12-24 in place of Playfair, whose passing statements are supplementary"
     },
     {
      "id": "electricity",
      "title": "Electricity",
      "source": "carried forward from 1775; galvanism and electromagnetism inside it (Despretz's fourth division, Baumgartner's 'Electricität')",
-     "status": "published 2026-12-19 (site c. 1825, #electricity), from all four texts (Despretz and Baumgartner added 2026-12-22); Baumgartner's lightning, in his part 3, not read; Playfair has no electricity and his column holds his passing statements until Bruce decides on a British text (clauses 5, 13, 14(d))"
+     "status": "published 2026-12-19 (site c. 1825, #electricity); widened 2026-12-24 with Henry (British Isles) in place of Playfair, who is supplementary; Despretz, Fischer and Baumgartner unchanged; Baumgartner's lightning, in his part 3, not read"
     },
     {
      "id": "magnet",
      "title": "The magnet",
      "source": "carried forward from 1775",
-     "status": "published 2026-12-19 (site c. 1825, #magnet), from all four texts (Despretz and Baumgartner added 2026-12-22); Baumgartner read at two pages and his contents; Playfair has no magnet and his column holds his passing statements until Bruce decides on a British text (clauses 5, 13, 14(d))"
+     "status": "published 2026-12-19 (site c. 1825, #magnet); widened 2026-12-24 with Ferguson, ed. Brewster (British Isles), Playfair supplementary; Baumgartner read at two pages and his contents"
     },
     {
      "id": "earth",
      "title": "Earth and the bodies drawn from it",
      "source": "carried forward from 1775; in 1825 in chemistry and mineralogy (clause 14d)",
-     "status": "published 2026-12-19 (site c. 1825, #earth), from all four texts (Despretz and Baumgartner added 2026-12-23); only Baumgartner has a section on it (Part I, ch. 2 B); the other three columns hold their passing statements until Bruce decides on chemistry texts (clause 14(d))"
+     "status": "published 2026-12-19 (site c. 1825, #earth); widened 2026-12-24 with Thenard (France), Mayer (Protestant German lands) and Henry (British Isles), Baumgartner unchanged; Despretz, Fischer and Playfair supplementary"
     },
     {
      "id": "meteors",
      "title": "Meteors (meteorology)",
      "source": "carried forward from 1775",
-     "status": "published 2026-12-19 (site c. 1825, #meteors), from all four texts (Despretz and Baumgartner added 2026-12-23); Fischer has no section on meteorology and his column holds his passing statements until Bruce decides on a text (clauses 5, 13)"
+     "status": "published 2026-12-19 (site c. 1825, #meteors); widened 2026-12-24 with Mayer's companion volume (Protestant German lands), Fischer supplementary"
     },
     {
      "id": "globe",
      "title": "The terraqueous globe",
      "source": "carried forward from 1775; Baumgartner's 'Physische Geographie' and Despretz's temperatures of the globe; otherwise in geology and mineralogy (clause 14d)",
-     "status": "published 2026-12-19 (site c. 1825, #globe), from all four texts (Despretz and Baumgartner added 2026-12-23); Fischer and Despretz have no section on the globe, and Playfair none on geology; their columns hold what they say in passing until Bruce decides (clauses 5, 13, 14(d))"
+     "status": "published 2026-12-19 (site c. 1825, #globe); widened 2026-12-24 with d'Aubuisson (France), Mayer's companion volume (Protestant German lands) and Bakewell beside Playfair (British Isles), Baumgartner unchanged; Despretz and Fischer supplementary"
     },
     {
      "id": "sound",
@@ -358,7 +358,7 @@
      "id": "elements",
      "title": "The chemical elements and atoms",
      "source": "new, from Baumgartner's 'Chemische Verschiedenheit der Körper' (Part I, ch. 2 B); Despretz and Fischer say in their prefaces that they leave chemistry out, so those cells go to the regions' chemistry texts (clause 14d); the same topic id as 1875",
-     "status": "published 2026-12-20 (site c. 1825, #elements), from all four texts (Despretz and Baumgartner added 2026-12-23); Fischer treats it in a chapter of its own (vol. 1 ch. III), though the plan sent his cell to a chemistry text; Despretz and Playfair have no section and their columns hold their passing statements until Bruce decides on French and British chemistry texts (clause 14(d))"
+     "status": "published 2026-12-20 (site c. 1825, #elements); Thenard (France) and Henry (British Isles) added 2026-12-24 in place of Despretz and Playfair, whose passing statements are supplementary; Fischer (vol. 1 ch. III) and Baumgartner unchanged"
     }
    ],
    "supplementary_candidates": [
@@ -371,7 +371,14 @@
     "De": "despretz-traite-1825",
     "F": "fischer-lehrbuch-1827",
     "Ba": "baumgartner-naturlehre-1824",
-    "P": "playfair-outlines-1819"
+    "P": "playfair-outlines-1819",
+    "Th": "thenard-chimie-1821",
+    "Fr": "francoeur-uranographie-1821",
+    "Au": "aubuisson-geognosie-1819",
+    "My": "mayer-naturlehre-1827",
+    "H": "henry-chemistry-1826",
+    "FB": "ferguson-brewster-1823",
+    "Bk": "bakewell-geology-1815"
    },
    "boundary_notes": [
     "Physics has become a subject of its own, with chemistry outside it. Despretz drops from his printed course the notions of chemistry he gave in his lectures (preface, 1827), and Fischer argues that the older textbooks (Gren, Erxleben) carry whole chapters that belong to chemistry, physical earth-description or astronomy (preface to the second edition, reprinted 1827). Baumgartner still keeps the chemical differences of bodies, physical astronomy, physical geography and meteorology inside the Naturlehre. The physics courses divide matter into ponderable and imponderable: Baumgartner's Part II groups light, heat, magnetism and electricity as the imponderables (from the tables of contents)."
@@ -388,7 +395,13 @@
       "Catholic German lands": "physics",
       "British Isles": "physics"
      },
-     "note": "Despretz and Fischer leave astronomy out of physics. Mayer's companion volume counts as part of his course (clause 11)."
+     "note": "Despretz and Fischer leave astronomy out of physics. Mayer's companion volume counts as part of his course (clause 11).",
+     "sections": {
+      "France": "Francoeur, part I (pp. 1-200) and the stars (pp. 202-203, 228-230)",
+      "Protestant German lands": "Mayer, §§1-72 (pp. 1-84); the tides, §§112-114",
+      "Catholic German lands": "Baumgartner, Part III, §§1-132; the tides, §258",
+      "British Isles": "Playfair, vol. 2"
+     }
     },
     "globe": {
      "France": "aubuisson-geognosie-1819",
@@ -404,7 +417,13 @@
       "Catholic German lands": "physics",
       "British Isles": "physics (figure of the earth, tides, springs); geology (the rest)"
      },
-     "note": "Playfair keeps the figure of the earth, the tides and the springs, which his course treats; Bakewell takes what it does not (clause 5)."
+     "note": "Playfair keeps the figure of the earth, the tides and the springs, which his course treats; Bakewell takes what it does not (clause 5).",
+     "sections": {
+      "France": "d'Aubuisson, vol. 1 chs. I, II, IV, VI and notes III, VI, VIII-X; vol. 2 pp. 601-606",
+      "Protestant German lands": "Mayer, §§73-116 (pp. 85-142), with §§28-29 and 127-128",
+      "Catholic German lands": "Baumgartner, Part III, §§96-98 and 133-271",
+      "British Isles": "Bakewell, chs. I, VI, VII, XIII, XV, XVI; Playfair, vol. 2 (pp. 39-58, 296-307, 326-335), vol. 1 §§431-434"
+     }
     },
     "meteors": {
      "France": "despretz-traite-1825",
@@ -417,7 +436,10 @@
       "Catholic German lands": "physics",
       "British Isles": "physics"
      },
-     "note": "Only Fischer has no section on meteorology."
+     "note": "Only Fischer has no section on meteorology.",
+     "sections": {
+      "Protestant German lands": "Mayer, §§119-288 (pp. 143-340)"
+     }
     },
     "earth": {
      "France": "thenard-chimie-1821",
@@ -430,7 +452,13 @@
       "Catholic German lands": "physics",
       "British Isles": "chemistry"
      },
-     "note": "Only Baumgartner's physics has a section on the topic among the four snapshot courses."
+     "note": "Only Baumgartner's physics has a section on the topic among the four snapshot courses.",
+     "sections": {
+      "France": "Thenard, vol. 1 Book V ch. II (from p. 253), vol. 2 pp. 1-43, 296-299",
+      "Protestant German lands": "Mayer, ch. X (§§405-467, pp. 317-369)",
+      "Catholic German lands": "Baumgartner, Part I ch. 2 B (§§41-51, pp. 28-33)",
+      "British Isles": "Henry, vol. 1 ch. IX (from p. 474)"
+     }
     },
     "elements": {
      "France": "thenard-chimie-1821",
@@ -443,7 +471,11 @@
       "Catholic German lands": "physics",
       "British Isles": "chemistry"
      },
-     "note": "Fischer keeps his cell: he treats it in a chapter of his own (vol. 1 ch. III), against the setup note that sent it to a chemistry text."
+     "note": "Fischer keeps his cell: he treats it in a chapter of his own (vol. 1 ch. III), against the setup note that sent it to a chemistry text.",
+     "sections": {
+      "France": "Thenard, vol. 1 Book I (pp. 1-24), vol. 4 pp. 240-261",
+      "British Isles": "Henry, vol. 1 ch. II (pp. 27-74)"
+     }
     },
     "light": {
      "France": "despretz-traite-1825",
@@ -456,7 +488,10 @@
       "Catholic German lands": "physics",
       "British Isles": "physics"
      },
-     "note": "Playfair has no optics."
+     "note": "Playfair has no optics.",
+     "sections": {
+      "British Isles": "Ferguson, ed. Brewster, Lecture VII (vol. 1, pp. 153-191); Brewster's chs. XVIII-XIX (vol. 2, pp. 345-380)"
+     }
     },
     "electricity": {
      "France": "despretz-traite-1825",
@@ -469,7 +504,10 @@
       "Catholic German lands": "physics",
       "British Isles": "chemistry"
      },
-     "note": "Playfair has no electricity; Ferguson's, unchanged since 1775, has nothing on the voltaic pile, while Henry gives the subject a chapter."
+     "note": "Playfair has no electricity; Ferguson's, unchanged since 1775, has nothing on the voltaic pile, while Henry gives the subject a chapter.",
+     "sections": {
+      "British Isles": "Henry, vol. 1 ch. V (pp. 163-201)"
+     }
     },
     "magnet": {
      "France": "despretz-traite-1825",
@@ -482,9 +520,13 @@
       "Catholic German lands": "physics",
       "British Isles": "physics"
      },
-     "note": "Playfair has no magnet; Henry's section on electro-magnetism is supplementary."
+     "note": "Playfair has no magnet; Henry's section on electro-magnetism is supplementary.",
+     "sections": {
+      "British Isles": "Ferguson, ed. Brewster, Lecture I, 'Magnetism' (vol. 1, pp. 15-16), with passages at pp. 5, 13, 134-135, 189, 217, 326"
+     }
     }
-   }
+   },
+   "sigla_note": "My is Mayer's course (mayer-naturlehre-1827) in earth, and its companion volume (mayer-physische-astronomie-1805) in the world, the globe and the meteors."
   },
   {
    "id": "1775",

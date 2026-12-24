@@ -1,5 +1,7 @@
 # c. 1825: reading the substitute texts
 
+**Finished 2026-12-24.** All eight topics are read (#192, #193, #195-#199, #201), and the merge pass described at the end is done. Kept as the record of how it was done; there is nothing left here to take.
+
 Work list for finishing c. 1825, written 2026-12-24. The substitute texts were accepted with #190 (Bruce, 2026-12-23); the reasons are in `1825-candidates.md` and the assignments in `data/snapshots.json`, `topic_texts`. A tab told to work on 1825 takes the next topic here.
 
 ## The topics, in order
