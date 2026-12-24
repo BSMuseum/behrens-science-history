@@ -24,7 +24,7 @@
    "date": "2026-12-23",
    "by": "GPT-6 (ChatGPT), Pourchot and Rohault-Clarke; Claude Opus 5.6, Wolff and Aler"
   },
-  "coverage": "All four 1725 courses. Pourchot, Physics I, sect. IV, ch. I (pp. 251-260), IV (p. 268) and V (pp. 269-270), and Rohault-Clarke, Part I, ch. VIII-IX (pp. 27-37) and XII (pp. 57-78), read by GPT-6 from uploaded page images; Wolff, Physik I.1 (pp. 1-64) with I.2 §40, and Aler, tract. III, disp. II ch. II, III and IV (pp. 681-686, 690-694, 699-700, 703-704, 709-711, 716-720, 743-752, 768-786), read by Claude from the MDZ scans: in the machine-read text, with every page marked 'image' checked on the page image and the rest marked 'ocr'. Not covered: the rest of Aler's replies on the continuum (pp. 687-689, 695-698, 701-702, 705-708, 712-715), and Aler on one body in two places (pp. 752-769) and on the most perfect creature (pp. 736-743); Wolff's Metaphysik, where he treats place, time and simple things. The continuum section is in Aler's disp. II, outside the snapshot's assignment (disp. III-IV), and was read because the topic includes divisibility. Clarke's notes are coded apart from Rohault's text where they differ.",
+  "coverage": "All four 1725 courses. Pourchot, Physics I, sect. IV, ch. I (pp. 251-260), IV (p. 268) and V (pp. 269-270), and Rohault-Clarke, Part I, ch. VIII-IX (pp. 27-37) and XII (pp. 57-78), read by GPT-6 from uploaded page images; Wolff, Physik I.1 (pp. 1-64) with I.2 §40, and Aler, tract. III, disp. II ch. II, III and IV (pp. 681-686, 690-694, 699-700, 703-704, 709-711, 716-720, 743-752, 768-786), read by Claude from the MDZ scans: in the machine-read text, with every page marked 'image' checked on the page image and the rest marked 'ocr'. Not covered: the rest of Aler's replies on the continuum (pp. 687-689, 695-698, 701-702, 705-708, 712-715), and Aler on one body in two places (pp. 752-769) and on the most perfect creature (pp. 736-743); Wolff's Metaphysik, where he treats place, time and simple things. The continuum section is in Aler's disp. II, outside the snapshot's assignment (disp. III-IV), and was read because the topic includes divisibility. Clarke's notes are coded apart from Rohault's text where they differ. Pourchot on the void and on whether God could make one was first coded as not taken up, since the chapters assigned here do not raise it; the merge pass of 2026-12-23 recoded both from Physics I, sect. II, ch. IV (pp. 230-233), as read for 1725-matter-form (claims 084 and 085).",
   "built_with": "GPT-6 (ChatGPT); Claude Opus 5.6",
   "quote_check": {
    "date": "2026-12-23",
@@ -204,8 +204,7 @@
    },
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "matter-and-form",
+     "claim": "1725-matter-form-017",
      "kind": "premise",
      "detail": "the natural body is treated as an extended substance whose magnitude can be divided",
      "basis": "page"
@@ -256,8 +255,7 @@
    },
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "extension-alone",
+     "claim": "1725-matter-form-021",
      "kind": "premise",
      "detail": "matter is extension, so the divisibility of extension is the divisibility of matter",
      "basis": "page"
@@ -528,8 +526,7 @@
    },
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "extension-alone",
+     "claim": "1725-matter-form-021",
      "kind": "premise",
      "detail": "extension and matter are one and the same",
      "basis": "page"
@@ -634,9 +631,51 @@
    "id": "1725-place-void-time-013",
    "question": "void",
    "text": "Po",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "The assigned chapters on magnitude, time and place do not directly ask whether a vacuum exists in nature."
+   "statement": "A void neither is nor can be. It would be extended, as its defenders say, and yet nothing; and of nothing there is no extension.",
+   "answer": "none",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "an extended nothing is a contradiction"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    },
+    {
+     "name": "Epicurus",
+     "dates": "341-270 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "230",
+     "url": "https://archive.org/details/b30408064/page/n255/mode/1up",
+     "read_from": "image",
+     "section": "sect. II, ch. IV"
+    },
+    {
+     "page": "231",
+     "url": "https://archive.org/details/b30408064/page/n256/mode/1up",
+     "read_from": "ocr",
+     "section": "sect. II, ch. IV"
+    },
+    {
+     "page": "232",
+     "url": "https://archive.org/details/b30408064/page/n257/mode/1up",
+     "read_from": "image",
+     "section": "sect. II, ch. IV"
+    }
+   ]
   },
   {
    "id": "1725-place-void-time-014",
@@ -670,8 +709,7 @@
    },
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "extension-alone",
+     "claim": "1725-matter-form-021",
      "kind": "premise",
      "detail": "the essence of body is extension",
      "basis": "page"
@@ -922,8 +960,7 @@
    },
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "extension-alone",
+     "claim": "1725-matter-form-021",
      "kind": "premise",
      "detail": "impenetrability follows from matter's essence as extension",
      "basis": "page"
@@ -1194,8 +1231,7 @@
    },
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "extension-alone",
+     "claim": "1725-matter-form-021",
      "kind": "premise",
      "detail": "the space a body occupies is its own extension",
      "basis": "page"
@@ -1343,8 +1379,7 @@
    ],
    "rests_on": [
     {
-     "question": "body-nature",
-     "answer": "extension-alone",
+     "claim": "1725-matter-form-021",
      "kind": "premise",
      "detail": "extension and matter are the same thing",
      "basis": "page"
@@ -1411,9 +1446,42 @@
    "id": "1725-place-void-time-033",
    "question": "void-divine",
    "text": "Po",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "The assigned sections do not ask whether God could create an empty space."
+   "statement": "If God destroyed all the air in a room and let nothing else in, the walls and ceiling would touch, since there would be nothing between them. God cannot make an extended nothing, not for want of power but because the thing contradicts itself.",
+   "answer": "walls-touch",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "232",
+     "url": "https://archive.org/details/b30408064/page/n257/mode/1up",
+     "read_from": "image",
+     "section": "sect. II, ch. IV"
+    },
+    {
+     "page": "233",
+     "url": "https://archive.org/details/b30408064/page/n258/mode/1up",
+     "read_from": "image",
+     "section": "sect. II, ch. IV-V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-place-void-time-013",
+     "kind": "premise",
+     "detail": "empty space is nothing, and nothing cannot keep walls apart",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1725-place-void-time-034",
@@ -1892,8 +1960,7 @@
    },
    "rests_on": [
     {
-     "question": "motion-definition",
-     "answer": "act-of-potency",
+     "claim": "1725-motion-004",
      "kind": "premise",
      "detail": "time is motion, which by its nature has part after part",
      "basis": "page"
@@ -2890,8 +2957,7 @@
    ],
    "rests_on": [
     {
-     "question": "motion-transfer",
-     "answer": "by-contact",
+     "claim": "1725-motion-027",
      "kind": "premise",
      "detail": "one body moves another only by pressing its touching parts together",
      "basis": "page"
