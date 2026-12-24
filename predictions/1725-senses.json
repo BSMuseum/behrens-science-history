@@ -1,0 +1,504 @@
+{
+ "entry": "1725-senses",
+ "made": {
+  "date": "2026-12-24",
+  "by": "Claude Opus 5.6"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "claims/README.md (format, questions, dependencies, rule R1)",
+  "docs/charter.md (method and entry conventions)",
+  "data/questions.json",
+  "data/snapshots.json (1725)",
+  "data/texts.json (the 1725 texts)",
+  "claims/1675-senses.json",
+  "claims/1725-light.json and entries/1725/light.html, which cite Aler De anima pp. 143-145 and Rohault I.27",
+  "the question proposals of open pull requests #179-#182 (soul, plants, animals, body)",
+  "the working notes of the session that wrote 1725-body, for scan offsets; they also say that Pourchot (p. 461) and Wolff (Physiologie §174) reject the pineal gland as the soul's seat, so nothing is predicted on that"
+ ],
+ "predictions": [
+  {
+   "question": "senses-number",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "five",
+   "p": 0.93,
+   "why": "a chapter on the outer senses in a school course will count them"
+  },
+  {
+   "question": "senses-number",
+   "text": "W",
+   "stance": "holds",
+   "answer": "five",
+   "p": 0.88,
+   "why": "Wolff's chapter on the parts that serve sensation goes sense by sense"
+  },
+  {
+   "question": "senses-number",
+   "text": "A",
+   "stance": "holds",
+   "answer": "five",
+   "p": 0.95,
+   "why": "the common doctrine of the schools"
+  },
+  {
+   "question": "senses-number",
+   "text": "RC",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "Rohault gave no count in the 1675 reading; Clarke has no reason to add one"
+  },
+  {
+   "question": "sensing-conditions",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "organ-medium-distance",
+   "p": 0.6,
+   "why": "the rule is a school commonplace and he compares old and new"
+  },
+  {
+   "question": "sensing-conditions",
+   "text": "W",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "he describes uses of parts, not the logic of the senses"
+  },
+  {
+   "question": "sensing-conditions",
+   "text": "A",
+   "stance": "holds",
+   "answer": "organ-medium-distance",
+   "p": 0.72,
+   "why": "the Thomist list of requisites"
+  },
+  {
+   "question": "sensing-conditions",
+   "text": "RC",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "not in Rohault in 1675"
+  },
+  {
+   "question": "proper-object-error",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.5,
+   "why": "he may put all error in the judgment, with Malebranche"
+  },
+  {
+   "question": "proper-object-error",
+   "text": "W",
+   "stance": "not_taken_up",
+   "p": 0.8,
+   "why": "not a question for his Physiologie"
+  },
+  {
+   "question": "proper-object-error",
+   "text": "A",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.7,
+   "why": "Thomas's doctrine"
+  },
+  {
+   "question": "proper-object-error",
+   "text": "RC",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "as in 1675"
+  },
+  {
+   "question": "vision-reception",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "reception",
+   "p": 0.93,
+   "why": "settled by 1725; for Aler the visible species come in from the object"
+  },
+  {
+   "question": "vision-reception",
+   "text": "W",
+   "stance": "holds",
+   "answer": "reception",
+   "p": 0.93,
+   "why": "settled by 1725; for Aler the visible species come in from the object"
+  },
+  {
+   "question": "vision-reception",
+   "text": "A",
+   "stance": "holds",
+   "answer": "reception",
+   "p": 0.85,
+   "why": "settled by 1725; for Aler the visible species come in from the object"
+  },
+  {
+   "question": "vision-reception",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "reception",
+   "p": 0.97,
+   "why": "settled by 1725; for Aler the visible species come in from the object"
+  },
+  {
+   "question": "retina-image",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.92,
+   "why": "Kepler's and Descartes's picture is taught everywhere in Paris by now"
+  },
+  {
+   "question": "retina-image",
+   "text": "W",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.95,
+   "why": "mathematician who wrote on optics"
+  },
+  {
+   "question": "retina-image",
+   "text": "A",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.6,
+   "why": "even Goudin had the picture on the retina in 1681; Aler may be shorter"
+  },
+  {
+   "question": "retina-image",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "retina",
+   "p": 0.97,
+   "why": "Rohault's chapter is unchanged"
+  },
+  {
+   "question": "old-sight",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "organ",
+   "p": 0.8,
+   "why": "flattened humours and convex spectacles"
+  },
+  {
+   "question": "old-sight",
+   "text": "W",
+   "stance": "holds",
+   "answer": "organ",
+   "p": 0.65,
+   "why": "may leave it to his optics"
+  },
+  {
+   "question": "old-sight",
+   "text": "A",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "short treatment of sight in the light entry's pages"
+  },
+  {
+   "question": "old-sight",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "organ",
+   "p": 0.95,
+   "why": "as in 1675"
+  },
+  {
+   "question": "sensible-species",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "motion-only",
+   "p": 0.75,
+   "why": "Cartesian on lifeless bodies; the soul senses on the occasion of motions"
+  },
+  {
+   "question": "sensible-species",
+   "text": "Po",
+   "stance": "rejects",
+   "answer": "species",
+   "p": 0.7,
+   "why": "he sets the old opinion beside the new and usually drops it"
+  },
+  {
+   "question": "sensible-species",
+   "text": "W",
+   "stance": "holds",
+   "answer": "motion-only",
+   "p": 0.72,
+   "why": "motions of nervous fluid in the brain, matched by the soul's representations"
+  },
+  {
+   "question": "sensible-species",
+   "text": "A",
+   "stance": "holds",
+   "answer": "species",
+   "p": 0.95,
+   "why": "the light entry already shows him with visible species"
+  },
+  {
+   "question": "sensible-species",
+   "text": "A",
+   "stance": "rejects",
+   "answer": "motion-only",
+   "p": 0.5,
+   "why": "he may answer Descartes"
+  },
+  {
+   "question": "sensible-species",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "motion-only",
+   "p": 0.97,
+   "why": "as in 1675"
+  },
+  {
+   "question": "sensible-species",
+   "text": "RC",
+   "stance": "rejects",
+   "answer": "species",
+   "p": 0.93,
+   "why": "as in 1675"
+  },
+  {
+   "question": "species-nature",
+   "text": "A",
+   "stance": "holds",
+   "answer": "accidental-form",
+   "p": 0.8,
+   "why": "intentional species as accidents"
+  },
+  {
+   "question": "qualities-resemble",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "unlike",
+   "p": 0.75,
+   "why": "heat and savour are motions and textures"
+  },
+  {
+   "question": "qualities-resemble",
+   "text": "W",
+   "stance": "holds",
+   "answer": "unlike",
+   "p": 0.5,
+   "why": "likely implied, but he may only say it in the Metaphysik"
+  },
+  {
+   "question": "qualities-resemble",
+   "text": "A",
+   "stance": "holds",
+   "answer": "like",
+   "p": 0.7,
+   "why": "a species is an image of a quality really in the thing"
+  },
+  {
+   "question": "qualities-resemble",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "unlike",
+   "p": 0.97,
+   "why": "as in 1675"
+  },
+  {
+   "question": "sensation-seat",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "brain-only",
+   "p": 0.75,
+   "why": "Cartesian physiology of nerves"
+  },
+  {
+   "question": "sensation-seat",
+   "text": "W",
+   "stance": "holds",
+   "answer": "brain-only",
+   "p": 0.75,
+   "why": "the nerves carry motion to the brain; the soul's perceptions agree with what happens there"
+  },
+  {
+   "question": "sensation-seat",
+   "text": "A",
+   "stance": "holds",
+   "answer": "organs",
+   "p": 0.75,
+   "why": "the soul senses where the powers are"
+  },
+  {
+   "question": "sensation-seat",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "brain-only",
+   "p": 0.95,
+   "why": "as in 1675"
+  },
+  {
+   "question": "two-eyes-one",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "brain-union",
+   "p": 0.5,
+   "why": "Rohault's sympathetic fibres; Pourchot could follow him or Gassendi"
+  },
+  {
+   "question": "two-eyes-one",
+   "text": "W",
+   "stance": "holds",
+   "answer": "brain-union",
+   "p": 0.5,
+   "why": "or he may leave it out"
+  },
+  {
+   "question": "two-eyes-one",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "brain-union",
+   "p": 0.9,
+   "why": "as in 1675"
+  },
+  {
+   "question": "smell-organ",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "nostrils",
+   "p": 0.72,
+   "why": "by 1733 the mammillary processes are given up for the membrane of the nose"
+  },
+  {
+   "question": "smell-organ",
+   "text": "W",
+   "stance": "holds",
+   "answer": "nostrils",
+   "p": 0.85,
+   "why": "follows Schneider and recent anatomists"
+  },
+  {
+   "question": "smell-organ",
+   "text": "A",
+   "stance": "holds",
+   "answer": "mammillary-processes",
+   "p": 0.65,
+   "why": "older school anatomy"
+  },
+  {
+   "question": "smell-organ",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "mammillary-processes",
+   "p": 0.88,
+   "why": "Rohault's text is kept"
+  },
+  {
+   "question": "inner-senses",
+   "text": "A",
+   "stance": "holds",
+   "answer": "four",
+   "p": 0.55,
+   "why": "Thomas's four"
+  },
+  {
+   "question": "inner-senses",
+   "text": "W",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "imagination and memory belong to his Metaphysik"
+  },
+  {
+   "question": "inner-senses-distinct",
+   "text": "A",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "Jesuits often followed Suarez, who made the inner sense one power"
+  },
+  {
+   "question": "mixt-qualities",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "particles",
+   "p": 0.75,
+   "why": "savours from the shape of salts"
+  },
+  {
+   "question": "mixt-qualities",
+   "text": "A",
+   "stance": "holds",
+   "answer": "first-qualities",
+   "p": 0.65,
+   "why": "savour and odour from the mixture of the four qualities"
+  },
+  {
+   "question": "mixt-qualities",
+   "text": "RC",
+   "stance": "holds",
+   "answer": "particles",
+   "p": 0.95,
+   "why": "as in 1675"
+  },
+  {
+   "question": "touch-organ",
+   "text": "Po",
+   "stance": "holds",
+   "answer": "nerve",
+   "p": 0.75,
+   "why": "nervous papillae of the skin"
+  },
+  {
+   "question": "touch-organ",
+   "text": "W",
+   "stance": "holds",
+   "answer": "nerve",
+   "p": 0.9,
+   "why": "Malpighi's papillae"
+  },
+  {
+   "question": "touch-organ",
+   "text": "A",
+   "stance": "holds",
+   "answer": "nerve",
+   "p": 0.5,
+   "why": "or flesh, with the older schools"
+  }
+ ],
+ "expected": [
+  {
+   "text": "All four put the picture of the thing seen at the back of the eye",
+   "p": 0.6
+  },
+  {
+   "text": "Aler gives the eye little or no anatomy, and the other three describe its coats and humours at length",
+   "p": 0.65
+  },
+  {
+   "text": "Wolff explains each part of the sense organs by its use and cites microscopists and anatomists (Malpighi, Ruysch, Leeuwenhoek)",
+   "p": 0.8
+  },
+  {
+   "text": "Clarke's notes add Newton on the eye (vibrations in the retina, the after-image, or the crossing of the optic nerves)",
+   "p": 0.65
+  },
+  {
+   "text": "A new question is needed on why the inverted picture is seen upright",
+   "p": 0.7
+  },
+  {
+   "text": "Someone reports Mariotte's blind spot and his claim that the choroid, not the retina, is the organ of sight",
+   "p": 0.65
+  },
+  {
+   "text": "Pourchot names Malebranche on the errors of the senses",
+   "p": 0.5
+  },
+  {
+   "text": "The taste buds or papillae of the tongue, found by Malpighi, are given by Pourchot and Wolff",
+   "p": 0.75
+  },
+  {
+   "text": "Taste and smell are explained by two or more of the texts through salts dissolved in moisture",
+   "p": 0.8
+  },
+  {
+   "text": "The main dispute is again whether things send likenesses to the senses, with Aler alone for the likenesses",
+   "p": 0.75
+  }
+ ]
+}
