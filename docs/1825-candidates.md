@@ -45,3 +45,31 @@ Not proposed: work and energy (no division in any of the four; vis viva and the 
 ## Not reached
 
 K10plus, VD 19, Jisc Library Hub, the British Library, HathiTrust, Gallica and the Austrian National Library's viewer, and the Internet Archive's download hosts for some items. Google Books refused requests. The first editions of Despretz (1825) and Baumgartner (1824) could not be opened, and the offsets of the four scans are not yet checked on the images.
+
+## Substitute texts for the empty cells (proposed 2026-12-24)
+
+Where a region's physics course has no section on a topic, the 1825 entries hold its passing statements. This is the proposal for those cells. The rule applied: the region's most-reprinted qualifying text of any field that treats the topic in a section of its own (R1 clauses 5, 13 and 14(d)), first printed by 1825 (clause 12), with companion volumes counted as one course (clause 11). A cell the physics course does treat is not reopened.
+
+| Region | Topics | Text | Editions in window (lower bound) | Main rival | Scan to read |
+|---|---|---|---|---|---|
+| France | earth, elements | Thenard, *Traité de chimie élémentaire* | 6 (1813, 1817, 1821, 1824, 1827, 1834) | Orfila, 6 (a tie), written for medicine | IA b29325481_0001, 3rd ed. 1821 |
+| France | world | Francoeur, *Uranographie* | 4 (1812, 1821, 1828, 1837) | Laplace, *Exposition du système du monde*, 4, not a course | TIB 826383785 (1821); MDZ bsb10060930 (1837) |
+| France | globe | d'Aubuisson de Voisins, *Traité de géognosie* | 2 (1819, 1828) | none first printed by 1825 | IA b29332217_0001 (1819) |
+| Protestant German lands | world, globe, meteors | Mayer, *Lehrbuch über die physische Astronomie, Theorie der Erde und Meteorologie*, companion to his *Anfangsgründe der Naturlehre* | 4, by the *Anfangsgründe* (1812, 1820, 5th c. 1823, 1827) | Kries, *Lehrbuch der mathematischen Geographie*, 2, for the world only | MDZ bsb10061042 (1805) |
+| Protestant German lands | earth | Mayer, *Anfangsgründe der Naturlehre*, chemical chapters | 4 | Berzelius, *Lehrbuch der Chemie* (Dresden), about 4 | MDZ bsb11763629, 6th ed. 1827 |
+| British Isles | earth, elements, electricity | Henry, *Elements of Experimental Chemistry* | 5 (1810, 1815, 1818, 1823, 1826), and an undated 11th | Brande, 4 | IA elementsofexperi01henruoft, 1826 |
+| British Isles | light, magnet | Ferguson, *Lectures on Select Subjects*, ed. Brewster | 2 (1823, 1839) | Wood, *Elements of Optics* (Cambridge 1811, 1818), one subject only | IA b29329966_0001 and _0002, 1823 |
+| British Isles | globe, beside Playfair | Bakewell, *Introduction to Geology* | 2 (1813, 1815) | none found with two editions by 1825 | IA b21299821, 2nd ed. 1815 |
+
+Fischer keeps the elements, which he treats in a chapter of his own (vol. 1 ch. III).
+
+Points behind the choices:
+
+- **Mayer's companion volume** was printed once, in 1805, before the window opens. It comes in through clause 11: his prefaces of 1801 and 1804, reprinted in the 1827 edition, send physical astronomy, the theory of the earth and meteorology to a textbook of their own.
+- **Henry and Ferguson.** Ferguson's page on electricity is the 1775 text, with nothing on the voltaic pile; Henry has a chapter on electricity with a section on electro-magnetism. Henry in turn says that optics belongs to natural philosophy (p. 153), and Brewster's second volume has chapters on double refraction and polarisation.
+- **Bakewell's third edition** (1828) calls itself "entirely recomposed", so it is taken as a new work (clause 3) that fails clause 12. The five-passage test was not run.
+- **Contents.** Checked from the OCR: Thenard, Mayer, Henry, Ferguson-Brewster. Title page only: Bakewell 1815, Francoeur 1837. Index only: d'Aubuisson. The TIB scan of Francoeur 1821 answers but was not opened. No page image was read.
+
+### Fischer and Mayer: the count has changed
+
+The setup of 2026-12-18 gave each 3 editions and settled the tie for Fischer on prescribed use. Mayer's prefaces show a 5th edition (August 1823) between the 4th (1820) and the 6th (1827), so he has 4. Fischer's 3 are 75% of that, below the 80% that makes a tie, and by clause 5 Mayer would lead the region. Fischer is read in all fifteen entries. Whether to keep him as a recorded exception or to change the text is Bruce's decision; nothing here changes it.
