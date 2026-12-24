@@ -211,56 +211,8 @@
    "1625-causes:open"
   ]
  },
- "texts": [
-  {
-   "id": "scheibler-philosophia-1628",
-   "status": "read",
-   "snapshot": "1625",
-   "siglum": "Sc",
-   "author": {
-    "name": "Christoph Scheibler",
-    "dates": "1589-1653",
-    "dates_checked": false
-   },
-   "title": "Philosophia compendiosa, seu philosophia exhibens logicae, metaphysicae, physicae, geometriae, astronomiae, opticae, ethicae, politicae et oeconomicae compendium methodicum",
-   "edition": "4th, revised ('Editio quarta recognita')",
-   "year": 1628,
-   "place": "Oxford",
-   "printer": "William Turner, for Thomas Huggins and Henry Curteyne",
-   "language": "la",
-   "region": "British Isles",
-   "tradition": {
-    "confession": "Lutheran author, printed for Protestant England",
-    "institution": "Giessen (professor of logic and metaphysics; 'in usum Paedagogii Gisseni' on the title page)"
-   },
-   "genre": "course",
-   "selection": {
-    "rule": "R1 v9, clause 13 (proposed with the 1625 causes entry, 2026-12-24; Bruce's decision)",
-    "window": "1610-1640",
-    "editions_in_region": 3,
-    "source": "Internet Archive, Early English Books scans, 2026-12-24: Oxford 1628 (4th ed.) and 1631 (5th ed.), both read on the title pages, and 1639 (IA record; title page not looked at). The USTC count of 2026-12-23 had 2 (1631, 1639) and missed 1628.",
-    "note": "Takes the British cell for causes, chance and fate, on which Scribonius-Widdowes has no section. With 1628 the count is Scheibler 3, Scribonius-Widdowes 2, Burgersdijk 2 (Oxford), so the British slot is no longer a tie under clause 5 (2 is under 80% of 3). Whether that changes the British text of the snapshot is Bruce's decision."
-   },
-   "scans": [
-    {
-     "repo": "IA",
-     "id": "bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
-     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
-     "note": "145 images; title page torn; /page/n = page - 1 (checked at pp. 3, 4, 6, 27, 37, 38; the numbering goes wrong after p. 46); poor machine-read text. Physics is Book IV, from p. 37.",
-     "link": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n{leaf}/mode/1up"
-    },
-    {
-     "repo": "IA",
-     "id": "bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1631",
-     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1631",
-     "note": "Oxford 1631, 5th ed.; title page at /page/n2"
-    }
-   ],
-   "first_edition": "by 1625 on the evidence of a 4th edition in 1628; not checked"
-  }
- ],
  "texts_notes": "Set status to 'read' for dupleix-physique-1626, magirus-physiologia-1624 and conimbricenses-physica-1625 (Part 1). dupleix-physique-1626: PDF page = page + 74 confirmed on the images at pp. 20-24, 74-113 and 376-389; p. 102 is misprinted '02'; pp. 387-388 (preface to Book VIII) are unnumbered; Gallica view = page + 72 still inferred. The chapter on monsters (VII.21) ends on p. 385, not 388. magirus-physiologia-1624: image = page + 4, read at pp. 4-17 and 48-62; page link https://digital.slub-dresden.de/id469504943/{page+4}, which forwards to sachsen.digital; the running heads of pp. 55 and 59 misprint 'CAP. II'. conimbricenses-physica-1625, Part 1 (bsb10215611): canvas c holds columns 2c-17 and 2c-16, checked at canvases 138-227; Book II is cols. 257-438; the MDZ machine-read text covers every canvas. scribonius-widdowes-1621: /page/n = page + 11 (pp. 1-2); the dedication is signed 'I: Wydowes alias Woodhouse' and says the book is drawn from Scribonius 'and of D. W.'.",
- "snapshot": "data/snapshots.json, 1625, topic 'causes': status 'published'. Sections: France, monsters pp. 376-385 (not 388); Protestant German lands I.1 (pp. 4-17) and I.3 (pp. 49-59); Catholic German lands Physics II, cols. 257-438; British Isles 'No section in Scribonius-Widdowes; Scheibler, Philosophia compendiosa (Oxford 1628), pp. 6, 27-28, 37-38 (R1 clause 13)'. topic_texts: causes, British Isles: scheibler-philosophia-1628. sigla: add 'Sc': 'scheibler-philosophia-1628'. boundary_notes: Scheibler teaches the four causes in logic and metaphysics and leaves physics only the inner and outer principles.",
+ "snapshot": "data/snapshots.json, 1625, topic 'causes': status 'published'. Sections: France, monsters pp. 376-385 (not 388); Protestant German lands I.1 (pp. 4-17) and I.3 (pp. 49-59); Catholic German lands Physics II, cols. 257-438; British Isles Scheibler, pp. 6, 27-28, 37-38. The British text and its siglum are set by the plan pull request #209. boundary_notes: Scheibler teaches the four causes in logic and metaphysics and leaves physics only the inner and outer principles. The registry record for Scheibler is in proposals/1625-matter-form.json.",
  "home": "entries/1625/home.html: the causes row gets the 'Read the entry' pill (#causes); the British cell becomes 'Scheibler, Philosophia compendiosa (Oxford 1628), pp. 6, 27–28, 37–38'; France's monsters pp. 376–385; add Scheibler to the list of texts; update the status line.",
  "page_title": "Nature, Causes, Chance and Fate c. 1625",
  "cites": "Helpers for the 1625 texts: Dupleix (Gallica f = page + 72), Magirus (SLUB page + 4), Coimbra Physics I (MDZ canvas = (column + 17) // 2), Scheibler (IA n = page - 1), Widdowes (IA n = page + 11).",
