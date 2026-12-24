@@ -149,18 +149,18 @@
    },
    "genre": "course",
    "selection": {
-    "rule": "R1 v9 clauses 5 and 13, for this topic only, awaiting Bruce's decision",
+    "rule": "R1 v9, clauses 2, 3, 4, 5, 6 and 12; chosen by Bruce 2026-12-24 for the whole snapshot",
     "window": "1610-1640",
     "editions_in_region": 3,
     "source": "Internet Archive copies from the Early English Books microfilm, 2026-12-24: Oxford 1628 (4th ed.), 1631 (5th ed.), 1639 (6th ed.). The USTC count of 2026-12-23 had 1631 and 1639 only.",
-    "note": "With 1628 Scheibler has three printings in the window against two for Scribonius in Widdowes, so by clause 5 he would lead Britain outright (2 is 67% of 3, no tie). An edition of 1623 is in the Dresden library (Deutsche Digitale Bibliothek, title 'Philosophia compendiosa seu Philosophiae Synopsis'), so clause 12 is met."
+    "note": "With 1628 Scheibler has three printings in the window against two for Scribonius in Widdowes, so by clause 5 he leads Britain outright (2 is 67% of 3, no tie). An edition of 1623 is in the Dresden library (Deutsche Digitale Bibliothek, title 'Philosophia compendiosa seu Philosophiae Synopsis'), so clause 12 is met."
    },
    "scans": [
     {
      "repo": "IA",
      "id": "bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
      "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
-     "note": "Oxford 1628, 145 images, microfilm, title page torn; /page/n = page - 1 (checked at pp. 32, 37-39); the catalogue notes irregular pagination later in the book",
+     "note": "Oxford 1628, 145 images, microfilm, title page torn; /page/n = page - 1 (checked at pp. 32-34, 37-39, 47 and 48); pages 47 and 48 are then printed again, at /page/n48 and n49, so from the second p. 47 to p. 50 /page/n = page + 1",
      "link": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n{leaf}/mode/1up"
     }
    ],
@@ -168,8 +168,8 @@
   }
  ],
  "texts_notes": "dupleix-physique-1626: Gallica view = page + 72 used for links, still inferred. magirus-physiologia-1624: SLUB image = page + 4 (checked at pp. 4, 22-29, 34-47, 52, 56); direct image links work (…/jpegs/<8-digit image>.tif.medium.jpg, or .original.jpg at 1101 x 1848). conimbricenses-physica-1625: bsb10215611 is numbered by columns, two to a page, canvas = (column + 17) / 2 rounded down (checked at cols. 143, 179, 191, 197, 199, 203, 213, 215, 221, 225, 239, 241). scribonius-widdowes-1621: IA /page/n = page + 11 (checked at pp. 2, 3, 5, 15, 31, 36, 37). Life dates of Scheibler from Wikipedia.",
- "snapshot": "data/snapshots.json, 1625 topic 'matter-form': status 'published 2026-12-24 (site c. 1625, #matter-form)'. Sections: Magirus I.2, pp. 21-49; Coimbra Physics I c. 4, 7 and 9, cols. 131-144, 173-181, 191-244; British Isles 'No section in Widdowes; Scheibler, Philosophia compendiosa (Oxford 1628), IV ch. 2, p. 38, with III chs. 20-21, p. 32'. topic_texts: matter-form, British Isles: scheibler-compendiosa-1628 (if Bruce accepts it). sigla: add Sc.",
- "home": "entries/1625/home.html: the Matter and form row (Magirus I.2, pp. 21-49; Coimbra Physics I, cols. 131-244; Britain: Scheibler IV ch. 2, p. 38, Widdowes having no section) with a 'Read the entry' pill, and the status line's count.",
+ "snapshot": "data/snapshots.json, 1625 topic 'matter-form': status 'published 2026-12-24 (site c. 1625, #matter-form)'. Sections: Magirus I.2, pp. 21-49; Coimbra Physics I c. 4, 7 and 9, cols. 131-144, 173-181, 191-244; British Isles IV ch. 2, p. 38, with III chs. 20-21, p. 32 (as in the plan pull request that makes Scheibler the British text; it also adds the siglum Sc).",
+ "home": "entries/1625/home.html: the Matter and form row (Magirus I.2, pp. 21-49; Coimbra Physics I, cols. 131-244; Britain: Scheibler IV ch. 2, p. 38) with a 'Read the entry' pill, and the status line's count.",
  "page_title": "Matter, Form and Privation c. 1625",
  "cites": "The url() rules for D, M, Co, SW and Sc, as given in texts_notes, could go into tools/cites.py.",
  "notes": "Coimbra's own article numbering is irregular (Physics I c. 9 q. 12 prints art. IV as VI)."
