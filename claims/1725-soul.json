@@ -1,0 +1,1590 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1725-soul",
+  "snapshot": "1725",
+  "topic": "soul",
+  "title": "Life and the soul in general",
+  "site": {
+   "page": "c-1725",
+   "view": "#soul"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.5",
+   "from": "new reading, with the entry"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "rests_on": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.5"
+  },
+  "coverage": "Three regional texts, on what life is, whether plants and beasts live by a soul, what a beast’s soul is, whether it is divided and whether it perishes, the kinds of soul, and whether man has one. The British Isles are blank: Rohault’s Part IV, ‘Of the Animated or Living Body’, opens (ch. I, vol. 2, read in the machine-read text) by restricting the animated body to animals and then to the human body, as in 1675, and has no section on life or the soul in general. Keill and ’s Gravesande, next in the count, have no such section by their chapter headings (as reported for the causes entry); their machine-read texts could not be fetched in this session, so this was not checked again. Wolff’s course is read in three volumes under R1 clause 11: the Physik (W), the Metaphysik (2nd ed., 1722) and the Physiologie (1725), the last two marked by ‘work’ in the citations. Aler is read in his third volume, De anima (1724; siglum A2). Read: Pourchot, Physics III, the preface and sect. I, ch. I (pp. 428-429), and sect. II, ch. I (pp. 438-445). Wolff, Physik IV.2 §§403-404 (pp. 649-650), IV.4 §§424-425 (pp. 695-696), IV.6 §§454-456 (pp. 745-748); Metaphysik ch. 5 §§888-903 and 920-925 (pp. 544-553, 560-562); Physiologie part I, ch. I §1 (pp. 1-2). Aler, De anima, disp. I (pp. 5-124) in the machine-read text, with the passages cited, and disp. IV pp. 168-169. Not covered: Pourchot’s chapters on the origin, kinds and death of animals and on the plants beyond ch. I, and his Metaphysics on the rational soul; Wolff’s Metaphysik on the soul in general (§§727-887); Aler’s objections and replies beyond the conclusions, and his disputations on the vegetative and sensitive souls. Whether beasts reason and how they reach their ends (instinct), which Pourchot argues at length in the same chapter (pp. 443-445), are left to the entry on animals and the souls of brutes. read_from is ‘image’ where the page image was read, ‘ocr’ where only the machine-read text was used. Every quotation is from an image; long s is printed as s.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-24",
+   "by": "Claude Opus 5.5 (same session; not independent)",
+   "result": "Every quotation was transcribed from the page image."
+  }
+ },
+ "texts": {
+  "Po": {
+   "text": "pourchot-institutiones-1733",
+   "parts": "Physics III, preface and sect. I, ch. I (pp. 428-429); sect. II, ch. I, De anima sentiente (pp. 438-445). IA b30408064, /page/n = page + 25, checked at pp. 427-441."
+  },
+  "W": {
+   "text": "wolff-physik-1725",
+   "parts": "Physik IV.2 §§403-404 (pp. 649-650), IV.4 §§424-425 (pp. 695-696), IV.6 §§454-456 (pp. 745-748), MDZ bsb11109183, canvas = page + 36; with two companion works (R1 clause 11), marked by 'work' in the citations: the Metaphysik (2nd ed., Halle 1722), ch. 5 §§888-903, 920-925, MDZ bsb11274142, canvas = page + 36; and the Physiologie (Frankfurt and Leipzig 1725), part I, ch. I §1, MDZ bsb10044803, canvas = page + 40."
+  },
+  "A2": {
+   "text": "aler-anima-1724",
+   "parts": "De anima, disp. I, De anima in genere (pp. 5-124), and disp. IV, pp. 168-169. MDZ bsb10008321, canvas = page + 14 (checked at pp. 6-116)."
+  }
+ },
+ "claims": [
+  {
+   "id": "1725-soul-001",
+   "question": "organic-body",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "A living body seems to be nothing but an organic body, furnished with many organs, which by a spirituous substance spread through those organs can perform many functions within itself; by these it differs from a lifeless one.",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur",
+    "translation": "seems"
+   },
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "nihil aliud esse videtur corpus vivens, quam corpus organicum, quod ope spirituosae cujusdam substantiae, per ipsius organa diffusae, varias ac multiplices functiones in seipso immanentes obire potest",
+    "tr": "a living body seems to be nothing other than an organic body which, by means of a certain spirituous substance spread through its organs, can perform various and manifold functions that remain within itself",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-soul-002",
+   "question": "organic-body",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Aristotle's definition stands: the soul is the first act of a physical organic body having life in potency, and it is well called first act.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, De anima II.1"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=20",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. I § I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-003",
+   "question": "organic-body",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The bodies of men and beasts are so made that food and drink keep them alive; their essence lies in the way they are put together from different parts, and that is the means by which God reaches his purposes for them. The book goes through the parts for nourishment, for keeping life, for sensation, for generation and for motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "God's purposes reached through the structure of the parts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=41",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part I, ch. I §1"
+    },
+    {
+     "page": "2",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10044803?page=42",
+     "work": "wolff-physiologie-1725",
+     "read_from": "ocr",
+     "section": "part I, ch. I §1"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-004",
+   "question": "plants-feel",
+   "text": "Po",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Plants live by the vegetative soul alone: they are nourished, grow and generate, but do not move from place to place and do not feel.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://archive.org/details/b30408064/page/n453/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-005",
+   "question": "plants-feel",
+   "text": "A2",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Plants have no share in knowledge or love. The opinion of some ancients, who gave plants sense so as to grant them life, saying that they seek food, discern it and take pleasure in it, is rejected.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "against the ancients who gave plants sense"
+    }
+   ],
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=40",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-006",
+   "question": "plants-feel",
+   "text": "W",
+   "part": "common",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Plants are nourished and transpire as animals are, but men and beasts have something plants lack: they are endowed with senses, with members in which changes take place when the soul feels, and they can move from one place to another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "695",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=731",
+     "read_from": "ocr",
+     "section": "IV.4 §424"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-007",
+   "question": "soul-needed",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The soul is rightly divided into vegetative, sensitive and rational, and each is a true soul. Plants live by a vegetative soul, as Scripture shows (the grain that is quickened only if it dies; the vines God killed with hail) and Augustine says. Brutes live and feel, as he showed at length against the atomists in the Physics: they have the organs of the senses, outer and inner, which nature did not give them for nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "1 Cor. 15; Ps. 77:47; Isa. 1:3"
+    },
+    {
+     "kind": "authority",
+     "detail": "Augustine, De civitate Dei I.20"
+    },
+    {
+     "kind": "design",
+     "detail": "sense organs are not given to brutes in vain"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=37",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    },
+    {
+     "page": "24",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=38",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-010",
+     "kind": "premise",
+     "detail": "every animate thing moves itself from a principle within",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-soul-027",
+     "kind": "premise",
+     "detail": "each of the three is a true soul",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-008",
+   "question": "soul-needed",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Besides the structure of the organic body, the principle of a beast's life, motion and sense seems to be nothing but the animal spirits, a subtle and active substance pressed from the purer blood; no other principle is needed for the animal functions. The plant's soul likewise is a spirituous, mobile substance that drives the nourishing juice through the plant's tubes.",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur",
+    "translation": "seems"
+   },
+   "cites": [
+    {
+     "page": "441",
+     "url": "https://archive.org/details/b30408064/page/n466/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. II, ch. I"
+    },
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-018",
+     "kind": "premise",
+     "detail": "the beasts’ soul is the animal spirits, so no other principle is needed",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-009",
+   "question": "soul-needed",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "A plant's life is the state in which its nourishing juice moves unhindered from part to part; a beast's or a man's is the state of the body in which it is fit to move its limbs, and it lasts as long as the heart keeps the blood going round. Beasts have souls, but the Physik leaves what goes on in a soul to the Metaphysik and explains life from the body alone.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "image",
+     "section": "IV.2 §403"
+    },
+    {
+     "page": "747",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=783",
+     "read_from": "image",
+     "section": "IV.6 §455"
+    },
+    {
+     "page": "748",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=784",
+     "read_from": "ocr",
+     "section": "IV.6 §§455-456"
+    },
+    {
+     "page": "696",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=732",
+     "read_from": "ocr",
+     "section": "IV.4 §425"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-013",
+     "kind": "premise",
+     "detail": "life is a state of the body",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-002",
+     "kind": "instance",
+     "detail": "bodies differ by the way they are put together",
+     "basis": "entry"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-010",
+   "question": "life-definition",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "self-motion",
+   "statement": "To live, in second act, is so to have one's act from within that it could not be had from without; or, as others say more briefly, to move oneself from within to one's act. Men and brutes move themselves from within to their acts, and plants too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Thomas Aquinas"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "61",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=75",
+     "read_from": "image",
+     "section": "De anima, disp. I, ch. IV § I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Vivere (in actu secundo) est ita suum actum habere ab intrinseco, ut ab extrinseco haberi non possit. Dicunt alii brevius: Vivere est movere se ab intrinseco ad suum actum.",
+    "tr": "To live (in second act) is so to have its act from within that it cannot be had from without. Others say it more briefly: to live is to move oneself from within to one’s act.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-soul-011",
+   "question": "life-definition",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "motion-of-parts",
+   "statement": "Since an animate body has many motions within itself by means of its organs, a living body seems to be nothing but an organic body moved by a spirituous substance spread through its organs. The principle of those motions is called the soul; the motions themselves, the vital functions, are nutrition, growth and generating its like.",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur",
+    "translation": "seems"
+   },
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-008",
+     "kind": "same-agent",
+     "detail": "the principle of the motions is the spirituous substance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-012",
+   "question": "life-definition",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "self-motion",
+   "statement": "The schools' formula, that life is an active principle of motion within the thing, does not mark off the living: it is not well established that plants and animals contain in themselves the principle of their own motion and flame does not, for flame moves itself no less than a plant, needs food and grows by taking it in. To call a lit coal or a running spring living is metaphor, and the physicist needs proper words.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "flame too moves itself, feeds and grows"
+    }
+   ],
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-013",
+   "question": "life-definition",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "motion-of-parts",
+   "statement": "The life of a plant properly consists in the state of an unhindered motion of the nourishing juice from one part to another; the life of a beast or a man is the state of the body in which it is fit to move its limbs, and so is owed to the circulation of the blood. Death is the state in which the body is no longer fit for it, when the circulation stops altogether.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "we say a man lives as long as he breathes or his pulse beats"
+    }
+   ],
+   "cites": [
+    {
+     "page": "649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "image",
+     "section": "IV.2 §403"
+    },
+    {
+     "page": "747",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=783",
+     "read_from": "image",
+     "section": "IV.6 §455"
+    },
+    {
+     "page": "748",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=784",
+     "read_from": "ocr",
+     "section": "IV.6 §§455-456"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so bestehet eigentlich das Leben der Pflantze in dem Zustande einer ungehinderten Bewegung des Nahrungs-Safftes von einem Theile zu dem andern",
+    "tr": "so the life of the plant properly consists in the state of an unhindered motion of the nourishing juice from one part to the other",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-soul-014",
+   "question": "life-univocal",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "univocal",
+   "statement": "The account of life fits God, the angels, men, brutes and plants: God lives only by acts of knowing, plants only by bodily acts such as nourishment, men and brutes by both. That the kinds differ does not stand in the way of one common concept of life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "62",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=76",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. IV § I"
+    },
+    {
+     "page": "63",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=77",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. IV § II"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-015",
+   "question": "life-univocal",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "equivocal",
+   "statement": "No notion is vaguer than that of soul and life. The life of spiritual substances seems to lie in thought alone, and God, the angels and the mind of man are said to live only by thinking; but what has the life of plants or brutes in common with thought? So life and living are said in quite different ways of spiritual and bodily things, and the ambiguity must be guarded against.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://archive.org/details/b30408064/page/n453/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. I, ch. I"
+    },
+    {
+     "page": "429",
+     "url": "https://archive.org/details/b30408064/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. I, ch. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-016",
+   "question": "life-univocal",
+   "text": "W",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "Not taken up in the parts read: the Physik speaks of the life of plants and of beasts and men only."
+  },
+  {
+   "id": "1725-soul-017",
+   "question": "soul-temperament",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "form",
+   "statement": "The soul of plant and brute is a true soul, the first act of an organic body, that is, its substantial form; the souls of brutes are material forms which subsist in the composite and are corrupted with it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=20",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. I § I"
+    },
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=36",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    },
+    {
+     "page": "169",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=183",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-018",
+   "question": "soul-temperament",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "subtle-body",
+   "statement": "The soul of brute animals seems to be the animal spirits, a subtle and active substance pressed out of the purer portion of the blood in the windings of the brain and strongest there, from which it goes down the nerves. Scripture puts the soul of all flesh in the blood (Leviticus 17, Deuteronomy 12).",
+   "confidence": {
+    "level": "probable",
+    "printed": "videtur",
+    "translation": "seems"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Lev. 17:13-14; Deut. 12:23"
+    },
+    {
+     "kind": "authority",
+     "detail": "Honorius, De cognitione verae vitae (among Augustine’s works)"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Honorius Augustodunensis",
+     "dates": "c. 1080-c. 1154",
+     "role": "followed"
+    },
+    {
+     "name": "Pierre Gassendi",
+     "dates": "1592-1655",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "441",
+     "url": "https://archive.org/details/b30408064/page/n466/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. II, ch. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Ergo anima belluarum in spiritibus animalibus, hoc est, in puriore sanguinis portione in cerebro potissimum vigente est constituta.",
+    "tr": "Therefore the soul of beasts consists in the animal spirits, that is, in the purer portion of the blood, most vigorous in the brain.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-matter-form-040",
+     "kind": "instance",
+     "detail": "in beasts and plants the form is a subtle and active substance",
+     "basis": "entry"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-019",
+   "question": "soul-temperament",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "form",
+   "statement": "The common Schoolmen make the sensitive soul of beasts a material substance that is not matter, which cannot be conceived, contradicts itself in its terms, and is useless for explaining what beasts do, since they grant it sense and not reason; better to put it in the animal spirits, with Scripture and nearly all philosophers old and new.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "a material substance that is not matter is inconceivable"
+    },
+    {
+     "kind": "authority",
+     "detail": "Augustine, De diversis quaestionibus 83, q. 54"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "440",
+     "url": "https://archive.org/details/b30408064/page/n465/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    },
+    {
+     "page": "443",
+     "url": "https://archive.org/details/b30408064/page/n468/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-018",
+     "kind": "premise",
+     "detail": "rather than a material substance that is not matter, the spirits",
+     "basis": "page"
+    },
+    {
+     "claim": "1725-matter-form-017",
+     "kind": "premise",
+     "detail": "by body we conceive nothing but a material substance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-020",
+   "question": "soul-temperament",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "simple-substance",
+   "statement": "The souls of beasts have a power of representing the world, which is not found in bodies or in things made of matter; so they are not bodies, nor made of matter, but simple things. They are not spirits either, since they lack understanding and will; the name of spirit is kept for simple things that have both.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a representing power is found in no body"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Gottfried Wilhelm Leibniz",
+     "dates": "1646-1716",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "548",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=584",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "image",
+     "section": "ch. 5 §§896-897"
+    },
+    {
+     "page": "549",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=585",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §898"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "so sind sie doch nicht Cörper, auch nicht aus Materie zusammen gesetzet, und demnach einfache Dinge",
+    "tr": "they are yet not bodies, nor put together out of matter, and so they are simple things",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-soul-032",
+     "kind": "premise",
+     "detail": "a representing power is found in no body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-021",
+   "question": "beast-soul-perishes",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The soul of beasts is liable to perish. If it were made something distinct from the blood and the spirits, the impious would take occasion to attack the immortality of the rational soul, as if men and beasts differed only by more and less. He quotes Honorius: the life of brutes is a vital spirit made of air and blood, which dies with the flesh and vanishes into the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Augustine, Quaestiones in Leviticum 57; Honorius"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Honorius Augustodunensis",
+     "dates": "c. 1080-c. 1154",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "441",
+     "url": "https://archive.org/details/b30408064/page/n466/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    },
+    {
+     "page": "442",
+     "url": "https://archive.org/details/b30408064/page/n467/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-018",
+     "kind": "premise",
+     "detail": "the soul is the blood and spirits",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-022",
+   "question": "beast-soul-perishes",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The souls of brutes, like the other material forms, are corrupted when the composites in which they subsist are corrupted; only a form that subsists by itself, as the rational soul does, cannot be corrupted.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=182",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    },
+    {
+     "page": "169",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=183",
+     "read_from": "ocr",
+     "section": "De anima, disp. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-017",
+     "kind": "premise",
+     "detail": "material forms perish with their composites",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-023",
+   "question": "beast-soul-perishes",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "Since the souls of beasts as well as of men are simple things, they can neither arise nor cease naturally and are incorruptible by nature; so they do not perish when their bodies cease to be, for the scattering of the parts of the body cannot annihilate a soul. But a beast's soul cannot recall its former state, knows not that it is the same, and so is no person.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a simple thing can cease only by annihilation"
+    }
+   ],
+   "cites": [
+    {
+     "page": "560",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=596",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §921"
+    },
+    {
+     "page": "561",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=597",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "image",
+     "section": "ch. 5 §§922-924"
+    }
+   ],
+   "quote": {
+    "lang": "de",
+    "orig": "Derowegen gehen sie nicht mit unter, wenn ihr Leib aufhöret zu seyn.",
+    "tr": "Therefore they do not perish with it when their body ceases to be.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-soul-020",
+     "kind": "premise",
+     "detail": "simple things neither arise nor cease naturally",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-024",
+   "question": "form-divisible",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The soul of brute animals is extended and divisible, being material and made of parts, a subtle substance seated in the brain and spread by the nerves through the whole body; insects cut into pieces go on living and moving, which could not be unless their soul were divisible.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "cut insects live and move"
+    }
+   ],
+   "cites": [
+    {
+     "page": "441",
+     "url": "https://archive.org/details/b30408064/page/n466/mode/1up",
+     "read_from": "image",
+     "section": "Physics III, sect. II, ch. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Anima brutorum animalium extensa est, & divisibilis.",
+    "tr": "The soul of brute animals is extended and divisible.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1725-soul-018",
+     "kind": "premise",
+     "detail": "material and made of parts",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-025",
+   "question": "form-divisible",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "All souls of plants are divisible in extension into integral parts, as cuttings show, and every material soul, of brutes too, is integrally divisible, which he takes Thomas to teach; the rational soul alone is indivisible.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "parts of plants cut off grow"
+    },
+    {
+     "kind": "authority",
+     "detail": "Thomas Aquinas"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "71",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=85",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. V § II subs. I"
+    },
+    {
+     "page": "81",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=95",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. V § II subs. II"
+    },
+    {
+     "page": "85",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=99",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. V § II subs. III"
+    },
+    {
+     "page": "89",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=103",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. V § IV"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-026",
+   "question": "form-divisible",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no",
+   "statement": "A beast's soul is a simple thing, not put together out of matter, so it is not divided with its body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "simple things have no parts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "548",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=584",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "image",
+     "section": "ch. 5 §897"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-020",
+     "kind": "premise",
+     "detail": "simple, not put together out of matter",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-027",
+   "question": "soul-kinds",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "three",
+   "statement": "The soul in general is rightly divided into vegetative, sensitive and rational or intellective, by the three ways in which its works rise above those of lifeless nature; there are only three degrees of living, and a moving soul is no fourth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle, De anima II.3"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=36",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    },
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=39",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    },
+    {
+     "page": "34",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=48",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § III"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-028",
+   "question": "soul-kinds",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "three",
+   "statement": "Three kinds of soul are usually distinguished in the Schools, for three kinds of living things: the vegetative, given to plants; the sensitive, which gives brutes life and motion; and the rational, which gives man the power of thinking. There are no zoophytes: oysters are true animals, sponges plants.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://archive.org/details/b30408064/page/n453/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, preface"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-029",
+   "question": "soul-kinds",
+   "text": "W",
+   "part": "dispute",
+   "stance": "rejects",
+   "answer": "three",
+   "statement": "Only beasts and men are given souls. The things that have a power of representing the world differ only in degree: the simple things of matter, which represent it darkly and are as if always asleep; the souls of beasts, which represent it clearly but indistinctly; and spirits such as our souls, clearly and distinctly. Plants are left out: their life is the motion of their juice.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Gottfried Wilhelm Leibniz",
+     "dates": "1646-1716",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "page": "545",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=581",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §892"
+    },
+    {
+     "page": "551",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=587",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §900"
+    },
+    {
+     "page": "552",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=588",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §§901-902"
+    },
+    {
+     "page": "649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "image",
+     "section": "IV.2 §403"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-013",
+     "kind": "premise",
+     "detail": "plants live by the motion of their juice",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-030",
+   "question": "brute-knowledge",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "no-thought",
+   "statement": "A dog sees, hears and smells, in that its eyes, ears and nostrils are moved by objects and the motion is passed to the subtle substance in the brain; but these are motions and impressions in bodily organs, without thought or consciousness, not perceptions of a mind, which beasts lack. The beasts' functions come from the impulse of the spirits under laws of motion set by the Author of nature, as a common man knows a clock's motions come from springs and wheels he cannot see.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a clock or other automaton"
+    },
+    {
+     "kind": "scripture",
+     "detail": "Ps. 31:9, the horse and mule without understanding"
+    },
+    {
+     "kind": "design",
+     "detail": "sense organs are not given for show"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    },
+    {
+     "name": "Gómez Pereira",
+     "dates": "1500-after 1558",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "442",
+     "url": "https://archive.org/details/b30408064/page/n467/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    },
+    {
+     "page": "443",
+     "url": "https://archive.org/details/b30408064/page/n468/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1725-soul-018",
+     "kind": "premise",
+     "detail": "the motion is passed to the subtle substance in the brain",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-031",
+   "question": "brute-knowledge",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "by-sense",
+   "statement": "Brutes live and feel, as he showed against the atomists: they are moved by appetite through knowledge, stirred and guided now by sight, now by hearing, touch, taste or smell; they have memory, learn their ways, find their way home and know their benefactors.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "everyday experience of animals"
+    },
+    {
+     "kind": "scripture",
+     "detail": "Isa. 1:3; Tob. 11:9"
+    }
+   ],
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=37",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-032",
+   "question": "brute-knowledge",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "by-sense",
+   "statement": "Beasts have senses and an imagination, and so sensitive desires; experience agrees, for we find affects in them. Their souls have a power of sensing and imagining, a memory and sensitive appetite, but no understanding, reason, will or freedom.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "affects are found in beasts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "544",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=580",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §888"
+    },
+    {
+     "page": "545",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11274142?page=581",
+     "work": "wolff-metaphysik-1722",
+     "read_from": "ocr",
+     "section": "ch. 5 §§890-892"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-033",
+   "question": "soul-number-man",
+   "text": "A2",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "one",
+   "statement": "Several souls do not inform the same body at once; this is the common view, which Thomas proves. The rational soul contains the vegetative and sensitive formally, as the sensitive contains the vegetative. In the embryo, though, souls follow one another, each corrupted when the next comes, until the rational soul is created at the end of generation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Thomas Aquinas, Summa I q. 76 a. 3"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "45",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=59",
+     "read_from": "image",
+     "section": "De anima, disp. I, ch. II § V"
+    },
+    {
+     "page": "41",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=55",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § IV"
+    },
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=61",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Plures animae non informant simul idem corpus. Est communis.",
+    "tr": "Several souls do not inform the same body at the same time. It is the common view.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-soul-034",
+   "question": "soul-number-man",
+   "text": "W",
+   "part": "dispute",
+   "stance": "holds",
+   "answer": "one",
+   "statement": "Man consists of body and soul, between which there is a perfect harmony established by God's wisdom; what goes on in the soul is treated in the Metaphysik, and the Physik explains only the changes in the body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "695",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=731",
+     "read_from": "ocr",
+     "section": "IV.4 §425"
+    },
+    {
+     "page": "696",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=732",
+     "read_from": "ocr",
+     "section": "IV.4 §425"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-035",
+   "question": "soul-number-man",
+   "text": "Po",
+   "part": "dispute",
+   "stance": "not_taken_up",
+   "statement": "Not taken up in the parts read: the rational soul was treated in the Metaphysics, and the human body's animal, vital and natural parts come in the following sections."
+  },
+  {
+   "id": "1725-soul-036",
+   "question": "explanation-standard",
+   "text": "Po",
+   "part": "why",
+   "stance": "holds",
+   "answer": "mechanism",
+   "statement": "He derives the beasts' functions in general from the impulse of the animal spirits, though the way and manner of that impulse, like the structure of the finest organs, is unknown to us, as a clock's motions come from hidden springs and wheels, not from a demon or spirit.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a clock"
+    }
+   ],
+   "cites": [
+    {
+     "page": "443",
+     "url": "https://archive.org/details/b30408064/page/n468/mode/1up",
+     "read_from": "ocr",
+     "section": "Physics III, sect. II, ch. I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-037",
+   "question": "explanation-standard",
+   "text": "W",
+   "part": "why",
+   "stance": "holds",
+   "answer": "mechanism",
+   "statement": "Life and death are explained from the motion of juice and blood in the body's parts: the plant dies when its juice can no longer move, the animal when the circulation stops, as when the heart is pierced.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "649",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=685",
+     "read_from": "image",
+     "section": "IV.2 §403"
+    },
+    {
+     "page": "650",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=686",
+     "read_from": "ocr",
+     "section": "IV.2 §404"
+    },
+    {
+     "page": "748",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=784",
+     "read_from": "ocr",
+     "section": "IV.6 §456"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-038",
+   "question": "explanation-standard",
+   "text": "A2",
+   "part": "why",
+   "stance": "holds",
+   "answer": "forms-and-qualities",
+   "statement": "Plants act through the same elemental qualities as lifeless things, but in another way: the soul of a horse uses heat as an instrument to make flesh in its own subject, fire uses it to bring forth the form of fire in another. The vegetative soul has faculties and powers not found in the elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=43",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-039",
+   "question": "blood-alive",
+   "text": "A2",
+   "part": "open",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "Blood only begun, and not yet perfected, does not live, being a nourishing juice on its way to the nature of the living thing; perfected blood lives. So do the other humours that make one mass with it, milk and seed, and the vital and animal spirits; spittle, tears and sweat do not.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "56",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=70",
+     "read_from": "image",
+     "section": "De anima, disp. I, ch. III § II"
+    },
+    {
+     "page": "59",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=73",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. III § II"
+    },
+    {
+     "page": "60",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=74",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. III § II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Sanguis inchoatus, & nondum perfectus non vivit. ... Sanguis perfectus vivit.",
+    "tr": "Blood begun and not yet perfected does not live. ... Perfected blood lives.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1725-soul-040",
+   "question": "blood-alive",
+   "text": "Po",
+   "part": "open",
+   "stance": "not_taken_up",
+   "statement": "Not taken up: the question whether the blood is informed does not arise, since the beast's soul is itself the purer part of the blood."
+  },
+  {
+   "id": "1725-soul-041",
+   "question": "blood-alive",
+   "text": "W",
+   "part": "open",
+   "stance": "not_taken_up",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1725-soul-042",
+   "question": "vital-heat",
+   "text": "A2",
+   "part": "open",
+   "stance": "holds",
+   "answer": "elemental",
+   "statement": "The heat a living thing uses is the heat fire uses; the difference is in the user: the horse's soul uses heat as an instrument to make flesh in its own subject, the fire to make fire in another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=43",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. II § I"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-043",
+   "question": "vital-heat",
+   "text": "Po",
+   "part": "open",
+   "stance": "not_found",
+   "statement": "Not in the parts read; the heart and the vital part of man come in a later section."
+  },
+  {
+   "id": "1725-soul-044",
+   "question": "vital-heat",
+   "text": "W",
+   "part": "open",
+   "stance": "not_found",
+   "statement": "Not in the parts read."
+  },
+  {
+   "id": "1725-soul-045",
+   "question": "powers-from-essence",
+   "text": "A2",
+   "part": "open",
+   "stance": "holds",
+   "answer": "yes",
+   "statement": "The powers of the soul are really distinct from the soul, as Aristotle and the Fathers say; powers are distinct from one another when they have different formal objects.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "116",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=130",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. VI § I"
+    },
+    {
+     "page": "121",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10008321?page=135",
+     "read_from": "ocr",
+     "section": "De anima, disp. I, ch. VI § V"
+    }
+   ]
+  },
+  {
+   "id": "1725-soul-046",
+   "question": "powers-from-essence",
+   "text": "Po",
+   "part": "open",
+   "stance": "not_taken_up",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1725-soul-047",
+   "question": "powers-from-essence",
+   "text": "W",
+   "part": "open",
+   "stance": "not_taken_up",
+   "statement": "Not taken up in the parts read; the Metaphysik makes one power of representing the source of all a soul's changes."
+  }
+ ]
+}
