@@ -78,6 +78,47 @@
    "drawn_from": [
     "1625-motion:open"
    ]
+  },
+  {
+   "id": "projectile-fastest",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "Where in its flight does a thrown or shot body move most strongly?",
+   "names": [
+    "cannon balls, arrows and stones"
+   ],
+   "answers": [
+    {
+     "code": "at-start",
+     "label": "At the start, and it slackens from there"
+    },
+    {
+     "code": "after-start",
+     "label": "A little after the start"
+    },
+    {
+     "code": "in-middle",
+     "label": "In the middle of its course"
+    }
+   ],
+   "drawn_from": [
+    "1625-motion:dispute"
+   ]
+  },
+  {
+   "id": "motion-unity",
+   "theme": "motion",
+   "status": "persistent",
+   "wording": "What makes a motion one and the same motion?",
+   "answers": [
+    {
+     "code": "mover-moved-time-end",
+     "label": "One mover, one thing moved, unbroken time and one end"
+    }
+   ],
+   "drawn_from": [
+    "1625-motion:open"
+   ]
   }
  ],
  "answers": {
@@ -138,47 +179,5 @@
    "1625-motion:open"
   ]
  },
- "texts": [
-  {
-   "id": "scheibler-compendiosa-1628",
-   "status": "candidate",
-   "snapshot": "1625",
-   "siglum": "Sc",
-   "author": {
-    "name": "Christoph Scheibler",
-    "dates": "1589-1653",
-    "dates_checked": false
-   },
-   "title": "Philosophia compendiosa, seu philosophia exhibens logicae, metaphysicae, physicae, geometriae, astronomiae, opticae, ethicae, politicae et oeconomicae compendium methodicum",
-   "edition": "4th ed., revised ('Editio quarta recognita')",
-   "year": 1628,
-   "place": "Oxford",
-   "printer": "William Turner for Thomas Huggins and Henry Curteine",
-   "language": "la",
-   "region": "British Isles",
-   "tradition": {
-    "confession": "Lutheran (Giessen)",
-    "institution": "Written by the professor of logic and metaphysics and head of the Pedagogium at Giessen; the arithmetic added to it is 'for the use of the Giessen Pedagogium' (title page)"
-   },
-   "genre": "course",
-   "selection": {
-    "rule": "R1 v9, clauses 5 and 13, proposed for 1625-place-void-time; awaiting Bruce's decision",
-    "window": "1610-1640",
-    "editions_in_region": 3,
-    "source": "Title pages read on the Internet Archive images, 2026-12-24: Oxford 1628 ('Editio quarta recognita') and 1631 ('Editio quinta'); 1639 'Editio Sexta' from the machine-read title page. The USTC count of 2026-12-23 had 1631 and 1639 only.",
-    "note": "Widdowes's Scribonius has no section on this topic (one clause and one sentence name time and place), so clause 13 passes it to the next British course with two printings. Scheibler has a short chapter (IV ch. 4) with place, void and time as marginal heads. With the 1628 printing he has 3 British printings to Scribonius's 2, so the tie settled on 2026-12-23 may need another look. The first three editions were presumably printed in Germany and were not traced."
-   },
-   "scans": [
-    {
-     "repo": "IA",
-     "id": "bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
-     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
-     "link": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n{leaf}/mode/1up",
-     "note": "Oxford 1628, 145 images from microfilm; title page torn at the right; /page/n = printed page - 1 (checked pp. 25, 26, 33, 39). Physics is Book IV, from p. 37."
-    }
-   ],
-   "first_edition": "not traced; before 1628"
-  }
- ],
- "notes": "DRAFT: incomplete until Dupleix III.4-11 and 15 are read. The supplementary siglum Sc uses the text id scheibler-compendiosa-1628 proposed in #203 and #205 (#204 proposes the same book as scheibler-philosophia-1628; keep one)."
+ "notes": "Six new questions and two new answer codes. Scheibler's registry record came in with 1625-matter-form (#203), so none is proposed here. For the merge pass: 1625-place-void-time (#205) codes Dupleix on fall-speed-weight and motion-in-void from the same pages (186-187)."
 }

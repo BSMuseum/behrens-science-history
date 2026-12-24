@@ -24,18 +24,18 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "IN PROGRESS: the French text is not yet read. Dupleix, La Physique (Paris 1626), III chs. IV-XI and XV, is coded not_found throughout, because the volume (a PDF on Bruce's computer) could not be reached from the session; the parts (common, dispute, open) are provisional until it is. Read: Magirus (Frankfurt 1624), I chs. 4-6 with their commentaries, pp. 59-92, in machine-read text, with pp. 59, 60, 62-64, 69-72, 76, 77, 88, 90 and 91 read from the images; his comments on growth and nourishment (pp. 74-87) belong to generation. The Coimbra course, in the Munich machine-read text, every quoted passage and most cited ones checked on the images: Physics (Cologne 1625) III c. 2 q. 1-3, V c. 2 q. 1 and the expositions of c. 5-6, V c. 4 q. 5 a. 2, VI c. 6 q. 1 (conclusions), VII c. 1 q. 1, c. 2 q. 1 (a. 1-3 and 8) and the exposition of c. 5, VIII c. 4 q. 1 and c. 8 q. 1; and De coelo (Cologne 1618) I c. 8 and III c. 2 (expositions) and II c. 6 q. 1, on why falling bodies speed up. Widdowes (London 1621), pp. 2-3, and Scheibler (Oxford 1628), pp. 38-39, from the images. Not read: the Coimbra questions on whether action is in the agent (III c. 3), on the species and unity of motions (V c. 4, the rest), on the heart (VII c. 1 q. 1 a. 4) and on fascination, the remora and the magnet (VII c. 2 q. 1 a. 3-7), and De coelo I q. on simple motions. The first mover is coded in 1625-god-providence and motion in a void in 1625-place-void-time. read_from: 'image' where the cited passage was read on the image, 'ocr' where only machine-read text was used. Every quotation is from an image. Abbreviations are expanded and long s is written s in quotations.",
+  "coverage": "Four regional texts, with Widdowes supplementary. Read: Dupleix, La Physique (Paris 1626), III chs. IV-XI and XV, pp. 114-141 and 153-156, with pp. 185-187 (speed in a void) and 282-284 (heaviness), wholly from the page images; his chapters on generation and growth (III chs. XII-XIV) belong to generation. Magirus (Frankfurt 1624), I chs. 4-6 with their commentaries, pp. 59-92, in machine-read text, with pp. 59, 60, 62-64, 69-72, 76, 77, 88, 90 and 91 read from the images; his comments on growth and nourishment (pp. 74-87) belong to generation. The Coimbra course, in the Munich machine-read text, every quoted passage and most cited ones checked on the images: Physics (Cologne 1625) III c. 2 q. 1-3, V c. 2 q. 1 and the expositions of c. 5-6, V c. 4 q. 5 a. 2, VI c. 6 q. 1 (conclusions), VII c. 1 q. 1, c. 2 q. 1 (a. 1-3 and 8) and the exposition of c. 5, VIII c. 4 q. 1 and c. 8 q. 1; and De coelo (Cologne 1618) I c. 8 and III c. 2 (expositions) and II c. 6 q. 1, on why falling bodies speed up. Widdowes (London 1621), pp. 2-3, and Scheibler (Oxford 1628), pp. 38-39, from the images. Not read: the Coimbra questions on whether action is in the agent (III c. 3), on the species and unity of motions (V c. 4, the rest), on the heart (VII c. 1 q. 1 a. 4) and on fascination, the remora and the magnet (VII c. 2 q. 1 a. 3-7), and De coelo I q. on simple motions. The first mover is coded in 1625-god-providence and motion in a void in 1625-place-void-time. read_from: 'image' where the cited passage was read on the image, 'ocr' where only machine-read text was used. Every quotation is from an image. Abbreviations are expanded and long s is written s in quotations.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
    "by": "Claude Opus 5.6 (same session; not independent)",
-   "result": "Every quotation was compared with the page image. Magirus p. 70 prints 'menuitur' for 'minuitur'."
+   "result": "Every quotation was compared with the page image. Magirus p. 70 prints 'menuitur' for 'minuitur'. Dupleix was read and his quotations compared with the images in a second session on the same day. In that session Magirus pp. 62, 63 and 69-71 and the Coimbra cols. 193-194, 301-304, 309-310, 323-324, 349-350, 423-424 and 479-482 were also read again from the images; two statements were corrected (028, 029) and one extended (057)."
   }
  },
  "texts": {
   "D": {
    "text": "dupleix-physique-1626",
-   "parts": "Book III chs. IV-XI, pp. 114-140, and ch. XV, pp. 153-156: not yet read"
+   "parts": "Book III chs. IV-XI, pp. 114-141, and ch. XV, pp. 153-156, all from the images; with Book IV ch. X, pp. 185-187, on speed in a void, and Book VI ch. VIII, pp. 282-284, on heaviness and lightness (PDF page = page + 74; Gallica view = page + 72, inferred)"
   },
   "M": {
    "text": "magirus-physiologia-1624",
@@ -47,15 +47,39 @@
   },
   "SW": {
    "text": "scribonius-widdowes-1621",
-   "parts": "Opening section, pp. 2-3 (IA /page/n = page + 11)"
+   "parts": "Opening section, pp. 2-3 (IA /page/n = page + 11)",
+   "role": "supplementary"
   },
   "Sc": {
    "text": "scheibler-compendiosa-1628",
-   "role": "supplementary",
    "parts": "Book IV, De Physica, chs. 1 and 3, pp. 38-39 (IA /page/n = page - 1)"
   }
  },
  "placement": [
+  {
+   "text": "D",
+   "where": "Book III, on nature and motion, chs. IV-XV: what motion is, its categories, what it needs, its time, unity, contrariety and evenness, then observations on each kind, ending with change of place. Motion comes after nature, which is defined by it, and before place, void and time in Book IV. Heaviness is left to the elements, in Book VI.",
+   "cites": [
+    {
+     "page": "114",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f186.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    },
+    {
+     "page": "153",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f225.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    },
+    {
+     "page": "283",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f355.item",
+     "read_from": "image",
+     "section": "VI ch. VIII"
+    }
+   ]
+  },
   {
    "text": "M",
    "where": "Book I, chs. 4-6 (pp. 59-92). Motion is the first of the inner affections of natural bodies, after their principles and before the finite and infinite, place and time. It must be known first, since nature is unknown while motion is. Each chapter is a row of theorems with a commentary; the two hard questions, why falling bodies speed up and what carries a thrown stone, stand in the commentary to ch. 4.",
@@ -140,11 +164,43 @@
    "id": "1625-motion-001",
    "question": "motion-definition",
    "text": "D",
-   "stance": "not_found",
+   "answer": "act-of-potency",
+   "stance": "holds",
    "part": "common",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Gives both of Aristotle's definitions, the act of what is in potency insofar as it is in potency, and the action that passes from the agent into the patient, and puts them more plainly: motion is the progress of what is not yet in nature, but can be, as when an egg becomes a chicken. It is an imperfect act tending to perfection, that is to completion, not to something better: wine also turns to vinegar.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "114",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f186.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    },
+    {
+     "page": "115",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f187.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    },
+    {
+     "page": "116",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f188.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    },
+    {
+     "page": "117",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f189.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    }
+   ],
+   "quote": {
+    "orig": "le mouuement est vn progrés & acheminement de ce qui n'est pas en la nature, mais qui y peut estre",
+    "translation": "motion is a progress and advance of what is not in nature, but can be",
+    "from_image": true
    }
   },
   {
@@ -294,11 +350,53 @@
    "id": "1625-motion-006",
    "question": "motion-instant",
    "text": "D",
-   "stance": "not_found",
+   "answer": "no",
+   "stance": "holds",
    "part": "common",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Growth, change of quality and change of place all take time, since the things they belong to are divisible. Generation and corruption alone happen in an instant, and for that reason are changes rather than motions. An instant is less than the twinkling of an eye, less than can be said or imagined.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f197.item",
+     "read_from": "image",
+     "section": "III ch. VII"
+    },
+    {
+     "page": "127",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f199.item",
+     "read_from": "image",
+     "section": "III ch. VIII"
+    },
+    {
+     "page": "128",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f200.item",
+     "read_from": "image",
+     "section": "III ch. VIII"
+    },
+    {
+     "page": "129",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f201.item",
+     "read_from": "image",
+     "section": "III ch. VIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "what these motions belong to is divisible, and a contrary can be brought in only as its contrary is driven out"
+    },
+    {
+     "kind": "observation",
+     "detail": "however fierce the fire, the outer parts of a cold body are heated before the inner"
+    }
+   ],
+   "quote": {
+    "orig": "vn corps ne peut pas changer de place si soudainement qu'il n'y ait quelque peu de temps à remplacer & asseoir ailleurs ses parties les vnes apres les autres",
+    "translation": "a body cannot change place so suddenly that it does not take some little time to move its parts and set them down elsewhere one after another",
+    "from_image": true
    }
   },
   {
@@ -452,12 +550,27 @@
    "id": "1625-motion-011",
    "question": "violent-motion",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Change of place is natural or violent: natural when light things go up and heavy things down of their own motion, violent when a thing is driven against its natural motion, or driven so that its natural motion is hurried, as when a stone is thrown hard downward.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "154",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f226.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a stone thrown up goes against its natural motion"
+    }
+   ]
   },
   {
    "id": "1625-motion-012",
@@ -589,12 +702,37 @@
    "id": "1625-motion-016",
    "question": "speed-course",
    "text": "D",
-   "stance": "not_found",
+   "answer": "by-mover",
+   "stance": "holds",
    "part": "common",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Natural motion in a straight line is always faster at the end than at the beginning, violent motion quicker at the beginning than at the end, the moving force growing weaker and weaker. Things thrown are an exception, strongest in the middle. The natural circular motion of the heavens is always even.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "139",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f211.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    },
+    {
+     "page": "140",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f212.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "heavy things come down faster than they go up"
+    },
+    {
+     "kind": "authority",
+     "detail": "all this is drawn from the teaching of Aristotle (p. 141)"
+    }
+   ]
   },
   {
    "id": "1625-motion-017",
@@ -717,12 +855,20 @@
    "id": "1625-motion-021",
    "question": "action-at-distance",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Does not ask it in the chapters on motion.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f197.item",
+     "read_from": "image",
+     "section": "III ch. VII"
+    }
+   ]
   },
   {
    "id": "1625-motion-022",
@@ -894,11 +1040,37 @@
    "id": "1625-motion-026",
    "question": "motion-persistence",
    "text": "D",
-   "stance": "not_found",
+   "answer": "impressed-impetus",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Does not ask the question by name. A stone thrown up rises as long as the mover's impulsive force pushes it, and when that force fails it takes up its natural motion again. The force belongs to the mover, spreads out with distance and then weakens. He does not say that it sits in the stone, and never makes the air its carrier.",
    "confidence": {
-    "level": "none"
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f212.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    },
+    {
+     "page": "155",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f227.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    },
+    {
+     "page": "156",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f228.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    }
+   ],
+   "quote": {
+    "orig": "tandis que la vertu impulsiue du moteur la poussera, elle montera tousiours",
+    "translation": "as long as the impulsive force of the mover pushes it, it will keep going up",
+    "from_image": true
    }
   },
   {
@@ -969,7 +1141,7 @@
    "answer": "impressed-impetus",
    "stance": "rejects",
    "part": "dispute",
-   "statement": "Some men of great name think that the stone moves by a force or hidden quality the thrower has impressed on it, as heat stays for a time in water. Cardano took up this view, and Scaliger refutes it: how should a moving force go out of my soul to sit in a stone and act there?",
+   "statement": "Some men of great name think that the stone moves by a force or hidden quality the thrower has impressed on it, as heat stays for a time in water. Cardano took up this view, and Scaliger refutes it: in his words, which Magirus quotes, how should a moving force go out of my soul to sit in a stone and act there?",
    "confidence": {
     "level": "asserted"
    },
@@ -1012,7 +1184,7 @@
    "answer": "impressed-impetus",
    "stance": "holds",
    "part": "dispute",
-   "statement": "The chief cause of a projectile's motion is the thrower, and his instrument is not the air but a certain force or impetus which he impresses on the thing thrown and which stays in it: a real quality, neither heaviness nor lightness, that can carry the body any way, and that weakens until the body rests. The other opinion Aristotle favoured, perhaps too much.",
+   "statement": "The chief cause of a projectile's motion is the thrower, and his instrument is not the air but a certain force or impetus which he impresses on the thing thrown and which stays in it: a real quality, neither heaviness nor lightness, that can carry the body any way, and that weakens until the body rests. They call this the likelier opinion, and do not deny that Aristotle seems to have favoured the other too much. The margin cites Scaliger's exercise 28 against Cardano as proof, the same exercise that Magirus cites against an impressed force.",
    "confidence": {
     "level": "probable",
     "printed": "verisimilior",
@@ -1199,11 +1371,25 @@
    "id": "1625-motion-033",
    "question": "fall-acceleration",
    "text": "D",
-   "stance": "not_found",
+   "answer": "medium-helps",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "A natural motion is faster at the end because, as the body comes nearer to its rest and its centre, what lies between resists it less.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f212.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    }
+   ],
+   "quote": {
+    "orig": "le mobile approchant plus prés de son repos & de son centre, le moyen ou entre-deux luy resiste moins",
+    "translation": "as the moving body comes nearer to its rest and its centre, the medium or in-between resists it less",
+    "from_image": true
    }
   },
   {
@@ -1506,12 +1692,33 @@
    "id": "1625-motion-040",
    "question": "mover-other",
    "text": "D",
-   "stance": "not_found",
+   "answer": "natural-self-moved",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Every motion needs a mover and a thing moved. But things without sense, though they do not stir of themselves, once shaken by a violent motion move and tend to their centre of themselves, and heavy and light things go to their places by their own motion, with no outside cause to move them. Does not state or discuss the axiom that whatever is moved is moved by another.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f197.item",
+     "read_from": "image",
+     "section": "III ch. VII"
+    },
+    {
+     "page": "153",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f225.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    },
+    {
+     "page": "154",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f226.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    }
+   ]
   },
   {
    "id": "1625-motion-041",
@@ -1647,11 +1854,43 @@
    "id": "1625-motion-045",
    "question": "fall-cause",
    "text": "D",
-   "stance": "not_found",
+   "answer": "own-form",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Heavy things go down of their own motion, by a force of their own that is born in them, and no outside cause moves or pushes them. Heaviness and lightness are called moving qualities because they cause the motions of the elements and, through them, of mixed bodies. They depend in turn on the first qualities: matter that is cold and dry is heavy without qualification, as earth is, and matter hot and dry is light, as fire is.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "154",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f226.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    },
+    {
+     "page": "155",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f227.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    },
+    {
+     "page": "283",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f355.item",
+     "read_from": "image",
+     "section": "VI ch. VIII"
+    },
+    {
+     "page": "284",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f356.item",
+     "read_from": "image",
+     "section": "VI ch. VIII"
+    }
+   ],
+   "quote": {
+    "orig": "les choses legeres tendent en haut, & les pesantes en bas de leur propre mouuement, & sans y estre meuës ni poussées d'aucune cause externe",
+    "translation": "light things tend upward, and heavy things downward, of their own motion, and without being moved or pushed there by any outside cause",
+    "from_image": true
    }
   },
   {
@@ -1836,12 +2075,64 @@
    "id": "1625-motion-050",
    "question": "motion-kinds",
    "text": "D",
-   "stance": "not_found",
+   "answer": "three-categories",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Motion is found in four categories, substance, quantity, quality and place, and generation and corruption are its kinds in substance. But they are better called changes than motions, since they happen in an instant and between terms that are opposed only as a thing and its privation. Properly there is no motion in substance.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "119",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f191.item",
+     "read_from": "image",
+     "section": "III ch. V"
+    },
+    {
+     "page": "120",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f192.item",
+     "read_from": "image",
+     "section": "III ch. V"
+    },
+    {
+     "page": "125",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f197.item",
+     "read_from": "image",
+     "section": "III ch. VII"
+    },
+    {
+     "page": "126",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f198.item",
+     "read_from": "image",
+     "section": "III ch. VII"
+    },
+    {
+     "page": "128",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f200.item",
+     "read_from": "image",
+     "section": "III ch. VIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "motion runs between contraries, and substance has no contrary"
+    }
+   ],
+   "quote": {
+    "orig": "ie nie ici qu'il y ait proprement mouuement en la seule substance",
+    "translation": "I deny here that there is properly motion in substance alone",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-motion-006",
+     "kind": "premise",
+     "detail": "generation and corruption take no time, as every motion properly so called does",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-motion-051",
@@ -2001,12 +2292,52 @@
    "id": "1625-motion-055",
    "question": "reflection-rest",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Commonly it is said that there is a brief rest where a thrown stone turns to fall, and none where a body is thrown back by striking another. It seems to him that there is a break in both. Two solid bodies cannot strike without some delay: a freshly whitened tennis ball leaves its white on a blackened wall, which is a change of quality and takes time. And the rebound comes of a second impulse, the blow, as is seen from a ball's springing back far from something hard and hardly at all from something soft.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "probable",
+    "printed": "il me semble",
+    "translation": "it seems to me"
+   },
+   "cites": [
+    {
+     "page": "155",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f227.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    },
+    {
+     "page": "156",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f228.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a whitened ball marks a blackened wall, and springs back"
+    },
+    {
+     "kind": "observation",
+     "detail": "a body rebounds far from something hard and hardly at all from something soft"
+    }
+   ],
+   "quote": {
+    "orig": "il me semble qu'il y a interruption & discontinuation de mouuement aussi tost en l'vne qu'en l'autre",
+    "translation": "it seems to me that there is an interruption and break of motion in the one as readily as in the other",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-motion-006",
+     "kind": "premise",
+     "detail": "the ball's whitening of the wall is an alteration, and no alteration happens without time",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-motion-056",
@@ -2034,7 +2365,7 @@
    "answer": "by-case",
    "stance": "holds",
    "part": "open",
-   "statement": "Not always. A stone thrown up through the air rests at the top, when its impetus has sunk to equal its weight and the resistance of the air, and until it has sunk below them. In a void it would not. Nor does a thing rest when something hard turns it back: if a great mass of iron met a millet seed on its way up, the seed would hold the iron still in mid-air, which is absurd. Aristotle meant only what happens for the most part.",
+   "statement": "Not always. A stone thrown up through the air rests at the top, when its impetus has sunk to equal its weight and the resistance of the air, and until it has sunk below them. In a void it would not. Nor does a thing rest when something hard turns it back: if a great mass of iron met a millet seed on its way up, the seed would hold the iron still in mid-air, which is absurd. The argument that a bronze ball wetted with ink needs time to mark what it strikes is set among the objections. Aristotle meant only what happens for the most part.",
    "confidence": {
     "level": "asserted"
    },
@@ -2135,12 +2466,20 @@
    "id": "1625-motion-060",
    "question": "fall-through-centre",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Does not raise it.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f212.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    }
+   ]
   },
   {
    "id": "1625-motion-061",
@@ -2244,12 +2583,26 @@
    "id": "1625-motion-065",
    "question": "motion-distinct",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Says that the act by which a thing changes differs from the form it reaches, as heating from heat, and that action and passion are one thing, like the road from Paris to Rome and from Rome to Paris. Does not ask whether motion is a thing apart.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "116",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f188.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    },
+    {
+     "page": "117",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f189.item",
+     "read_from": "image",
+     "section": "III ch. IV"
+    }
+   ]
   },
   {
    "id": "1625-motion-066",
@@ -2379,12 +2732,20 @@
    "id": "1625-motion-070",
    "question": "rest-nature",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Calls rest the contrary of motion, the ceasing that happens in it or after it, and gives no definition.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "137",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f209.item",
+     "read_from": "image",
+     "section": "III ch. X"
+    }
+   ]
   },
   {
    "id": "1625-motion-071",
@@ -2504,11 +2865,43 @@
    "id": "1625-motion-075",
    "question": "motion-contrary",
    "text": "D",
-   "stance": "not_found",
+   "answer": "opposite-motion",
+   "stance": "holds",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Each kind of motion has another contrary to it, because its ends are contrary or at least opposed: cooling and heating, up and down. Rest is contrary to motion as well, but to the motion away from it: rest below is contrary to motion upward, not to the motion that ends there.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f207.item",
+     "read_from": "image",
+     "section": "III ch. X"
+    },
+    {
+     "page": "136",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f208.item",
+     "read_from": "image",
+     "section": "III ch. X"
+    },
+    {
+     "page": "137",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f209.item",
+     "read_from": "image",
+     "section": "III ch. X"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a contrary never makes its way toward its contrary"
+    }
+   ],
+   "quote": {
+    "orig": "le repos au lieu bas est contraire au mouuement qui se faict du lieu bas en haut",
+    "translation": "rest in the low place is contrary to the motion made from the low place upward",
+    "from_image": true
    }
   },
   {
@@ -2630,11 +3023,37 @@
    "id": "1625-motion-080",
    "question": "fall-speed-weight",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Heavy bodies come down faster than light ones, and would even in a void. Speed comes not only from the resistance of what lies between but from the weight or lightness of the body and from its shape. A piece of wood of a hundred pounds, if shaped to cut the air, would reach the water sooner than ten pounds of lead; there it would float and the lead would sink.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "186",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f258.item",
+     "read_from": "image",
+     "section": "IV ch. X"
+    },
+    {
+     "page": "187",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f259.item",
+     "read_from": "image",
+     "section": "IV ch. X"
+    },
+    {
+     "page": "284",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f356.item",
+     "read_from": "image",
+     "section": "VI ch. VIII"
+    }
+   ],
+   "quote": {
+    "orig": "sans doute la piece de bois (pourueu qu'elle soit de figure qui puisse aisement fendre l'air) descendra plus viste & cherra plustost que la masse de plomb",
+    "translation": "without doubt the piece of wood, provided it is of a shape that can easily cut the air, will come down faster and land sooner than the mass of lead",
+    "from_image": true
    }
   },
   {
@@ -2748,12 +3167,26 @@
    "id": "1625-motion-085",
    "question": "speed-ratio",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Names what speed depends on, the mover, the space, the weight and the shape of the body, and gives no rule.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "139",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f211.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    },
+    {
+     "page": "187",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f259.item",
+     "read_from": "image",
+     "section": "IV ch. X"
+    }
+   ]
   },
   {
    "id": "1625-motion-086",
@@ -2848,12 +3281,20 @@
    "id": "1625-motion-090",
    "question": "simple-body-one-motion",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "Book III chs. IV-XI and XV (pp. 114-140, 153-156) not yet read: the volume could not be reached from this session.",
+   "statement": "Does not raise it in the chapters on motion.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "154",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f226.item",
+     "read_from": "image",
+     "section": "III ch. XV"
+    }
+   ]
   },
   {
    "id": "1625-motion-091",
@@ -2953,6 +3394,190 @@
      "section": "IV De Physica, ch. 3"
     }
    ]
+  },
+  {
+   "id": "1625-motion-095",
+   "question": "projectile-fastest",
+   "text": "D",
+   "answer": "in-middle",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Things thrown move most strongly in the middle of their course. Cannon balls, stones and arrows do not strike so hard close by, nor at the end of their range, as in the middle, at a just distance. Close to, the moving cause's force is too cramped and as it were stifled; it spreads out over the distance and then, too far off, weakens. So jumpers jump much better with a short run.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f212.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    },
+    {
+     "page": "141",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f213.item",
+     "read_from": "image",
+     "section": "III ch. XI"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "cannon balls, stones and arrows strike hardest at a middle distance"
+    },
+    {
+     "kind": "analogy",
+     "detail": "jumpers jump better with a short run"
+    },
+    {
+     "kind": "authority",
+     "detail": "drawn from the teaching of Aristotle"
+    }
+   ],
+   "quote": {
+    "orig": "la cause motrice dilate sa vertu & sa force par cete distance, laquelle vertu tout auprés estoit trop serrée & comme estouffée",
+    "translation": "the moving cause spreads its power and force over this distance, a power which close by was too cramped and as it were stifled",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1625-motion-096",
+   "question": "projectile-fastest",
+   "text": "M",
+   "answer": "at-start",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Violent motion is strongest at the start, slacker in the middle, and stops altogether at the end. The arrow is among his examples of violent motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "62",
+     "url": "https://digital.slub-dresden.de/id469504943/66",
+     "read_from": "image",
+     "section": "I ch. 4, th. 33"
+    },
+    {
+     "page": "63",
+     "url": "https://digital.slub-dresden.de/id469504943/67",
+     "read_from": "image",
+     "section": "I ch. 4, th. 33-35, 43"
+    }
+   ]
+  },
+  {
+   "id": "1625-motion-097",
+   "question": "projectile-fastest",
+   "text": "Co",
+   "answer": "after-start",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A thrown body is in truth quickest a little after the start, where an arrow or a cannon ball strikes harder. The air stirred up a short way from the start adds a little help there.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "301",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10215631?page=159",
+     "read_from": "image",
+     "section": "De coelo II c. 6 q. 1 a. 1"
+    },
+    {
+     "page": "323",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10482395?page=182",
+     "read_from": "image",
+     "section": "Phys. VII c. 2 q. 1 a. 8"
+    },
+    {
+     "page": "324",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10482395?page=182",
+     "read_from": "image",
+     "section": "Phys. VII c. 2 q. 1 a. 8"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "arrows and cannon balls strike hardest a little way from the start"
+    }
+   ]
+  },
+  {
+   "id": "1625-motion-098",
+   "question": "projectile-fastest",
+   "text": "SW",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Does not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "2",
+     "url": "https://archive.org/details/b30337483/page/n13/mode/1up",
+     "read_from": "image",
+     "section": "opening section"
+    }
+   ]
+  },
+  {
+   "id": "1625-motion-099",
+   "question": "projectile-fastest",
+   "text": "Sc",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Does not raise it.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "39",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n38/mode/1up",
+     "read_from": "image",
+     "section": "IV De Physica, ch. 3"
+    }
+   ]
+  },
+  {
+   "id": "1625-motion-100",
+   "question": "motion-unity",
+   "text": "D",
+   "answer": "mover-moved-time-end",
+   "stance": "holds",
+   "part": "open",
+   "statement": "One motion in number needs four things, though some ask only three: one mover, one thing moved, time without a break, and one end. The schoolmen object that a dog thrown from a height may die in the air, and then it is not the same thing that lands. But it falls as a heavy body, not as an animal, and is a heavy body throughout. A coach drawn by four horses has one motion too, since the horses make one moving force and the load one thing moved.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "133",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f205.item",
+     "read_from": "image",
+     "section": "III ch. IX"
+    },
+    {
+     "page": "134",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f206.item",
+     "read_from": "image",
+     "section": "III ch. IX"
+    }
+   ]
+  },
+  {
+   "id": "1625-motion-101",
+   "question": "motion-unity",
+   "text": "Co",
+   "stance": "not_found",
+   "part": "open",
+   "statement": "Most of the Coimbra questions on the species and unity of motions (V c. 4) were not read. In q. 5 a. 2 (col. 193) two men hauling a rope make one motion, since together they stand in for one mover.",
+   "confidence": {
+    "level": "none"
+   }
   }
  ]
 }
