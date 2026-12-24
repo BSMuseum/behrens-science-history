@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "IN PROGRESS: Dupleix (VII chs. XI and XIII, pp. 337-338 and 346-350) not yet read, because the 1626 scan was out of reach. Read from the page images: Magirus III ch. 5, pp. 224-231, IV ch. 10, pp. 387-397, and p. 380; Scheibler pp. 42 and 46; Coimbra Meteorologica tract. XI, cols. 121-132, and De coelo II c. 14 q. 1, cols. 399-406, q. 3 art. 2, cols. 411-412, q. 4 art. 2-3, cols. 415-416, and III c. 8 q. 1 art. 2, cols. 491-492. Read in machine-read text only: De coelo cols. 407-410, 413-414, 417-418, 489-490 and 493-494. Col. 413 is cited for the two-globes opinion from machine-read text. The earth's place and rest, what holds it up, its size beside the heavens and the torrid zone are coded in the entry on the system of the world; its coldness, dryness and purity in the entry on the elements; the burning mountains and underground fires in the entry on fire; whether the sea stands higher than the land in the entry on water. Abbreviations are expanded and long s is written s in quotations.",
+  "coverage": "Read from the page images: Dupleix VII ch. XIII, pp. 346-351, with ch. XI, pp. 337-339, and VI ch. XI, pp. 291-292 (the sizes of the elements, where he says that land and sea make one globe); Magirus III ch. 5, pp. 224-231, IV ch. 10, pp. 387-397, and p. 380; Scheibler pp. 42 and 46; Coimbra Meteorologica tract. XI, cols. 121-132, and De coelo II c. 14 q. 1, cols. 399-406, q. 3 art. 2, cols. 411-412, q. 4 art. 2-3, cols. 415-416, and III c. 8 q. 1 art. 2, cols. 491-492. Read in machine-read text only: De coelo cols. 407-410, 413-414, 417-418, 489-490 and 493-494. Col. 413 is cited for the two-globes opinion from machine-read text. The earth's place and rest, what holds it up, its size beside the heavens and the torrid zone are coded in the entry on the system of the world; its coldness, dryness and purity in the entry on the elements; the burning mountains and underground fires in the entry on fire; whether the sea stands higher than the land in the entry on water. Abbreviations are expanded and long s is written s in quotations.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -35,7 +35,7 @@
  "texts": {
   "D": {
    "text": "dupleix-physique-1626",
-   "parts": "Book VII ch. XI (burning mountains), pp. 337-338, and ch. XIII (earthquakes), pp. 346-350: NOT YET READ"
+   "parts": "Book VII ch. XIII, pp. 346-351, with ch. XI, pp. 337-339, and VI ch. XI, p. 292 (PDF page = page + 74; Gallica view = page + 72, inferred)"
   },
   "M": {
    "text": "magirus-physiologia-1624",
@@ -51,6 +51,30 @@
   }
  },
  "placement": [
+  {
+   "text": "D",
+   "where": "Earthquakes after the winds in Book VII, on the meteors. No chapter on the earth itself; its shape comes up in Book VI, on the sizes of the elements.",
+   "cites": [
+    {
+     "page": "346",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f418.item",
+     "read_from": "image",
+     "section": "VII ch. XII"
+    },
+    {
+     "page": "347",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f419.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    },
+    {
+     "page": "292",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f364.item",
+     "read_from": "image",
+     "section": "VI ch. XI"
+    }
+   ]
+  },
   {
    "text": "M",
    "where": "In two places. Earth is the last of the four elements in Book III; the earthquake is the last of the meteors in Book IV, after the winds, because it comes of the same exhalation, though it is bred in the earth and not in the air.",
@@ -123,12 +147,21 @@
    "id": "1625-earth-001",
    "question": "earth-figure",
    "text": "D",
-   "stance": "not_found",
+   "answer": "sphere",
+   "stance": "holds",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "Water and earth make one and the same round. (Said in passing, in Book VI, on the sizes of the elements.)",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "292",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f364.item",
+     "read_from": "image",
+     "section": "VI ch. XI"
+    }
+   ]
   },
   {
    "id": "1625-earth-002",
@@ -278,12 +311,34 @@
    "id": "1625-earth-005",
    "question": "earth-water-globe",
    "text": "D",
-   "stance": "not_found",
+   "answer": "one-globe",
+   "stance": "holds",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "By nature water would lie above the earth. But God has confined it, and so water and earth make only one round and one globe.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "292",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f364.item",
+     "read_from": "image",
+     "section": "VI ch. XI"
+    }
+   ],
+   "quote": {
+    "orig": "l'eau & la terre, pour la raison que ie viens de dire, ne font qu'vn mesme rond & vn mesme globe",
+    "translation": "water and earth, for the reason that I have just given, make only one and the same round, and one and the same globe",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-earth-079",
+     "kind": "premise",
+     "detail": "the water was drawn down among the land by God, and so shares its globe",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-006",
@@ -460,12 +515,74 @@
    "id": "1625-earth-010",
    "question": "earthquakes-cause",
    "text": "D",
-   "stance": "not_found",
+   "answer": "enclosed-exhalation",
+   "stance": "holds",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "Hot, dry exhalations stirred up in the bowels of the earth cannot always get out, because they are too gross or the ground too close. Being of a very restless nature, and driven by the sun's heat, they strive to escape, roar, thunder and storm, and make the earth above them tremble. If winds in the open can uproot trees and overturn strong buildings, the same matter shut in must do more.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "certain",
+    "printed": "il n'y a point de doubte",
+    "translation": "there is no doubt"
+   },
+   "cites": [
+    {
+     "page": "347",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f419.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    },
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the force of the winds in the open air"
+    },
+    {
+     "kind": "authority",
+     "detail": "Aristotle, Seneca and Pliny"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "orig": "elles qui sont de leur nature extremement mobiles, mouuantes, & d'ailleurs agitées par la chaleur du Soleil, s'efforçent à sortir, bruyent là dedans, murmurent, sonnent, tonnent & tempestent si fort qu'elles font trembler la terre au dessus d'elles",
+    "translation": "they, being by their nature extremely mobile and restless, and besides stirred by the heat of the sun, strive to get out, roar in there, murmur, ring, thunder and storm so hard that they make the earth above them tremble",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "winds-cause",
+     "answer": "dry-exhalation",
+     "kind": "same-agent",
+     "detail": "what shakes the earth is the matter of the winds, or the winds themselves",
+     "basis": "page"
+    },
+    {
+     "question": "meteor-matter",
+     "answer": "earth-exhalations",
+     "kind": "premise",
+     "detail": "he starts from the exhalations that the sun draws from the earth",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-011",
@@ -865,12 +982,9 @@
    "id": "1625-earth-021",
    "question": "earthquake-motion",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "He speaks of shocks, dislocations and tremblings and does not sort them."
   },
   {
    "id": "1625-earth-022",
@@ -987,12 +1101,41 @@
    "id": "1625-earth-025",
    "question": "earthquake-swallows",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "Earthquakes sometimes swallow whole cities, and shake a whole country, overturning the ground and all that stands on it. He tells of two mountains near Modena that were lifted, struck together with a great noise and drew back, leaving flame, smoke and ashes between them.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Pliny and Strabo"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "role": "reported"
+    },
+    {
+     "name": "Strabo",
+     "role": "reported"
+    },
+    {
+     "name": "Guillaume de Salluste du Bartas",
+     "role": "followed"
+    }
+   ]
   },
   {
    "id": "1625-earth-026",
@@ -1073,12 +1216,56 @@
    "id": "1625-earth-029",
    "question": "earthquake-seasons",
    "text": "D",
-   "stance": "not_found",
+   "answer": "spring-autumn",
+   "stance": "holds",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "They come by nature in the temperate seasons, spring and autumn. Summer's heat burns the exhalations up, or cracks the ground and lets them out, and winter binds them with cold, wet vapours. Experience shows autumn to be the worst. Bodin says, very much beside the point, that this is because no exhalations are then left in the earth. How would there be quakes without their cause? It is when some of those raised in summer have been neither burnt up nor let out.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "349",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f421.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    },
+    {
+     "page": "350",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f422.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Ferrara, November 1514; nearly all Europe, September 1545; Constantinople, twice in September"
+    },
+    {
+     "kind": "refutation",
+     "detail": "Bodin's reason takes away the cause and keeps the effect"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean Bodin",
+     "role": "opposed"
+    }
+   ],
+   "quote": {
+    "orig": "non pas pource qu'il ne reste plus d'exhalaisons dans les entrailles de la terre, ainsi que dit fort impertinemment Bodin; car d'où se produiroient-ils sans leur cause?",
+    "translation": "not because no more exhalations are left in the bowels of the earth, as Bodin says very much beside the point; for how would they come about without their cause?",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-earth-010",
+     "kind": "premise",
+     "detail": "the seasons act on the exhalations that cause the quakes",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-030",
@@ -1185,12 +1372,9 @@
    "id": "1625-earth-033",
    "question": "earthquake-places",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "He says only that the ground must be close and without openings, and names no kind of country."
   },
   {
    "id": "1625-earth-034",
@@ -1319,12 +1503,21 @@
    "id": "1625-earth-037",
    "question": "earthquake-providence",
    "text": "D",
-   "stance": "not_found",
+   "answer": "god-also",
+   "stance": "holds",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "Earthquakes can come in any season when it pleases God to afflict us and chastise us for our sins. By nature they keep to spring and autumn.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "349",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f421.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ]
   },
   {
    "id": "1625-earth-038",
@@ -1411,12 +1604,9 @@
    "id": "1625-earth-041",
    "question": "mountains-roundness",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised in his chapters on the burning mountains and on earthquakes."
   },
   {
    "id": "1625-earth-042",
@@ -1495,12 +1685,35 @@
    "id": "1625-earth-045",
    "question": "earthquake-outside-wind",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "The winds themselves are sometimes the cause. They shut themselves up in the hollows of the earth, cannot find a free way out, and bring on these shocks.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "347",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f419.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    },
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-earth-010",
+     "kind": "instance",
+     "detail": "winds are one form of the breath shut in the earth",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-046",
@@ -1569,12 +1782,27 @@
    "id": "1625-earth-049",
    "question": "earthquake-heat-source",
    "text": "D",
-   "stance": "not_found",
+   "answer": "sun-and-inner-fire",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "The heat of the sun and stars draws out the exhalations and stirs them within the earth. He does not say that underground fire raises them, though sulphurous matter may take fire there.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "347",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f419.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    },
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ]
   },
   {
    "id": "1625-earth-050",
@@ -1691,12 +1919,42 @@
    "id": "1625-earth-055",
    "question": "earthquake-like-mine",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "When dry and sulphurous matter burns underground it does what the mines do that soldiers spring with a great quantity of powder. He offers this as a second way in which quakes come about.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "possible",
+    "printed": "Il peut aussi arriuer",
+    "translation": "It may also happen"
+   },
+   "cites": [
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "military mines"
+    }
+   ],
+   "quote": {
+    "orig": "comme font les mines que les guerriers font jouër & esclater auec grand' quantité de poudre",
+    "translation": "as do the mines that soldiers spring and burst with a great quantity of powder",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-earth-105",
+     "kind": "instance",
+     "detail": "the mine is his likeness for burning matter underground",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-056",
@@ -1780,12 +2038,49 @@
    "id": "1625-earth-059",
    "question": "earthquake-signs",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "Seas, rivers and wells that boil up with no wind in the air are forerunners of an earthquake, above all when the water changes its taste and the air stays calm. It shows that the winds and their matter are shut in below. Birds fly off and beasts flee by some natural instinct, as rats leave a house about to fall. By such signs Anaximander and Pherecydes foretold quakes in their time.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "350",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f422.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "rats leave a house before it falls"
+    },
+    {
+     "kind": "authority",
+     "detail": "Anaximander and Pherecydes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Anaximander",
+     "role": "reported"
+    },
+    {
+     "name": "Pherecydes",
+     "role": "reported"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1625-earth-010",
+     "kind": "premise",
+     "detail": "boiling water and still air show that the breath is shut in below",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-060",
@@ -1924,12 +2219,9 @@
    "id": "1625-earth-063",
    "question": "earthquake-portent",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised. He says that plague usually follows an earthquake, but as its natural effect."
   },
   {
    "id": "1625-earth-064",
@@ -2001,12 +2293,9 @@
    "id": "1625-earth-067",
    "question": "earthquake-whole-earth",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised. He mentions a quake felt through nearly all Europe in 1545."
   },
   {
    "id": "1625-earth-068",
@@ -2084,12 +2373,9 @@
    "id": "1625-earth-071",
    "question": "earthquake-hours",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised in his chapters on the burning mountains and on earthquakes."
   },
   {
    "id": "1625-earth-072",
@@ -2155,12 +2441,9 @@
    "id": "1625-earth-075",
    "question": "earth-heavy-why",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised in his chapters on the burning mountains and on earthquakes. He calls the earth absolutely heavy and gives no reason in the chapters read."
   },
   {
    "id": "1625-earth-076",
@@ -2259,12 +2542,41 @@
    "id": "1625-earth-079",
    "question": "dry-land-cause",
    "text": "D",
-   "stance": "not_found",
+   "answer": "gods-command",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "In its natural place water would stand above the earth and take up ten times the room. God has confined it and drawn it back from the face of the earth, for our good and that of many animals.",
    "confidence": {
-    "level": "none"
-   }
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "292",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f364.item",
+     "read_from": "image",
+     "section": "VI ch. XI"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "the good of men and of many animals"
+    }
+   ],
+   "quote": {
+    "orig": "Dieu l'a bornée & retirée au dessus la face de la terre pour nostre salut & de plusieurs animaux",
+    "translation": "God has confined it and drawn it back above the face of the earth for our safety and that of many animals",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "elements-size",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "each element would take ten times the room of the one below",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1625-earth-080",
@@ -2363,12 +2675,9 @@
    "id": "1625-earth-083",
    "question": "earth-two-centres",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised in his chapters on the burning mountains and on earthquakes."
   },
   {
    "id": "1625-earth-084",
@@ -2454,12 +2763,32 @@
    "id": "1625-earth-087",
    "question": "mountains-origin",
    "text": "D",
-   "stance": "not_found",
+   "stance": "reports",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
+   "statement": "He says nothing of how mountains were first made. Strabo writes that islands have suddenly appeared in the sea, the ground being lifted by breath shut in it, nearly always with fire and strange smoke.",
    "confidence": {
     "level": "none"
-   }
+   },
+   "cites": [
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Strabo"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Strabo",
+     "role": "reported"
+    }
+   ]
   },
   {
    "id": "1625-earth-088",
@@ -2521,12 +2850,9 @@
    "id": "1625-earth-091",
    "question": "antipodes",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised in his chapters on the burning mountains and on earthquakes."
   },
   {
    "id": "1625-earth-092",
@@ -2629,12 +2955,9 @@
    "id": "1625-earth-095",
    "question": "cold-zones-habitable",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Dupleix's chapters on the burning mountains and on earthquakes (VII.11 and VII.13) have not yet been read; the scan was out of reach.",
-   "confidence": {
-    "level": "none"
-   }
+   "statement": "Not raised in his chapters on the burning mountains and on earthquakes."
   },
   {
    "id": "1625-earth-096",
@@ -2924,6 +3247,69 @@
      "claim": "1625-earth-011",
      "kind": "instance",
      "detail": "the breath that shook the earth comes out poisonous",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1625-earth-105",
+   "question": "earthquakes-cause",
+   "text": "D",
+   "answer": "underground-fires",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "It may also happen that dry, sulphurous matter takes fire in the bowels of the earth and has the same effects.",
+   "confidence": {
+    "level": "possible",
+    "printed": "Il peut aussi arriuer",
+    "translation": "It may also happen"
+   },
+   "cites": [
+    {
+     "page": "348",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f420.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ]
+  },
+  {
+   "id": "1625-earth-106",
+   "question": "earthquake-pestilence",
+   "text": "D",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "It is certain that plague usually follows earthquakes. The breath shut in the earth can be cleansed only in free air. It rots in the caverns, and when it comes out it infects ours.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Il est certain",
+    "translation": "It is certain"
+   },
+   "cites": [
+    {
+     "page": "349",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f421.item",
+     "read_from": "image",
+     "section": "VII ch. XIII"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the chest opened at Seleucia, whose air infected nearly the whole earth"
+    }
+   ],
+   "quote": {
+    "orig": "Il est certain que la peste suit ordinairement les tremblemens de terre",
+    "translation": "It is certain that plague usually follows earthquakes",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1625-earth-010",
+     "kind": "premise",
+     "detail": "the same breath that shakes the earth has rotted in it",
      "basis": "page"
     }
    ]
