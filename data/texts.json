@@ -3136,7 +3136,7 @@
   },
   {
    "id": "dupleix-physique-1626",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "D",
    "author": {
@@ -3169,7 +3169,8 @@
      "id": "bpt6k8703723n",
      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n",
      "note": "Paris 1626, 599 views, 525 pp.; all eight books, 'Fin de la Physique' on p. 525. Gallica puts a human check before each page, so work from the downloaded PDF (601 pages, 186 MB, images only; Bruce has it, in Downloads\\claude). PDF page = printed page + 74 (checked at pp. 1, 256 and 525); Gallica view = printed page + 72, inferred from the PDF's two added leaves. Table of chapters at PDF pages 5-72. Tesseract (fra) at 1.8x reads the type well, with long s as f.",
-     "link": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f{view}.item"
+     "link": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f{view}.item",
+     "offset": "PDF page = page + 74, read from the running heads in pp. 8-525; Gallica view = page + 72, inferred, since Gallica cannot be opened from the workspace. The heading on p. 493 has ch. XXI for XXII; pp. 387-388 are unnumbered; p. 344 is an unnumbered plate."
     },
     {
      "repo": "IA",
@@ -3183,7 +3184,7 @@
   },
   {
    "id": "dupleix-causes-1626",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "D2",
    "author": {
@@ -3220,15 +3221,16 @@
      "repo": "IA",
      "id": "hin-wel-all-00000484-002",
      "url": "https://archive.org/details/hin-wel-all-00000484-002",
-     "note": "1626, 243 images (Wellcome); not opened",
-     "link": "https://archive.org/details/hin-wel-all-00000484-002/page/n{leaf}/mode/1up"
+     "note": "1626, 243 images (Wellcome)",
+     "link": "https://archive.org/details/hin-wel-all-00000484-002/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page + 39 at pp. 1-188"
     }
    ],
    "first_edition": "by 1606 (Internet Archive BIUSante_31963); not checked"
   },
   {
    "id": "magirus-physiologia-1624",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "M",
    "author": {
@@ -3260,7 +3262,9 @@
      "repo": "SLUB",
      "id": "469504943",
      "url": "https://digital.slub-dresden.de/id469504943",
-     "note": "Frankfurt 1624, 908 images; image URLs https://digital.slub-dresden.de/data/kitodo/MagiIoan_469504943/MagiIoan_469504943_tif/jpegs/<8-digit image>.tif.medium.jpg; no machine-read text; offsets not checked"
+     "note": "Frankfurt 1624, 908 images; image URLs https://digital.slub-dresden.de/data/kitodo/MagiIoan_469504943/MagiIoan_469504943_tif/jpegs/<8-digit image>.tif.medium.jpg; no machine-read text",
+     "offset": "image = page + 4 to p. 190 and from p. 239 (to p. 846); page + 36 at pp. 191-206; page - 12 at pp. 207-238 (a gathering bound out of order). Many page numbers and chapter heads are misprinted; III ch. 5 is headed CAPVT VI.",
+     "link": "https://digital.slub-dresden.de/id469504943/{image}"
     },
     {
      "repo": "IA",
@@ -3281,7 +3285,7 @@
   },
   {
    "id": "conimbricenses-physica-1625",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "Co",
    "author": {
@@ -3313,22 +3317,24 @@
      "repo": "MDZ",
      "id": "bsb10215611",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10215611",
-     "note": "Part 1, 298 canvases; numbered by columns; offsets not checked",
-     "link": "https://www.digitale-sammlungen.de/en/view/bsb10215611?page={canvas}"
+     "note": "Part 1, 298 canvases; numbered by columns",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10215611?page={canvas}",
+     "offset": "canvas c holds columns 2c-17 and 2c-16 (cols. 131-529)"
     },
     {
      "repo": "MDZ",
      "id": "bsb10482395",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10482395",
-     "note": "Part 2, 292 canvases; numbered by columns; offsets not checked",
-     "link": "https://www.digitale-sammlungen.de/en/view/bsb10482395?page={canvas}"
+     "note": "Part 2, 292 canvases; numbered by columns",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10482395?page={canvas}",
+     "offset": "with the odd column of the pair: canvas = (column + 33) / 2 at cols. 29-142, + 37 at 161-258, + 41 at 293-458, + 45 at 479-484, + 49 at 511-524 (the numbering slips)"
     }
    ],
    "first_edition": "Coimbra 1592 (USTC 344144)"
   },
   {
    "id": "conimbricenses-coelo-1618",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "Co2",
    "author": {
@@ -3360,14 +3366,15 @@
      "id": "bsb10215631",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10215631",
      "note": "448 canvases, numbered by columns: De coelo from canvas 9 (question index 3-4), Meteorologica from 305 (index of tractates 381-382), Parva naturalia from 389",
-     "link": "https://www.digitale-sammlungen.de/en/view/bsb10215631?page={canvas}"
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10215631?page={canvas}",
+     "offset": "three works, each numbered from col. 1; with the odd column of the pair: De coelo canvas = (column + 17) / 2 (cols. 5-544), Meteorologica (column + 617) / 2 (cols. 1-142), Parva naturalia (column + 781) / 2 (cols. 1-101)"
     }
    ],
    "first_edition": "Lisbon 1593 (USTC 345043-345044, the Meteorologica and Parva naturalia; De coelo not checked)"
   },
   {
    "id": "conimbricenses-generatione-1600",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "Co3",
    "author": {
@@ -3399,7 +3406,8 @@
      "id": "bsb11060650",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650",
      "note": "Mainz 1600; id from the USTC record (623490), scan not opened",
-     "link": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page={canvas}"
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page={canvas}",
+     "offset": "canvas = page + 20 (pp. 42-512)"
     },
     {
      "repo": "IA",
@@ -3413,7 +3421,7 @@
   },
   {
    "id": "conimbricenses-anima-1629",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "Co4",
    "author": {
@@ -3444,8 +3452,9 @@
      "repo": "MDZ",
      "id": "bsb10215654",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10215654",
-     "note": "378 canvases, numbered by columns; title page canvas 3; offsets not checked",
-     "link": "https://www.digitale-sammlungen.de/en/view/bsb10215654?page={canvas}"
+     "note": "378 canvases, numbered by columns; title page canvas 3",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10215654?page={canvas}",
+     "offset": "with the odd column of the pair: canvas = (column + 21) / 2 (cols. 57-670). The treatise De anima separata printed with it is by Baltasar Alvares SJ (1561-1630)."
     },
     {
      "repo": "IA",
@@ -3459,7 +3468,7 @@
   },
   {
    "id": "eustachius-summa-1620",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "Eu",
    "author": {
@@ -3492,14 +3501,15 @@
      "id": "bsb10045710",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10045710",
      "note": "Part 3, Physica, 334 canvases; index of questions canvases 4-16; p. 1 = canvas 19, p. 5 = canvas 23",
-     "link": "https://www.digitale-sammlungen.de/en/view/bsb10045710?page={canvas}"
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10045710?page={canvas}",
+     "offset": "canvas = page + 18 at pp. 1-5, + 24 at pp. 153-189, + 22 at pp. 192-216 (the numbering skips 190-191)"
     }
    ],
    "first_edition": "Paris 1609 (USTC 6016393)"
   },
   {
    "id": "scribonius-widdowes-1621",
-   "status": "candidate",
+   "status": "read",
    "snapshot": "1625",
    "siglum": "SW",
    "author": {
@@ -3531,8 +3541,9 @@
      "repo": "IA",
      "id": "b30337483",
      "url": "https://archive.org/details/b30337483",
-     "note": "London 1621, 82 images (Wellcome); offsets not checked",
-     "link": "https://archive.org/details/b30337483/page/n{leaf}/mode/1up"
+     "note": "London 1621, 82 images (Wellcome)",
+     "link": "https://archive.org/details/b30337483/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page + 11 (pp. 1-48)"
     },
     {
      "repo": "IA",
@@ -3543,6 +3554,81 @@
     }
    ],
    "first_edition": "English London 1621; Latin Basel 1583 and London 1583 (USTC 605347, 509879; the London title calls itself a later edition)"
+  },
+  {
+   "id": "scribonius-rerum-1583",
+   "status": "supplementary",
+   "snapshot": "1625",
+   "siglum": "SL",
+   "author": {
+    "name": "Wilhelm Adolf Scribonius",
+    "dates": "c. 1550-1600",
+    "dates_checked": false
+   },
+   "title": "Rerum naturalium doctrina methodica",
+   "edition": "after the second edition, enlarged by the author",
+   "year": 1583,
+   "place": "London",
+   "printer": "not checked",
+   "language": "la",
+   "region": "British Isles",
+   "tradition": {
+    "confession": "Protestant (to be checked)",
+    "institution": "methodical compendium"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "supplementary, not a selected text: the Latin behind Widdowes's English, read under the boundary note scribonius-and-widdowes"
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "bim_early-english-books-1475-1640_rerum-naturalium-doctrin_scribonius-gulielmus-ad_1583",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_rerum-naturalium-doctrin_scribonius-gulielmus-ad_1583",
+     "note": "Book I begins p. 1 = /page/n28; checked at pp. 1-3"
+    }
+   ]
+  },
+  {
+   "id": "scheibler-compendiosa-1628",
+   "status": "read",
+   "snapshot": "1625",
+   "siglum": "Sc",
+   "author": {
+    "name": "Christoph Scheibler",
+    "dates": "1589-1653",
+    "dates_checked": true
+   },
+   "title": "Philosophia compendiosa, seu Philosophiae synopsis, exhibens logicae, metaphysicae, physicae, geometriae, astronomiae, opticae, ethicae, politicae et oeconomicae compendium methodicum",
+   "edition": "4th ed., revised",
+   "year": 1628,
+   "place": "Oxford",
+   "printer": "William Turner, for Thomas Huggins and Henry Curteyne",
+   "language": "la",
+   "region": "British Isles",
+   "tradition": {
+    "confession": "Lutheran",
+    "institution": "Professor of logic and metaphysics at Giessen; the title says the arithmetic is added for the use of the Giessen school (paedagogium)"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v9, clauses 2, 3, 4, 5, 6 and 12; chosen by Bruce 2026-12-24 for the whole snapshot",
+    "window": "1610-1640",
+    "editions_in_region": 3,
+    "source": "Internet Archive copies from the Early English Books microfilm, 2026-12-24: Oxford 1628 (4th ed.), 1631 (5th ed.), 1639 (6th ed.). The USTC count of 2026-12-23 had 1631 and 1639 only.",
+    "note": "With 1628 Scheibler has three printings in the window against two for Scribonius in Widdowes, so by clause 5 he leads Britain outright (2 is 67% of 3, no tie). An edition of 1623 is in the Dresden library (Deutsche Digitale Bibliothek, title 'Philosophia compendiosa seu Philosophiae Synopsis'), so clause 12 is met."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628",
+     "note": "Oxford 1628, 145 images, microfilm, title page torn; /page/n = page - 1 (checked at pp. 32-34, 37-39, 47 and 48); pages 47 and 48 are then printed again, at /page/n48 and n49, so from the second p. 47 to p. 50 /page/n = page + 1",
+     "link": "https://archive.org/details/bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page - 1 to the first p. 48; pp. 47 and 48 are printed twice, the second pair being n48 and n49; page + 1 from p. 49 (to p. 75)"
+    }
+   ],
+   "first_edition": "by 1623 (copy in Dresden); not further checked"
   }
  ]
 }

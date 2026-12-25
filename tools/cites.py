@@ -246,3 +246,61 @@ def AA(page, rf="unknown", section=None):
 WOLFF_PHYSIOLOGIE = [(1, 16, 40), (292, 746, 42)]
 def WG(page, rf="unknown", section=None):
     return _cite(page, f"{MDZ}bsb10044803?page={_ranged('WG', _first(page), WOLFF_PHYSIOLOGIE)}", rf, section)
+
+# c. 1625 texts, folded in from tools/cites-place-1625.py and the proposals of all 26 entries (merge pass of 2026-12-24).
+# Every 1625 link in claims/ fits these ranges. The Coimbra helpers take a column number; two columns share a canvas,
+# and each helper adds the companion volume to the citation's "work", as the entries do.
+
+# Dupleix, La Physique, Paris 1626 (Gallica bpt6k8703723n): view = page + 72, inferred (PDF page = page + 74, read).
+DUPLEIX = [(8, 525, 72)]
+def DX(page, rf="unknown", section=None):
+    return _cite(page, f"https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f{_ranged('DX', _first(page), DUPLEIX)}.item", rf, section)
+
+# Dupleix, Les causes de la veille et du sommeil, Paris 1626 (IA): /page/n = page + 39.
+DUPLEIX_CAUSES = [(1, 188, 39)]
+def DC(page, rf="unknown", section=None):
+    return _work(_cite(page, f"{IA}hin-wel-all-00000484-002/page/n{_ranged('DC', _first(page), DUPLEIX_CAUSES)}/mode/1up", rf, section),
+                 "dupleix-causes-1626")
+
+# Magirus, Physiologiae peripateticae libri sex, Frankfurt 1624 (SLUB 469504943). A gathering is bound out of order.
+MAGIRUS = [(4, 190, 4), (191, 206, 36), (207, 238, -12), (239, 846, 4)]
+def MG(page, rf="unknown", section=None):
+    return _cite(page, f"https://digital.slub-dresden.de/id469504943/{_ranged('MG', _first(page), MAGIRUS)}", rf, section)
+
+# Coimbra commentaries, numbered by columns: canvas = (odd column of the pair + k) / 2.
+def _column(name, scan, ranges, col, rf, section, work=None):
+    odd = _first(col) - 1 + _first(col) % 2
+    c = _cite(col, f"{MDZ}{scan}?page={_ranged(name, odd, ranges) // 2}", rf, section)
+    return _work(c, work) if work else c
+COIMBRA_PHYS1 = [(131, 529, 17)]  # Physics I-III, Cologne 1625
+COIMBRA_PHYS2 = [(29, 141, 33), (161, 257, 37), (293, 457, 41), (479, 483, 45), (511, 523, 49)]  # Physics IV-VIII; the numbering slips
+COIMBRA_COELO, COIMBRA_METEOR, COIMBRA_PARVA = [(5, 543, 17)], [(1, 141, 617)], [(1, 101, 781)]  # Cologne 1618, each from col. 1
+COIMBRA_ANIMA = [(57, 669, 21)]  # Cologne 1629
+def COA(col, rf="unknown", section=None): return _column("COA", "bsb10215611", COIMBRA_PHYS1, col, rf, section)
+def COB(col, rf="unknown", section=None): return _column("COB", "bsb10482395", COIMBRA_PHYS2, col, rf, section)
+def COC(col, rf="unknown", section=None): return _column("COC", "bsb10215631", COIMBRA_COELO, col, rf, section, "conimbricenses-coelo-1618")
+def COM(col, rf="unknown", section=None): return _column("COM", "bsb10215631", COIMBRA_METEOR, col, rf, section, "conimbricenses-coelo-1618")
+def COP(col, rf="unknown", section=None): return _column("COP", "bsb10215631", COIMBRA_PARVA, col, rf, section, "conimbricenses-coelo-1618")
+def COD(col, rf="unknown", section=None): return _column("COD", "bsb10215654", COIMBRA_ANIMA, col, rf, section, "conimbricenses-anima-1629")
+
+# Coimbra, De generatione et corruptione, Mainz 1600 (MDZ bsb11060650), numbered by pages: canvas = page + 20.
+COIMBRA_GEN = [(42, 512, 20)]
+def COG(page, rf="unknown", section=None):
+    return _work(_cite(page, f"{MDZ}bsb11060650?page={_ranged('COG', _first(page), COIMBRA_GEN)}", rf, section),
+                 "conimbricenses-generatione-1600")
+
+# Eustachius a Sancto Paulo, Summa, part 3, Cologne 1620 (MDZ bsb10045710): the numbering skips pp. 190-191.
+EUSTACHIUS = [(1, 5, 18), (153, 189, 24), (192, 216, 22)]
+def EU(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10045710?page={_ranged('EU', _first(page), EUSTACHIUS)}", rf, section)
+
+# Scheibler, Philosophia compendiosa, 4th ed., Oxford 1628 (IA). Pages 47 and 48 are printed twice: write the second as "47 bis".
+SCHEIBLER = [(6, 48, -1), (49, 75, 1)]
+def SB(page, rf="unknown", section=None):
+    n = _first(str(page).split()[0]) + 1 if "bis" in str(page) else _ranged("SB", _first(page), SCHEIBLER)
+    return _cite(page, f"{IA}bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628/page/n{n}/mode/1up", rf, section)
+
+# Scribonius, Naturall Philosophy, Englished by Widdowes, London 1621 (IA b30337483): /page/n = page + 11.
+WIDDOWES = [(1, 48, 11)]
+def SW(page, rf="unknown", section=None):
+    return _cite(page, f"{IA}b30337483/page/n{_ranged('SW', _first(page), WIDDOWES)}/mode/1up", rf, section)
