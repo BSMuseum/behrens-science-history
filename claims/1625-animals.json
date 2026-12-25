@@ -24,7 +24,7 @@
    "date": "2026-12-24",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "Three texts read; Dupleix's chapters on this topic not yet read. Magirus V ch. 14, pp. 518-537, whole, and VI ch. 17, pp. 782-787 and 790-793, on the images; pp. 788-789 and 794ff, on breathing and rest, only in the machine-read text of the 1611 edition. Coimbra: Physics (Cologne 1625) II c. 9 qq. 3-4, cols. 420-429, with cols. 421-428 on the images; De anima (Cologne 1629) III c. 13 q. 5, cols. 553-560, with cols. 555-558 on the images and 533, 553-554 and 559-560 in machine-read text; Parva naturalia (Cologne 1618), cols. 7-8 and 61-64, on the images. Scheibler IV chs. 21, 24 and 28, whole, on the images. Dupleix VIII chs. XXII and XXIV (pp. 493-495 and 503-518) not read: his two positions here come from pages of Book II read for 1625-causes, and one from a chapter title. Every quotation is from an image; abbreviations are expanded and long s is written s.",
+  "coverage": "All four texts. Dupleix VIII chs. XXII and XXIV, pp. 493-495 and 503-518, whole, on the images, read in a second session on 2026-12-24 from Bruce's PDF, with p. 403 of ch. IV; that session saw the claims from the other texts before reading him. His p. 87 and p. 93 were read for 1625-causes. Magirus V ch. 14, pp. 518-537, whole, and VI ch. 17, pp. 782-787 and 790-793, on the images; pp. 788-789 and 794ff, on breathing and rest, only in the machine-read text of the 1611 edition. Coimbra: Physics (Cologne 1625) II c. 9 qq. 3-4, cols. 420-429, with cols. 421-428 on the images; De anima (Cologne 1629) III c. 13 q. 5, cols. 553-560, with cols. 555-558 on the images and 533, 553-554 and 559-560 in machine-read text; Parva naturalia (Cologne 1618), cols. 7-8 and 61-64, on the images. Scheibler IV chs. 21, 24 and 28, whole, on the images. Every quotation is from an image; abbreviations are expanded and long s is written s.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-24",
@@ -34,13 +34,25 @@
   "placement": [
    {
     "text": "D",
-    "where": "In the eighth and last book, on the soul, after the senses and the understanding (from the table of chapters; the chapters are not read).",
+    "where": "In the eighth and last book, on the soul. Moving is the third power of the soul. The chapter on beasts breaks into the account of the intellectual soul, between the understanding and the will and memory.",
     "cites": [
+     {
+      "page": "493",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f565.item",
+      "read_from": "image",
+      "section": "VIII ch. XXII (headed XXI)"
+     },
      {
       "page": "503",
       "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f575.item",
-      "read_from": "unknown",
-      "section": "VIII ch. XXIV (title only)"
+      "read_from": "image",
+      "section": "VIII ch. XXIV"
+     },
+     {
+      "page": "518",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f590.item",
+      "read_from": "image",
+      "section": "VIII ch. XXIV"
      }
     ]
    },
@@ -109,7 +121,7 @@
  "texts": {
   "D": {
    "text": "dupleix-physique-1626",
-   "parts": "Book II, pp. 87 and 93 (read for 1625-causes); the title of Book VIII ch. XXIV, p. 503. Chs. XXII and XXIV not read (PDF page = page + 74; Gallica view = page + 72, inferred)"
+   "parts": "Book VIII chs. XXII and XXIV, pp. 493-495 and 503-518, with p. 403, and Book II pp. 87 and 93 (PDF page = page + 74; Gallica view = page + 72, inferred). The heading on p. 493 numbers ch. XXII as XXI."
   },
   "M": {
    "text": "magirus-physiologia-1624",
@@ -201,13 +213,28 @@
    "id": "1625-animals-004",
    "question": "animal-mark",
    "text": "D",
-   "stance": "not_found",
+   "answer": "sense",
+   "stance": "holds",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Plants have life without feeling. Feeling is what animals add, and almost all of them move themselves as well.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "403",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f475.item",
+     "read_from": "image",
+     "section": "VIII ch. IV"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ]
   },
   {
    "id": "1625-animals-005",
@@ -285,13 +312,34 @@
    "id": "1625-animals-008",
    "question": "animal-division-rational",
    "text": "D",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Where there is understanding there is also movement, feeling and life, as in man alone. Beasts have the last three and not the first.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "403",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f475.item",
+     "read_from": "image",
+     "section": "VIII ch. IV"
+    },
+    {
+     "page": "518",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f590.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ]
   },
   {
    "id": "1625-animals-009",
@@ -300,7 +348,7 @@
    "answer": "no",
    "stance": "holds",
    "part": "common",
-   "statement": "The title of Book VIII, chapter XXIV, denies beasts the use of reason. Only the title is known here, from the printed table of chapters; his arguments have not been read.",
+   "statement": "Beasts have no use of reason. He sets out the other side at length, with its stories of just lions, chaste elephants and dogs that argue at a crossroads. What looks like reason in them is the work of their senses or of a natural instinct. The dog picks the hare's path by its nose. Reason masters the senses, tells good from evil and true from false, compares, divides and counts, and beasts reach none of this. The opposite view is that of atheists, who want men to die like beasts and go unpunished.",
    "confidence": {
     "level": "asserted"
    },
@@ -308,10 +356,87 @@
     {
      "page": "503",
      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f575.item",
-     "read_from": "unknown",
-     "section": "VIII ch. XXIV (title only)"
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "505",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f577.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "513",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f585.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "514",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f586.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "516",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f588.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "517",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f589.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
     }
-   ]
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Psalm 32: beasts have no understanding"
+    },
+    {
+     "kind": "observation",
+     "detail": "a dog follows by smell"
+    },
+    {
+     "kind": "refutation",
+     "detail": "the oxen of Susa that would turn a wheel only a hundred times a day are a fable of Ctesias"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Porphyry",
+     "dates": "c. 234-c. 305",
+     "role": "opposed"
+    },
+    {
+     "name": "Plutarch",
+     "dates": "c. 46-c. 120",
+     "role": "opposed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500-c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Pythagoras",
+     "dates": "c. 570-c. 495 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le chien iuge en vn carrefour quel sentier le lieure a pris par le seul odorat, auquel il excelle, & non par aucun discours de raison",
+    "translation": "at a crossroads the dog judges which path the hare has taken by smell alone, in which it excels, and not by any reasoning",
+    "from_image": true
+   }
   },
   {
    "id": "1625-animals-010",
@@ -566,7 +691,7 @@
    "answer": "no",
    "stance": "holds",
    "part": "common",
-   "statement": "Man alone acts by choice and freedom. The other animals are acted on rather than acting, carried along by natural motion and instinct. (From his Book II, read for the entry on causes.)",
+   "statement": "Man alone acts by choice. He can resist his appetite and obey reason. Beasts are always carried of necessity to what seems good to them, and cannot help fleeing what seems harmful.",
    "confidence": {
     "level": "asserted"
    },
@@ -582,6 +707,32 @@
      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f165.item",
      "read_from": "image",
      "section": "II"
+    },
+    {
+     "page": "495",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f567.item",
+     "read_from": "image",
+     "section": "VIII ch. XXI (printed so; XXII in the table)"
+    },
+    {
+     "page": "517",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f589.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les bestes sont tousjours de necessité emportées & comme entrainées à ce qui leur semble bon & vtile",
+    "translation": "beasts are always of necessity carried off and as it were dragged to what seems to them good and useful",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "kind": "premise",
+     "detail": "without reason or free will their nature is a slave to the heavens and the air (p. 517)",
+     "basis": "page",
+     "claim": "1625-animals-009"
     }
    ]
   },
@@ -761,13 +912,45 @@
    "id": "1625-animals-022",
    "question": "brute-knowledge",
    "text": "D",
-   "stance": "not_found",
+   "answer": "by-sense",
+   "stance": "holds",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Beasts have judgment of two kinds, which they share with man. Each outer sense tells its objects apart, and the common sense tells colours from sounds and tastes from smells. The third kind, judging by reasoning, is man's own.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "517",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f589.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "518",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f590.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle and Augustine, that to sense is in a way to judge"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine",
+     "dates": "354-430",
+     "role": "followed"
+    }
+   ]
   },
   {
    "id": "1625-animals-023",
@@ -847,13 +1030,44 @@
    "id": "1625-animals-026",
    "question": "beasts-learn",
    "text": "D",
-   "stance": "not_found",
+   "answer": "by-habit",
+   "stance": "holds",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Beasts that can be taught take images of what they see into their fancy and memory. They are made to dance, leap or copy a voice by force or habit, without knowing what it is or what it is for. Apes copy men of their own accord. When Alexander's army passed a forest, the apes cut long branches and drew themselves up as if for battle, and he took alarm.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "514",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f586.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "516",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f588.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "dancing dogs and talking birds"
+    },
+    {
+     "kind": "authority",
+     "detail": "Quintus Curtius, on Alexander and the apes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Quintus Curtius Rufus",
+     "dates": "1st century AD",
+     "role": "credited"
+    }
+   ]
   },
   {
    "id": "1625-animals-027",
@@ -979,13 +1193,27 @@
    "id": "1625-animals-030",
    "question": "animal-mover",
    "text": "D",
-   "stance": "not_found",
+   "answer": "knowledge-and-appetite",
+   "stance": "holds",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "First the sense rouses the appetite, as a thing seems useful or harmful, and then the appetite moves the animal to follow or flee, as when a sheep flees the wolf. So the physicians do better to call this motion voluntary or appetitive than the Schoolmen to call it progressive, since snakes, birds and fishes do not step forward.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "494",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f566.item",
+     "read_from": "image",
+     "section": "VIII ch. XXI (printed so; XXII in the table)"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the sheep that flees the wolf"
+    }
+   ]
   },
   {
    "id": "1625-animals-031",
@@ -1161,9 +1389,9 @@
    "id": "1625-animals-034",
    "question": "fish-breathe",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in his chapters on moving and on the reason of beasts.",
    "confidence": {
     "level": "none"
    },
@@ -1283,9 +1511,9 @@
    "id": "1625-animals-038",
    "question": "moving-power-seat",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "He names the muscles as instruments and the nerves as contributing most, and does not say whether the power comes from the heart or the brain.",
    "confidence": {
     "level": "none"
    },
@@ -1419,9 +1647,9 @@
    "id": "1625-animals-043",
    "question": "moving-power-inborn",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised.",
    "confidence": {
     "level": "none"
    },
@@ -1525,13 +1753,21 @@
    "id": "1625-animals-047",
    "question": "animal-motion-first",
    "text": "D",
-   "stance": "not_found",
+   "answer": "knowledge",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "He puts the sense first: it rouses the appetite, and the appetite moves the animal. He does not ask which is the chief cause.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "494",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f566.item",
+     "read_from": "image",
+     "section": "VIII ch. XXI (printed so; XXII in the table)"
+    }
+   ]
   },
   {
    "id": "1625-animals-048",
@@ -1540,7 +1776,7 @@
    "answer": "instinct",
    "stance": "holds",
    "part": "dispute",
-   "statement": "The other animals are carried to their ends by a natural motion and instinct. (From his Book II, read for the entry on causes.)",
+   "statement": "What beasts do that looks like understanding comes from their senses or from an instinct and natural inclination that carries them to it, to preserve their life and their young. By the same instinct they know the herbs that cure them.",
    "confidence": {
     "level": "asserted"
    },
@@ -1556,8 +1792,26 @@
      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f165.item",
      "read_from": "image",
      "section": "II"
+    },
+    {
+     "page": "514",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f586.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
     }
-   ]
+   ],
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "God would have made herbs for animals in vain if he had not given them some natural knowledge of the most needful"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "se font par l'effort de leurs sens ou d'vn instinct & inclination naturelle qui les porte à cela pour la conseruation ou commodité de leur vie & de leurs petits",
+    "translation": "are done by the effort of their senses or of an instinct and natural inclination that carries them to it, for the preservation or convenience of their life and of their young",
+    "from_image": true
+   }
   },
   {
    "id": "1625-animals-049",
@@ -1807,13 +2061,21 @@
    "id": "1625-animals-057",
    "question": "instinct-what",
    "text": "D",
-   "stance": "not_found",
+   "answer": "beside-phantasy",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "He sets instinct beside the senses as a second source of what beasts do, and calls it a natural inclination and a natural knowledge given by God. He does not define it further.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "514",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f586.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ]
   },
   {
    "id": "1625-animals-058",
@@ -1905,13 +2167,33 @@
    "id": "1625-animals-061",
    "question": "all-animals-move",
    "text": "D",
-   "stance": "not_found",
+   "answer": "no",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Almost all animals move themselves. The shells that do not move, or plant-animals, have feeling and life without movement.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "403",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f475.item",
+     "read_from": "image",
+     "section": "VIII ch. IV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "shells that stay fixed"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "où est le sentiment est aussi la vie, comme en ces coquilles immobiles ou animaux-plantes",
+    "translation": "where there is feeling there is also life, as in those unmoving shells or plant-animals",
+    "from_image": true
+   }
   },
   {
    "id": "1625-animals-062",
@@ -1967,13 +2249,27 @@
    "id": "1625-animals-065",
    "question": "animal-motion-cause",
    "text": "D",
-   "stance": "not_found",
+   "answer": "nerves-drawn",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "The muscles are the instruments of this motion. They are made of flesh, bone, nerves, tendons, veins and arteries, but the nerves contribute most. We go faster or slower as we stretch the nerves or draw them in. He does not mention the spirits here.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "495",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f567.item",
+     "read_from": "image",
+     "section": "VIII ch. XXI (printed so; XXII in the table)"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "selon que nous estendons ou restreignons les nerfs, nous aduançons ou retardons nos pas & le mouuement de nostre corps",
+    "translation": "as we stretch or draw in the nerves, we hasten or slow our steps and the movement of our body",
+    "from_image": true
+   }
   },
   {
    "id": "1625-animals-066",
@@ -2055,9 +2351,9 @@
    "id": "1625-animals-069",
    "question": "animal-division",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "common",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "He has no chapter on the kinds of animals. He lists the ways they move only to show that they do not all step forward.",
    "confidence": {
     "level": "none"
    },
@@ -2139,9 +2435,9 @@
    "id": "1625-animals-073",
    "question": "spontaneous-generation",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in the chapters read here.",
    "confidence": {
     "level": "none"
    },
@@ -2219,9 +2515,9 @@
    "id": "1625-animals-077",
    "question": "perfect-from-rot",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in the chapters read here.",
    "confidence": {
     "level": "none"
    },
@@ -2312,9 +2608,9 @@
    "id": "1625-animals-081",
    "question": "insects-breathe",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in the chapters read here.",
    "confidence": {
     "level": "none"
    },
@@ -2388,9 +2684,9 @@
    "id": "1625-animals-086",
    "question": "fish-coition",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in the chapters read here.",
    "confidence": {
     "level": "none"
    },
@@ -2464,13 +2760,35 @@
    "id": "1625-animals-090",
    "question": "beasts-foretell",
    "text": "D",
-   "stance": "not_found",
+   "answer": "no",
+   "stance": "leans",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "It is a mistake to think that beasts foretell by any reasoning. That they feel changes to come is a mark of weakness: with no reason or free will to help them, they are slaves to the heavens and to changes of the air. They do not know that they are foretelling anything. It is men who foretell from them, and peoples who made an art of it were superstitious and often sorry for it.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "517",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f589.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "a nature without reason or will is subject to the heavens"
+    }
+   ],
+   "rests_on": [
+    {
+     "kind": "premise",
+     "detail": "they lack the reason that foretelling would need",
+     "basis": "page",
+     "claim": "1625-animals-009"
+    }
+   ]
   },
   {
    "id": "1625-animals-091",
@@ -2530,13 +2848,51 @@
    "id": "1625-animals-094",
    "question": "beasts-speak",
    "text": "D",
-   "stance": "not_found",
+   "answer": "no",
+   "stance": "holds",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Porphyry's belief that beasts have a language, and that some men have understood it, is a daydream. They have only an inarticulate voice, for feelings such as pleasure, pain, love, hunger and thirst. Men have speech for everything they conceive, for what is and what is not, and for praising God.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "505",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f577.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "506",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f578.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    },
+    {
+     "page": "515",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f587.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Porphyry",
+     "dates": "c. 234-c. 305",
+     "role": "opposed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "elles n'ont qu'vne voix inarticulée & indistincte",
+    "translation": "they have only an inarticulate and indistinct voice",
+    "from_image": true
+   }
   },
   {
    "id": "1625-animals-095",
@@ -2610,9 +2966,9 @@
    "id": "1625-animals-098",
    "question": "fish-memory",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in the chapters read here.",
    "confidence": {
     "level": "none"
    },
@@ -2678,9 +3034,9 @@
    "id": "1625-animals-102",
    "question": "motion-needs-rest",
    "text": "D",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "open",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Not raised in the chapters read here.",
    "confidence": {
     "level": "none"
    },
@@ -2750,13 +3106,21 @@
    "id": "1625-animals-106",
    "question": "explanation-standard",
    "text": "D",
-   "stance": "not_found",
+   "answer": "forms-and-qualities",
+   "stance": "holds",
    "part": "why",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "He explains what beasts do by natural instincts and inclinations, and by the powers of sense and fancy.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "514",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f586.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ]
   },
   {
    "id": "1625-animals-107",
@@ -2818,13 +3182,27 @@
    "id": "1625-animals-110",
    "question": "scripture-nature",
    "text": "D",
-   "stance": "not_found",
+   "answer": "authority",
+   "stance": "holds",
    "part": "why",
-   "statement": "His chapters on the moving power and on the reason of beasts (VIII chs. XXII and XXIV) have not been read, so no position is recorded.",
+   "statement": "Before giving his reasons he says that reason in beasts is directly contrary to Holy Scripture, which teaches that they have no understanding.",
    "confidence": {
-    "level": "none"
+    "level": "asserted"
    },
-   "cites": []
+   "cites": [
+    {
+     "page": "513",
+     "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8703723n/f585.item",
+     "read_from": "image",
+     "section": "VIII ch. XXIV"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Psalm 32"
+    }
+   ]
   }
  ]
 }
