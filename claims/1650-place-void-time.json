@@ -13,7 +13,7 @@
   "encoded": {
    "date": "2026-12-25",
    "by": "Claude Opus 5.6",
-   "from": "new reading, with the entry"
+   "from": "new reading, with the entry; the British text changed the same day from Sennert to White, from new reading"
   },
   "verification": {
    "status": "unverified",
@@ -24,7 +24,7 @@
    "date": "2026-12-25",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "Four regional texts on the infinite, place, the void and time. Marandé, Abrégé (Lyon 1659), Part III, articles Continu to Instant, pp. 214-228, every page from the images. Sperling, Synopsis physica (Wittenberg 1649) II.1-2 and II.5-6, pp. 65-73 and 86-94, every page from the images except parts of pp. 65-67 (machine-read text). Sennert, Epitome (Oxford 1653) I.5-7, pp. 63-112, every page from the images. Philip of the Holy Trinity, Physics in common (Cologne 1654) q. XVIII-XXI, XXV and XXVII, pp. 630-714, 735-748 and 761-766, and q. XXIX a. 4, pp. 788-791: read in the machine-read text, with 37 pages read from the images; every other page cited is marked as machine-read. Not read: his q. XXVI, on beginnings and endings (skimmed only), and q. XXII-XXIV. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649) II.1-2 and II.5-6, pp. 316-335 and 382-421, in the machine-read text, with 15 pages read from the images.",
+  "coverage": "Four regional texts on the infinite, place, the void and time. Marandé, Abrégé (Lyon 1659), Part III, articles Continu to Instant, pp. 214-228, every page from the images. Sperling, Synopsis physica (Wittenberg 1649) II.1-2 and II.5-6, pp. 65-73 and 86-94, every page from the images except parts of pp. 65-67 (machine-read text). White, Institutiones peripateticae (London 1647) II.1-3, III.1, III.18 and V.17 §4 to V.18 §4, whole, and paragraphs of II.9, III.9, III.11 and V.14, pp. 19-32 and as cited, all from the page images; the English translation of 1656 was used to find passages. Sennert, Epitome (Oxford 1653) I.5-7, pp. 63-112, every page from the images; supplementary since 2026-12-25. Philip of the Holy Trinity, Physics in common (Cologne 1654) q. XVIII-XXI, XXV and XXVII, pp. 630-714, 735-748 and 761-766, and q. XXIX a. 4, pp. 788-791: read in the machine-read text, with 37 pages read from the images; every other page cited is marked as machine-read. Not read: his q. XXVI, on beginnings and endings (skimmed only), and q. XXII-XXIV. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649) II.1-2 and II.5-6, pp. 316-335 and 382-421, in the machine-read text, with 15 pages read from the images.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-25",
@@ -45,14 +45,19 @@
    "text": "philippus-physica-communi-1654",
    "parts": "Physics in common q. XVIII-XXI, XXV, XXVII and XXIX a. 4, pp. 630-791 (MDZ canvas = page - 370)"
   },
-  "N": {
-   "text": "sennert-epitome-1653",
-   "parts": "Book I chs. 5-7, pp. 63-112 (IA /page/n = page + 11; ch. 5 is headed CAP. IV)"
+  "W": {
+   "text": "white-institutiones-1647",
+   "parts": "Book II lessons 1-3 and 9; Book III lessons 1, 9, 11 and 18; Book V lessons 14 and 16-18 The printed page numbers run out of order after p. 175, and 201 is printed twice; citations give the lesson and section, and the link the scan."
   },
   "S2": {
    "text": "sperling-institutiones-1649",
    "role": "supplementary",
    "parts": "Book II chs. 1-2 and 5-6, pp. 316-335 and 382-421 (MDZ canvas = page + 24 up to p. 335, and page + 8 from p. 382)"
+  },
+  "N": {
+   "text": "sennert-epitome-1653",
+   "parts": "Book I chs. 5-7, pp. 63-112 (IA /page/n = page + 11; ch. 5 is headed CAP. IV). An older book (first printed 1618) still in use",
+   "role": "supplementary"
   }
  },
  "placement": [
@@ -179,6 +184,36 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10046589?page=391",
      "read_from": "image",
      "section": "Physics in common q. XXVII"
+    }
+   ]
+  },
+  {
+   "text": "W",
+   "where": "At the head of the physics: Book II opens with the make-up of the continuous, then quantity and place, then time and motion in place. The void has a paragraph, and the infinite comes with the world at the head of Book III.",
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n36/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1"
+    },
+    {
+     "page": "23",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n40/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2"
+    },
+    {
+     "page": "28",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n45/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3"
+    },
+    {
+     "page": "78",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n95/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 1"
     }
    ]
   },
@@ -893,7 +928,7 @@
    "question": "in-time",
    "text": "Ma",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "perishable-only",
    "statement": "Time in the proper sense is the duration of bodily things, which began and will end.",
    "confidence": {
@@ -913,7 +948,7 @@
    "question": "in-time",
    "text": "S",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "perishable-only",
    "statement": "Every natural body is in time, for its being has had a beginning, has duration and will have an end.",
    "confidence": {
@@ -938,7 +973,7 @@
    "question": "in-time",
    "text": "S2",
    "stance": "rejects",
-   "part": "common",
+   "part": "dispute",
    "answer": "changes-only",
    "statement": "Rubio says that bodies are in time only as to their changes and not as to their being. The exception is empty. Their very being begins, lasts and ends.",
    "confidence": {
@@ -965,7 +1000,7 @@
    "question": "in-time",
    "text": "P",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "perishable-only",
    "statement": "Things that can come to be and perish are measured by time in their very being, and not only in their changes. Things that cannot perish are measured by aevum.",
    "confidence": {
@@ -1027,7 +1062,7 @@
    "question": "in-time",
    "text": "N",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "perishable-only",
    "statement": "Time measures the duration of things that are in no way infinite, and that have both a beginning and an end.",
    "confidence": {
@@ -5666,6 +5701,1165 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10132030?page=349",
      "read_from": "image",
      "section": "II.2"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-156",
+   "question": "actual-infinite",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The world is not infinite. In an endless line some one foot would be endlessly far from a given point, and so the line called infinite would have an end marked at each side. Time already past cannot be infinite either.",
+   "confidence": {
+    "level": "certain",
+    "printed": "constat",
+    "translation": "it is settled"
+   },
+   "cites": [
+    {
+     "page": "78",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n95/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 1 §1-2"
+    },
+    {
+     "page": "79",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n96/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 1 §2-4"
+    },
+    {
+     "page": "121",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n138/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §5-6"
+    }
+   ],
+   "quote": {
+    "orig": "lineæ quæ dicitur infinita utrinque terminus signatus & positus erit",
+    "translation": "in the line that is called infinite an end will be marked and set on both sides",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-157",
+   "question": "continuum-indivisibles",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "One indivisible added to another makes nothing larger, or a finite number of them would make a quantity. Nor will an infinite number do, since adding one more to any number makes no difference.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "Euclid showed that a line can be divided without end"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Euclid",
+     "dates": "",
+     "role": "authority"
+    }
+   ],
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n36/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §2"
+    },
+    {
+     "page": "20",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n37/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §2-3"
+    }
+   ],
+   "quote": {
+    "orig": "corpus seu quantum continuum non componi ex infinitis indivisibilibus",
+    "translation": "a body or continuous quantity is not made up of infinitely many indivisibles",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-173",
+     "kind": "premise",
+     "detail": "a finite number of indivisibles would make a quantity, and then a body could not be divided without end",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-158",
+   "question": "void",
+   "text": "W",
+   "answer": "none",
+   "stance": "holds",
+   "part": "common",
+   "statement": "There is no empty place in the world, that is, no hollow body without another inside it.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "24",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n41/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §7"
+    }
+   ],
+   "quote": {
+    "orig": "Ex dictis clarum est non esse aliquem locum vacuum in mundo",
+    "translation": "From what has been said it is clear that there is no empty place in the world",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-168",
+     "kind": "premise",
+     "detail": "without a body between them the sides are joined",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-159",
+   "question": "duration-kinds",
+   "text": "W",
+   "answer": "eternity-aevum-time",
+   "stance": "holds",
+   "part": "common",
+   "statement": "There are three durations: time, eternity, which is God's, and aeviternity, which belongs to the intelligences.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "cites": [
+    {
+     "page": "213",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n228/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 17 §15"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-160",
+   "question": "spirits-place",
+   "text": "W",
+   "answer": "definitively",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Spirits are in a place, but it is not plain what that means. It is certainly not as bodies are, for mankind, who made the word, had never seen a spirit. In his metaphysics he says that an intelligence is in a place definitively, by acting on one quantity and not another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n43/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §13"
+    },
+    {
+     "page": "209",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n224/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §17"
+    }
+   ],
+   "quote": {
+    "orig": "Respondetur substantias spiritales ita constat esse in loco, ut non constet quid significet esse in loco, cùm de iis dicitur",
+    "translation": "The answer is that it is settled that spiritual substances are in a place, but not settled what being in a place means when it is said of them",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-161",
+   "question": "in-time",
+   "text": "W",
+   "answer": "changes-only",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "For a thing to last is only for it not to change, so that nothing new happens in its staying. Even a body, though divisible in extent, has an existence with no successive parts. There is no more than a virtual succession in a creature.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "211",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n226/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 17 §5-8"
+    },
+    {
+     "page": "212",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n227/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 17 §11"
+    }
+   ],
+   "quote": {
+    "orig": "non itaque novitas aliqua est in permanentia",
+    "translation": "there is therefore no newness in staying the same",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-162",
+   "question": "place-nature",
+   "text": "W",
+   "answer": "surrounding-surface",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A place is the body that lies next around the thing in it, thought of as having a certain situation to the rest of the world. When we are asked where a thing is, we answer by the parts of the heaven, by mountains, cities and houses, and at last by walls and cupboards.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "how people answer when asked where a thing is"
+    }
+   ],
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n42/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §10-11"
+    },
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n43/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §11-12"
+    }
+   ],
+   "quote": {
+    "orig": "Patet itaque locum esse corpus quod proximè ambit locatum, prout concipitur in certo situ ad reliquum mundum",
+    "translation": "It is plain, then, that a place is the body that lies next around the thing placed, as it is thought of in a certain situation to the rest of the world",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-163",
+   "question": "place-nature",
+   "text": "W",
+   "answer": "space",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "There is no need of an imaginary space to fix a place. The space they call imaginary is nothing, and has no parts to be told apart.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestum est",
+    "translation": "it is manifest"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n40/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §3"
+    },
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n43/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §12"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-181",
+     "kind": "premise",
+     "detail": "there is no space apart from bodies",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-164",
+   "question": "place-immovable",
+   "text": "W",
+   "answer": "seems-still",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Place is a word that people made, and it means the thing as it is in our minds. So we need not look for something that is unmoved, only for something that seems so. The sun's constant rising in one part and setting in another is enough.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n42/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §10"
+    },
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n43/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §12"
+    }
+   ],
+   "quote": {
+    "orig": "ideóque non esse quærendum aliquid quod sit immobile, sed quod appareat immobile",
+    "translation": "and so we must not look for something that is unmoved, but for something that seems unmoved",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-162",
+     "kind": "premise",
+     "detail": "the word stands for the thing as it is in our minds",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-165",
+   "question": "heaven-place",
+   "text": "W",
+   "answer": "not-in-place",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "The world is not in a place. Or if it is, as some try to explain, it is by its parts, each of which is in a place, and in a restricted sense.",
+   "confidence": {
+    "level": "certain",
+    "printed": "certum est",
+    "translation": "it is certain"
+   },
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n43/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §13"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-166",
+   "question": "place-power",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He says nothing of a power in places."
+  },
+  {
+   "id": "1650-place-void-time-167",
+   "question": "natural-place-why",
+   "text": "W",
+   "answer": "do-not-seek",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "No bent toward the centre is needed in bodies, or exists. The sun's rays draw up small bodies, and the rest must press toward the earth, the denser the more strongly.",
+   "confidence": {
+    "level": "certain",
+    "printed": "evidens est",
+    "translation": "it is evident"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "pumps, which lift a great weight of water with an easy motion"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n64/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 9 §1-4"
+    },
+    {
+     "page": "48",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n65/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 9 §4"
+    }
+   ],
+   "quote": {
+    "orig": "neque requiri vel esse aliquam inclinationem in corporibus ad centrum, ut evidens est experientia antliorum, quibus levi motu magnum aquæ pondus sublevatur",
+    "translation": "nor is any inclination toward the centre required or present in bodies, as is evident from the experience of pumps, by which a great weight of water is raised with an easy motion",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-168",
+   "question": "void-why",
+   "text": "W",
+   "answer": "no-interval",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Distance is body. Take away the body that keeps the sides of a hollow thing apart, and there is no distance left between them, so they are joined and the thing is not hollow.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestum est",
+    "translation": "it is manifest"
+   },
+   "cites": [
+    {
+     "page": "24",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n41/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §7"
+    },
+    {
+     "page": "25",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n42/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §8"
+    }
+   ],
+   "quote": {
+    "orig": "cùm enim dixerimus distantiam esse corpus; manifestum est ablato corpore omni auferri distantiam",
+    "translation": "for since we have said that distance is body, it is manifest that when all body is taken away distance is taken away",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-181",
+     "kind": "premise",
+     "detail": "distance is body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-169",
+   "question": "suction-cause",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He uses pumps to show that water has no bent toward the centre, and does not say why it follows the pump."
+  },
+  {
+   "id": "1650-place-void-time-170",
+   "question": "frozen-vessel",
+   "text": "W",
+   "answer": "cold-spirits",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "In passing, on lightning. Cold spirits make liquid things firm and hard things break, as can be seen when water freezes in a closed glass or earthen vessel.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "100",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n117/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 9 §8"
+    },
+    {
+     "page": "101",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n118/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 9 §8"
+    }
+   ],
+   "quote": {
+    "orig": "quibus liquida consistentiam, dura rupturam acquirunt, ut videre est in congelatione aquæ in vitro, vel vase terreo clauso",
+    "translation": "by which liquid things gain firmness and hard things a break, as can be seen in the freezing of water in glass, or in a closed earthen vessel",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-171",
+   "question": "penetration",
+   "text": "W",
+   "answer": "not-in-nature",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "It is of the nature of quantity to have part outside part, so two bodies cannot be in the same place. Objections to this belong to theology, where they are not hard.",
+   "confidence": {
+    "level": "certain",
+    "printed": "impossibile est",
+    "translation": "it is impossible"
+   },
+   "cites": [
+    {
+     "page": "27",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n44/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §16-17"
+    }
+   ],
+   "quote": {
+    "orig": "impossibile est duo corpora esse in eodem loco",
+    "translation": "it is impossible for two bodies to be in the same place",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-172",
+   "question": "multilocation",
+   "text": "W",
+   "answer": "not-in-nature",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body set in two places would make a double distance. It would have the force and effect of two quantities, and be the double of itself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "27",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n44/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §16-17"
+    }
+   ],
+   "quote": {
+    "orig": "haberet vim & effectum duarum quantitatum, id est, foret duplum sibi",
+    "translation": "it would have the force and effect of two quantities, that is, it would be the double of itself",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-173",
+   "question": "divisibility",
+   "text": "W",
+   "answer": "without-end",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Euclid showed that any line can be cut into more parts than any number given. There is no room to doubt that a body can be divided without end.",
+   "confidence": {
+    "level": "certain",
+    "printed": "non licet dubitare",
+    "translation": "there is no room to doubt"
+   },
+   "persons": [
+    {
+     "name": "Euclid",
+     "dates": "",
+     "role": "authority"
+    }
+   ],
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n36/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §1"
+    }
+   ],
+   "quote": {
+    "orig": "non licet dubitare quin corpus seu magnitudo sit in infinitum divisibilis",
+    "translation": "there is no room to doubt that a body or magnitude is divisible without end",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-192",
+     "kind": "premise",
+     "detail": "what Euclid shows of a line holds of any body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-174",
+   "question": "size-limits",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-place-void-time-175",
+   "question": "time-nature",
+   "text": "W",
+   "answer": "heavens-motion-as-measure",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The motion of the heavens, above all of the sun and moon, is the best known to mankind and, at least to us, the most even. So far as we take it up to measure other motions we call it time. It is time not as it is in itself but as the object of our apprehension.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n45/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §1-3"
+    },
+    {
+     "page": "29",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n46/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §3"
+    }
+   ],
+   "quote": {
+    "orig": "Notandum est autem quòd motus cæli non est tempus, ut in se est, sed ut est objectum apprehensionis nostræ",
+    "translation": "It must be noted, however, that the motion of the heaven is not time as it is in itself, but as it is the object of our apprehension",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-176",
+   "question": "time-distinct",
+   "text": "W",
+   "answer": "not-distinct",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Time is the motion of the heavens itself. What makes it time is only the use that our mind puts it to.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n45/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §2-3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-175",
+     "kind": "premise",
+     "detail": "what makes the motion time is our use of it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-177",
+   "question": "time-present",
+   "text": "W",
+   "answer": "has-extent",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "It is false that nothing of time is present but an instant. We say the present day, year and century. Time is motion as it is in the mind, and the mind can make as much of it present as it likes. Instants are made by the mind, as the end of one part and the beginning of another.",
+   "confidence": {
+    "level": "certain",
+    "printed": "falsum est",
+    "translation": "it is false"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n46/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §5-6"
+    }
+   ],
+   "quote": {
+    "orig": "Quod autem dicitur nihil esse præsens de tempore nisi instans, falsum etiam est. Dicimus enim præsentem diem, annum, sæculum",
+    "translation": "But the saying that nothing of time is present except an instant is also false. For we say the present day, year, century",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-175",
+     "kind": "premise",
+     "detail": "time is motion as it is in the mind, which can take a whole part of it as one",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-178",
+   "question": "time-standard",
+   "text": "W",
+   "answer": "heavenly-bodies",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Hours, days and years are certain parts of the motions of the sun.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n45/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-175",
+     "kind": "premise",
+     "detail": "the sun and moon move most evenly and are best known",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-179",
+   "question": "time-one",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-place-void-time-180",
+   "question": "void-divine",
+   "text": "W",
+   "answer": "walls-touch",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Some ask what would happen if the air were taken out of a huge hollow sphere and nothing more were done. The question is irrational. It is to ask whether the sides would be joined if they were joined.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "cites": [
+    {
+     "page": "24",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n41/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §7"
+    },
+    {
+     "page": "25",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n42/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §8"
+    }
+   ],
+   "quote": {
+    "orig": "tantum valere, ac si dicat, si sphæræ latera conjungantur, & non amplius fiat, essentne conjuncta?",
+    "translation": "it amounts to saying: if the sides of the sphere were joined, and nothing more were done, would they be joined?",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-168",
+     "kind": "premise",
+     "detail": "with the air gone there is no distance between the sides",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-181",
+   "question": "space-kind",
+   "text": "W",
+   "answer": "nothing-apart-from-body",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing but quantity is extended and divisible, and distance is body. There is no endless vastness that bodies are in.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestum est",
+    "translation": "it is manifest"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n40/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §3"
+    },
+    {
+     "page": "24",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n41/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §5-7"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-182",
+   "question": "beyond-world",
+   "text": "W",
+   "answer": "nothing",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Outside the world there is no distance now, though there would be if some body were created there. To think of distance without body goes against the first principle of reason, that the same thing is not a being and not a being.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestè",
+    "translation": "manifestly"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n40/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §3-4"
+    },
+    {
+     "page": "24",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n41/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 2 §5"
+    }
+   ],
+   "quote": {
+    "orig": "Extra verò mundum non est modò aliqua distantia, sed foret si crearetur aliquod corpus",
+    "translation": "Outside the world there is now no distance, but there would be if some body were created",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-181",
+     "kind": "premise",
+     "detail": "distance is created with body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-183",
+   "question": "parts-actual",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "If any two parts were actually there in a body, all the parts it can be divided into would be, and they would be infinitely many indivisibles. So no two parts are. A hand is a part only in potency, for cut off it is a hand no longer.",
+   "confidence": {
+    "level": "certain",
+    "printed": "prorsus manifestum est",
+    "translation": "it is wholly manifest"
+   },
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n37/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §4"
+    },
+    {
+     "page": "21",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n38/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §8-9"
+    },
+    {
+     "page": "22",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n39/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §11-12"
+    }
+   ],
+   "quote": {
+    "orig": "prorsus manifestum est nullas duas partes actu existere in corpore, seu continuo",
+    "translation": "it is wholly manifest that no two parts actually exist in a body or a continuous thing",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-157",
+     "kind": "premise",
+     "detail": "if the parts were actually there, dividing them all would leave infinitely many indivisibles",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-184",
+   "question": "motion-in-plenum",
+   "text": "W",
+   "answer": "rarefied-condensed",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Of three bodies in a row, let the first be made rarer. As long as it is easier to thicken the second than to push the third, the second is thickened. After that it takes the third's place and drives it on, and so to a body that can be thickened.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "202",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n217/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 14 §13"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-185",
+   "question": "fall-speed-weight",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Other things equal, of bodies alike in shape the larger moves faster, since bulk grows in a triple proportion and surface only in a double one. Size, density and shape are the three things in a body that make its motion quicker.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "bulk grows as the cube and surface as the square"
+    }
+   ],
+   "cites": [
+    {
+     "page": "30",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n47/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §9-11"
+    },
+    {
+     "page": "31",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n48/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §11"
+    }
+   ],
+   "quote": {
+    "orig": "tres esse conditiones in mobili, quæ faciant motum velociorem, videlicet magnitudinem, densitatem, & figuram",
+    "translation": "that there are three conditions in the moving body that make the motion quicker, namely size, density and shape",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-place-void-time-186",
+   "question": "infinite-by-god",
+   "text": "W",
+   "answer": "no",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Whatever quantity is given, a greater can always be given, so to suppose a quantity as great as can exist contradicts itself. He does not name God here.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "79",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n96/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 1 §4"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-187",
+   "question": "time-mind",
+   "text": "W",
+   "answer": "motion-only",
+   "stance": "holds",
+   "part": "open",
+   "statement": "If the sun or the heaven stood still for ever, time would not flow outside the mind. We should still measure motions by the time we had once taken in, and so use a flowing time though no time truly flowed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n45/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §3"
+    },
+    {
+     "page": "29",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n46/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §4"
+    }
+   ],
+   "quote": {
+    "orig": "non itaque verè flueret tempus, & tamen fluente tempore uteremur",
+    "translation": "so time would not truly flow, and yet we should use a flowing time",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-175",
+     "kind": "premise",
+     "detail": "time is the motion of the heaven as our apprehension takes it up",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-188",
+   "question": "time-without-motion",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Before the creation there was no time. We imagine one, as we imagine a place outside the world, but both opinions are badly founded in the fancy. An endless flow of time with a now and a then cannot even be imagined.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n45/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §3"
+    },
+    {
+     "page": "213",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n228/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 18 §1"
+    }
+   ],
+   "quote": {
+    "orig": "etsi nos imaginemur tempus ante mundum, sicut locum extra mundum, sed sententiæ malè fundantur in phantasia",
+    "translation": "although we imagine a time before the world, as a place outside the world; but these opinions are badly founded in the fancy",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-175",
+     "kind": "premise",
+     "detail": "before the world the heaven did not move",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-189",
+   "question": "world-eternal-possible",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Not even something permanent could have been from eternity. An endless succession is impossible, so God could give a creature eternity only by making it unable not to be, and that is his own eternity.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarè itaque impossibile est",
+    "translation": "clearly, then, it is impossible"
+   },
+   "cites": [
+    {
+     "page": "214",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n229/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 18 §3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-156",
+     "kind": "premise",
+     "detail": "an infinite succession is impossible",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-190",
+   "question": "time-beginning",
+   "text": "W",
+   "answer": "began-and-will-end",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The world is neither from eternity nor to eternity. Hours without end behind us, or before us, would be an infinite with an end. The time at which the world began is nothing but the motion with which it began to move.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "121",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n138/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §5-7"
+    },
+    {
+     "page": "214",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n229/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 18 §2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-156",
+     "kind": "premise",
+     "detail": "the same argument that shows a quantity finite shows past and future motion finite",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-191",
+   "question": "earthquakes-cause",
+   "text": "W",
+   "answer": "enclosed-exhalation",
+   "stance": "holds",
+   "part": "open",
+   "statement": "An underground fire raises vapours from an underground damp place. They grow too big for their room and make a way out where they can. If it leads into a great cave, the earth shakes and groans. If it leads upward, they burst out, raise mountains and swallow cities.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestum est",
+    "translation": "it is manifest"
+   },
+   "cites": [
+    {
+     "page": "105",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n122/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 11 §1-3"
+    },
+    {
+     "page": "106",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n123/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 11 §3-6"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-192",
+   "question": "math-in-physics",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "He opens his physics with Euclid. What is shown of any line settles what is true of a body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n36/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 1 §1"
+    }
+   ]
+  },
+  {
+   "id": "1650-place-void-time-193",
+   "question": "quantity-efficacy",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "A body cuts through what is in its way more quickly the larger, denser and sharper it is.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "30",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n47/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §9-11"
+    },
+    {
+     "page": "31",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n48/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 3 §11"
     }
    ]
   }
