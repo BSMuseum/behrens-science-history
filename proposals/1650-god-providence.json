@@ -78,7 +78,7 @@
    "answers": [
     {
      "code": "metaphysics",
-     "label": "Metaphysics, with the full treatment left to theology"
+     "label": "Metaphysics, as substances withdrawn from matter"
     },
     {
      "code": "own-science",
@@ -87,6 +87,29 @@
    ],
    "drawn_from": [
     "1650-god-providence:place"
+   ]
+  },
+  {
+   "id": "god-annihilate",
+   "theme": "method",
+   "status": "persistent",
+   "wording": "Could God bring to nothing what he has made?",
+   "names": [
+    "la: annihilare",
+    "la: subtrahere concursum"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: he has only to stop keeping it in being"
+    },
+    {
+     "code": "no",
+     "label": "No: he only gives being, and to make a thing not be is no act of his power"
+    }
+   ],
+   "drawn_from": [
+    "1650-god-providence:dispute"
    ]
   }
  ],
@@ -102,6 +125,24 @@
     "code": "not-demonstrated",
     "label": "He is known by nature from the beauty and order of creatures, but cannot be demonstrated"
    }
+  ],
+  "planet-mover": [
+   {
+    "code": "flux-of-the-sea",
+    "label": "The flow of its own sea, driven by the wind the sun raises, pushes each planet round as it does the earth"
+   }
+  ],
+  "angels-office": [
+   {
+    "code": "rarefy-bodies",
+    "label": "They make bodies rarer, and through this one action give all bodies their power to act"
+   }
+  ],
+  "first-mover": [
+   {
+    "code": "intelligence",
+    "label": "A created spirit: God gives bodies their being, and from God and bodies alone no motion would follow"
+   }
   ]
  },
  "drawn_from": {
@@ -109,10 +150,10 @@
    "1650-god-providence:common"
   ],
   "angel-immortality": [
-   "1650-god-providence:dispute"
+   "1650-god-providence:common"
   ],
   "angel-knowledge": [
-   "1650-god-providence:common"
+   "1650-god-providence:dispute"
   ],
   "angels-office": [
    "1650-god-providence:dispute"
@@ -300,11 +341,11 @@
    },
    "genre": "course",
    "selection": {
-    "rule": "R1 v9, clauses 5 and 13, for this topic only; proposed 2026-12-25",
+    "rule": "supplementary (R1 v10 clause 15: first printed by 1623, more than 25 years before 1650)",
     "window": "1635-1665",
     "editions_in_region": 3,
     "source": "docs/1650-candidates.md: Oxford 1639, 1647, 1657",
-    "note": "Substitute for Sennert, who has no chapter on God or angels. The Cambridge Eustachius of 1648 and 1649 are one setting of type (Ethics p. 23 compared on the images: same line breaks, same misprint 'cogitationumm'), so he has 2 printings and no tie. The book is a later edition of scheibler-compendiosa-1628, the British text c. 1625."
+    "note": "Read in place of Sennert before the British text changed to White on 2026-12-25; now supplementary. The Cambridge Eustachius of 1648 and 1649 are one setting of type (Ethics p. 23 compared on the images: same line breaks, same misprint 'cogitationumm'), so he has 2 printings and no tie. The book is a later edition of scheibler-compendiosa-1628, the British text c. 1625."
    },
    "scans": [
     {
@@ -316,13 +357,19 @@
      "offset": "/page/n = page + 1, checked at pp. 37-52"
     }
    ],
-   "first_edition": "by 1623 (as for the 1628 edition)"
+   "first_edition": "by 1623 (as for the 1628 edition)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1623,
+    "years_at_centre": 27,
+    "label": "older book still in use"
+   }
   }
  ],
- "texts_notes": "marande-abrege-1659 (bsb10046406): canvas = page - 16 at pp. 505-519, checked on the images; set status to read. philippus-physica-communi-1654 (bsb10046589): canvas = page - 370, checked at pp. 781 and 795-797; set status to read. sperling-institutiones-1649 (bsb10132030): canvas = page + 24, checked at p. 28 (Prooemium q. XII). The setup note that Marandé has no section on God and angels is mistaken: they are in Part V, pp. 505-519, which the part table of contents groups under theology.",
- "snapshot": "Topic god-providence: status written. Sections: France, Part V (theology), pp. 505-519; Protestant German lands, none in Sperling, filled from Scharf, Pneumatica (clauses 11, 13); Catholic German lands, Physics in common q. XXIX art. 1 and 6, with Metaphysics (part 3 of the course) IV q. XXI-XXV; British Isles, none in Sennert, filled from Scheibler (clause 13). Add topic_texts for this topic and the sigla P3, Sf and Sc.",
- "home": "Row 'God, angels and demons': switch the pill to 'Read the entry'; cells: Marandé, Part V, pp. 505-519; Sperling, none (Scharf, Pneumatica, read instead); Philip, Physics in common q. XXIX, with Metaphysics IV q. XXI-XXV; Sennert, none (Scheibler, Oxford 1647, II sect. 2 chs. 3-4, read instead). Marandé on creation (p. 206) and destiny (p. 211) go to the entry on causes. Change the status line, which says no topic is written yet, and add the three new texts to the list.",
+ "texts_notes": "marande-abrege-1659 (bsb10046406): canvas = page - 16 at pp. 505-519, checked on the images; set status to read. philippus-physica-communi-1654 (bsb10046589): canvas = page - 370, checked at pp. 781 and 795-797; set status to read. sperling-institutiones-1649 (bsb10132030): canvas = page + 24, checked at p. 28 (Prooemium q. XII). The setup note that Marandé has no section on God and angels is mistaken: they are in Part V, pp. 505-519, which the part table of contents groups under theology. white-institutiones-1647: set status to read. The printed page numbers run out of order from p. 176 on. Read on the images, /page/n189 to n231 carry 172, 173, 174, 175, 180, 181, 178, 179, 184, 185, 182, 183, 188, 189, 186, 187, 192, 193, 190, 191, 196, 197, 194, 195, 200, 201, 198, 201 (again, for 199), 202, 203 and so on to 215 at n230. The numbers 184 at n197 (altered in ink), 185 at n198 and 196 at n209 (cropped at the top) are hard to read. /page/n = page + 17 to p. 175 and page + 15 from the second 201. The appendix is /page/n = page + 237, checked at pp. 5, 6, 13, 14, 19, 20, 30, 31, 34, 35, 37 and 38. The running heads print Liber IV for V on pp. 183 and 189. The 1656 translation adds words the Latin of 1647 does not have (for example the second half of V.16 §15, and 'because God is in none of our Predicaments' in V.9 §2), so check every reading on the Latin.",
+ "snapshot": "Topic god-providence: status written. Sections: France, Part V (theology), pp. 505-519; Protestant German lands, none in Sperling, filled from Scharf, Pneumatica (clauses 11, 13); Catholic German lands, Physics in common q. XXIX art. 1 and 6, with Metaphysics (part 3 of the course) IV q. XXI-XXV; British Isles, White V.6-18, with III.14, III.17-18, II.2 and the appendix on the beginning of the world. The lesson numbers in snapshots.json (V.6-10, V.14-17, V.11-13) are right in the Latin; add V.18. Add topic_texts for this topic (Scharf) and the sigla P3, Sf and Sc (supplementary).",
+ "home": "Row 'God, angels and demons': switch the pill to 'Read the entry'; cells: Marandé, Part V, pp. 505-519; Sperling, none (Scharf, Pneumatica, read instead); Philip, Physics in common q. XXIX, with Metaphysics IV q. XXI-XXV; White, V.6-18. Marandé on creation (p. 206) and destiny (p. 211) go to the entry on causes. Change the status line, which says no topic is written yet, and add the new texts to the list.",
  "page_title": "God, Angels and Demons c. 1650",
- "cites": "Page-to-scan rules are in the texts records and the claims file; no helper file was needed.",
- "notes": "docs/1650-candidates.md: Eustachius's count at Cambridge should be 2 (1640; 1648 and 1649 one setting). No placeholders in rests_on."
+ "cites": "Page-to-scan rules are in the texts records, texts_notes and the claims file. White needs a table rather than an offset for pp. 176-201: a helper for cites.py should take the lesson or the leaf.",
+ "notes": "docs/1650-candidates.md: Eustachius's count at Cambridge should be 2 (1640; 1648 and 1649 one setting). No placeholders in rests_on. best-world and god-premotion, which White also answers in V.8 and V.16 §13, are left to the entries on the world and on causes, which ask them."
 }
