@@ -1,0 +1,406 @@
+{
+ "questions": [
+  {
+   "id": "sense-noblest",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Which is the noblest of the outer senses?",
+   "parent": "senses-number",
+   "answers": [
+    {
+     "code": "sight",
+     "label": "Sight, with hearing next"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "excess-harms-sense",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Do objects that are too strong harm the senses?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: they break the balance in which the sense consists"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "odour-nature",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is a smell a quality of the scented thing, or a vapour that comes off it?",
+   "names": [
+    "la: fumosa exhalatio"
+   ],
+   "answers": [
+    {
+     "code": "quality",
+     "label": "A quality, though a vapour may carry it"
+    },
+    {
+     "code": "vapour",
+     "label": "The vapour or smoke itself"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "odour-carrier",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What brings a smell from the scented thing to the nose?",
+   "parent": "odour-nature",
+   "names": [
+    "la: species intentionalis"
+   ],
+   "answers": [
+    {
+     "code": "vapour-then-likeness",
+     "label": "Mostly a vapour that the smell is in; over great distances the likeness of the smell alone"
+    },
+    {
+     "code": "vapour-only",
+     "label": "Always a vapour"
+    },
+    {
+     "code": "likeness-only",
+     "label": "Never a vapour, only a likeness"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "smell-weak-man",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is smell weaker in man than in other animals?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, though he may judge smells better"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "taste-touch-distinct",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Are taste and touch two senses?",
+   "parent": "senses-number",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, though taste needs contact as touch does"
+    },
+    {
+     "code": "no",
+     "label": "No: taste is a kind of touch"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "touch-necessary",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is touch the one sense that no animal can lack?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: touch is needed by every animal, and the other senses are not all needed"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "touch-one",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Is touch one sense or several?",
+   "parent": "senses-number",
+   "answers": [
+    {
+     "code": "one",
+     "label": "One, though its objects are many pairs of contraries"
+    },
+    {
+     "code": "several",
+     "label": "Several, as many as the pairs, or nearly"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "touch-equal-heat",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does touch perceive a thing exactly as warm or as hard as itself?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: a sense must be acted on, and like does not act on like"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "touch-outer-medium",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does touch need something between it and the thing touched, as sight needs air?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: nothing outside the body need lie between"
+    },
+    {
+     "code": "yes",
+     "label": "Yes: air or water always lies between (Aristotle, Averroes)"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:common"
+   ]
+  },
+  {
+   "id": "sound-air-moved",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "When a sound is heard far off, has all the air between been set moving?",
+   "parent": "sound-propagation",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: each part of the air pushes the next, all the way to the ear"
+    },
+    {
+     "code": "no",
+     "label": "No: the air is stirred only near the stroke, and the likeness of the sound goes on without it"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:dispute"
+   ]
+  },
+  {
+   "id": "hearing-organ",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What is the organ of hearing?",
+   "names": [
+    "la: aer congenitus, aer insitus",
+    "la: tympanum"
+   ],
+   "answers": [
+    {
+     "code": "inborn-air",
+     "label": "The air born in the ear and shut in there"
+    },
+    {
+     "code": "auditory-nerve",
+     "label": "The nerve of hearing; the inborn air is only a medium"
+    },
+    {
+     "code": "eardrum",
+     "label": "The skin called the drum, by means of the nerves"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:dispute"
+   ]
+  },
+  {
+   "id": "sense-touching-organ",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a sense perceive a thing laid directly on its organ?",
+   "names": [
+    "la: sensibile supra sensum positum"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: in every sense there must be a medium between"
+    },
+    {
+     "code": "taste-touch-can",
+     "label": "Taste and touch can; the other senses cannot"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:dispute"
+   ]
+  },
+  {
+   "id": "water-makes-sound",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can water give out a sound when it is struck?",
+   "parent": "sound-in-water",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "dully",
+     "label": "Only by great force, and dully"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:dispute"
+   ]
+  },
+  {
+   "id": "odour-nourishes",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can smells feed the body?",
+   "parent": "odour-nature",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: food must be a body, and a smell is not"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:open"
+   ]
+  },
+  {
+   "id": "music-moves-soul",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Why does music move the soul?",
+   "answers": [
+    {
+     "code": "air-and-spirits",
+     "label": "The moved air joins the spirits about the heart, which are akin to it, and stirs them"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:open"
+   ]
+  },
+  {
+   "id": "deaf-mute-why",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Why are people who are born deaf also mute?",
+   "answers": [
+    {
+     "code": "never-heard",
+     "label": "Because speech is learned by hearing, and they have never heard any"
+    }
+   ],
+   "drawn_from": [
+    "1625-senses:open"
+   ]
+  }
+ ],
+ "answers": {
+  "touch-organ": [
+   {
+    "code": "flesh-and-nerve",
+    "label": "Flesh and nerve together; neither alone"
+   }
+  ],
+  "sound-in-water": [
+   {
+    "code": "yes-medium",
+    "label": "Yes: water is a true medium of hearing, as divers and fishes show"
+   }
+  ]
+ },
+ "drawn_from": {
+  "senses-number": [
+   "1625-senses:common"
+  ],
+  "sensible-species": [
+   "1625-senses:common"
+  ],
+  "species-senses": [
+   "1625-senses:common"
+  ],
+  "species-nature": [
+   "1625-senses:common"
+  ],
+  "proper-object-error": [
+   "1625-senses:common"
+  ],
+  "sensing-conditions": [
+   "1625-senses:common"
+  ],
+  "sound-nature": [
+   "1625-senses:common"
+  ],
+  "sound-propagation": [
+   "1625-senses:common"
+  ],
+  "sound-time": [
+   "1625-senses:common"
+  ],
+  "sound-in-water": [
+   "1625-senses:common"
+  ],
+  "smell-organ": [
+   "1625-senses:common"
+  ],
+  "mixt-qualities": [
+   "1625-senses:common"
+  ],
+  "touch-organ": [
+   "1625-senses:dispute"
+  ],
+  "echo-cause": [
+   "1625-senses:open"
+  ],
+  "sympathetic-strings": [
+   "1625-senses:open"
+  ],
+  "explanation-standard": [
+   "1625-senses:why"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "dupleix-physique-1626: PDF page = page + 74 at pp. 432-435 and 458-488; Gallica view = page + 72, inferred. magirus-physiologia-1624: image = page + 4 at pp. 640-722; p. 678 is misprinted 768. conimbricenses-anima-1629: canvas = (odd column + 21) / 2 at cols. 197-352. scheibler-compendiosa-1628: second p. 48 = /page/n49.",
+ "snapshot": "1625 senses: written, the last of the 26 topics. Sections as read: D VIII.10 and 15-20, pp. 432-435, 458-488; M VI.6 and 8-11, pp. 640-651, 673-722; Co De anima II cc. 6, 8-11 and III c. 1; Sc IV.27, pp. 48 bis-49.",
+ "home": "Topic row: 'The outer senses', Read the entry; add one to the count in the status line.",
+ "page_title": "The Senses c. 1625",
+ "cites": "No helper file; the rules are in texts_notes.",
+ "notes": "(1) echo-cause: Dupleix treats the echo in VII ch. XIV and is coded in 1625-meteors-156; he points there at p. 470. (2) Sight is in 1625-light, where sensible-species is also coded for the same four texts. (3) hearing-organ: Magirus's theses (p. 675) and his commentary (p. 683) disagree about the inborn air. Coded from the theses. (4) sound-propagation is common ground here, as the likeness; what divides the texts is sound-air-moved. The answer code species also says that the real sound is only near the stroke, which Coimbra says outright and Dupleix and Magirus leave unsaid. (5) sound-water-circles, passed-on and air-travels, from later snapshots, were not used: Dupleix and Magirus have the circles in water, and could be added there. (6) fish-memory (1625-animals) uses the emperors' fishes that Dupleix, p. 470, and Coimbra, col. 263, bring for hearing."
+}
