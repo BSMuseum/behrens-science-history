@@ -13,7 +13,7 @@
   "encoded": {
    "date": "2026-12-25",
    "by": "Claude Opus 5.6",
-   "from": "new reading, with the entry"
+   "from": "new reading, with the entry; the British text changed the same day from Sennert to White, from new reading"
   },
   "verification": {
    "status": "unverified",
@@ -24,7 +24,7 @@
    "date": "2026-12-25",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "Four regional texts on the principles of natural things. Marandé, Abrégé (Lyon 1659), Part III, articles Corps naturel to Privation, pp. 190-200, with p. 206 on creation, from the images. Sperling, Synopsis physica (Wittenberg 1649) I.1-3, pp. 9-26, from the images. Philip of the Holy Trinity, Physics in common (Cologne 1654) q. II-VI, pp. 390-468: the body of every article in the machine-read text, with 27 pages read from the images (394, 396, 402, 403, 404, 405, 414, 418, 421, 425, 426, 428, 429, 432-434, 437, 440-442, 444, 445, 447, 448, 454, 458, 461); pp. 420, 443 and 460 are cited from the machine-read text. Sennert, Epitome (Oxford 1653) I.3, pp. 28-53, every page from the images. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649), pp. 64, 93 and 99, from the images; the rest of its chapters on matter and form was only skimmed in the machine-read text.",
+  "coverage": "Four regional texts on the principles of natural things. Marandé, Abrégé (Lyon 1659), Part III, articles Corps naturel to Privation, pp. 190-200, with p. 206 on creation, from the images. Sperling, Synopsis physica (Wittenberg 1649) I.1-3, pp. 9-26, from the images. Philip of the Holy Trinity, Physics in common (Cologne 1654) q. II-VI, pp. 390-468: the body of every article in the machine-read text, with 27 pages read from the images (394, 396, 402, 403, 404, 405, 414, 418, 421, 425, 426, 428, 429, 432-434, 437, 440-442, 444, 445, 447, 448, 454, 458, 461); pp. 420, 443 and 460 are cited from the machine-read text. White, Institutiones peripateticae (London 1647), Book IV lessons 1-4 and 7, with V.15, V.17 §13-14 and the appendix chs. I-III, found in the English translation of 1656 and read on the page images of the Latin. Sennert, Epitome (Oxford 1653) I.3, pp. 28-53, every page from the images; supplementary since 2026-12-25. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649), pp. 64, 93 and 99, from the images; the rest of its chapters on matter and form was only skimmed in the machine-read text.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-25",
@@ -45,14 +45,19 @@
    "text": "philippus-physica-communi-1654",
    "parts": "Physics in common q. II-VI, pp. 390-468 (MDZ canvas = page - 370; p. 404 is misprinted 414)"
   },
-  "N": {
-   "text": "sennert-epitome-1653",
-   "parts": "Book I ch. 3, pp. 28-53 (IA /page/n = page + 11; p. 38 is misprinted 24)"
+  "W": {
+   "text": "white-institutiones-1647",
+   "parts": "Book IV lessons 1-4 and 7; Book V lessons 1, 15 and 17; the appendix chs. I and III The printed page numbers run out of order after p. 175, and 201 is printed twice; citations give the lesson and section, and the link the scan."
   },
   "S2": {
    "text": "sperling-institutiones-1649",
    "role": "supplementary",
    "parts": "Book I chs. 2-3: pp. 64, 93, 99 (MDZ canvas = page + 24)"
+  },
+  "N": {
+   "text": "sennert-epitome-1653",
+   "parts": "Book I ch. 3, pp. 28-53 (IA /page/n = page + 11; p. 38 is misprinted 24). An older book (first printed 1618) still in use",
+   "role": "supplementary"
   }
  },
  "placement": [
@@ -149,6 +154,18 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10046589?page=88",
      "read_from": "image",
      "section": "Physics in common q. VI"
+    }
+   ]
+  },
+  {
+   "text": "W",
+   "where": "At the head of the metaphysics, not in the physics: Book IV opens with matter and form as the 'formal parts' of substance. The physics, in Book II, starts from quantity.",
+   "cites": [
+    {
+     "page": "123",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n140/mode/1up",
+     "read_from": "image",
+     "section": "title of Book IV, and lesson 1"
     }
    ]
   },
@@ -865,7 +882,7 @@
    "question": "explanation-standard",
    "text": "S",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "forms-and-qualities",
    "statement": "The specific form is the cause of a thing's settled properties and effects. The teeth of children, the feathers of birds and the leaves of trees come when they do because of form, not matter.",
    "confidence": {
@@ -916,7 +933,7 @@
    "question": "explanation-standard",
    "text": "P",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "forms-and-qualities",
    "statement": "Differences in what things are and do are referred to their forms.",
    "confidence": {
@@ -942,7 +959,7 @@
    "question": "explanation-standard",
    "text": "N",
    "stance": "holds",
-   "part": "common",
+   "part": "dispute",
    "answer": "forms-and-qualities",
    "statement": "The operations of natural things are explained by their forms.",
    "confidence": {
@@ -968,7 +985,7 @@
    "question": "explanation-standard",
    "text": "Ma",
    "stance": "not_taken_up",
-   "part": "common",
+   "part": "dispute",
    "statement": "The articles define matter, form and privation; what an explanation must supply is not raised in the parts read."
   },
   {
@@ -3448,6 +3465,941 @@
     "translation": "he said that matter and substantial form are figments of Aristotle, brought in by him out of ignorance or pride",
     "from_image": true
    }
+  },
+  {
+   "id": "1650-matter-form-103",
+   "question": "body-nature",
+   "text": "W",
+   "answer": "matter-and-form",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Every body is a compound of act and power, and so has quantity. What is divided loses one part, the form, and keeps another, the matter.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n146/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §6"
+    },
+    {
+     "page": "125",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n142/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 1 §10"
+    }
+   ],
+   "quote": {
+    "orig": "clarum est omne corpus, id est, compositum ex actu & potentiâ, esse quantum",
+    "translation": "it is clear that every body, that is, every compound of act and power, has quantity",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-104",
+   "question": "body-nature",
+   "text": "W",
+   "answer": "instrument-of-motion",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A body is in its essence an instrument: a part of the universe fitted by the author of nature to give out a certain motion when it is applied. A body moves others only so far as it is itself moved, and one body has one primary operation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "its essence is taken from its power of moving, by which it is actual"
+    }
+   ],
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n146/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §8"
+    },
+    {
+     "page": "130",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n147/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §9-12"
+    }
+   ],
+   "quote": {
+    "orig": "Est igitur corpus ens in natura, seu pars quædam universi ab authore naturæ comparata ad certum quendam motum edendum cùm applicatur",
+    "translation": "A body, then, is a being in nature, or a certain part of the universe, fitted by the author of nature to give out a certain motion when it is applied",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "mover-other",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "a body moves only so far as it is moved",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-matter-form-108",
+     "kind": "premise",
+     "detail": "being moved comes from its matter, so its essence is taken from its power of moving",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-105",
+   "question": "matter-principles",
+   "text": "W",
+   "answer": "matter-and-form",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Bodily substance divides into the power by which it can be what it is and the act by which it is: matter, which stays, and form, which is changed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n142/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 1 §10"
+    }
+   ],
+   "quote": {
+    "orig": "seu in materiam manentem, & formam mutatam",
+    "translation": "or into matter that stays and form that is changed",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-106",
+   "question": "substantial-forms",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The part that is lost when a substance is divided gave the whole its being a substance, and this is the substantial form.",
+   "confidence": {
+    "level": "certain",
+    "printed": "necesse est",
+    "translation": "it is necessary"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "take it away and the account of the substance is gone"
+    }
+   ],
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §6"
+    }
+   ],
+   "quote": {
+    "orig": "patet divisionem substantiæ esse in puram potentiam & formam substantialem",
+    "translation": "it is plain that substance divides into pure power and substantial form",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-107",
+   "question": "form-needed",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Form is what makes a thing be, and what makes it understandable. Matter of itself has neither.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §8-9"
+    }
+   ],
+   "quote": {
+    "orig": "forma itaque primò est ratio seu quo habetur esse",
+    "translation": "form, therefore, is first the reason, or that by which being is had",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-108",
+   "question": "matter-activity",
+   "text": "W",
+   "answer": "passive",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A body can be moved because of its matter and power; it moves others by its act.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n146/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §8"
+    }
+   ],
+   "quote": {
+    "orig": "moveri autem ex potentia & materiæ ratione ei competat",
+    "translation": "to be moved belongs to it from its power and the nature of matter",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-109",
+   "question": "explanation-standard",
+   "text": "W",
+   "answer": "mechanism",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Bodies differ first by being rare or dense, that is, by how much quantity goes with their substance. The elements differ by how fast they divide other bodies, and mixed bodies by the density, number and bulk of their parts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n141/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 1 §4"
+    },
+    {
+     "page": "131",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n148/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 4 §3-4"
+    },
+    {
+     "page": "133",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n150/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 4 §10-11"
+    }
+   ],
+   "quote": {
+    "orig": "non aliis differentiis quàm magis & minus, id est, velocitatis & tarditatis distingui",
+    "translation": "that they are distinguished by no other differences than more and less, that is, of speed and slowness",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-110",
+   "question": "matter-created",
+   "text": "W",
+   "answer": "created",
+   "stance": "holds",
+   "part": "common",
+   "statement": "God alone was before the world. What he created out of nothing were three elements, earth, water and air, and in them the matter of the world.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "2",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n239/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. I §6"
+    },
+    {
+     "page": "3",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n240/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. I §10"
+    },
+    {
+     "page": "5",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n242/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. III §1"
+    }
+   ],
+   "quote": {
+    "orig": "Elementorum vel aliquod vel plura per creationem à Deo ex communi abysso nihileitatis esse evocata",
+    "translation": "that one or more of the elements were called forth by God, through creation, out of the common abyss of nothingness",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "world-origin",
+     "answer": "created",
+     "kind": "instance",
+     "detail": "the elements were called out of nothing",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-111",
+   "question": "matter-first-formless",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Neither first matter nor any other part of a thing is fit to receive existence outside a physical compound, so what came first from God was the simplest compounds, the elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "only a compound can exist"
+    }
+   ],
+   "cites": [
+    {
+     "page": "2",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n239/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. I §6"
+    }
+   ],
+   "quote": {
+    "orig": "neque materia prima, neque alia pars Entis extra compositum Physicum accipere existentiam sit apta nata",
+    "translation": "neither first matter nor any other part of a being is by nature fit to receive existence outside a physical compound",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-117",
+     "kind": "premise",
+     "detail": "first matter is not fit to receive existence outside a compound",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-112",
+   "question": "soul-separable",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The human soul does not perish when the body is dissolved, since in the body it already has acts that cannot belong to a body.",
+   "confidence": {
+    "level": "certain",
+    "printed": "evidens est",
+    "translation": "it is evident"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "it has the power to hold existence from what is its own"
+    }
+   ],
+   "cites": [
+    {
+     "page": "156",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n173/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 1 §1"
+    }
+   ],
+   "quote": {
+    "orig": "Ex dictis evidens est animam humanam dissoluto corpore non perire",
+    "translation": "From what has been said it is evident that the human soul does not perish when the body is dissolved",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-113",
+   "question": "principles-clear",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "It is objected that matter with no account of its own could not be known. He answers that it is not wholly foreign to being: it is a step toward having being by means of something else.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §8"
+    }
+   ],
+   "quote": {
+    "orig": "gradus quidam ad participandum ipsum esse mediante alio",
+    "translation": "a certain step toward sharing in being itself by means of another",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-114",
+   "question": "matter-appetite",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not raised in the parts read."
+  },
+  {
+   "id": "1650-matter-form-115",
+   "question": "matter-conserved",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "He says that matter stays when form is changed (p. 125), and does not ask whether its quantity is kept."
+  },
+  {
+   "id": "1650-matter-form-116",
+   "question": "prime-matter",
+   "text": "W",
+   "answer": "pure-potency",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The part of a substance that stays through change has no character of its own, since the first of all characters went with the form. So it is pure power. There is only one first matter for the whole of nature.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "before there is unity there can be no multitude"
+    }
+   ],
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §6"
+    },
+    {
+     "page": "129",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n146/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §4-6"
+    }
+   ],
+   "quote": {
+    "orig": "patet in parte manente nullam esse rationem, quare esse puram potentiam",
+    "translation": "it is plain that in the part that stays there is no character, and so that it is pure power",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-117",
+   "question": "matter-existence",
+   "text": "W",
+   "answer": "through-form",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Matter has its being through the form and cannot be kept without it, since of itself it has no capacity to be.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n145/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §11"
+    },
+    {
+     "page": "126",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n143/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §1"
+    }
+   ],
+   "quote": {
+    "orig": "Patet etiam materiam habere esse per formam, & non posse citra formam conservari",
+    "translation": "It is plain too that matter has its being through form, and cannot be kept in being without form",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-116",
+     "kind": "premise",
+     "detail": "of itself it has no capacity to be",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-118",
+   "question": "matter-without-form",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Whatever agent gave being to matter or form apart would first have to change its nature and make it able to be.",
+   "confidence": {
+    "level": "certain",
+    "printed": "non potest",
+    "translation": "cannot"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "existence cannot belong to what has no power to receive it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n143/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §1"
+    }
+   ],
+   "quote": {
+    "orig": "si quod agens det esse alteri parti separatim, debet priùs naturam ipsius immutare, ut sit capax essendi",
+    "translation": "if any agent gives being to either part separately, it must first change that part's nature, so that it be capable of being",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-117",
+     "kind": "premise",
+     "detail": "existence cannot belong to what has no power to receive it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-119",
+   "question": "privation-principle",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Privation is not mentioned in the lessons read; matter that stays and form that changes are all he needs."
+  },
+  {
+   "id": "1650-matter-form-120",
+   "question": "forms-origin",
+   "text": "W",
+   "answer": "from-gods-being",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "God pours out being without ceasing, as the sun pours out light. As natural motions make matter able to hold a more perfect or a less perfect existence, a nobler or a baser substance is there. Nothing new is asked of God.",
+   "confidence": {
+    "level": "certain",
+    "printed": "necessum est",
+    "translation": "it is necessary"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "as the earth turns to the sun, now one part is lit and now another"
+    }
+   ],
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n218/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §4"
+    },
+    {
+     "page": "204",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n219/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §4-5"
+    }
+   ],
+   "quote": {
+    "orig": "ex eadem constanti effusione existentiæ ex parte Dei, modò substantiam nobiliorem esse in illo situ, modò ignobiliorem necessum est",
+    "translation": "from the same constant pouring out of existence on God's part, there must be now a nobler substance in that place, now a baser one",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "world-origin",
+     "answer": "created",
+     "kind": "premise",
+     "detail": "what God has created fails of itself and must always have its being from him",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-121",
+   "question": "soul-origin",
+   "text": "W",
+   "answer": "both-at-once",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The rational soul both is and is not passed on by the parents. It comes at once by generation and by creation: when a body is so changed that it can hold a form above the power of matter, the same steady gift of being gives it one that is in part spiritual.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n219/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §6-7"
+    },
+    {
+     "page": "205",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n220/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §8"
+    }
+   ],
+   "quote": {
+    "orig": "Quomodo denique & fit & non fit ex traduce, & simul per generationem & creationem",
+    "translation": "And how, finally, it both is and is not made by being passed on, and at once by generation and by creation",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-120",
+     "kind": "same-agent",
+     "detail": "from the same constant pouring out of existence",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-122",
+   "question": "forms-perish",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He says only that of matter and form at least one no longer exists after the division (p. 125)."
+  },
+  {
+   "id": "1650-matter-form-123",
+   "question": "forms-plurality",
+   "text": "W",
+   "answer": "one",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "There cannot be more than one substantial form in a thing. The first gives it being, so a second would come to what already is, and be an accident. In a mixed body no form of an element is found.",
+   "confidence": {
+    "level": "certain",
+    "printed": "evidens",
+    "translation": "evident"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "what comes to a thing that already is can only be an accident"
+    }
+   ],
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §10"
+    },
+    {
+     "page": "128",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n145/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §10"
+    },
+    {
+     "page": "133",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n150/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 4 §12"
+    }
+   ],
+   "quote": {
+    "orig": "nullam substantialem elementi alicujus formam in mixto reperiri",
+    "translation": "that no substantial form of any element is found in a mixed body",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-106",
+     "kind": "premise",
+     "detail": "the first form gives being, so a second could only be an accident",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-matter-form-104",
+     "kind": "premise",
+     "detail": "a form makes a being, a being is made for a motion, and the motion is of the whole",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-124",
+   "question": "matter-form-union",
+   "text": "W",
+   "answer": "not-actual-parts",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Matter and form are not actually in the body before it is divided. If they were, they would be two things already and could not be made two. The parts of a substance are more one than a substance is with its quantity.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n142/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 1 §11"
+    },
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §7"
+    }
+   ],
+   "quote": {
+    "orig": "Attamen partes substantiæ, & quantitas ipsa cum substantia contra quam dividitur, non sunt actu in compositis suis ante divisionem",
+    "translation": "Yet the parts of substance, and quantity itself with the substance it is set against, are not actually in their compounds before division",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-125",
+   "question": "accidents-subject",
+   "text": "W",
+   "answer": "not-at-all",
+   "stance": "holds",
+   "part": "why",
+   "statement": "No accident can exist without a substance. To the objection that the contrary is of faith he answers that nothing in theology, neither authority nor proof, convinces one that an accident can be kept in being outside its subject.",
+   "confidence": {
+    "level": "certain",
+    "printed": "evidens est",
+    "translation": "it is evident"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "quantity is the substance’s own parts in potency"
+    }
+   ],
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n143/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §2-5"
+    },
+    {
+     "page": "127",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n144/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §5"
+    }
+   ],
+   "quote": {
+    "orig": "Respondetur nullam esse neque authoritatem neque demonstrationem in Theologia, quæ convincat accidens posse conservari extra subjectum",
+    "translation": "The answer is that there is in theology neither authority nor demonstration that convinces that an accident can be kept in being outside its subject",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-126",
+   "question": "faith-test",
+   "text": "W",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "why",
+   "statement": "He takes up the objection that his doctrine of accidents goes against the faith, and meets it by denying that theology teaches the contrary.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n143/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 2 §3-4"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-127",
+   "question": "scripture-nature",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "why",
+   "statement": "Not raised in the lessons on this topic. The appendix sets his account of the first matter beside Genesis; see the entry on the world."
+  },
+  {
+   "id": "1650-matter-form-128",
+   "question": "element-change",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "why",
+   "statement": "Rare and dense things can be changed into one another. When a rarefaction is complete it is the making of a new element.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n145/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §3"
+    },
+    {
+     "page": "142",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n159/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 7 §11-12"
+    }
+   ],
+   "quote": {
+    "orig": "ut sit rarefactio quidem elementi novi creatio, cùm perfecta fuerit",
+    "translation": "so that rarefaction is indeed the making of a new element, once it is complete",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-129",
+   "question": "heavens-matter",
+   "text": "W",
+   "answer": "same",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Rare and dense bodies turn into one another and between them make up the universe, so the matter of the whole universe is the same.",
+   "confidence": {
+    "level": "certain",
+    "printed": "non potest",
+    "translation": "cannot"
+   },
+   "cites": [
+    {
+     "page": "128",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n145/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §3"
+    },
+    {
+     "page": "129",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n146/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §4"
+    }
+   ],
+   "quote": {
+    "orig": "eadem erit materia rarorum & densorum, & per consequens totius universi",
+    "translation": "the matter of rare and of dense things will be the same, and consequently that of the whole universe",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-128",
+     "kind": "premise",
+     "detail": "rare and dense things change into one another and divide the universe between them",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-matter-form-116",
+     "kind": "premise",
+     "detail": "what is only a power to being is only a power to being one, and cannot be many",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-130",
+   "question": "corruption-root",
+   "text": "W",
+   "answer": "matter",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Bodily substances can cease to be because of their matter, which gives them from within a possibility of not being.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "212",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n227/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 17 §13"
+    },
+    {
+     "page": "213",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n228/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 17 §13"
+    }
+   ],
+   "quote": {
+    "orig": "cùm substantiæ corporeæ habeant ex materiæ ratione intrinsecam possibilitatem ad non esse",
+    "translation": "since bodily substances have, from the nature of matter, an inner possibility of not being",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-matter-form-131",
+   "question": "element-forms-made",
+   "text": "W",
+   "answer": "made-daily",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A new element is made whenever rarefaction or condensation is complete, that is, when common causes alone will not bring the old degree back.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n159/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 7 §11-12"
+    },
+    {
+     "page": "143",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n160/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 7 §12"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-128",
+     "kind": "instance",
+     "detail": "a completed rarefaction makes a new element",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-matter-form-132",
+   "question": "generation-corruption",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-matter-form-133",
+   "question": "form-divisible",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
   }
  ]
 }
