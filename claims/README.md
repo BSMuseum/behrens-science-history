@@ -126,7 +126,7 @@ c. 1650 (window 1635-1665). Counted in the USTC on 2026-12-25 (a title census an
 | France | Marandé, Abrégé curieux et familier de toute la philosophie | 12 | Ceriziers 8 | Lyon 1659 | MDZ bsb10046406 |
 | Protestant German lands | Sperling, Synopsis physica, with his Institutiones as companion | 9 | his Institutiones 6, Stier 6 | Wittenberg 1649 (both) | MDZ bsb10132032, bsb10132030 |
 | Catholic German lands | Philip of the Holy Trinity OCD, Summa philosophica | 2 (Cologne 1654-1655, 1665) | John of St Thomas OP 2 (a tie) | Cologne 1654-1655 | MDZ bsb10046589, bsb10046590 |
-| British Isles | Sennert, Epitome naturalis scientiae | 3 (Oxford 1653, 1664; London 1659-1661) | Scheibler 3, Eustachius 2 or 3 (a tie) | Oxford 1653 | IA bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1653 |
+| British Isles | White, Institutiones peripateticae (changed from Sennert 2026-12-25, clause 15) | 2 (London 1647, 1656) | Sennert 3, Scheibler 3, Eustachius 2 or 3, all older than 25 years | London 1647 | IA bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647 |
 
 c. 1675 (window 1660-1690)
 

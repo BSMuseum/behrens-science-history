@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-25 (ages under R1 clause 15)",
+ "updated": "2026-12-25 (1650 British text changed to White)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -3901,6 +3901,58 @@
    "first_edition": "Lyon 1648 (BnF)"
   },
   {
+   "id": "white-institutiones-1647",
+   "status": "candidate",
+   "snapshot": "1650",
+   "siglum": "W",
+   "author": {
+    "name": "Thomas White (Thomas Anglus, Albius)",
+    "dates": "1593-1676",
+    "dates_checked": false
+   },
+   "title": "Institutionum peripateticarum ad mentem summi viri, clarissimique philosophi Kenelmi Equitis Digbaei, pars theorica",
+   "edition": "2nd ed., corrected (title page, Folger catalogue)",
+   "year": 1647,
+   "place": "London",
+   "printer": "Richard Whitaker",
+   "language": "la",
+   "region": "British Isles",
+   "tradition": {
+    "confession": "Catholic (secular priest)",
+    "institution": "taught at Douai; president of the English College, Lisbon"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12 and 15; proposed 2026-12-25",
+    "window": "1635-1665",
+    "editions_in_region": 2,
+    "source": "BnF catalogue (SRU) for Lyon 1646 and London 1647; Folger catalogue for London 1647 (2nd ed.); ESTC R204045 for London 1656 in English. The USTC census of 2026-12-25 found only 1656.",
+    "note": "The only British course found that was first printed within 25 years before 1650. Clause 2: his preface (/page/n4-n5) says the lessons are for beginners with a teacher and that each is what can be explained in one sitting. The whole course is five books: logic, bodies in general, the world, and two of metaphysics. It follows Aristotle's principles and Digby's physics. Rivals: Comenius, Physicae synopsis (English, London 1651), 1; Digby, Two Treatises (London 1645, 1658, 1665), a treatise, not a course."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647",
+     "note": "299 images, Early English Books microfilm, clear; machine-read text usable",
+     "link": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page + 17 at pp. 3-198 and page + 15 at p. 215 (from the images; the pages after 174 are misnumbered, so check each one). The appendix on the beginning of the world has its own numbers: /page/n = page + 237 at p. 23."
+    },
+    {
+     "repo": "TCP",
+     "id": "A96369",
+     "url": "https://raw.githubusercontent.com/textcreationpartnership/A96369/master/A96369.xml",
+     "note": "English translation, London 1656, full text; a help in reading"
+    }
+   ],
+   "first_edition": "Lyon 1646 (BnF)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1646,
+    "years_at_centre": 4
+   }
+  },
+  {
    "id": "sennert-epitome-1653",
    "status": "candidate",
    "snapshot": "1650",
@@ -3927,7 +3979,7 @@
     "window": "1635-1665",
     "editions_in_region": 3,
     "source": "USTC, 2026-12-25 (title census of 1635-1665 and author searches; see docs/1650-candidates.md). Oxford 1653, 1664; London 1659-1661 in English (Thirteen books of natural philosophy) = 3.",
-    "note": "Cole's London printings of 1659, 1660 and 1661 have the same pagination, and those of 1660 and 1661 the same signatures, so they are counted as issues of one printing (clause 4). A tie with Christoph Scheibler, Philosophia compendiosa (Oxford 1639, 1647, 1657), 3, and Eustachius a Sancto Paulo, Summa philosophiae quadripartita (Cambridge 1640, 1648, 1649), 3, or 2 if 1648 and 1649 are one printing. Burgersdijk's Idea (Oxford 1637, 1641, 1654) belongs to the Low Countries, where he has more. Proposed because it is a whole course on nature, with a scan three years from the centre; Scheibler was read for 1625, and his printings of 1639-1657 share one page count. Clause 5's second tie-break, an order not yet represented, would favour Eustachius."
+    "note": "Cole's London printings of 1659, 1660 and 1661 have the same pagination, and those of 1660 and 1661 the same signatures, so they are counted as issues of one printing (clause 4). A tie with Christoph Scheibler, Philosophia compendiosa (Oxford 1639, 1647, 1657), 3, and Eustachius a Sancto Paulo, Summa philosophiae quadripartita (Cambridge 1640, 1648, 1649), 3, or 2 if 1648 and 1649 are one printing. Burgersdijk's Idea (Oxford 1637, 1641, 1654) belongs to the Low Countries, where he has more. Proposed because it is a whole course on nature, with a scan three years from the centre; Scheibler was read for 1625, and his printings of 1639-1657 share one page count. Clause 5's second tie-break, an order not yet represented, would favour Eustachius. Replaced as the British text on 2026-12-25 (clause 15); fills topics White leaves out, and otherwise supplementary."
    },
    "scans": [
     {
@@ -3945,7 +3997,14 @@
      "note": "London 1661, in English; a help in reading the Latin, not the text cited"
     }
    ],
-   "first_edition": "Wittenberg 1618 (standard bibliographies; not checked in the USTC)"
+   "first_edition": "Wittenberg 1618 (standard bibliographies; not checked in the USTC)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1618,
+    "years_at_centre": 32,
+    "label": "older book still in use",
+    "source": "Mineralogical Record bibliography, citing VD17, 2026-12-25"
+   }
   },
   {
    "id": "joannes-physica-1654",
