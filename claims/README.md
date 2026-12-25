@@ -117,6 +117,15 @@ c. 1625 (window 1610-1640). Counted in the USTC on 2026-12-23 (a title census an
 | Catholic German lands | Coimbra SJ, Commentarii (Physics, with the companion volumes, clause 11) | 3 (Cologne 1616, 1625, 1639) | Rubio SJ 3, Eustachius 3 (a tie) | Cologne: Physics 1625, De coelo with the Meteorologica 1618, De anima 1629; Mainz: De generatione 1600 | MDZ bsb10215611, bsb10482395, bsb10215631, bsb10215654, bsb11060650 |
 | British Isles | Scheibler, Philosophia compendiosa | 3 (Oxford 1628, 1631, 1639) | Scribonius, trans. Widdowes, 2 (London 1621, 1631; supplementary); Burgersdijk 2 (4 at Leiden) | Oxford 1628 | IA bim_early-english-books-1475-1640_philosophia-compendiosa-_scheibler-christoph_1628 |
 
+c. 1650 (window 1635-1665). Counted in the USTC on 2026-12-25 (a title census and author searches), with the BnF catalogue for France; details in `texts.json` and `docs/1650-candidates.md`. Lower bounds. The Catholic German and British slots are ties under clause 5, settled by the merge of the setup pull request.
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France | Marandé, Abrégé curieux et familier de toute la philosophie | 12 | Ceriziers 8 | Lyon 1659 | MDZ bsb10046406 |
+| Protestant German lands | Sperling, Synopsis physica, with his Institutiones as companion | 9 | his Institutiones 6, Stier 6 | Wittenberg 1649 (both) | MDZ bsb10132032, bsb10132030 |
+| Catholic German lands | Philip of the Holy Trinity OCD, Summa philosophica | 2 (Cologne 1654-1655, 1665) | John of St Thomas OP 2 (a tie) | Cologne 1654-1655 | MDZ bsb10046589, bsb10046590 |
+| British Isles | Sennert, Epitome naturalis scientiae | 3 (Oxford 1653, 1664; London 1659-1661) | Scheibler 3, Eustachius 2 or 3 (a tie) | Oxford 1653 | IA bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1653 |
+
 c. 1675 (window 1660-1690)
 
 | Region | Text | Editions in region (all) | Runner-up | Edition to read | Scan |
