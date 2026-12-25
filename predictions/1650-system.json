@@ -1,0 +1,379 @@
+{
+ "entry": "1650-system",
+ "made": {
+  "date": "2026-12-25",
+  "by": "Claude Opus 5.6"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (first part)",
+  "docs/1650-candidates.md",
+  "claims/README.md",
+  "data/questions.json",
+  "data/snapshots.json",
+  "claims/1625-system.json (questions, stances and answers)",
+  "claims/1675-system.json (questions, stances and answers)",
+  "claims/1625-heavens.json (questions, stances and answers)",
+  "the descriptions of pull requests #235-#241 (the other c. 1650 topics), which report among other things that White is a full Copernican, that the sea pushes his earth round, that his planets are earths and his stars suns, and that Philip argues against the turning earth in q. VIII art. 6"
+ ],
+ "predictions": [
+  {
+   "question": "world-arrangement",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "ptolemaic",
+   "p": 0.8,
+   "why": "French handbook of the 1640s on Aristotle's plan; nine or ten heavens in the table"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "S",
+   "stance": "leans",
+   "answer": "tychonic",
+   "p": 0.5,
+   "why": "the 1664 Institutiones leans to Tycho; the short course may only list the planets"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "P2",
+   "stance": "rejects",
+   "answer": "copernican",
+   "p": 0.9,
+   "why": "he has an article against the earth's turning"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "W",
+   "stance": "holds",
+   "answer": "copernican",
+   "p": 0.95,
+   "why": "the heavens entry reports him a full Copernican"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.85,
+   "why": "the common teaching"
+  },
+  {
+   "question": "earth-motion",
+   "text": "S",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.85,
+   "why": "as in the longer course c. 1675"
+  },
+  {
+   "question": "earth-motion",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.95,
+   "why": "q. VIII art. 5-6"
+  },
+  {
+   "question": "earth-motion",
+   "text": "W",
+   "stance": "holds",
+   "answer": "turns-and-circles-sun",
+   "p": 0.95,
+   "why": "III.14-17"
+  },
+  {
+   "question": "earth-centre",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "centre",
+   "p": 0.75,
+   "why": "goes with the earth's rest"
+  },
+  {
+   "question": "earth-centre",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "centre",
+   "p": 0.9,
+   "why": "Thomist course on De caelo"
+  },
+  {
+   "question": "earth-centre",
+   "text": "S",
+   "stance": "holds",
+   "answer": "centre",
+   "p": 0.7,
+   "why": "usual precept under Earth"
+  },
+  {
+   "question": "earth-support",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "own-weight",
+   "p": 0.75,
+   "why": "usual answer from Aristotle"
+  },
+  {
+   "question": "earth-point",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "usual astronomers' argument"
+  },
+  {
+   "question": "venus-around-sun",
+   "text": "P2",
+   "stance": "leans",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "after the telescope; Goudin c. 1675 is Capellan"
+  },
+  {
+   "question": "venus-around-sun",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "keeps the old order of spheres"
+  },
+  {
+   "question": "venus-around-sun",
+   "text": "W",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "Copernican"
+  },
+  {
+   "question": "planets-order",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "sun-fourth",
+   "p": 0.8,
+   "why": "old order"
+  },
+  {
+   "question": "planets-order",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "sun-fourth",
+   "p": 0.65,
+   "why": "old order, perhaps with the new opinion reported"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "interposition",
+   "p": 0.75,
+   "why": "everyone says it, if he raises it"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "S",
+   "stance": "holds",
+   "answer": "interposition",
+   "p": 0.7,
+   "why": "a standard precept on the stars"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "interposition",
+   "p": 0.65,
+   "why": "q. V on the stars"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "W",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "he writes on causes, not the elements of astronomy"
+  },
+  {
+   "question": "moon-light",
+   "text": "Ma",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.7,
+   "why": "usual"
+  },
+  {
+   "question": "moon-light",
+   "text": "S",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.65,
+   "why": "usual for Wittenberg after the telescope"
+  },
+  {
+   "question": "moon-light",
+   "text": "W",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.6,
+   "why": "his moon is another earth"
+  },
+  {
+   "question": "moon-spots",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "dense-and-rare",
+   "p": 0.55,
+   "why": "the scholastic answer"
+  },
+  {
+   "question": "moon-spots",
+   "text": "W",
+   "stance": "holds",
+   "answer": "seas",
+   "p": 0.55,
+   "why": "planets as other earths with water"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "authority",
+   "p": 0.8,
+   "why": "Carmelite theologian; coded so in the world entry"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "W",
+   "stance": "holds",
+   "answer": "accommodated",
+   "p": 0.5,
+   "why": "he must meet the texts against the earth's motion"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "S",
+   "stance": "holds",
+   "answer": "authority",
+   "p": 0.6,
+   "why": "as in the longer course"
+  },
+  {
+   "question": "falling-bodies-earth-motion",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "left-behind",
+   "p": 0.8,
+   "why": "stock argument against the earth's turning"
+  },
+  {
+   "question": "falling-bodies-earth-motion",
+   "text": "W",
+   "stance": "holds",
+   "answer": "share-its-motion",
+   "p": 0.85,
+   "why": "the lesson on the motion of the air and the objections"
+  },
+  {
+   "question": "stars-distance",
+   "text": "W",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "he needs it against the missing parallax"
+  },
+  {
+   "question": "stars-distance",
+   "text": "P2",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "argues from falling bodies and Scripture rather than parallax"
+  },
+  {
+   "question": "planet-satellites",
+   "text": "W",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "cites the telescope on the planets"
+  },
+  {
+   "question": "planet-satellites",
+   "text": "P2",
+   "stance": "not_taken_up",
+   "p": 0.55,
+   "why": "may mention Jupiter's companions in passing"
+  },
+  {
+   "question": "small-round-large",
+   "text": "W",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "stock Copernican argument"
+  },
+  {
+   "question": "seasons-cause",
+   "text": "W",
+   "stance": "holds",
+   "answer": "axis-tilt",
+   "p": 0.75,
+   "why": "III.15-17 on the earth's motions"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "W",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "works from a pushed earth, may not name ellipses"
+  },
+  {
+   "question": "simplicity-truth",
+   "text": "W",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "stock Copernican argument"
+  },
+  {
+   "question": "sun-size",
+   "text": "P2",
+   "stance": "holds",
+   "answer": "larger",
+   "p": 0.6,
+   "why": "q. V on the stars' sizes"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Three of the four hold that the earth stands still and only White that it moves",
+   "p": 0.85
+  },
+  {
+   "text": "Philip names Copernicus and answers the arguments for the earth's turning one by one",
+   "p": 0.75
+  },
+  {
+   "text": "Philip brings the condemnation of Galileo or of Copernicus's book (1616 or 1633)",
+   "p": 0.5
+  },
+  {
+   "text": "White makes the wind and the sea the cause of the earth's turning, and spends most of his space on the cause and on objections, not on astronomical proofs",
+   "p": 0.75
+  },
+  {
+   "text": "Marandé mentions Copernicus, if only to set him aside",
+   "p": 0.45
+  },
+  {
+   "text": "Sperling's Synopsis has too little on the arrangement of the planets and his Institutiones must supply it",
+   "p": 0.6
+  },
+  {
+   "text": "No text gives Kepler's laws",
+   "p": 0.85
+  },
+  {
+   "text": "New questions will be needed for White's account of why the earth turns and goes round",
+   "p": 0.75
+  }
+ ]
+}
