@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-24 (1825 substitute texts read and folded)",
+ "updated": "2026-12-25 (1650 texts and topics proposed)",
  "grid": [
   "1250",
   "1300",
@@ -1383,6 +1383,370 @@
     "The rational soul: the last book of Sperling's physics on living things, where it is treated only as the form of man, the soul as a spirit being left to pneumatics; the last question of Goudin's physics, which proves it spiritual and immortal and leaves the separated soul to the metaphysics; a part of its own in Le Grand (IX, the mind), between the body and the senses (VIII) and the ethics (X); absent from Rohault.",
     "Magic: a chapter only in Sperling, in his general physics among the affections of the natural body, directly after the occult qualities that close his chapter on quality and before place and time; demonic magic is taught there as the privation of natural magic. Rohault, Goudin, Le Grand and Sennert have no section on it."
    ]
+  },
+  {
+   "id": "1650",
+   "window": "1635-1665",
+   "status": "texts proposed under R1 v9 in the setup pull request (2026-12-25), and chosen by its merge: Marandé, Sperling, Philip of the Holy Trinity, Sennert; topic list approved by the same merge; no topic written yet",
+   "texts": {
+    "France": "marande-abrege-1659",
+    "Protestant German lands": [
+     "sperling-synopsis-1649",
+     "sperling-institutiones-1649"
+    ],
+    "Catholic German lands": [
+     "philippus-physica-communi-1654",
+     "philippus-physica-particulari-1655"
+    ],
+    "British Isles": "sennert-epitome-1653"
+   },
+   "texts_note": "Counts are lower bounds from the USTC and, for France, the BnF (docs/1650-candidates.md). France is not a tie. Sperling's Synopsis leads his own Institutiones and Stier. The Catholic German slot is a tie at 2 with John of St Thomas, and the British slot a tie at 3 with Scheibler and Eustachius; prescribed use was not established for any of them.",
+   "region_reading": "Geneva and Stockholm count with the Protestant German lands (clause 1, Switzerland and Scandinavia). Danzig (Sperling, 1645) is left out, as c. 1625; it changes no slot.",
+   "level_reading": "Sperling, Philip and Sennert wrote for university or convent courses. Marandé explains the terms of philosophy in French for readers without Latin, in short headed articles; whether the book was used in teaching is not known.",
+   "topic_source": "Proposed 2026-12-25. R1 clause 14(b): the 26 topics of 1625 carried forward under the same ids, plus magic, a topic c. 1675, because Sperling gives it a chapter. Places are read from Marandé's table, the chapter headings of Sperling's Synopsis, Philip's two indexes of questions (all in machine-read text) and Sennert's index of chapters (on the image). Every place is confirmed on the images when its entry is written.",
+   "topics": [
+    {
+     "id": "god-providence",
+     "title": "God, angels and demons",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "No section found in the table; clause 13 to be applied (creation, p. 206; destiny, p. 211)",
+      "Protestant German lands": "No section found in the chapter headings",
+      "Catholic German lands": "Physics in common q. XXIX (the world's maker and first mover)",
+      "British Isles": "No section found in the index of chapters"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "matter-form",
+     "title": "Matter and form",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 193-200 (matter, form, privation)",
+      "Protestant German lands": "I.2-3, from p. 14",
+      "Catholic German lands": "Physics in common q. II-VI",
+      "British Isles": "I.3"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "causes",
+     "title": "Causes, nature, chance and fate (with monsters)",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 200-213 (nature; causes; creation; chance; destiny)",
+      "Protestant German lands": "I.1, I.4-9 (IX on monsters, p. 54); fate in Institutiones I.10",
+      "Catholic German lands": "Physics in common q. VII-XV (XIII on chance, fortune and fate)",
+      "British Isles": "I.4"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "place-void-time",
+     "title": "The infinite, place, void and time",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 214-228 (the continuum, the infinite, place, the void, time, the instant)",
+      "Protestant German lands": "II.2, II.5-6 (quantity; place, p. 86; time)",
+      "Catholic German lands": "Physics in common q. XVIII-XXI, XXV-XXVII",
+      "British Isles": "I.5-7"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "motion",
+     "title": "Motion",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 228-234",
+      "Protestant German lands": "II.7, p. 94",
+      "Catholic German lands": "Physics in common q. XVI-XVII, XXII-XXIV, XXVIII; in particular q. VIII (the motion of the elements)",
+      "British Isles": "I.8"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "world",
+     "title": "The world as a whole (one or many; created or eternal)",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 236",
+      "Protestant German lands": "Anacephalaeosis De mundo, p. 272",
+      "Catholic German lands": "Physics in particular q. II; Physics in common q. XXIX (eternity)",
+      "British Isles": "II.1"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "heavens",
+     "title": "The heavens and the fixed stars (with the waters above the heavens)",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 245-268 (the heavens, their number and motion, the stars)",
+      "Protestant German lands": "III.1-4, from p. 100 (II on the waters above the heavens, p. 104)",
+      "Catholic German lands": "Physics in particular q. III-V",
+      "British Isles": "II.2"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "system",
+     "title": "The sun, moon and planets, and the system of the world",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 253-268, to be checked for the earth's rest",
+      "Protestant German lands": "III.4, IV.4, to be checked for the earth's rest",
+      "Catholic German lands": "Physics in particular q. III art. 3-6; q. V; q. VII art. 4-6; q. VIII art. 5-6 (whether the earth turns)",
+      "British Isles": "II.2-3"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "astrology",
+     "title": "The influence of the stars and astrology",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, on the influences of the heavens, between p. 245 and p. 256",
+      "Protestant German lands": "III.4, to be checked",
+      "Catholic German lands": "Physics in particular q. VI; q. XXII art. 5 (whether meteors portend)",
+      "British Isles": "II.2, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 392-397",
+      "Protestant German lands": "III.5, from p. 113",
+      "Catholic German lands": "Physics in particular q. XXXIV; q. XXIII (the rainbow and colours in the air)",
+      "British Isles": "VII.2 (sight), to be checked; II.2"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "elements",
+     "title": "The elements, the first qualities and the chemists' principles",
+     "source": "carried forward from 1625; the chemists' principles are added from Sperling V.4-5, as c. 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 259-287",
+      "Protestant German lands": "IV.1, IV.6; V.2 (atoms); V.4-5 (the chemists' principles and their qualities)",
+      "Catholic German lands": "Physics in particular q. VII, XVII-XIX",
+      "British Isles": "II.3; III.1"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "generation",
+     "title": "Generation, corruption, mixture and temperament",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 234; p. 288 (mixture); p. 356 (temperament)",
+      "Protestant German lands": "VI.1-3, from p. 186",
+      "Catholic German lands": "Physics in particular q. IX-XI, XIV-XVI, XX-XXI",
+      "British Isles": "III.2-4"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "fire",
+     "title": "Fire, heat and cold",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 268",
+      "Protestant German lands": "IV.5, p. 130; IV.6",
+      "Catholic German lands": "Physics in particular q. XVIII art. 2; q. XXVII art. 2 (fires under the earth)",
+      "British Isles": "II.3, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "air",
+     "title": "Air",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 278",
+      "Protestant German lands": "IV.2, p. 120",
+      "Catholic German lands": "Physics in particular q. XVIII art. 3",
+      "British Isles": "II.3, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "water",
+     "title": "Water, the sea and springs",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 282; pp. 304-315 (the tides, the sea's salt, springs and rivers)",
+      "Protestant German lands": "IV.3, p. 124",
+      "Catholic German lands": "Physics in particular q. XVIII art. 4; q. XXVI (the sea; springs)",
+      "British Isles": "II.3; IV.10 (springs)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "earth",
+     "title": "The earth and earthquakes",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 285; earthquakes to be checked",
+      "Protestant German lands": "IV.4; V.9 (earthquakes, with the winds, pp. 176-179)",
+      "Catholic German lands": "Physics in particular q. VII; q. XVIII art. 5; q. XXVII art. 1-2",
+      "British Isles": "II.3; IV.4 (earthquakes)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors (with comets and the Milky Way)",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 288-304, 315-323",
+      "Protestant German lands": "V.1, V.3, V.6-10 (V.9 on winds, with earthquakes)",
+      "Catholic German lands": "Physics in particular q. XXII-XXVI (q. XXIII, the Milky Way; q. XXIV, comets)",
+      "British Isles": "IV.1-3, IV.5-9"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "minerals",
+     "title": "Minerals, metals and stones",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 323-335",
+      "Protestant German lands": "VI.4-8",
+      "Catholic German lands": "Physics in particular q. XXVII art. 3-5 (sulphur and bitumen; metals; stones)",
+      "British Isles": "V.1-5"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magnet",
+     "title": "Occult qualities and the magnet",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, p. 275 (sympathy and antipathy of the elements); no section on the magnet found",
+      "Protestant German lands": "II.3 (quality, with the magnet in its questions, pp. 76-78)",
+      "Catholic German lands": "No section of its own found in the index; clause 13 to be applied (the magnet in passing in q. VI)",
+      "British Isles": "V.4 (stones), to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magic",
+     "title": "Magic",
+     "source": "carried forward from 1675; Sperling gives it a chapter (R1 clause 14b)",
+     "sections": {
+      "France": "No section found in the table; clause 13 to be applied",
+      "Protestant German lands": "II.4, p. 79 on",
+      "Catholic German lands": "No section of its own found in the index; clause 13 to be applied",
+      "British Isles": "No section found in the index of chapters"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "soul",
+     "title": "Life, the soul in general and the vegetative powers",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 335-356",
+      "Protestant German lands": "VII.1-2",
+      "Catholic German lands": "Physics in particular q. XII-XIII, XXVIII-XXXII",
+      "British Isles": "VI.1-2"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "plants",
+     "title": "Plants",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "No section found in the table; clause 13 to be applied",
+      "Protestant German lands": "VII.3-7, from p. 224",
+      "Catholic German lands": "No section of its own found in the index; clause 13 to be applied",
+      "British Isles": "VI.3-5"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "animals",
+     "title": "Animals",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, from p. 444 (the motion of animals)",
+      "Protestant German lands": "VIII.1-8, from p. 240",
+      "Catholic German lands": "No section of its own found in the index; clause 13 to be applied",
+      "British Isles": "VII.1, VII.8, VII.10"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "body",
+     "title": "The human body (humours, spirits, parts, breathing, life and death)",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 340-343, 354-368 (the body; hunger and thirst; health and sickness; life and death)",
+      "Protestant German lands": "IX.3, p. 268; VII.2 (life and death)",
+      "Catholic German lands": "Physics in particular q. XII-XIII (nutrition and growth); q. XXX (whether the blood and the parts are ensouled)",
+      "British Isles": "VIII.2"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "senses",
+     "title": "The outer senses and sensible qualities",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 368-421",
+      "Protestant German lands": "VIII.3, p. 244",
+      "Catholic German lands": "Physics in particular q. XXXIII-XXXVIII",
+      "British Isles": "VII.1-6"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "inner-senses",
+     "title": "The inner senses, memory, sleep and dreams",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 421-444",
+      "Protestant German lands": "VIII.3 (precepts on sleep and waking), to be checked",
+      "Catholic German lands": "Physics in particular q. XXXIX; sleep and dreams to be checked",
+      "British Isles": "VII.7, VII.9"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "rational-soul",
+     "title": "The rational soul, appetite and will",
+     "source": "carried forward from 1625 (R1 clause 14b)",
+     "sections": {
+      "France": "Part III, pp. 453-462; will and appetite also in Part II (morals), from p. 123",
+      "Protestant German lands": "IX.1-2, from p. 262",
+      "Catholic German lands": "Physics in particular q. XL-XLV",
+      "British Isles": "VIII.1; VII.8 (appetite)"
+     },
+     "status": "planned"
+    }
+   ],
+   "topic_texts": {},
+   "sigla": {
+    "Ma": "marande-abrege-1659",
+    "S": "sperling-synopsis-1649",
+    "S2": "sperling-institutiones-1649",
+    "P": "philippus-physica-communi-1654",
+    "P2": "philippus-physica-particulari-1655",
+    "N": "sennert-epitome-1653",
+    "J": "joannes-physica-1654"
+   },
+   "boundary_notes": {
+    "sperling-two-books": "The Synopsis fills the column. The Institutiones of the same year is the author's fuller course on the same plan of nine books and a summary on the world; use it (S2) for a topic the Synopsis leaves out, and to settle what a short precept means. The c. 1675 column is the 1664 printing of the Institutiones, so say in the entry where the two snapshots rest on the same wording.",
+    "philip-questions": "Philip argues by question and article, setting out objections first. His position is in the body of the article, after the opinions he rejects; cite that, not an objection.",
+    "marande-parts": "Part III is the physics. Morals (Part II), metaphysics (Part IV) and theology (Part V) are the same book, and a topic he treats there is taken from there.",
+    "sennert-auctarium": "The Oxford volume adds the Auctarium epitomes physices with its own page numbers. Cite it as the Auctarium.",
+    "clause-13": "Where a text has no section, the next course in the region's count that meets clause 7 is, in France, Ceriziers, Le philosophe françois (8 printings; the scans found are on Gallica, which sessions cannot read), and in the Catholic German lands John of St Thomas (siglum J; no heavens). If Ceriziers is needed, leave the French cell not_found and list it in the pull request."
+   }
   },
   {
    "id": "1625",
