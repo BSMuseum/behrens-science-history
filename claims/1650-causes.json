@@ -13,7 +13,7 @@
   "encoded": {
    "date": "2026-12-25",
    "by": "Claude Opus 5.6",
-   "from": "new reading, with the entry"
+   "from": "new reading, with the entry; the British text changed the same day from Sennert to White, from new reading"
   },
   "verification": {
    "status": "unverified",
@@ -24,7 +24,7 @@
    "date": "2026-12-25",
    "by": "Claude Opus 5.6"
   },
-  "coverage": "Four regional texts on nature, the causes, chance and fate. Marandé, Abrégé (Lyon 1659), Part III, articles Nature to Destin, pp. 200-213, from the images except pp. 200 and 207 (machine-read text). Sperling, Synopsis physica (Wittenberg 1649) I.1, pp. 9-11, and I.4-10, pp. 26-64, from the images except pp. 9, 34, 35 and 55 (machine-read text). Sennert, Epitome (Oxford 1653) I.4, pp. 53-63, every page from the images. Philip of the Holy Trinity, Physics in common (Cologne 1654) q. VII-XIV, pp. 468-588: q. VII, VIII, XI, XIII and XIV read in the machine-read text, with 32 pages read from the images; pp. 494-496, 520, 521, 536, 547 and 566 are cited from the machine-read text. Not read: most of his q. IX, X and XII, pp. 544, 545 and 584, and q. XV. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649) I.9-10, pp. 237-297, in the machine-read text, with 16 pages read from the images; pp. 267, 268, 273, 282 and 297 are cited from the machine-read text.",
+  "coverage": "Four regional texts on nature, the causes, chance and fate. Marandé, Abrégé (Lyon 1659), Part III, articles Nature to Destin, pp. 200-213, from the images except pp. 200 and 207 (machine-read text). Sperling, Synopsis physica (Wittenberg 1649) I.1, pp. 9-11, and I.4-10, pp. 26-64, from the images except pp. 9, 34, 35 and 55 (machine-read text). White, Institutiones peripateticae (London 1647), found in the English translation of 1656 and read on the page images of the Latin: I.4, V.14-18, II.23-24, III.13 and III.18 whole, and single paragraphs elsewhere. The rest of the book was searched in the translation for cause, nature, chance, fortune, fate, monsters and generation. Sennert, Epitome (Oxford 1653) I.4, pp. 53-63, every page from the images; supplementary since 2026-12-25, except that he fills the British cells on fortune and chance (R1 clause 15d). Philip of the Holy Trinity, Physics in common (Cologne 1654) q. VII-XIV, pp. 468-588: q. VII, VIII, XI, XIII and XIV read in the machine-read text, with 32 pages read from the images; pp. 494-496, 520, 521, 536, 547 and 566 are cited from the machine-read text. Not read: most of his q. IX, X and XII, pp. 544, 545 and 584, and q. XV. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649) I.9-10, pp. 237-297, in the machine-read text, with 16 pages read from the images; pp. 267, 268, 273, 282 and 297 are cited from the machine-read text.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-25",
@@ -45,14 +45,19 @@
    "text": "philippus-physica-communi-1654",
    "parts": "Physics in common q. VII-XIV, pp. 468-588 (MDZ canvas = page - 370)"
   },
-  "N": {
-   "text": "sennert-epitome-1653",
-   "parts": "Book I ch. 4, pp. 53-63 (IA /page/n = page + 11)"
+  "W": {
+   "text": "white-institutiones-1647",
+   "parts": "Book I lesson 4 (the causes); Book V lessons 6, 7 and 14-16; Book IV lesson 7; Book II lessons 20, 23 and 24; Book III lessons 7, 13 and 18; the appendix chs. V and XIII. He has no lesson on nature, fortune, chance, fate or monsters. The printed page numbers run out of order after p. 175, and 201 is printed twice; citations give the lesson and section, and the link the scan."
   },
   "S2": {
    "text": "sperling-institutiones-1649",
    "role": "supplementary",
    "parts": "Book I chs. 9-10, pp. 237-297 (MDZ canvas = page + 24)"
+  },
+  "N": {
+   "text": "sennert-epitome-1653",
+   "parts": "Book I ch. 4, pp. 53-63 (IA /page/n = page + 11). An older book (first printed 1618) still in use. Fills the British cells on fortune and chance (R1 clause 15d), where White has only passing remarks",
+   "role": "supplementary"
   }
  },
  "placement": [
@@ -167,6 +172,24 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10046589?page=211",
      "read_from": "image",
      "section": "Physics in common q. XIV"
+    }
+   ]
+  },
+  {
+   "text": "W",
+   "where": "Scattered. The four causes come in the logic, among the predicaments; how God, the intelligences and bodies act closes the metaphysics. Chance, fate and monsters have no lesson.",
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n27/mode/1up",
+     "read_from": "image",
+     "section": "Book I, lesson 4"
+    },
+    {
+     "page": "201",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n214/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 14"
     }
    ]
   },
@@ -4974,6 +4997,1084 @@
      "kind": "premise",
      "detail": "the excellence of an effect and the freedom from matter go with the excellence of the cause, and God is infinite",
      "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-157",
+   "question": "cause-definition",
+   "text": "W",
+   "answer": "influx-of-being",
+   "stance": "holds",
+   "part": "common",
+   "statement": "An effect is because something else is. Nothing can therefore be the cause of itself.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "172",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n189/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 6 §1"
+    }
+   ],
+   "quote": {
+    "orig": "Cùm enim effectus sit quia aliud est, clarum est idem non posse esse causam suipsius",
+    "translation": "For since an effect is because something else is, it is clear that the same thing cannot be the cause of itself",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-158",
+   "question": "nature-ends",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The work of nature is the work of the reason that founded nature, so what nature does must follow reason's way of acting. Every body is fitted by the author of nature for a certain motion.",
+   "confidence": {
+    "level": "certain",
+    "printed": "necessum est",
+    "translation": "it is necessary"
+   },
+   "cites": [
+    {
+     "page": "76",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n93/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 24 §1"
+    },
+    {
+     "page": "130",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n147/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 3 §9"
+    }
+   ],
+   "quote": {
+    "orig": "Cùm enim opus naturæ sit opus rationis conditricis naturæ, necessum est effecta naturæ esse opera ejusdem rationis, & referre modum agendi rationis",
+    "translation": "For since the work of nature is the work of the reason that founded nature, the effects of nature must be works of that same reason, and reflect reason's way of acting",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-159",
+   "question": "end-true-cause",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The end is a side of the agent: what makes it act.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n27/mode/1up",
+     "read_from": "image",
+     "section": "Book I, lesson 4 §7"
+    }
+   ],
+   "quote": {
+    "orig": "quod autem facit ut agat, vocat finem",
+    "translation": "but what makes it act it calls the end",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-160",
+   "question": "second-causes",
+   "text": "W",
+   "answer": "creatures-act",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Natural causes work and can be hindered by one another, and rational creatures choose. God carries out all their works in them, and gives them the power to act through the intelligences.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n222/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §9"
+    },
+    {
+     "page": "205",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n220/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §11"
+    },
+    {
+     "page": "202",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n217/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 14 §15"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-161",
+   "question": "effect-nobler",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "It is plain of itself that a full cause contains the perfection of its effect.",
+   "confidence": {
+    "level": "certain",
+    "printed": "de se perspicuum est",
+    "translation": "it is plain of itself"
+   },
+   "cites": [
+    {
+     "page": "175",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n192/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 7 §3"
+    },
+    {
+     "page": "180",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n193/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 7 §3"
+    }
+   ],
+   "quote": {
+    "orig": "causam autem adæquatam perfectionem effectus continere de se perspicuum est",
+    "translation": "that an adequate cause contains the perfection of its effect is plain of itself",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-162",
+   "question": "fortune-chance",
+   "text": "W",
+   "answer": "accidental-causes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "He has no lesson on chance. In passing he calls chance a meeting of causes by accident: such causes sweep the brain and bring back memories, or give hailstones their odd shapes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "70",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n87/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 20 §7"
+    },
+    {
+     "page": "95",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n112/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 7 §17"
+    }
+   ],
+   "quote": {
+    "orig": "quæ quoniam per accidens hoc faciunt, casus nomine comprehenduntur",
+    "translation": "which, because they do this by accident, are included under the name of chance",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-163",
+   "question": "fortune-god",
+   "text": "W",
+   "answer": "none",
+   "stance": "leans",
+   "part": "common",
+   "statement": "He does not speak of chance here, but nothing is that God does not will, and nothing can be that is not brought about by him and his works.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n222/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §7-8"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-164",
+   "question": "contingency",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Both contingency and freedom are plainly in things. A cause is contingent if other causes can, and often do, hinder it; a creature is free if it acts after looking at several courses.",
+   "confidence": {
+    "level": "certain",
+    "printed": "manifestum",
+    "translation": "manifest"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n222/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §9"
+    }
+   ],
+   "quote": {
+    "orig": "cùm enim contingentia non sit aliud quàm causæ naturam esse talem ut possit impediri, & soleat ab aliis causis",
+    "translation": "for since contingency is nothing else than that a cause's nature is such that it can be, and often is, hindered by other causes",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-165",
+   "question": "fate-exists",
+   "text": "W",
+   "answer": "stoic-necessity",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "If things themselves made statements about the future true beforehand, all would come about by the necessity of fate and be from itself, which is impossible. He gives fate no better sense.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "nothing is from itself"
+    }
+   ],
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n223/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §12"
+    }
+   ],
+   "quote": {
+    "orig": "omnia ex necessitate fati eventura & à sese futura",
+    "translation": "all things would come about by the necessity of fate, and would be from themselves",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "question": "god-provable",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "it has been shown that not everything is from itself",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-166",
+   "question": "fate-necessity",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "God's government, though he moves creatures down to the least circumstance of what they do, takes nothing from the contingency of natural causes or the freedom of rational ones.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n222/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §9"
+    },
+    {
+     "page": "208",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n223/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §10-13"
+    }
+   ],
+   "quote": {
+    "orig": "ex hac gubernatione Dei non infringi neque contingentiam causarum naturalium, neque libertatem creaturarum rationalium",
+    "translation": "that by this government of God neither the contingency of natural causes nor the freedom of rational creatures is broken",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-causes-164",
+     "kind": "premise",
+     "detail": "contingency and freedom are plain in things and are not touched by how God acts",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-167",
+   "question": "stars-will",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Not raised in the parts read."
+  },
+  {
+   "id": "1650-causes-168",
+   "question": "stars-sublunar",
+   "text": "W",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The sun does it, by heat and light: it raises the winds that move the sea and the earth, and brings on the winter that makes things die. He gives the other stars no power over things below.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n274/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. XIII §13, §15"
+    },
+    {
+     "page": "110",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n127/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 13 §9"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-169",
+   "question": "causes-number",
+   "text": "W",
+   "answer": "two-split-into-four",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Agent and patient express two causes. The understanding, which finds parts in them, divides them into four for the sake of proof: in the agent the efficient cause and the end, in the patient the form and the matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n27/mode/1up",
+     "read_from": "image",
+     "section": "Book I, lesson 4 §6-7"
+    },
+    {
+     "page": "11",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n28/mode/1up",
+     "read_from": "image",
+     "section": "Book I, lesson 4 §7-8"
+    }
+   ],
+   "quote": {
+    "orig": "Agens & patiens clarè duas causas exprimunt",
+    "translation": "Agent and patient clearly express two causes",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-170",
+   "question": "nature-definition",
+   "text": "W",
+   "answer": "complexion-of-accidents",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The nature of a thing is the make-up of its accidents, taken just as a make-up, by which it is a tool for the work that nature means it to do.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n161/mode/1up",
+     "read_from": "image",
+     "section": "Book IV, lesson 7 §17"
+    }
+   ],
+   "quote": {
+    "orig": "natura enim complexionem accidentium nominat præcisè prout complexio est; & sic facit instrumentum operationis à natura intentæ",
+    "translation": "for nature names the make-up of accidents, precisely as it is a make-up, and so makes a tool for the operation that nature intends",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-171",
+   "question": "nature-active-passive",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He says that a body is moved because of its matter and moves by its act (p. 129), and does not ask which of these is its nature."
+  },
+  {
+   "id": "1650-causes-172",
+   "question": "nature-form-matter",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not raised in the parts read."
+  },
+  {
+   "id": "1650-causes-173",
+   "question": "chance-exists",
+   "text": "W",
+   "answer": "some",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Only in passing. Some things come from a running together of causes by accident, such as the shape of a hailstone. The kinds of earths and minerals came from a meeting of parts that was unexpected to us.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "95",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n112/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 7 §17"
+    },
+    {
+     "page": "10",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n247/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. V §4"
+    }
+   ],
+   "quote": {
+    "orig": "vel ex casu seu concurrentia causarum per accidens",
+    "translation": "or from chance, that is, a running together of causes by accident",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-174",
+   "question": "chance-in-nature",
+   "text": "W",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "Only in passing: his examples of chance, hailstones and minerals, are works of nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "95",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n112/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 7 §17"
+    },
+    {
+     "page": "10",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n247/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. V §4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-causes-173",
+     "kind": "instance",
+     "detail": "the same examples",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-175",
+   "question": "divine-concurrence",
+   "text": "W",
+   "answer": "immediate",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "God's action is the pouring in of being itself, and nothing can act without being. So he acts directly in every substance that acts, with nothing between.",
+   "confidence": {
+    "level": "certain",
+    "printed": "necessum est",
+    "translation": "it is necessary"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "being flows from nothing but God"
+    }
+   ],
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n224/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §14-15"
+    }
+   ],
+   "quote": {
+    "orig": "necessum est Deum immediatè agere in omnem substantiam",
+    "translation": "God must act directly on every substance",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-causes-203",
+     "kind": "premise",
+     "detail": "being flows from nothing but God, and what acts must have being",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-176",
+   "question": "god-premotion",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "'Concurrence' is a bad name, since it makes a listener think of a kind of equality between God and creature. The right one is premotion or predetermination, since God makes us act down to the least positive circumstance of the action.",
+   "confidence": {
+    "level": "certain",
+    "printed": "patet",
+    "translation": "it is plain"
+   },
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n223/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §13"
+    }
+   ],
+   "quote": {
+    "orig": "Rectiùs itaque præmotio dicitur vel prædeterminatio: cùm Deus faciat nos facere usque ad minimam circumstantiam positivam actionis",
+    "translation": "It is more rightly called premotion, then, or predetermination, since God makes us act down to the least positive circumstance of the action",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-177",
+   "question": "spontaneous-generation",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "An animal is only a more compounded plant. When the earth was new and best tempered it brought forth perfect animals. Now that it is more barren it still of its own accord pours out mice, frogs and insects, and sometimes unknown animals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n247/mode/1up",
+     "read_from": "image",
+     "work": "Appendix theologica de origine mundi",
+     "section": "ch. V §7"
+    }
+   ],
+   "quote": {
+    "orig": "quo nunc sterilior mures & ranas & insecta & interdum ignota animalia sponte sua fundit",
+    "translation": "as now, more barren, it pours out of its own accord mice and frogs and insects, and sometimes unknown animals",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-178",
+   "question": "accident-makes-substance",
+   "text": "W",
+   "answer": "disposes-only",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Natural motions only make matter able to hold another existence. The new substance comes of the existence that God pours out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n218/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §4"
+    },
+    {
+     "page": "204",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n219/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 15 §4-5"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-causes-203",
+     "kind": "premise",
+     "detail": "created things always have their being from God, who pours it out",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-179",
+   "question": "ends-known",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "What animals do in an ordered chain comes partly from what they did before and partly from what is round them, as anyone can see who has time to watch a farmyard hen. The wonder should not stop at the animals but go on to their maker.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a domestic hen"
+    }
+   ],
+   "cites": [
+    {
+     "page": "76",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n93/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 24 §1-4"
+    },
+    {
+     "page": "77",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n94/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 24 §4-5"
+    }
+   ],
+   "quote": {
+    "orig": "quorum actuum admiratio non in animalia, sed in eorum Conditorem deberet desinere",
+    "translation": "the wonder at these acts ought to end not in the animals but in their maker",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-causes-158",
+     "kind": "premise",
+     "detail": "the reason that made nature is what shows in the acts of animals",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-180",
+   "question": "art-nature",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-181",
+   "question": "monster-nature",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-182",
+   "question": "monster-usual",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-183",
+   "question": "monster-intended",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-184",
+   "question": "hybrids-monsters",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-185",
+   "question": "fate-where",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "He says only what fate cannot be (p. 208)."
+  },
+  {
+   "id": "1650-causes-186",
+   "question": "contingency-root",
+   "text": "W",
+   "answer": "near-causes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Contingency is nothing else than that a cause can be hindered by other causes.",
+   "confidence": {
+    "level": "certain",
+    "printed": "non sit aliud",
+    "translation": "is nothing else"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n222/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §9"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-187",
+   "question": "future-truth",
+   "text": "W",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Statements about what will contingently happen have no determinate truth. When a man says 'it will rain' he speaks from looking at causes, and means what the causes tend to.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n223/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §10-12"
+    }
+   ],
+   "quote": {
+    "orig": "Respondetur falsum esse propositiones de futuro contingenti habere determinatam veritatem",
+    "translation": "The answer is that it is false that statements about a contingent future have a determinate truth",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-causes-164",
+     "kind": "premise",
+     "detail": "a statement about a cause that can fail says only what the causes tend to",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-188",
+   "question": "imagination-offspring",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A mother's longing or terror fixes an image in her fancy, and her spirits tremble with the same motion as far as the child. As light paints an image on a mirror, this leaves one in the tender flesh, like the seal of the desire. At the moment of conception it can change the child's form.",
+   "confidence": {
+    "level": "probable",
+    "printed": "non mirum est",
+    "translation": "it is no wonder"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "reflected light painting an image in a mirror"
+    }
+   ],
+   "cites": [
+    {
+     "page": "75",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n92/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 23 §7-9"
+    },
+    {
+     "page": "76",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n93/mode/1up",
+     "read_from": "image",
+     "section": "Book II, lesson 23 §9"
+    }
+   ],
+   "quote": {
+    "orig": "fixam in carne imaginem relinquat, quasi desiderii sigillationem",
+    "translation": "it leaves the image fixed in the flesh, as it were the seal of the desire",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-189",
+   "question": "tides-cause",
+   "text": "W",
+   "answer": "sun-raised-wind",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The sun raises vapours all along the torrid zone, which turn into a steady east wind. The wind drives the sea, which floods the shores and comes back. The moon can strengthen the wind, and so the tide is greatest twice a month.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "eye-witness reports of the winds, and tides that reach no deeper than six fathoms"
+    }
+   ],
+   "cites": [
+    {
+     "page": "109",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n126/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 13 §1-4"
+    },
+    {
+     "page": "110",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n127/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 13 §5-9"
+    },
+    {
+     "page": "111",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n128/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 13 §10-13"
+    }
+   ],
+   "quote": {
+    "orig": "quia scilicet hic ventus in medio mari perpetuò fluctus in occasum agit",
+    "translation": "because this wind in the middle of the sea perpetually drives the waves to the west",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-190",
+   "question": "god-beyond-second-causes",
+   "text": "W",
+   "answer": "no",
+   "stance": "leans",
+   "part": "open",
+   "statement": "God cannot withdraw his support from the action of any creature. That would be not to give being to things he has made, and could come only from some lack of goodness in him.",
+   "confidence": {
+    "level": "certain",
+    "printed": "non posse",
+    "translation": "cannot"
+   },
+   "cites": [
+    {
+     "page": "206",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n221/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §3"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "god-author-of-sin",
+     "answer": "no",
+     "kind": "premise",
+     "detail": "a lack of being cannot come from God, whose only action is to give it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-191",
+   "question": "god-against-nature",
+   "text": "W",
+   "answer": "can-do-violence",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "God's government is gentle and does no violence to the natures of natural causes.",
+   "confidence": {
+    "level": "certain",
+    "printed": "clarum est",
+    "translation": "it is clear"
+   },
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n222/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 16 §9"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-192",
+   "question": "world-purpose",
+   "text": "W",
+   "answer": "for-embodied-spirits",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The world was not made for its own sake, or it would last for ever. The only lasting thing found in it is the rational soul, so its end is the spirits that are born in bodies and perfected there. It is a kind of vast womb for them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "121",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n138/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §7-8"
+    }
+   ],
+   "quote": {
+    "orig": "finis itaque mundi sunt spiritus corporibus ingeniti, & in iis perfecti",
+    "translation": "the end of the world, then, is the spirits born in bodies and perfected in them",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1650-causes-193",
+   "question": "world-for-man",
+   "text": "W",
+   "answer": "in-part",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The world has as many cells as there are races of these spirits. The earth is ours; the other heavenly bodies, except the suns, are the cells of the rest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "121",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n138/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §7-8"
+    },
+    {
+     "page": "122",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n139/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §8-9"
+    }
+   ],
+   "quote": {
+    "orig": "cella nostra est quam incolimus terra, ceterorum massæ cælestium corporum, extra solaria",
+    "translation": "our cell is the earth we live on, and those of the rest are the masses of the heavenly bodies, except the suns",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1650-causes-192",
+     "kind": "premise",
+     "detail": "it has as many cells as there are races of the spirits it is for",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-194",
+   "question": "final-causes",
+   "text": "W",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "He gives the end of the world as the reason for its size, its duration and the number of its bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "121",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n138/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §7"
+    },
+    {
+     "page": "122",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n139/mode/1up",
+     "read_from": "image",
+     "section": "Book III, lesson 18 §9"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-causes-192",
+     "kind": "instance",
+     "detail": "its size and duration are what will serve the raising of so many spirits",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1650-causes-195",
+   "question": "demon-powers",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised here; see the entry on God, angels and demons."
+  },
+  {
+   "id": "1650-causes-196",
+   "question": "gold-making",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-197",
+   "question": "moon-effects",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-198",
+   "question": "monster-cause",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-199",
+   "question": "human-beast-offspring",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-200",
+   "question": "giants-pygmies",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-201",
+   "question": "sea-people-kobolds",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-202",
+   "question": "world-ageing",
+   "text": "W",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up in the parts read."
+  },
+  {
+   "id": "1650-causes-203",
+   "question": "world-origin",
+   "text": "W",
+   "answer": "created",
+   "stance": "holds",
+   "part": "why",
+   "statement": "What God alone brings forth comes out of no matter there before.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "201",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n214/mode/1up",
+     "read_from": "image",
+     "section": "Book V, lesson 14 §1"
     }
    ]
   }
