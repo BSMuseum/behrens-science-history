@@ -20,6 +20,12 @@ An edition is a year and place of printing. Every count is a lower bound.
 | Catholic German lands | **Philip of the Holy Trinity**, *Summa philosophica*: Cologne 1654-1655, 1665 = 2 | John of St Thomas (Cologne 1638, 1653-1654) 2; Lalemandet (Munich 1644-1645) 1; Coimbra (Cologne 1639) 1; Mailhat 2, but fails clause 12 |
 | British Isles | **Sennert**, *Epitome*: Oxford 1653, 1664; London 1659-1661 in English = 3 | Scheibler (Oxford 1639, 1647, 1657) 3; Eustachius (Cambridge 1640, 1648, 1649) 3 or 2; Burgersdijk (Oxford 1637, 1641, 1654) 3; Magirus (Cambridge 1642) 1 |
 
+## The British text changed (2026-12-25)
+
+R1 clause 15 requires a course first printed in 1625-1650. Sennert (1618), Scheibler (1618), Eustachius (1609) and Burgersdijk's Idea (1622) all fail. The first pass had seen only one printing of Thomas White, *Institutiones peripateticae* (Lyon 1646; London 1647, 2nd ed.; London 1656 in English), so it missed him. He has two in London and passes. Notes below on Sennert record the first choice.
+
+**Entries already written from Sennert** (pull requests #235-#241: God and providence, matter and form, causes, place and time, motion, the world, the heavens) need the British column replaced from White. The other three columns stand.
+
 ## Points the counts needed
 
 - **Marandé's edition.** Paris 1642 is one year nearer the centre than Lyon 1659, but its scan is on Gallica (bpt6k9625861t), which sessions cannot read. Lyon 1659 is at Munich with machine-read text. The preface says the book was enlarged after its first printing. If Bruce downloads the 1642 volume, clause 6 prefers it.
