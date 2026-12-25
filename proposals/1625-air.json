@@ -1,0 +1,223 @@
+{
+ "questions": [
+  {
+   "id": "unnatural-lasting",
+   "theme": "matter",
+   "status": "persistent",
+   "wording": "Can a state that is against a thing's own nature last for ever?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: nothing violent, or against nature, lasts for ever"
+    },
+    {
+     "code": "common-good",
+     "label": "Yes, where the order of the whole world needs it"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:dispute"
+   ],
+   "names": [
+    "la: nihil violentum perpetuum"
+   ]
+  },
+  {
+   "id": "middle-air-cold",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Is the air at the height where clouds form truly cold, or only less warm than the air above and below it?",
+   "answers": [
+    {
+     "code": "truly-cold",
+     "label": "Truly cold"
+    },
+    {
+     "code": "less-warm",
+     "label": "Only less warm; it seems cold by comparison"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:dispute"
+   ],
+   "parent": "air-regions",
+   "names": [
+    "la: media regio frigida respective"
+   ]
+  },
+  {
+   "id": "mountains-above-weather",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Do the highest mountains rise above the clouds, the rain and the winds?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:dispute"
+   ],
+   "names": [
+    "la: Olympus, Athos"
+   ]
+  },
+  {
+   "id": "elements-weigh-in-place",
+   "theme": "heaviness",
+   "status": "persistent",
+   "wording": "Do air and water press downward when they are in their own places, as water on a diver or the air on us?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:dispute"
+   ],
+   "names": [
+    "la: elementa in suis locis gravitare"
+   ]
+  },
+  {
+   "id": "inflated-skin",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "If a skin blown full of air weighs more than an empty one, what is the cause?",
+   "answers": [
+    {
+     "code": "air-heavy",
+     "label": "The air in it has weight"
+    },
+    {
+     "code": "impure-air",
+     "label": "The moisture and earthy matter mixed in the air"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:dispute"
+   ],
+   "parent": "air-weight",
+   "names": [
+    "la: utres inflati"
+   ]
+  },
+  {
+   "id": "air-regions-change",
+   "theme": "meteors",
+   "status": "persistent",
+   "wording": "Do the regions of the air grow and shrink with the seasons?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:open"
+   ],
+   "parent": "air-regions"
+  },
+  {
+   "id": "upper-air-turned",
+   "theme": "heavens",
+   "status": "persistent",
+   "wording": "If the highest air goes round, what carries it?",
+   "answers": [
+    {
+     "code": "heavens",
+     "label": "The heavens, which carry it with them"
+    },
+    {
+     "code": "itself",
+     "label": "Its own nature"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:open"
+   ]
+  },
+  {
+   "id": "middle-air-winter",
+   "theme": "air and water",
+   "status": "persistent",
+   "wording": "Is the air at the height where clouds form warmer in winter than in summer?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: heat retires there from the cold near the ground"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1625-air:open"
+   ],
+   "parent": "middle-region-cold"
+  }
+ ],
+ "answers": {
+  "middle-region-cold": [
+   {
+    "code": "out-of-reach",
+    "label": "Neither the heavens' motion nor the rays thrown back from the earth reach it; nothing gathers a cold there"
+   },
+   {
+    "code": "cold-vapours",
+    "label": "Cold vapours from the water and the earth cool it"
+   }
+  ]
+ },
+ "drawn_from": {
+  "air-place": [
+   "1625-air:common"
+  ],
+  "air-qualities": [
+   "1625-air:common"
+  ],
+  "air-regions": [
+   "1625-air:common"
+  ],
+  "elements-pure": [
+   "1625-air:common"
+  ],
+  "middle-region-cold": [
+   "1625-air:dispute"
+  ],
+  "air-weight": [
+   "1625-air:dispute"
+  ],
+  "air-height": [
+   "1625-air:dispute"
+  ],
+  "air-breathing": [
+   "1625-air:open"
+  ],
+  "air-pestilence": [
+   "1625-air:open"
+  ]
+ },
+ "texts_notes": "dupleix-physique-1626: PDF page = page + 74, read from the running heads at every page of pp. 279-375 (p. 344 is an unnumbered plate). Gallica view = page + 72, inferred. conimbricenses-coelo-1618: De coelo and De respiratione canvas = (odd column + 17) / 2 and as cited; Meteorologica canvas = (odd column + 617) / 2.",
+ "home": "Topic row: 'Air', Read the entry; add one to the count in the status line.",
+ "page_title": "Air and Its Regions c. 1625",
+ "snapshot": "1625 air: first cut. Sections as read: D VI chs. VII-IX, pp. 279-287, and VII ch. II, pp. 305-308; M III.3, pp. 208-217; Co Meteorologica tract. I c. 1-2, De coelo III c. 5 q. 3, IV c. 6 q. 2 and Problems 3, De respiratione c. 1-3, De generatione II c. 3 q. 5; Sc IV.10, pp. 41-42.",
+ "texts": [],
+ "cites": "D(page) for Dupleix 1626: Gallica view = page + 72.",
+ "notes": "Dependency pass due: placeholders fire-sphere, daily-motion, antiperistasis, levity and first-qualities can point to 1625-fire, 1625-heavens and 1625-elements once merged. 1625-fire's placeholders air-qualities = hot-and-moist (Dupleix) can point to 1625-elements-025 or 1625-air-057."
+}
