@@ -1,0 +1,333 @@
+{
+ "questions": [
+  {
+   "id": "sea-freezes",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Does the sea freeze?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, at the surface, in cold seas"
+    },
+    {
+     "code": "no",
+     "label": "No; its salt prevents it, and what looks like frozen sea is snow or fresh water"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:dispute"
+   ]
+  },
+  {
+   "id": "salt-water-heavier",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Why is sea water heavier than fresh?",
+   "answers": [
+    {
+     "code": "salt-or-earth-in-it",
+     "label": "Because of the salt or earthy matter mixed with it"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:common"
+   ]
+  },
+  {
+   "id": "equinox-tides-cause",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "tides-cause",
+   "wording": "Why are the tides greatest about the equinoxes?",
+   "answers": [
+    {
+     "code": "sun-over-equator",
+     "label": "The sun is then over the middle of the ocean and works most strongly on it"
+    },
+    {
+     "code": "air-turned-to-water",
+     "label": "Certain stars then thicken the air until it turns to water"
+    },
+    {
+     "code": "sun-strengthens-moon",
+     "label": "The sun's aspect then strengthens the moon's power"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  },
+  {
+   "id": "tide-daily-delay",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "tides-follow-moon",
+   "wording": "Why does the tide come later each day?",
+   "answers": [
+    {
+     "code": "pause-at-turn",
+     "label": "Time is lost at each turn, while ebb and flood are evenly matched"
+    },
+    {
+     "code": "follows-moon",
+     "label": "It follows the moon, which comes later each day"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  },
+  {
+   "id": "tide-turns-at-banks",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "tides-cause",
+   "wording": "Why does the tide in a river turn first along the banks?",
+   "answers": [
+    {
+     "code": "weaker-current-there",
+     "label": "The current is weaker there than in the middle"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  },
+  {
+   "id": "wax-vessel-fresh",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "parent": "sea-salt",
+   "wording": "Does a closed vessel of wax sunk in the sea fill with fresh water?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  },
+  {
+   "id": "drinking-water-best",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "parent": "water-good-signs",
+   "wording": "Which water is best to drink: rain, spring, river or well?",
+   "answers": [
+    {
+     "code": "river",
+     "label": "River water, drawn above the town"
+    },
+    {
+     "code": "spring",
+     "label": "Spring water"
+    },
+    {
+     "code": "rain",
+     "label": "Rain water"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  },
+  {
+   "id": "river-over-river",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Why does one river sometimes flow on top of another without mixing?",
+   "answers": [
+    {
+     "code": "weight-or-oiliness",
+     "label": "One is lighter or oilier than the other"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  },
+  {
+   "id": "sea-sickness-cause",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "What makes people sick at sea?",
+   "answers": [
+    {
+     "code": "tossing-and-salt",
+     "label": "The tossing, and the salt that offends the stomach"
+    }
+   ],
+   "drawn_from": [
+    "1650-water:open"
+   ]
+  }
+ ],
+ "answers": {
+  "tides-cause": [
+   {
+    "code": "steady-wind",
+    "label": "A steady east wind, raised by the sun, that drives the sea onto its shores and lets it run back"
+   },
+   {
+    "code": "own-virtue",
+    "label": "An inner power of the sea's own, by which it swells and shrinks as if it breathed"
+   },
+   {
+    "code": "rocking-bed",
+    "label": "The shape of the sea floor, a pair of tilted basins that toss the water from side to side"
+   }
+  ],
+  "tides-moon-how": [
+   {
+    "code": "strengthens-wind",
+    "label": "By strengthening the wind that drives the sea"
+   }
+  ],
+  "tides-follow-moon": [
+   {
+    "code": "with-sun",
+    "label": "With the sun: six hours in and six out as he comes and goes, growing twice a month when the moon adds her force"
+   }
+  ],
+  "sea-salt": [
+   {
+    "code": "earth-sweat",
+    "label": "It is the sweat of the earth"
+   },
+   {
+    "code": "indigestion",
+    "label": "Something raw and undigested in it, as in urine and sweat"
+   }
+  ],
+  "sea-light": [
+   {
+    "code": "salt-reflects",
+    "label": "The salt in it throws the light back many times when it is stirred"
+   }
+  ],
+  "petrifying-springs": [
+   {
+    "code": "viscous-exhalations",
+    "label": "They are full of sticky earthy exhalations, which harden"
+   }
+  ],
+  "nile-source": [
+   {
+    "code": "near-good-hope",
+    "label": "Near the Cape of Good Hope"
+   }
+  ],
+  "nile-flood": [
+   {
+    "code": "snow-or-far-rain",
+    "label": "From melting snow or from heavy rains in a distant country"
+   }
+  ]
+ },
+ "drawn_from": {
+  "water-qualities": [
+   "1650-water:common"
+  ],
+  "earth-water-globe": [
+   "1650-water:common"
+  ],
+  "sea-not-overflowing": [
+   "1650-water:common"
+  ],
+  "water-tastes-source": [
+   "1650-water:common"
+  ],
+  "tides-cause": [
+   "1650-water:dispute"
+  ],
+  "tides-moon-how": [
+   "1650-water:dispute"
+  ],
+  "tides-follow-moon": [
+   "1650-water:dispute"
+  ],
+  "tides-cause-known": [
+   "1650-water:dispute"
+  ],
+  "springs-origin": [
+   "1650-water:dispute"
+  ],
+  "springs-rise": [
+   "1650-water:dispute"
+  ],
+  "sea-salt": [
+   "1650-water:dispute"
+  ],
+  "springs-fresh": [
+   "1650-water:open"
+  ],
+  "spring-tides-cause": [
+   "1650-water:open"
+  ],
+  "seas-without-tides": [
+   "1650-water:open"
+  ],
+  "sea-current": [
+   "1650-water:open"
+  ],
+  "sea-current-cause": [
+   "1650-water:open"
+  ],
+  "sea-salter-where": [
+   "1650-water:open"
+  ],
+  "sea-light": [
+   "1650-water:open"
+  ],
+  "sea-origin": [
+   "1650-water:open"
+  ],
+  "sea-diminishing": [
+   "1650-water:open"
+  ],
+  "sea-higher": [
+   "1650-water:open"
+  ],
+  "water-purity": [
+   "1650-water:open"
+  ],
+  "marvellous-waters": [
+   "1650-water:open"
+  ],
+  "petrifying-springs": [
+   "1650-water:open"
+  ],
+  "rain-enough": [
+   "1650-water:open"
+  ],
+  "rain-reaches-springs": [
+   "1650-water:open"
+  ],
+  "nile-source": [
+   "1650-water:open"
+  ],
+  "nile-flood": [
+   "1650-water:open"
+  ],
+  "explanation-standard": [
+   "1650-water:why"
+  ],
+  "scripture-nature": [
+   "1650-water:why"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "marande-abrege-1659 (bsb10046406): canvas = page to p. 285; page - 2 at pp. 304-305; page - 4 at pp. 308-309; page - 6 at pp. 312-315, all checked on the images. The jumps are missing leaves: pp. 306-307 and pp. 310-311 are not in the scan, and the text breaks off in mid-sentence at both places. The present note (page = canvas + 2 from canvas 26) is wrong for these pages. sperling-institutiones-1649: canvas = page + 10 at pp. 651-671. philippus-physica-particulari-1655: canvas = page at pp. 290 and 357-363, page + 2 at p. 112. white-institutiones-1647: /page/n = page + 17 at pp. 35-36 and 84-112.",
+ "snapshot": "topics.water: status written, entry 1650-water. Sections confirmed on the images: France, Part III pp. 282-285 and 304-315 (pp. 306-307 and 310-311 missing from the scan); Protestant German lands IV.3 (Synopsis), with Institutiones IV.3 (S2) for the tides, springs and strange waters, which the Synopsis leaves out; Catholic German lands, Physics in particular q. XXVI art. 4-6, q. VII art. 4 and q. XVIII art. 4; British Isles III.4-5 and III.13.",
+ "home": "Topic row 'Water, the sea and springs': link to #water, status read the entry; count in the status line up by one.",
+ "page_title": "Water, the Sea and Springs c. 1650",
+ "cites": "",
+ "notes": "rests_on placeholders to be replaced when their topics are merged: moon-effects/yes (Ma, 1650-astrology-012; P2, 1650-astrology-015; S2 has no claim there yet), stars-effects/marked (Ma, 1650-astrology-007), earth-motion/turns-and-circles-sun (W, system entry), final-causes/yes (Ma, S, P2), divisibility/ends-in-atoms (S2), mountains-origin/raised-by-fire (W, the earth entry). White's planet-mover/flux-of-the-sea in the heavens and system entries rests on this entry's sea-current-cause and tides-cause claims; link them in the dependency pass. hot-springs-cause is coded for P2 and W in 1650-fire and not repeated here. water-qualities is also coded in 1650-elements and agrees."
+}
