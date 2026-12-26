@@ -1,0 +1,550 @@
+{
+  "entry": "1650-motion",
+  "made": {
+    "date": "2026-12-25",
+    "by": "Claude Opus 5.6"
+  },
+  "read_before": [
+    "CONTRIBUTING.md",
+    "docs/charter.md",
+    "claims/README.md",
+    "docs/1650-candidates.md",
+    "data/questions.json",
+    "data/snapshots.json",
+    "claims/1625-motion.json",
+    "claims/1675-motion.json",
+    "claims and proposals of the open pull requests 235-238 (1650-god-providence, 1650-matter-form, 1650-causes, 1650-place-void-time), and the working notes of the sessions that wrote them"
+  ],
+  "predictions": [
+    {
+      "question": "motion-definition",
+      "text": "Ma",
+      "stance": "holds",
+      "answer": "act-of-potency",
+      "p": 0.7,
+      "why": "a plain French explainer of school terms; may add an easier gloss"
+    },
+    {
+      "question": "motion-definition",
+      "text": "S",
+      "stance": "holds",
+      "answer": "place-after-place",
+      "p": 0.93,
+      "why": "the 1664 Institutiones holds it, and the Synopsis is the same author's summary"
+    },
+    {
+      "question": "motion-definition",
+      "text": "S2",
+      "stance": "rejects",
+      "answer": "act-of-potency",
+      "p": 0.93,
+      "why": "the 1664 printing rejects it at length"
+    },
+    {
+      "question": "motion-definition",
+      "text": "P",
+      "stance": "holds",
+      "answer": "act-of-potency",
+      "p": 0.98,
+      "why": "Thomist commentary on the Physics"
+    },
+    {
+      "question": "motion-definition",
+      "text": "N",
+      "stance": "holds",
+      "answer": "act-of-potency",
+      "p": 0.88,
+      "why": "Sennert's Epitome follows Aristotle's order in book I",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "motion-kinds",
+      "text": "Ma",
+      "stance": "holds",
+      "answer": "three-categories",
+      "p": 0.5,
+      "why": "may list six kinds instead; short article"
+    },
+    {
+      "question": "motion-kinds",
+      "text": "S",
+      "stance": "holds",
+      "answer": "local-only",
+      "p": 0.88,
+      "why": "as in 1664"
+    },
+    {
+      "question": "motion-kinds",
+      "text": "P",
+      "stance": "holds",
+      "answer": "three-categories",
+      "p": 0.96,
+      "why": "the standard Thomist answer"
+    },
+    {
+      "question": "motion-kinds",
+      "text": "N",
+      "stance": "holds",
+      "answer": "three-categories",
+      "p": 0.72,
+      "why": "school answer; may count generation loosely",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "mover-other",
+      "text": "Ma",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "short definitions, few disputes"
+    },
+    {
+      "question": "mover-other",
+      "text": "S2",
+      "stance": "holds",
+      "answer": "natural-self-moved",
+      "p": 0.9,
+      "why": "as in 1664"
+    },
+    {
+      "question": "mover-other",
+      "text": "P",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.97,
+      "why": "Thomas's principle, needed for the first mover"
+    },
+    {
+      "question": "mover-other",
+      "text": "N",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.55,
+      "why": "Sennert gives forms real activity, so he may let elements move themselves",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "violent-motion",
+      "text": "Ma",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.75,
+      "why": "natural and violent motion is a commonplace"
+    },
+    {
+      "question": "violent-motion",
+      "text": "S",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.93,
+      "why": "division by the mover in 1664"
+    },
+    {
+      "question": "violent-motion",
+      "text": "P",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.93,
+      "why": "Thomist commonplace"
+    },
+    {
+      "question": "violent-motion",
+      "text": "N",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.88,
+      "why": "school commonplace",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "motion-persistence",
+      "text": "Ma",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "short articles; if raised, an impressed force"
+    },
+    {
+      "question": "motion-persistence",
+      "text": "S2",
+      "stance": "holds",
+      "answer": "pushed-by-medium",
+      "p": 0.9,
+      "why": "as in 1664, through the air closing behind"
+    },
+    {
+      "question": "motion-persistence",
+      "text": "S",
+      "stance": "holds",
+      "answer": "pushed-by-medium",
+      "p": 0.7,
+      "why": "the Synopsis may say it in a line or leave it out"
+    },
+    {
+      "question": "motion-persistence",
+      "text": "P",
+      "stance": "holds",
+      "answer": "impressed-impetus",
+      "p": 0.7,
+      "why": "many Thomists by 1650 take the impressed virtue; Goudin does c. 1675; Aristotle's air is the rival"
+    },
+    {
+      "question": "motion-persistence",
+      "text": "N",
+      "stance": "holds",
+      "answer": "impressed-impetus",
+      "p": 0.55,
+      "why": "Sennert reads Scaliger, who ends with a form impressed",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "fall-acceleration",
+      "text": "Ma",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "short articles"
+    },
+    {
+      "question": "fall-acceleration",
+      "text": "S2",
+      "stance": "holds",
+      "answer": "medium-helps",
+      "p": 0.88,
+      "why": "as in 1664"
+    },
+    {
+      "question": "fall-acceleration",
+      "text": "P",
+      "stance": "holds",
+      "answer": "gathered-impetus",
+      "p": 0.45,
+      "why": "divided among nearness to place, medium and impetus"
+    },
+    {
+      "question": "fall-acceleration",
+      "text": "N",
+      "stance": "holds",
+      "answer": "medium-helps",
+      "p": 0.4,
+      "why": "may follow the Aristotelian air or an acquired impetus",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "fall-cause",
+      "text": "P",
+      "stance": "holds",
+      "answer": "from-generator",
+      "p": 0.9,
+      "why": "Thomist: heavy bodies are moved by what generated them; q. VIII of the particular physics"
+    },
+    {
+      "question": "fall-cause",
+      "text": "N",
+      "stance": "holds",
+      "answer": "own-form",
+      "p": 0.65,
+      "why": "forms are active for Sennert",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "fall-cause",
+      "text": "Ma",
+      "stance": "holds",
+      "answer": "natural-place",
+      "p": 0.5,
+      "why": "heavy things rest at the centre, by love of place"
+    },
+    {
+      "question": "action-at-distance",
+      "text": "P",
+      "stance": "holds",
+      "answer": "only-through-medium",
+      "p": 0.93,
+      "why": "Physics VII c. 2"
+    },
+    {
+      "question": "action-at-distance",
+      "text": "S2",
+      "stance": "rejects",
+      "answer": "yes",
+      "p": 0.75,
+      "why": "mover and moved must be joined, in 1664"
+    },
+    {
+      "question": "rest-nature",
+      "text": "N",
+      "stance": "holds",
+      "answer": "privation",
+      "p": 0.72,
+      "why": "Aristotle",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "rest-nature",
+      "text": "P",
+      "stance": "holds",
+      "answer": "privation",
+      "p": 0.75,
+      "why": "Aristotle"
+    },
+    {
+      "question": "motion-contrary",
+      "text": "P",
+      "stance": "holds",
+      "answer": "opposite-motion",
+      "p": 0.88,
+      "why": "Physics V"
+    },
+    {
+      "question": "motion-contrary",
+      "text": "N",
+      "stance": "holds",
+      "answer": "opposite-motion",
+      "p": 0.6,
+      "why": "if raised, Aristotle's answer",
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15); see the W predictions"
+    },
+    {
+      "question": "motion-instant",
+      "text": "P",
+      "stance": "holds",
+      "answer": "no",
+      "p": 0.82,
+      "why": "motion is successive; generation is instantaneous"
+    },
+    {
+      "question": "motion-distinct",
+      "text": "P",
+      "stance": "holds",
+      "answer": "not-distinct",
+      "p": 0.65,
+      "why": "common Thomist view: motion is the form in becoming"
+    },
+    {
+      "question": "motion-unity",
+      "text": "P",
+      "stance": "holds",
+      "answer": "mover-moved-time-end",
+      "p": 0.5,
+      "why": "Physics V treats unity; Thomists ask for one mobile, one time, one term"
+    },
+    {
+      "question": "reflection-rest",
+      "text": "P",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.6,
+      "why": "Physics VIII; Aristotle's rest between contrary motions"
+    },
+    {
+      "question": "speed-ratio",
+      "text": "P",
+      "stance": "holds",
+      "answer": "simple-ratio",
+      "p": 0.4,
+      "why": "Physics VII last chapter; may be passed over"
+    },
+    {
+      "question": "speed-course",
+      "text": "S",
+      "stance": "holds",
+      "answer": "by-mover",
+      "p": 0.75,
+      "why": "violent quickest at first, natural at last"
+    },
+    {
+      "question": "motion-conserved",
+      "text": "P",
+      "stance": "not_taken_up",
+      "p": 0.92,
+      "why": "a Cartesian question"
+    },
+    {
+      "question": "simple-body-one-motion",
+      "text": "P",
+      "stance": "holds",
+      "answer": "one-own-motion",
+      "p": 0.6,
+      "why": "q. VIII on the elements' motion"
+    },
+    {
+      "question": "violent-motion",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "if nothing has a bent of its own the division loses its point"
+    },
+    {
+      "question": "motion-kind-source",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.7,
+      "why": "a scholastic question he may pass by"
+    },
+    {
+      "question": "motion-persistence",
+      "text": "W",
+      "stance": "holds",
+      "answer": "pushed-by-medium",
+      "p": 0.85,
+      "why": "the opening of II.10 already leans on moved air and water"
+    },
+    {
+      "question": "heaviness-grows-in-fall",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.7,
+      "why": "heaviness is not a quality for him"
+    },
+    {
+      "question": "action-seat",
+      "text": "W",
+      "stance": "holds",
+      "answer": "in-patient",
+      "p": 0.5,
+      "why": "V.18 is on action from the side of the subject"
+    },
+    {
+      "question": "action-passion",
+      "text": "W",
+      "stance": "holds",
+      "answer": "one",
+      "p": 0.5,
+      "why": "the same"
+    },
+    {
+      "question": "rest-nature",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "not in the headings"
+    },
+    {
+      "question": "motion-contrary",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.65,
+      "why": "not in the headings"
+    },
+    {
+      "question": "motion-unity",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.7,
+      "why": "not in the headings"
+    },
+    {
+      "question": "contrary-motions",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.7,
+      "why": "not in the headings"
+    },
+    {
+      "question": "motion-line",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "perhaps on reflection"
+    },
+    {
+      "question": "absolute-rest",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "he may let the earth move"
+    },
+    {
+      "question": "reflection-rest",
+      "text": "W",
+      "stance": "holds",
+      "answer": "no",
+      "p": 0.5,
+      "why": "the lesson on reflection may say so"
+    },
+    {
+      "question": "projectile-fastest",
+      "text": "W",
+      "stance": "holds",
+      "answer": "at-start",
+      "p": 0.55,
+      "why": "motion dies away from its cause"
+    },
+    {
+      "question": "heart-motion-cause",
+      "text": "W",
+      "stance": "holds",
+      "answer": "blood-rarefied",
+      "p": 0.55,
+      "why": "heat and rarefaction do everything"
+    },
+    {
+      "question": "antiperistasis",
+      "text": "W",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "perhaps denied"
+    }
+  ],
+  "expected": [
+    {
+      "text": "Three of the four columns hold the scholastic definition, and only Sperling throws it out",
+      "p": 0.72
+    },
+    {
+      "text": "None of the four mentions Descartes or Galileo in the chapters on motion",
+      "p": 0.72
+    },
+    {
+      "text": "At least two texts disagree about what carries a thrown stone, air against impressed force",
+      "p": 0.75
+    },
+    {
+      "text": "At least one text cites the arrow or cannon ball as strongest a little way from the start",
+      "p": 0.45
+    },
+    {
+      "text": "Sperling's Synopsis has fewer than three pages on motion and argues with no named author",
+      "p": 0.55
+    },
+    {
+      "text": "Philip argues that elements in motion have an inner principle of motion but are not self-movers",
+      "p": 0.8
+    },
+    {
+      "text": "Sennert's chapter names Scaliger",
+      "p": 0.7,
+      "superseded": "2026-12-25: Sennert is no longer the British text (R1 clause 15)"
+    },
+    {
+      "text": "Marandé explains motion by a comparison drawn from everyday or courtly life",
+      "p": 0.6
+    },
+    {
+      "text": "W: White explains thrown bodies by waves in the air",
+      "p": 0.6
+    },
+    {
+      "text": "W: White names Galileo on motion",
+      "p": 0.4
+    },
+    {
+      "text": "W: White explains reflection and refraction of bodies and of light by one rule",
+      "p": 0.65
+    }
+  ],
+  "amended": {
+    "date": "2026-12-25",
+    "by": "Claude Opus 5.6",
+    "what": "Predictions for White (W) added after he replaced Sennert as the British text, before his lessons on this topic were opened. Predictions for the other texts are unchanged; those for Sennert are marked superseded.",
+    "read_before": [
+      "CONTRIBUTING.md",
+      "docs/charter.md",
+      "claims/README.md",
+      "docs/1650-candidates.md",
+      "data/snapshots.json (his lesson numbers for the topic)",
+      "data/texts.json",
+      "data/questions.json",
+      "claims/1650-motion.json and entries/1650/motion.html (the other texts' positions)",
+      "White: II.1-3 and II.9, the first paragraphs of II.10, V.14-17, V.18 §1-4, III.13 and III.17-18, read for the earlier entries. They already settle or strongly show his position on what motion is, on its simple kinds, on falling and its growing speed, on heaviness, on action at a distance, on the first mover and on whether bodies move themselves, so no predictions are made on those"
+    ]
+  }
+}
