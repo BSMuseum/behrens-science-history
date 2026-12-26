@@ -1,0 +1,355 @@
+{
+ "questions": [
+  {
+   "id": "wind-qualities",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "winds-cause",
+   "wording": "Why are some winds cold and others warm, some dry and others wet?",
+   "names": [
+    "la: ventorum qualitates"
+   ],
+   "answers": [
+    {
+     "code": "from-lands-crossed",
+     "label": "They take up the qualities of the lands and seas that they come from or cross"
+    }
+   ],
+   "drawn_from": [
+    "1650-meteors:common"
+   ]
+  },
+  {
+   "id": "meteors-mixed-bodies",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "meteor-matter",
+   "wording": "Are the things that appear in the air mixed bodies, and are they perfectly or imperfectly mixed?",
+   "names": [
+    "la: mixta imperfecta",
+    "fr: mixtes imparfaits"
+   ],
+   "answers": [
+    {
+     "code": "imperfectly-mixed",
+     "label": "Yes, but imperfectly mixed: they do not last, or keep much of the nature of an element"
+    },
+    {
+     "code": "perfectly-mixed",
+     "label": "Yes, and as perfectly mixed as any other bodies"
+    },
+    {
+     "code": "accidents",
+     "label": "No: a meteor is a state of a body, not a body"
+    }
+   ],
+   "drawn_from": [
+    "1650-meteors:dispute"
+   ]
+  },
+  {
+   "id": "snow-white",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "snow-nature",
+   "wording": "Why is snow white?",
+   "names": [
+    "la: nivis candor"
+   ],
+   "answers": [
+    {
+     "code": "air-frozen-in",
+     "label": "Much clear air is frozen into it"
+    },
+    {
+     "code": "light-of-water",
+     "label": "It is thickened water, and water has a light of its own"
+    },
+    {
+     "code": "many-tiny-mirrors",
+     "label": "It is made of countless tiny round grains, each of which scatters light"
+    }
+   ],
+   "drawn_from": [
+    "1650-meteors:dispute"
+   ]
+  },
+  {
+   "id": "hail-figures",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "hail-cause",
+   "wording": "Why do hailstones sometimes have strange shapes or show figures?",
+   "names": [
+    "la: grandinum figuræ, monstrosæ figuræ"
+   ],
+   "answers": [
+    {
+     "code": "god-warns",
+     "label": "God shows them there as a warning"
+    },
+    {
+     "code": "natural-shapes",
+     "label": "The cloud or drop freezes unevenly, or the stone is worn as it falls"
+    },
+    {
+     "code": "imagination",
+     "label": "People see the figures in rough lines with the help of their imagination"
+    }
+   ],
+   "drawn_from": [
+    "1650-meteors:dispute"
+   ]
+  },
+  {
+   "id": "meteors-elsewhere",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "meteor-matter",
+   "wording": "Are there meteors, such as clouds, vapours and fires, on other bodies than the earth or among them?",
+   "names": [
+    "la: meteora in aliis corporibus"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: on every body that has rare and dense matter and is warmed, and even among the fixed stars"
+    },
+    {
+     "code": "no",
+     "label": "No: all that is made of vapour or exhalation is below the moon"
+    }
+   ],
+   "drawn_from": [
+    "1650-meteors:dispute"
+   ]
+  },
+  {
+   "id": "lightning-high-places",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "lightning",
+   "wording": "Does lightning strike high places more often?",
+   "names": [],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1650-meteors:open"
+   ]
+  }
+ ],
+ "answers": {
+  "meteor-classes": [
+   {
+    "code": "air-and-earth",
+    "label": "Those of the air, and those of the earth, which are metals, stones and minerals"
+   },
+   {
+    "code": "lucid-fiery-airy-watery-earthy",
+    "label": "Shining, fiery, airy, watery and earthy"
+   }
+  ],
+  "cloud-nature": [
+   {
+    "code": "swarm-of-particles",
+    "label": "A swarm of the smallest solid and liquid bodies, thick enough to stop or throw back light"
+   }
+  ],
+  "snow-nature": [
+   {
+    "code": "drops-lightly-frozen",
+    "label": "The drops of a cloud, lightly set by cold as they come down"
+   }
+  ],
+  "thunder-cause": [
+   {
+    "code": "quenched-fire",
+    "label": "The kindled bolt hisses and cracks in the wet cloud, like hot iron in water"
+   },
+   {
+    "code": "clouds-driven-together",
+    "label": "The sudden spread of the fire drives one cloud against another"
+   }
+  ],
+  "lightning-spares": [
+   {
+    "code": "salts-in-it",
+    "label": "It carries salts or spirits, some of which melt metal and some of which freeze, and which leave other things alone"
+   }
+  ],
+  "winds-cause": [
+   {
+    "code": "two-sulphurs",
+    "label": "A hot and a cold sulphur mixed in the exhalation burst against each other when the cold besieges them, as fulminating gold does"
+   },
+   {
+    "code": "falling-vapour",
+    "label": "Vapour too dry or thin to gather into drops comes down like dust and runs along the ground in a channel that it makes"
+   }
+  ],
+  "halo-cause": [
+   {
+    "code": "middle-burnt-away",
+    "label": "The star’s heat eats away the middle of a heap of vapours beneath it and leaves a ring"
+   }
+  ],
+  "comets-matter": [
+   {
+    "code": "sunlit-vapour",
+    "label": "Vapour given off by the planets, not on fire, that throws back, bends and lets through the light of the sun"
+   }
+  ],
+  "comet-tail": [
+   {
+    "code": "unburnt-part",
+    "label": "The part of the exhalation that is not yet alight, lit up by the part that is"
+   }
+  ],
+  "lightning-protection": [
+   {
+    "code": "iron-draws",
+    "label": "Iron is set out against it, because it is akin to lightning and draws its spirits to itself"
+   }
+  ],
+  "trade-winds-cause": [
+   {
+    "code": "vapours-of-hot-zone",
+    "label": "Light vapours that the sun raises all round the torrid zone turn into wind when it has moved on"
+   }
+  ]
+ },
+ "drawn_from": {
+  "cloud-nature": [
+   "1650-meteors:common"
+  ],
+  "comet-tail": [
+   "1650-meteors:dispute"
+  ],
+  "comets-matter": [
+   "1650-meteors:dispute"
+  ],
+  "comets-place": [
+   "1650-meteors:dispute"
+  ],
+  "comets-portend": [
+   "1650-meteors:dispute"
+  ],
+  "dew-falls": [
+   "1650-meteors:dispute"
+  ],
+  "fiery-meteors": [
+   "1650-meteors:dispute"
+  ],
+  "galaxy-nature": [
+   "1650-meteors:dispute"
+  ],
+  "hail-cause": [
+   "1650-meteors:common"
+  ],
+  "hail-where": [
+   "1650-meteors:open"
+  ],
+  "halo-cause": [
+   "1650-meteors:dispute"
+  ],
+  "honey-manna": [
+   "1650-meteors:open"
+  ],
+  "lightning": [
+   "1650-meteors:common"
+  ],
+  "lightning-kindled": [
+   "1650-meteors:dispute"
+  ],
+  "lightning-protection": [
+   "1650-meteors:open"
+  ],
+  "lightning-spares": [
+   "1650-meteors:dispute"
+  ],
+  "magi-star": [
+   "1650-meteors:open"
+  ],
+  "metals-from-clouds": [
+   "1650-meteors:open"
+  ],
+  "meteor-classes": [
+   "1650-meteors:place"
+  ],
+  "meteor-matter": [
+   "1650-meteors:common"
+  ],
+  "meteor-slime": [
+   "1650-meteors:open"
+  ],
+  "meteors-providence": [
+   "1650-meteors:why"
+  ],
+  "parhelia-cause": [
+   "1650-meteors:common"
+  ],
+  "prodigious-rains": [
+   "1650-meteors:open"
+  ],
+  "rain-cause": [
+   "1650-meteors:dispute"
+  ],
+  "rainbow": [
+   "1650-meteors:dispute"
+  ],
+  "rainbow-before-flood": [
+   "1650-meteors:dispute"
+  ],
+  "snow-figure": [
+   "1650-meteors:open"
+  ],
+  "snow-nature": [
+   "1650-meteors:dispute"
+  ],
+  "storm-spirits": [
+   "1650-meteors:open"
+  ],
+  "thunder-cause": [
+   "1650-meteors:dispute"
+  ],
+  "thunderstone": [
+   "1650-meteors:common"
+  ],
+  "trade-winds-cause": [
+   "1650-meteors:open"
+  ],
+  "vapour-rise": [
+   "1650-meteors:dispute"
+  ],
+  "waterspout-cause": [
+   "1650-meteors:open"
+  ],
+  "weather-signs": [
+   "1650-meteors:open"
+  ],
+  "winds-cause": [
+   "1650-meteors:dispute"
+  ],
+  "wisps-burning": [
+   "1650-meteors:dispute"
+  ],
+  "wisps-flee": [
+   "1650-meteors:common"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "Checked on the images. marande-abrege-1659 (bsb10046406): canvas = page - 2 at pp. 288-304, page - 6 at pp. 315-323. sperling-synopsis-1649 (bsb10132032): canvas = page + 16 at pp. 140-186. sperling-institutiones-1649 (bsb10132030): canvas = page + 10 at pp. 533-552. philippus-physica-particulari-1655 (bsb10046590): canvas = page at pp. 319-333 and 337-358; p. 336 = canvas 334; pp. 334-335 (q. XXIII art. 5-6) are missing from the scan. The same two articles are p. 439 of the Lyon printing of 1669 (Antoine Jullieron), Internet Archive bub_gb_VivYFoa5uZsC, /page/n = page + 29 there; a line on it could go in this text's scans. white-institutiones-1647: /page/n = page + 17 at pp. 89-109; appendix page + 237 at pp. 52-54.",
+ "snapshot": "topics.meteors: status written, entry 1650-meteors. Sections confirmed on the images: France, Part III pp. 288-304 and 315-323; Protestant German lands V.6-10, pp. 163-186, with V.1 and V.3, and Institutiones III.4 (S2) for comets and the Milky Way; Catholic German lands, Physics in particular q. XXII-XXVI, pp. 319-358; British Isles III.6-10, III.12 and III.13, with the appendix ch. XVIII (the rainbow before the Flood). The snapshot's note names III.7-10 and III.12 only.",
+ "home": "Topic row 'Meteors, with comets and the Milky Way': link to #meteors, status read the entry; count in the status line up by one.",
+ "page_title": "Meteors, Comets and the Milky Way c. 1650",
+ "cites": "",
+ "notes": "One rests_on placeholder is left: void/none (P2, in 1650-meteors-160). The position is 1650-place-void-time-012, but that is read from the first physics volume of the same course (P). 1650-earth-020 (S2 winds-cause/dry-exhalation) stays a placeholder too, because the chapter on winds in Sperling's Institutiones was not read here. The same positions are also coded in 1650-heavens-112 (S2 galaxy-nature) and 1650-astrology-073 (P2 comets-portend)."
+}
