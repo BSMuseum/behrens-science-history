@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<style>
+{{style}}
+.scan { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+.scan h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 0.4rem; }
+.scan nav { display: flex; gap: 1.25rem; font-family: var(--ui); font-size: 0.9rem; margin: 0.9rem 0; }
+.scan img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.scan .key { margin: 0.35rem 0; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main class="scan">
+  <h1>{{heading}}</h1>
+  <p class="key">{{source}}</p>
+  <nav>{{nav}}</nav>
+  <a href="{{image}}"><img src="{{image}}" width="{{width}}" height="{{height}}" alt="Scan of {{alt}}"></a>
+  <p class="key">{{rights}}</p>
+  <p class="key">SHA-256 of the image: {{sha256}}</p>
+</main>
+</body>
+</html>
