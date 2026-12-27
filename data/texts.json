@@ -1,6 +1,6 @@
 {
  "schema": "hos-texts/1",
- "updated": "2026-12-25 (1650 British text changed to White)",
+ "updated": "2026-12-27 (1600 texts)",
  "conventions": {
   "id": "author-shortwork-year of the edition read; stable once cited.",
   "status": "read = cited in a published entry; candidate = chosen under rule R1, not yet read; supplementary = read or available but fills no slot.",
@@ -3472,7 +3472,7 @@
      "repo": "MDZ",
      "id": "bsb11060650",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650",
-     "note": "Mainz 1600; id from the USTC record (623490), scan not opened",
+     "note": "Mainz 1600, 584 canvases; title page canvas 3, summary of chapters and questions from canvas 14",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page={canvas}",
      "offset": "canvas = page + 20 (pp. 42-512)"
     },
@@ -3484,7 +3484,10 @@
      "link": "https://archive.org/details/bub_gb_SpablpbwcGoC/page/n{leaf}/mode/1up"
     }
    ],
-   "first_edition": "Coimbra 1597 (USTC 344143)"
+   "first_edition": "Coimbra 1597 (USTC 344143)",
+   "also_in": {
+    "1600": "Part of the Coimbra course c. 1600 too (R1 clause 11), siglum Co3. Clauses applied afresh 2026-12-27: Mainz 1600 is at the centre year and printed in the region (clause 6); first printed Coimbra 1597, so it passes clauses 12 and 15. Also printed at Mainz in 1599 (MDZ bsb10150511) and 1601 (MDZ bsb10150512)."
+   }
   },
   {
    "id": "conimbricenses-anima-1629",
@@ -4157,6 +4160,484 @@
     "first_printed": 1623,
     "years_at_centre": 27,
     "label": "older book still in use"
+   }
+  },
+  {
+   "id": "pererius-principiis-1588",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Pe",
+   "author": {
+    "name": "Benito Pereira SJ (Benedictus Pererius)",
+    "dates": "1536-1610",
+    "dates_checked": false
+   },
+   "title": "De communibus omnium rerum naturalium principiis et affectionibus libri quindecim",
+   "edition": "not stated",
+   "year": 1588,
+   "place": "Lyon",
+   "printer": "Sibylle de La Porte",
+   "language": "la",
+   "region": "France",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Jesuit, Collegio Romano"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "editions_in_region": 4,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Paris 1585, 1589; Lyon 1585, 1588 = 4. Also Rome 1585, Venice 1586, 1591, 1609 (4 in Italy) and Cologne 1595, 1603, 1609 (3).",
+    "note": "Leads in France among courses that pass clause 15. The Coimbra Physics has as many Lyon printings (1594, 1599, 1602, 1610) but takes the Catholic German slot, where it has more (clause 5); Toledo's Physics (Lyon 1587, 1588, 1598) was first printed in the early 1570s and fails clause 15. As many printings in Italy as in France: he is placed in France, one of the four regions read. His preface (canvas 7) says the book is the first and general part of all physics, which Aristotle treated in the eight books of the Physics; it has nothing on the particular topics, which pass to Bodin (clauses 5 and 13). Lyon 1588 was read rather than 1585 because it is nearer the centre; no scan of Paris 1589 was found."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10192287",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287",
+     "note": "Lyon 1588, 912 canvases; title page canvas 5, list of the fifteen books canvas 17, index of chapters canvases 18-28; machine-read text usable",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page={canvas}",
+     "offset": "canvas = page + 28 to p. 480 and page + 18 from p. 491 (the numbering jumps by ten in Book VIII); some numbers are misprinted"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb10192286",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192286",
+     "note": "Lyon 1585, 914 canvases, the same publisher",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10192286?page={canvas}",
+     "offset": "not worked out"
+    }
+   ],
+   "first_edition": "Rome 1576 (USTC 847492), the earliest printing the USTC holds",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1576,
+    "years_at_centre": 24
+   }
+  },
+  {
+   "id": "bodin-theatrum-1596",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Bo",
+   "author": {
+    "name": "Jean Bodin",
+    "dates": "c. 1530-1596",
+    "dates_checked": false
+   },
+   "title": "Universae naturae theatrum",
+   "edition": "1st ed.",
+   "year": 1596,
+   "place": "Lyon",
+   "printer": "Jacques Roussin",
+   "language": "la",
+   "region": "France",
+   "tradition": {
+    "confession": "Catholic; his own beliefs are disputed",
+    "institution": "jurist, king's attorney at Laon; no university post"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "editions_in_region": 2,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Lyon 1596 (USTC 146549) and, in French as Le theatre de la nature universelle, Lyon 1597 (USTC 3010) = 2. Also Frankfurt 1597 and Hanau 1605.",
+    "note": "Fills the particular topics, which Pereira leaves out (clauses 5 and 13). Weak evidence on two points. (1) Clause 2: it is not a school course. It is a dialogue in five books between a pupil (Theorus) and a master (Mystagogus), and Bodin says he chose question and answer because no method is easier or does more for the memory (p. 7, canvas 29). No use in a school is known. (2) A tie at 2 with Champaignac, Physique françoise (Bordeaux 1595, 1597), decided on the scan: no scan of Champaignac was found that opens here. Titelmans (Lyon 1588, 1596) also has 2 but is older than 25 years."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10192624",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624",
+     "note": "Lyon 1596, 736 canvases; title page canvas 7, list of contents canvases 12-15; machine-read text usable",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page={canvas}",
+     "offset": "canvas = page + 22 to p. 210, + 20 at pp. 216-269, + 18 at pp. 288-371, + 98 at pp. 372-543, + 96 at pp. 548-633. Canvases 390-469 show pp. 372-451 a first time; the same pages come again at canvases 470-549"
+    }
+   ],
+   "first_edition": "Lyon 1596 (USTC 146549)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1596,
+    "years_at_centre": 4
+   }
+  },
+  {
+   "id": "magirus-physica-1600",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "M",
+   "author": {
+    "name": "Johannes Magirus",
+    "dates": "d. 1596",
+    "dates_checked": false
+   },
+   "title": "Physica peripatetica ex Aristotele eiusque interpretibus collecta et in sex libros distincta",
+   "edition": "not stated",
+   "year": 1600,
+   "place": "Frankfurt am Main",
+   "printer": "Zacharias Palthenius",
+   "language": "la",
+   "region": "Protestant German lands",
+   "tradition": {
+    "confession": "Protestant (Marburg; to be checked)",
+    "institution": "University of Marburg"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "editions_in_region": 12,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Frankfurt 1597, 1600, 1605, 1608, 1610, 1612; Lich 1601; Wittenberg 1606, 1607, 1609, 1612 [=1613]; Geneva 1611 = 12 (two records of Wittenberg 1609 are counted once).",
+    "note": "Leads outright. The title page says it was made for the use of the University of Marburg. The work was printed later as Physiologiae peripateticae libri sex, cum commentariis. Clause 3 test, machine-read text of 1600 against Frankfurt 1616 (MDZ bsb10131496), twelve passages of 120 words spread through the book: ten keep 66 to 79 per cent of their words in order, one (VI, on the faculties) 55 per cent and one (IV.3, comets) 19 per cent, so it is one work, with the comets rewritten. The 1600 printing has the precepts alone, without the commentary read for c. 1625."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11109167",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167",
+     "note": "Frankfurt 1600, 412 canvases; title page canvas 1, index of chapters canvases 12-15; machine-read text usable",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page={canvas}",
+     "offset": "canvas = page + 16 (pp. 4-368). Canvases 55-61 carry misprinted numbers, two too low"
+    }
+   ],
+   "first_edition": "Frankfurt 1597 (USTC 684019)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1597,
+    "years_at_centre": 3
+   }
+  },
+  {
+   "id": "conimbricenses-physica-1600",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Co",
+   "author": {
+    "name": "Manuel de Góis SJ and the Coimbra Jesuits",
+    "dates": "1543-1597 (Góis)",
+    "dates_checked": false
+   },
+   "title": "Commentarii Collegii Conimbricensis Societatis Iesu in octo libros Physicorum Aristotelis Stagiritae",
+   "edition": "not stated on the title page of part 1",
+   "year": 1600,
+   "place": "Cologne",
+   "printer": "Lazarus Zetzner",
+   "language": "la",
+   "region": "Catholic German lands",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Jesuit, College of Arts, Coimbra"
+   },
+   "genre": "commentary",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "editions_in_region": 5,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Cologne 1596, 1599-1600, 1602, 1607, 1609 = 5 (two records of 1599-1600 are counted once).",
+    "note": "A tie at 5 with Zabarella, De rebus naturalibus (Cologne 1590, 1594, 1597, 1601, 1602). Settled on use: the Cologne title page says it was printed for students of philosophy in Germany, and the work is the printed course of a Jesuit college; Zabarella's thirty books are separate treatises. The course and its companion volumes (clause 11) also cover far more of the topics. Pereira (Cologne 1595, 1603, 1609) has 3; Toledo (1585, 1615) has 2 and is older than 25 years. The c. 1625 column reads the same course in later Cologne printings; the columns named in the 1600 index of questions agree with them."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11726223",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726223",
+     "note": "Part 1 (Books I-III), 300 canvases; title page canvas 5, index of questions canvases 7-12; numbered by columns",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11726223?page={canvas}",
+     "offset": "canvas c holds columns 2c-25 and 2c-24 (checked at cols. 35-376)"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb11726224",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224",
+     "note": "Part 2 (Books IV-VIII), 282 canvases; index of questions canvases 5-8; numbered by columns",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page={canvas}",
+     "offset": "canvas c holds columns 2c-37 and 2c-36 (checked at cols. 3-494)"
+    }
+   ],
+   "first_edition": "Coimbra 1592 (USTC 344144)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1592,
+    "years_at_centre": 8
+   }
+  },
+  {
+   "id": "conimbricenses-coelo-1600",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Co2",
+   "author": {
+    "name": "Manuel de Góis SJ and the Coimbra Jesuits",
+    "dates": "1543-1597 (Góis)",
+    "dates_checked": false
+   },
+   "title": "Commentarii Collegii Conimbricensis Societatis Iesu in quatuor libros De coelo, Meteorologicos et Parva naturalia Aristotelis Stagiritae",
+   "edition": "4th ed. in Germany (title page)",
+   "year": 1600,
+   "place": "Cologne",
+   "printer": "Lazarus Zetzner",
+   "language": "la",
+   "region": "Catholic German lands",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Jesuit, College of Arts, Coimbra"
+   },
+   "genre": "commentary",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). ",
+    "note": "Not counted on its own: part of the Coimbra course under clause 11. The title page calls it the fourth edition in Germany, more than the USTC shows, so the counts are too low."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11726225",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225",
+     "note": "450 canvases, the three books in one volume, each with its own columns; title page canvas 3, index of questions canvases 5-6",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page={canvas}",
+     "offset": "De coelo: canvas c holds columns 2c-21 and 2c-20 (checked at cols. 19-540). Meteorologica: 2c-621 and 2c-620 (cols. 19-140). Parva naturalia: 2c-785 and 2c-784 (cols. 15-96)"
+    }
+   ],
+   "first_edition": "Lisbon 1593",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1593,
+    "years_at_centre": 7
+   }
+  },
+  {
+   "id": "conimbricenses-anima-1600",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Co4",
+   "author": {
+    "name": "Manuel de Góis SJ and the Coimbra Jesuits",
+    "dates": "1543-1597 (Góis)",
+    "dates_checked": false
+   },
+   "title": "Commentarii Collegii Conimbricensis Societatis Iesu in tres libros De anima Aristotelis Stagiritae",
+   "edition": "3rd ed. (title page)",
+   "year": 1600,
+   "place": "Cologne",
+   "printer": "Lazarus Zetzner",
+   "language": "la",
+   "region": "Catholic German lands",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "Jesuit, College of Arts, Coimbra"
+   },
+   "genre": "commentary",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). ",
+    "note": "Not counted on its own: part of the Coimbra course under clause 11."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb11217079",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079",
+     "note": "378 canvases, numbered by columns; the treatise on the separated soul follows Book III in the same numbering; no index of questions in front",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page={canvas}",
+     "offset": "canvas c holds columns 2c-21 and 2c-20 (checked at cols. 3-580)"
+    }
+   ],
+   "first_edition": "Coimbra 1598",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1598,
+    "years_at_centre": 2
+   }
+  },
+  {
+   "id": "zabarella-naturalibus-1604",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Z",
+   "role": "fallback for the empty British slot (clause 8)",
+   "author": {
+    "name": "Jacopo Zabarella",
+    "dates": "1533-1589",
+    "dates_checked": false
+   },
+   "title": "De rebus naturalibus libri XXX",
+   "edition": "10th ed. (title page)",
+   "year": 1604,
+   "place": "Treviso",
+   "printer": "Roberto Meietti",
+   "language": "la",
+   "region": "Italy",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "University of Padua"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "editions_in_region": 3,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Venice 1590, Treviso 1604, Venice 1608 = 3 in Italy. Also Cologne 1590, 1594, 1597, 1601, 1602 and Frankfurt 1607.",
+    "note": "Fills the empty British slot under clause 8. Italy's leader by count is Toledo's Physics (Venice 1586, 1589, 1594, 1600, 1606; Rome 1590), first printed in the early 1570s, which fails clause 15; Pereira (4) fills the French slot. Zabarella is next. The runner-up, Francesco Piccolomini, has 2 (67 per cent, so not a tie). Weak evidence on clause 2: the book is thirty treatises by a Padua professor on the questions 'that the interpreters of Aristotle commonly debate today' (title page), not one course in order. Clause 6: Treviso 1604 is the scanned Italian printing nearest 1600; Cologne 1601 (MDZ bsb11761565) is nearer but printed outside the region. Magirus says in his dedication (canvas 8) that he heard Zabarella and Mercenario teach at Padua and follows them, with Julius Scaliger, on the disputed questions, so this column and the Protestant German one are not independent."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "bub_gb_IjM6_4suGrAC",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC",
+     "note": "Treviso 1604, 596 images, clear; title page n6",
+     "link": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page + 40 at pp. 90-340, + 39 at pp. 381-461, + 34 at pp. 471-476, + 33 at pp. 482-492, + 31 at p. 499, + 30 at pp. 510-555. The printed numbers jump by about six near p. 464; no text is missing there"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb10944274",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10944274",
+     "note": "Treviso 1604, 748 canvases; index of books canvas 11, index of chapters canvases 12-21; use it for its machine-read text. Pages from about 237 to 364 come twice, because leaves are bound or scanned out of order",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10944274?page={canvas}",
+     "offset": "canvas = page + 186 at pp. 474-541; irregular before that"
+    }
+   ],
+   "first_edition": "Venice and Cologne 1590 (USTC 864048, 664748)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1590,
+    "years_at_centre": 10
+   }
+  },
+  {
+   "id": "piccolomini-scientia-1600",
+   "status": "candidate",
+   "snapshot": "1600",
+   "siglum": "Pi",
+   "role": "fills the topics Zabarella does not treat (departure from clause 13, Bruce, 2026-12-27)",
+   "author": {
+    "name": "Francesco Piccolomini",
+    "dates": "1523-1607",
+    "dates_checked": false
+   },
+   "title": "Librorum ad scientiam de natura attinentium partes quinque",
+   "edition": "not stated",
+   "year": 1600,
+   "place": "Venice",
+   "printer": "heirs of Francesco de Franceschi",
+   "language": "la",
+   "region": "Italy",
+   "tradition": {
+    "confession": "Catholic",
+    "institution": "University of Padua"
+   },
+   "genre": "course",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 12 and 15. Fills the topics Zabarella has no section on: a departure from clause 13, approved by Bruce 2026-12-27 for this snapshot only",
+    "window": "1585-1615",
+    "editions_in_region": 2,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Venice 1596 (USTC 848399), 1600 (USTC 848401) = 2 in Italy. Also Frankfurt 1597.",
+    "note": "Fills the nine topics among Zabarella's ten gaps that he treats: place and time, the world, the system of the world, water, the earth, meteors, minerals, plants (one chapter) and animals. Only the magnet stays blank: no chapter on it, and no mention found in the machine-read text of the five parts. He is second in Italy; clause 13 as written would have sent the gaps to the next region, that is to Pedro de Oña on the Physics (Alcalá 1592, 1598), for two topics and left eight blank. Each part has its own foliation and its own index of chapters in front. He too was a professor at Padua, so say which of the two a cell reports."
+   },
+   "scans": [
+    {
+     "repo": "MDZ",
+     "id": "bsb10149821",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821",
+     "note": "Part 1 (the ancients; Physics I-II; the common properties of bodies: infinite, place, void, time; motion), 480 canvases; index of chapters canvases 6-8, whose folio numbers for the last two books are 35 too low",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page={canvas}",
+     "offset": "foliated: canvas = 2 x folio + 35 for the front (recto), one more for the back (verso); checked at fols. 1-221"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb10149822",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822",
+     "note": "Part 2 (the world; the heavens; their movers; creation), 260 canvases; index of chapters canvases 6-9",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page={canvas}",
+     "offset": "foliated: canvas = 2 x folio + 23 for the front (recto), one more for the back (verso); checked at fols. 2-118"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb10149823",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149823",
+     "note": "Part 3 (matter; the first qualities; action; the elements; mixture), 264 canvases; index of chapters canvases 5-9",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10149823?page={canvas}",
+     "offset": "foliated: canvas = 2 x folio + 27 for the front (recto), one more for the back (verso); checked at fols. 2-117"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb10149824",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149824",
+     "note": "Part 4 (meteors; mixed bodies; rotting; things born of rot; concoction), 192 canvases; index of chapters canvases 5-7",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10149824?page={canvas}",
+     "offset": "foliated: canvas = 2 x folio + 15 for the front (recto), one more for the back (verso); checked at fols. 1-87"
+    },
+    {
+     "repo": "MDZ",
+     "id": "bsb10149825",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149825",
+     "note": "Part 5 (the seat of the soul; growth; sight; the inner senses; the mind; the motion of animals), 288 canvases; index of chapters canvases 5-9",
+     "link": "https://www.digitale-sammlungen.de/en/view/bsb10149825?page={canvas}",
+     "offset": "foliated: canvas = 2 x folio + 23 for the front (recto), one more for the back (verso); checked at fols. 2-132"
+    }
+   ],
+   "first_edition": "Venice 1596 (USTC 848399)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1596,
+    "years_at_centre": 4
+   }
+  },
+  {
+   "id": "case-lapis-1599",
+   "status": "supplementary",
+   "snapshot": "1600",
+   "siglum": "Ca",
+   "role": "supplementary for the empty British region",
+   "author": {
+    "name": "John Case",
+    "dates": "d. 1600",
+    "dates_checked": false
+   },
+   "title": "Lapis philosophicus, seu commentarius in octo libros Physicorum Aristotelis",
+   "edition": "1st ed.",
+   "year": 1599,
+   "place": "Oxford",
+   "printer": "Joseph Barnes",
+   "language": "la",
+   "region": "British Isles",
+   "tradition": {
+    "confession": "Church of England (to be checked)",
+    "institution": "University of Oxford"
+   },
+   "genre": "commentary",
+   "selection": {
+    "rule": "R1 v10, clauses 2, 3, 4, 5, 6, 7, 12, 13 and 15; approved by Bruce 2026-12-27",
+    "window": "1585-1615",
+    "editions_in_region": 1,
+    "source": "USTC, 2026-12-27 (title and author searches of 1585-1615; see docs/1600-candidates.md). Oxford 1599 (USTC 513916). The London issue of 1612 (USTC 3005200) is the Oxford sheets with a new title page: p. 75 is the same setting, line for line, in both. Also Frankfurt 1600.",
+    "note": "The only substantial British course of the window, kept as a supplementary text because one printing does not meet clause 7. It treats the general topics only."
+   },
+   "scans": [
+    {
+     "repo": "IA",
+     "id": "b30320690",
+     "url": "https://archive.org/details/b30320690",
+     "note": "Oxford 1599, Wellcome copy, in colour",
+     "link": "https://archive.org/details/b30320690/page/n{leaf}/mode/1up"
+    },
+    {
+     "repo": "IA",
+     "id": "bim_early-english-books-1475-1640_lapis-philosophicus-seu-_case-john_1599",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_lapis-philosophicus-seu-_case-john_1599",
+     "note": "Oxford 1599, microfilm",
+     "link": "https://archive.org/details/bim_early-english-books-1475-1640_lapis-philosophicus-seu-_case-john_1599/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page + 39 at p. 75; other pages differ by up to ten, because some images are repeated"
+    }
+   ],
+   "first_edition": "Oxford 1599 (USTC 513916)",
+   "age": {
+    "rule": "R1 v10 clause 15",
+    "first_printed": 1599,
+    "years_at_centre": 1
    }
   }
  ]

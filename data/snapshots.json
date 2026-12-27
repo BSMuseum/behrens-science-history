@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-25 (1650 British text changed to White)",
+ "updated": "2026-12-27 (1600 set up)",
  "grid": [
   "1250",
   "1300",
@@ -2137,6 +2137,481 @@
     "Protestant German lands": "God, angels and demons: neither Magirus, Bartholin nor Keckermann has a section on the subject (1625-god-providence).",
     "France": "Plants: Dupleix has no section (1625-plants).",
     "Catholic German lands": "Plants: the Coimbra course has no section (1625-plants)."
+   }
+  },
+  {
+   "id": "1600",
+   "window": "1585-1615",
+   "status": "texts chosen under R1 v10 and topic list approved (Bruce, 2026-12-27): Pereira with Bodin, Magirus, the Coimbra commentaries, and Zabarella with Piccolomini in place of a British text; no topic written yet",
+   "texts": {
+    "France": [
+     "pererius-principiis-1588",
+     "bodin-theatrum-1596"
+    ],
+    "Protestant German lands": "magirus-physica-1600",
+    "Catholic German lands": [
+     "conimbricenses-physica-1600",
+     "conimbricenses-coelo-1600",
+     "conimbricenses-generatione-1600",
+     "conimbricenses-anima-1600"
+    ],
+    "British Isles": null,
+    "Italy (fallback, clause 8)": [
+     "zabarella-naturalibus-1604",
+     "piccolomini-scientia-1600"
+    ]
+   },
+   "empty_regions": {
+    "British Isles": "no natural philosophy course found printed there twice in 1585-1615 (R1 clause 7). John Case, Lapis philosophicus (Oxford 1599), has one printing; its London issue of 1612 is the same sheets."
+   },
+   "supplementary": [
+    "case-lapis-1599"
+   ],
+   "texts_note": "Counts are lower bounds from the USTC (docs/1600-candidates.md). France: Pereira 4, for general physics; Bodin 2 for the rest, a tie with Champaignac decided on the scan. Protestant German lands: Magirus 12, no tie. Catholic German lands: Coimbra 5, a tie with Zabarella 5 decided on use. Britain is empty, as c. 1575, and Zabarella (Italy, 3) fills the slot under clause 8. Piccolomini (Italy, 2) fills nine of the ten topics Zabarella has no section on: a departure from clause 13, approved by Bruce on 2026-12-27 for this snapshot only and not a change to the rule.",
+   "region_reading": "Geneva and Strasbourg count with the Protestant German lands (clause 1, Switzerland), as c. 1625 and c. 1650; Douai counts with the Low Countries.",
+   "level_reading": "Magirus wrote for the University of Marburg and the Coimbra commentaries are a Jesuit college course. Pereira wrote from his teaching at the Collegio Romano. Zabarella's thirty treatises are by a Padua professor, not one course in order; Piccolomini, also a Padua professor, covers the whole of natural philosophy in five parts. Bodin was a jurist; his book is a dialogue between pupil and master, and its use in teaching is not known.",
+   "topic_source": "Approved by Bruce 2026-12-27. R1 clause 14(b): the 26 topics of 1625, which hold all 17 of 1575, under the same ids. No topic is added. Magic, a topic c. 1650 and c. 1675, has no section in any of the texts, as c. 1625. The texts give much room to what natural philosophy is, how certain it is and in what order it is learned (Pereira I-III, pp. 1-184; Zabarella's first treatise, pp. 1-66; the Coimbra prologue); that belongs to the project's Phase 2 on method and is left out here. Places are read from the texts' own lists of contents: Pereira's index of chapters, Bodin's list of contents, Magirus's index of chapters (on the images), the Coimbra indexes of questions to the Physics and De coelo, Zabarella's index of books, and Piccolomini's indexes of chapters, the others in machine-read text. The Coimbra places in De generatione, De anima and the Parva naturalia are those read for c. 1625; the columns of the Physics and De coelo agree with the 1600 indexes, and those of the Meteorologica are recounted. Each entry confirms its places on the images.",
+   "topics": [
+    {
+     "id": "god-providence",
+     "title": "God, angels and demons",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin I (one principle, God), pp. 1-35; IV (angels and demons), from p. 511; V (the angels that move the heavens and guard things), pp. 583, 632. Pereira V ch. 5-9 (creation)",
+      "Protestant German lands": "No chapter; Scribonius and Havenreuter, next in the count, to be checked",
+      "Catholic German lands": "Physics VIII c. 2 q. 5, c. 5, c. 6 q. 1 and c. 10, cols. 388-393, 439-446, 453-458, 511-524",
+      "Italy (fallback, clause 8)": "De inventione aeterni motoris (the eternal mover), pp. 128-136"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "matter-form",
+     "title": "Matter and form",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Pereira IV-VI (the ancients on the principles; matter and privation; form), pp. 185-401",
+      "Protestant German lands": "I.2, pp. 3-8",
+      "Catholic German lands": "Physics I c. 4-9, cols. 131-244",
+      "Italy (fallback, clause 8)": "De prima rerum materia I-II, pp. 67-116; De constitutione individui, pp. 191-200"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "causes",
+     "title": "Causes, nature, chance and fate (with monsters)",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Pereira VII-IX (nature; causes; fortune, chance, monsters and contingency), pp. 402-545",
+      "Protestant German lands": "I.1, pp. 1-3; I.3, pp. 8-12",
+      "Catholic German lands": "Physics II, cols. 257-438",
+      "Italy (fallback, clause 8)": "De natura, pp. 117-127; nothing on fortune or fate"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "place-void-time",
+     "title": "The infinite, place, void and time",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Pereira X-XII (quantity and the infinite; place and the void; time and eternity), pp. 546-682",
+      "Protestant German lands": "I.7-10, pp. 24-37",
+      "Catholic German lands": "Physics III c. 8; IV, cols. 29-142; VI c. 2, cols. 221-240; VIII c. 10 q. 1-2, cols. 511-520",
+      "Italy (fallback, clause 8)": "Piccolomini 1, the common properties of bodies, ch. 2-26 (the infinite, place, the void, time, the year, eternity), fols. 176-193"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "motion",
+     "title": "Motion",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Pereira XIII-XIV (the nature of motion; its kinds, with projectiles in XIV ch. 4-5), pp. 683-757",
+      "Protestant German lands": "I.4-6, pp. 12-24",
+      "Catholic German lands": "Physics III c. 2; V c. 2-6; VI c. 6; VII c. 1, 2 and 5; VIII c. 4 and 8",
+      "Italy (fallback, clause 8)": "De motu gravium et levium I-II, pp. 157-190; De reactione, pp. 217-230"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "world",
+     "title": "The world as a whole (one or many; created or eternal)",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Pereira XV (whether motion and the world are eternal), from p. 758; Bodin I (the making and the end of the world), pp. 17-53",
+      "Protestant German lands": "II.1, pp. 38-43",
+      "Catholic German lands": "De coelo I c. 1, 8, 9 and 12; II c. 1 and 4; Physics VIII c. 2 (eternity), cols. 365-405",
+      "Italy (fallback, clause 8)": "Piccolomini 2, De mundo ch. 1-45 (one world, its eternity, soul, shape, order and providence), fols. 1-41; De creatione I-II, fols. 103-118"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "heavens",
+     "title": "The heavens and the fixed stars (with the waters above the heavens)",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin V, pp. 549-587; Pereira V (the matter of the heavens) and VII ch. 6-10 (whether their motion is natural)",
+      "Protestant German lands": "II.2-5, pp. 43-66",
+      "Catholic German lands": "De coelo I c. 2-3; II c. 1, 3-5, 7-10 and 12",
+      "Italy (fallback, clause 8)": "De natura coeli, pp. 137-147"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "system",
+     "title": "The sun, moon and planets, and the system of the world",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin V, pp. 557-611 (motions, sizes and distances; eclipses)",
+      "Protestant German lands": "II.6-7, pp. 66-70; III.5 (the earth), pp. 85-89",
+      "Catholic German lands": "De coelo II c. 5-8, 10, 12 and 14, cols. 253-420",
+      "Italy (fallback, clause 8)": "Piccolomini 2, De coelo ch. 25-27 (how many spheres, and their order), fols. 61-63; ch. 35-36 (their two motions; the motion of the stars), fols. 69-70; De motoribus ch. 19-20 (what moves the planets), fols. 90-91"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "astrology",
+     "title": "The influence of the stars and astrology",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin V, pp. 612-623 (the power of the moon and the planets on bodies below)",
+      "Protestant German lands": "II.4, pp. 57-63; II.6, pp. 66-69",
+      "Catholic German lands": "De coelo II c. 3, cols. 203-250",
+      "Italy (fallback, clause 8)": "De calore coelesti (how the heavens heat), pp. 285-297; nothing on astrology"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin IV, pp. 450-456 (sight, light, rays and colours)",
+      "Protestant German lands": "VI.7, pp. 295-300",
+      "Catholic German lands": "De coelo II c. 7, cols. 313-344; De anima II c. 7",
+      "Italy (fallback, clause 8)": "De visu I-II, pp. 440-474"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "elements",
+     "title": "The elements and the first qualities",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin I, pp. 118-126; II, pp. 142-145",
+      "Protestant German lands": "III.1-7, pp. 70-96",
+      "Catholic German lands": "De generatione II c. 3-4, pp. 376-434; De coelo III-IV, cols. 459-540",
+      "Italy (fallback, clause 8)": "De qualitatibus elementaribus I-II, pp. 246-276"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "generation",
+     "title": "Generation, corruption, mixture and temperament",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin I, pp. 118-134 (how the elements mix; the order of things generated); Pereira VIII ch. 16-18 (generation from seed and from rot)",
+      "Protestant German lands": "III.9-12, pp. 99-120",
+      "Catholic German lands": "De generatione I c. 4, 5, 9 and 10; II c. 7, 8, 10 and 11",
+      "Italy (fallback, clause 8)": "De communi rerum generatione et interitu, pp. 201-216; De mistione, pp. 231-245; De misti generatione et interitu I-III, pp. 298-350"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "fire",
+     "title": "Fire, heat and cold",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 146-154 (fire, flame, coal, smoke)",
+      "Protestant German lands": "III.2, pp. 77-80",
+      "Catholic German lands": "De generatione I c. 9 q. 1, pp. 315-324; De coelo II c. 7 q. 5-6, cols. 328-344; Meteorologica tract. XII, cols. 133-138",
+      "Italy (fallback, clause 8)": "De motu ignis in orbem, pp. 148-156; De calore coelesti, pp. 285-297"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "air",
+     "title": "Air",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 155-181 (air, winds, spirits of the air, earthquakes, storms)",
+      "Protestant German lands": "III.3, pp. 80-83",
+      "Catholic German lands": "Meteorologica tract. I c. 1-2, cols. 1-12; De coelo IV and Problems, cols. 525-540; De respiratione",
+      "Italy (fallback, clause 8)": "De regionibus aeris, pp. 277-284"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "water",
+     "title": "Water, the sea and springs",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 182-201 (islands, rivers, springs, the seas)",
+      "Protestant German lands": "III.4, pp. 83-85; IV.7-8, pp. 151-160",
+      "Catholic German lands": "Meteorologica tract. VIII-X, cols. 77-122",
+      "Italy (fallback, clause 8)": "Piccolomini 4, Meteors ch. 16-20 (rivers; the sea and its tides), fols. 11-15; 3, De elementis I ch. 20 (why water does not cover the whole earth), fol. 78"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "earth",
+     "title": "The earth and earthquakes",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 155-201, 223-226 (earthquakes with the winds; the earth)",
+      "Protestant German lands": "III.5, pp. 85-89; IV.10, pp. 164-168",
+      "Catholic German lands": "De coelo II c. 14 (the earth's size, place and rest), cols. 399-420; Meteorologica tract. XI, cols. 123-132",
+      "Italy (fallback, clause 8)": "Piccolomini 4, Meteors ch. 17 (how the parts of the earth change places), fols. 12-13; ch. 25-26 (earthquakes), fols. 19-21; 3, De elementis I ch. 20, fol. 78"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors (with comets and the Milky Way)",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 155-181 (winds), 202-222 (clouds, thunder, rain; rainbow, comets)",
+      "Protestant German lands": "IV.1-6, pp. 121-151; IV.9, pp. 160-164",
+      "Catholic German lands": "Meteorologica tract. I-VII, cols. 1-76",
+      "Italy (fallback, clause 8)": "Piccolomini 4, Meteors ch. 1-15 (with comets, ch. 8, and the Milky Way, ch. 9), fols. 1-11; ch. 21-24 (winds), fols. 15-19; ch. 27-29 (thunder, rainbow), fols. 21-25. Zabarella, De regionibus aeris (the cold of the middle air), pp. 277-284"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "minerals",
+     "title": "Minerals, metals and stones",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 223-270 (gems, stones, minerals, metals; coral); Pereira VIII ch. 19-21 (whether alchemy can make gold)",
+      "Protestant German lands": "V.1-3, pp. 169-184",
+      "Catholic German lands": "Meteorologica tract. XIII, cols. 139-144; Physics II c. 1 q. 6-7 (alchemy), cols. 274-280",
+      "Italy (fallback, clause 8)": "Piccolomini 4, Meteors ch. 30-31 (metals and things dug up), fols. 25-27"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magnet",
+     "title": "Occult qualities and the magnet",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin II, pp. 243-249 (the magnet, among the stones)",
+      "Protestant German lands": "III.8, pp. 96-99; V.2, pp. 179-180",
+      "Catholic German lands": "Physics VII c. 2 q. 1 (the magnet, fascination, the remora), cols. 309-324",
+      "Italy (fallback, clause 8)": "No section in Zabarella or Piccolomini"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "soul",
+     "title": "Life, the soul in general and the vegetative powers",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin IV, pp. 430-447, 482-510 (what the soul is; its kinds; its seat)",
+      "Protestant German lands": "VI.1-5, pp. 257-287",
+      "Catholic German lands": "De anima II c. 1-4, cols. 57-174; Parva naturalia",
+      "Italy (fallback, clause 8)": "De facultatibus animae, pp. 351-372; De partitione animae, pp. 373-391; De accretione et nutritione, pp. 392-425"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "plants",
+     "title": "Plants",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin III, pp. 271-298",
+      "Protestant German lands": "V.4-6, pp. 185-203; V.16 (zoophytes), pp. 256-257",
+      "Catholic German lands": "No section",
+      "Italy (fallback, clause 8)": "Piccolomini 4, De ortis ex putri ch. 9 (whether plants can arise from rot), fol. 58; one chapter only"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "animals",
+     "title": "Animals",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin III, pp. 297-409",
+      "Protestant German lands": "V.14, pp. 239-248; VI.17, pp. 345-352",
+      "Catholic German lands": "Physics II c. 9; De anima III c. 13; Parva naturalia",
+      "Italy (fallback, clause 8)": "Piccolomini 4, De ortis ex putri (animals born of rot), fols. 53-60; 5, De sensibus internis ch. 17-19 (which animals have memory and the other inner senses), fols. 56-57; De motu animalium ch. 1-32, fols. 109-132"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "body",
+     "title": "The human body (humours, spirits, parts, breathing, life and death)",
+     "source": "carried forward from 1625; not a topic of its own c. 1575 (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin III, pp. 383-429 (breeding; long and short lives; the fabric of the body)",
+      "Protestant German lands": "V.7-13, pp. 203-239; V.15, pp. 248-256",
+      "Catholic German lands": "Parva naturalia (breathing; youth and age; life and death), cols. 55-95",
+      "Italy (fallback, clause 8)": "De partitione animae ch. 7-9 (Galen against Aristotle on the chief member), pp. 378-384"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "senses",
+     "title": "The outer senses and sensible qualities",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin IV, pp. 448-465",
+      "Protestant German lands": "VI.6-11, pp. 287-318",
+      "Catholic German lands": "De anima II c. 5-11; III c. 1",
+      "Italy (fallback, clause 8)": "De sensu agente, pp. 426-439; De visu, pp. 440-474"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "inner-senses",
+     "title": "The inner senses, memory, sleep and dreams",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin IV, pp. 466-469 (common sense, fancy, memory, appetite)",
+      "Protestant German lands": "VI.12-15, pp. 318-340",
+      "Catholic German lands": "De anima III c. 3; Parva naturalia (memory; sleep; dreams), cols. 1-54",
+      "Italy (fallback, clause 8)": "De facultatibus animae ch. 12 (the powers of the sentient soul), p. 369; nothing on sleep or dreams"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "rational-soul",
+     "title": "The rational soul, appetite and will",
+     "source": "carried forward from 1575 and 1625, under the 1625 id (R1 clause 14b)",
+     "sections": {
+      "France": "Bodin IV, pp. 466-542 (will; intellect; ecstasy; the soul after death); Pereira VI ch. 18-24 (the soul's immortality)",
+      "Protestant German lands": "VI.16, pp. 340-345; VI.18-20, pp. 352-368",
+      "Catholic German lands": "De anima II c. 1; III c. 5, 8 and 13; the treatise on the separated soul, from about col. 560",
+      "Italy (fallback, clause 8)": "De mente humana, pp. 475-507; De speciebus intelligibilibus, pp. 508-522; De mente agente, pp. 523-540; De ordine intelligendi, from p. 541"
+     },
+     "status": "planned"
+    }
+   ],
+   "topic_texts": {
+    "god-providence": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "heavens": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "system": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "astrology": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "light": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "elements": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "generation": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "fire": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "air": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "water": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "earth": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "meteors": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "minerals": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "magnet": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "soul": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "plants": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "animals": {
+     "France": "bodin-theatrum-1596",
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only. Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "body": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "senses": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "inner-senses": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "rational-soul": {
+     "France": "bodin-theatrum-1596",
+     "note": "R1 clauses 5 and 13: Pereira treats general physics only."
+    },
+    "place-void-time": {
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    },
+    "world": {
+     "Italy (fallback, clause 8)": "piccolomini-scientia-1600",
+     "note": "Zabarella has no section. Piccolomini fills the cell, a departure from clause 13 that Bruce approved on 2026-12-27 for this snapshot only."
+    }
+   },
+   "sigla": {
+    "Pe": "pererius-principiis-1588",
+    "Bo": "bodin-theatrum-1596",
+    "M": "magirus-physica-1600",
+    "Co": "conimbricenses-physica-1600",
+    "Co2": "conimbricenses-coelo-1600",
+    "Co3": "conimbricenses-generatione-1600",
+    "Co4": "conimbricenses-anima-1600",
+    "Z": "zabarella-naturalibus-1604",
+    "Pi": "piccolomini-scientia-1600",
+    "Ca": "case-lapis-1599"
+   },
+   "expected_blanks": {
+    "Protestant German lands": "God, angels and demons: Magirus has no chapter.",
+    "Catholic German lands": "Plants: the Coimbra course has no section.",
+    "Italy (fallback, clause 8)": "The magnet: neither Zabarella nor Piccolomini has a section. On plants Piccolomini has one chapter."
+   },
+   "boundary_notes": {
+    "two-french-texts": "Pereira is the French text for matter and form, causes, place and time, motion and the world; Bodin for the rest. Where both treat a topic, the one named in topic_texts fills the cell and the other may be cited beside it.",
+    "bodin-against-aristotle": "Bodin writes against Aristotle on many points. Give his position in the master's (Mystagogus's) answers, not in the pupil's questions.",
+    "overlap-1625": "Magirus and the Coimbra commentaries are also the c. 1625 texts, and De generatione is the same Mainz printing in both. Say in the entry where the two snapshots rest on the same wording. Magirus is read here in the precepts of 1600, without the commentary added from 1601.",
+    "zabarella-and-magirus": "Magirus heard Zabarella at Padua and says he follows him. Where the two agree, that is one voice, not two; say so.",
+    "commentary-form": "The Coimbra course prints Aristotle's text with explanation, then questions divided into articles. Its own positions are in the questions; an entry cites those, not the paraphrase of Aristotle.",
+    "coimbra-volumes": "As c. 1625: enter the Coimbra course in every claims file as conimbricenses-physica-1600, siglum Co, and name the companion volume in work.",
+    "case-supplementary": "Case (Ca) may be cited as a supplementary British text on the general topics. He fills no slot.",
+    "zabarella-and-piccolomini": "Two Padua professors share the last column. Zabarella fills every topic he has a section on; Piccolomini fills the nine named in topic_texts and no others. Name the author in every cell."
    }
   },
   {
