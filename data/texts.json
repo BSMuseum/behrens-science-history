@@ -3820,7 +3820,7 @@
    "first_edition": "Wittenberg 1639 (USTC 2075129)"
   },
   {
-   "id": "philippus-physica-communi-1654",
+   "id": "philippus-physica-1654",
    "status": "read",
    "snapshot": "1650",
    "siglum": "P",
@@ -3829,8 +3829,8 @@
     "dates": "1603-1671",
     "dates_checked": false
    },
-   "title": "Summa philosophica ex mira principis philosophorum Aristotelis et doctoris angelici D. Thomae doctrina, prima secundae, sive Physica in communi",
-   "edition": "first Cologne printing",
+   "title": "Summa philosophica ex mira principis philosophorum Aristotelis et doctoris angelici D. Thomae doctrina: prima secundae, sive Physica in communi (vol. 1); secunda secundae, sive Physica in particulari (vol. 2)",
+   "edition": "first Cologne printing; vol. 1, 1654, vol. 2, 1655",
    "year": 1654,
    "place": "Cologne",
    "printer": "Wilhelm Friessem",
@@ -3846,56 +3846,35 @@
     "window": "1635-1665",
     "editions_in_region": 2,
     "source": "USTC, 2026-12-25 (title census of 1635-1665 and author searches; see docs/1650-candidates.md). Cologne 1654-1655 and 1665 = 2.",
-    "note": "The 1665 Logic is 376 pages and the 1654 Physics begins at p. 377, so the 1665 volume reprints a Logic of the first set page for page (an inference; no copy of a 1654 Logic was found). A tie with John of St Thomas, Cursus philosophicus thomisticus (Cologne 1638, 1653-1654), 2. Proposed for coverage: his course treats the world and the heavens, and John's printed physics leaves them out. Mailhat (Cologne 1660, 1664) fails clause 12, his first printing found being Toulouse 1652; the Coimbra Cursus has one printing (1639)."
+    "note": "Two volumes of one physics, entered as two texts until 2026-12-27 (philippus-physica-communi-1654 and philippus-physica-particulari-1655) and made one so that a claim from either volume can rest on a claim from the other. In the claims files and on the site the siglum P means vol. 1 and P2 vol. 2; citations carry vol. The 1665 Logic is 376 pages and the 1654 Physics begins at p. 377, so the 1665 volume reprints a Logic of the first set page for page (an inference; no copy of a 1654 Logic was found). A tie with John of St Thomas, Cursus philosophicus thomisticus (Cologne 1638, 1653-1654), 2. Proposed for coverage: his course treats the world and the heavens, and John's printed physics leaves them out. Mailhat (Cologne 1660, 1664) fails clause 12, his first printing found being Toulouse 1652; the Coimbra Cursus has one printing (1639)."
    },
    "scans": [
     {
+     "vol": "1",
      "repo": "MDZ",
      "id": "bsb10046589",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10046589",
      "note": "436 canvases, with machine-read text",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb10046589?page={canvas}",
      "offset": "canvas = page - 370 at pp. 394-797. Index of questions at canvases 428-433."
-    }
-   ],
-   "first_edition": "Lyon 1648 (BnF)"
-  },
-  {
-   "id": "philippus-physica-particulari-1655",
-   "status": "read",
-   "snapshot": "1650",
-   "siglum": "P2",
-   "author": {
-    "name": "Philip of the Holy Trinity (Esprit Julien)",
-    "dates": "1603-1671",
-    "dates_checked": false
-   },
-   "title": "Summa philosophica, secunda secundae, sive Physica in particulari",
-   "edition": "first Cologne printing",
-   "year": 1655,
-   "place": "Cologne",
-   "printer": "Wilhelm Friessem",
-   "language": "la",
-   "region": "Catholic German lands",
-   "tradition": {
-    "confession": "Catholic (Discalced Carmelite)",
-    "institution": "provincial of the Discalced Carmelites in France; Thomist course"
-   },
-   "genre": "course",
-   "selection": {
-    "rule": "R1 v9, clauses 2, 3, 4, 5, 6 and 12; proposed 2026-12-25",
-    "window": "1635-1665",
-    "source": "USTC, 2026-12-25 (title census of 1635-1665 and author searches; see docs/1650-candidates.md)",
-    "note": "The second physics volume of the same course."
-   },
-   "scans": [
+    },
     {
+     "vol": "2",
      "repo": "MDZ",
      "id": "bsb10046590",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10046590",
      "note": "680 canvases, with machine-read text",
      "link": "https://www.digitale-sammlungen.de/en/view/bsb10046590?page={canvas}",
      "offset": "canvas = page + 2 at pp. 16-48; + 4 from the second pp. 47-48 to p. 62; + 2 at pp. 65-252; = page at pp. 255-333; - 2 at p. 336; = page at pp. 337-572; - 2 at pp. 575-660. The numbering skips pp. 63-64, 253-254 and 573-574; p. 281 is misprinted 280. Pages 334-335 are missing; the entry on meteors read the passage in the Lyon printing of 1669 (Internet Archive bub_gb_VivYFoa5uZsC, p. 439, /page/n468). Index of questions at canvases 671-678."
+    },
+    {
+     "vol": "2",
+     "repo": "IA",
+     "id": "bub_gb_VivYFoa5uZsC",
+     "url": "https://archive.org/details/bub_gb_VivYFoa5uZsC",
+     "note": "Lyon printing of 1669; used only for the passage on pp. 334-335 of the Cologne volume, which the Munich scan lacks",
+     "link": "https://archive.org/details/bub_gb_VivYFoa5uZsC/page/n{leaf}/mode/1up",
+     "offset": "/page/n = page + 29 at p. 439"
     }
    ],
    "first_edition": "Lyon 1648 (BnF)"
@@ -4078,7 +4057,7 @@
    "selection": {
     "rule": "R1 v9, clauses 5 and 11: the third part of the course already chosen; proposed 2026-12-25",
     "window": "1635-1665",
-    "note": "The metaphysics volume of the same course as philippus-physica-communi-1654 and philippus-physica-particulari-1655."
+    "note": "The metaphysics volume of the same course as philippus-physica-1654."
    },
    "scans": [
     {
