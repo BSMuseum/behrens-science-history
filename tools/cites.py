@@ -304,3 +304,66 @@ def SB(page, rf="unknown", section=None):
 WIDDOWES = [(1, 48, 11)]
 def SW(page, rf="unknown", section=None):
     return _cite(page, f"{IA}b30337483/page/n{_ranged('SW', _first(page), WIDDOWES)}/mode/1up", rf, section)
+
+# c. 1650 texts, gathered from the links of all 27 entries (merge pass of 2026-12-27). Every 1650 link in claims/ fits
+# these ranges, apart from Marandé's table (canvas 528), the second p. 48 of Philip's particular physics (canvas 52), White's
+# p. 199, printed 201 (n216), and a page of Philip read in the Lyon printing of 1669. Pages missing from a scan are left out, so the helper raises there.
+
+# Marandé, Abrégé curieux et familier, Lyon 1659 (MDZ bsb10046406). Missing: pp. 306-307, 310-311, 358-359, 414-415,
+# 428-431, 454-455. Many page numbers are misprinted.
+MARANDE = [(122, 229, -2), (230, 285, 0), (288, 305, -2), (308, 309, -4), (312, 357, -6), (360, 413, -8), (416, 427, -10),
+           (432, 453, -14), (456, 519, -16)]
+def MA(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10046406?page={_ranged('MA', _first(page), MARANDE)}", rf, section)
+
+# Sperling, Synopsis physica, Wittenberg 1649 (MDZ bsb10132032): canvas = page + 16.
+SPERLING_SYN = [(9, 274, 16)]
+def SY(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10132032?page={_ranged('SY', _first(page), SPERLING_SYN)}", rf, section)
+
+# Sperling, Institutiones physicae, Wittenberg 1649 (MDZ bsb10132030). The numbering jumps; pages 1119-1120 come twice,
+# and the second pair is meant from p. 1120 on.
+SPERLING_INST = [(28, 336, 24), (353, 495, 8), (497, 961, 10), (964, 980, 8), (1003, 1003, 6), (1076, 1119, 24), (1120, 1331, 26)]
+def SI(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10132030?page={_ranged('SI', _first(page), SPERLING_INST)}", rf, section)
+
+# Philip of the Holy Trinity, Summa philosophica, Cologne 1654-1655: Physics in common (MDZ bsb10046589), Physics in
+# particular (bsb10046590) and Metaphysics (bsb10046591). In the second, pp. 47-48 come twice (write the second as "48 bis"),
+# pp. 63-64, 253-254 and 573-574 are skipped in the numbering, and pp. 334-335 are missing.
+PHILIP_COMMUNI, PHILIP_METAPHYSICA = [(394, 797, -370)], [(398, 471, 0)]
+PHILIP_PARTICULARI = [(16, 48, 2), (49, 62, 4), (65, 252, 2), (255, 333, 0), (336, 336, -2), (337, 572, 0), (575, 660, -2)]
+def PC(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10046589?page={_ranged('PC', _first(page), PHILIP_COMMUNI)}", rf, section)
+def PP(page, rf="unknown", section=None):
+    n = _first(str(page).split()[0]) + 4 if "bis" in str(page) else _ranged("PP", _first(page), PHILIP_PARTICULARI)
+    return _cite(page, f"{MDZ}bsb10046590?page={n}", rf, section)
+def PM(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb10046591?page={_ranged('PM', _first(page), PHILIP_METAPHYSICA)}", rf, section)
+
+# Scharf, Pneumatica, 2nd ed., Wittenberg 1644 (MDZ bsb11273729): canvas = page + 20.
+SCHARF_PNEUMATICA = [(3, 204, 20)]
+def SF(page, rf="unknown", section=None):
+    return _cite(page, f"{MDZ}bsb11273729?page={_ranged('SF', _first(page), SCHARF_PNEUMATICA)}", rf, section)
+
+# White, Institutiones peripateticae, London 1647 (IA). Pages after 174 are misnumbered, so the later leaves are listed
+# one by one. The appendix has its own page numbers: use WAP.
+WHITE = [(10, 175, 17), (178, 179, 17), (180, 181, 13), (182, 183, 17), (184, 185, 13), (186, 187, 17), (188, 189, 13),
+         (190, 191, 17), (192, 193, 13), (194, 195, 17), (196, 197, 13), (198, 198, 17), (200, 201, 13), (202, 215, 15)]
+WHITE_APPENDIX = [(1, 55, 237)]
+_WHITE_IA = f"{IA}bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647"
+def WH(page, rf="unknown", section=None):
+    return _cite(page, f"{_WHITE_IA}/page/n{_ranged('WH', _first(page), WHITE)}/mode/1up", rf, section)
+def WAP(page, rf="unknown", section=None):
+    return _work(_cite(page, f"{_WHITE_IA}/page/n{_ranged('WAP', _first(page), WHITE_APPENDIX)}/mode/1up", rf, section),
+                 "Appendix theologica de origine mundi")
+
+# Sennert, Epitome naturalis scientiae, Oxford 1653 (IA). Pages 207-208 are skipped in the numbering; the leaves between
+# pp. 168 and 329 were not read for these entries.
+SENNERT = [(1, 8, 11), (28, 167, 11), (187, 187, 13), (330, 396, 13)]
+def SN(page, rf="unknown", section=None):
+    return _cite(page, f"{IA}bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1653/page/n{_ranged('SN', _first(page), SENNERT)}/mode/1up", rf, section)
+
+# Scheibler, Philosophia compendiosa, 7th ed., Oxford 1647 (IA): /page/n = page + 1.
+SCHEIBLER_1647 = [(37, 52, 1)]
+def SCO(page, rf="unknown", section=None):
+    return _cite(page, f"{IA}bim_early-english-books-1641-1700_philosophia-compendiosa-_scheibler-christoph_1647/page/n{_ranged('SCO', _first(page), SCHEIBLER_1647)}/mode/1up", rf, section)

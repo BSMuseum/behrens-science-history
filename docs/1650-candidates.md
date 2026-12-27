@@ -18,7 +18,7 @@ An edition is a year and place of printing. Every count is a lower bound.
 | France | **Marandé**, *Abrégé curieux et familier de toute la philosophie*: Paris 1642, 1645, 1648, 1656, 1658; Lyon 1648, 1649, 1659; Rouen 1649, 1653, 1659; Toulouse 1649 = 12 | Ceriziers, *Le philosophe françois*, 8; Raconis about 5; Du Moulin 4; Dupleix 3; Gautruche fails clause 12 |
 | Protestant German lands | **Sperling**, *Synopsis physica*: Wittenberg 1640, 1645, 1649, 1652, 1656, 1658, 1661, 1664; Stockholm 1651 = 9 | his *Institutiones physicae* 6; Stier 6; Dupleix (Geneva) 4; Scharf 4; Jacchaeus about 4 |
 | Catholic German lands | **Philip of the Holy Trinity**, *Summa philosophica*: Cologne 1654-1655, 1665 = 2 | John of St Thomas (Cologne 1638, 1653-1654) 2; Lalemandet (Munich 1644-1645) 1; Coimbra (Cologne 1639) 1; Mailhat 2, but fails clause 12 |
-| British Isles | **Sennert**, *Epitome*: Oxford 1653, 1664; London 1659-1661 in English = 3 | Scheibler (Oxford 1639, 1647, 1657) 3; Eustachius (Cambridge 1640, 1648, 1649) 3 or 2; Burgersdijk (Oxford 1637, 1641, 1654) 3; Magirus (Cambridge 1642) 1 |
+| British Isles | **Sennert**, *Epitome*: Oxford 1653, 1664; London 1659-1661 in English = 3 | Scheibler (Oxford 1639, 1647, 1657) 3; Eustachius (Cambridge 1640, 1648-1649) 2, the printings of 1648 and 1649 being one setting; Burgersdijk (Oxford 1637, 1641, 1654) 3; Magirus (Cambridge 1642) 1 |
 
 ## The British text changed (2026-12-25)
 
@@ -29,7 +29,7 @@ R1 clause 15 requires a course first printed in 1625-1650. Sennert (1618), Schei
 ## Points the counts needed
 
 - **Marandé's edition.** Paris 1642 is one year nearer the centre than Lyon 1659, but its scan is on Gallica (bpt6k9625861t), which sessions cannot read. Lyon 1659 is at Munich with machine-read text. The preface says the book was enlarged after its first printing. If Bruce downloads the 1642 volume, clause 6 prefers it.
-- **What Marandé is.** A French handbook in five parts (logic, morals, physics, metaphysics, theology) that explains terms in short headed articles. The physics is pp. 186-462. He has no section on plants, magic, the magnet or God and angels, so expect blanks.
+- **What Marandé is.** A French handbook in five parts (logic, morals, physics, metaphysics, theology) that explains terms in short headed articles. The physics is pp. 186-462. He has no section on plants, magic or the magnet, so expect blanks. God and the angels are in Part V, the theology (pp. 505-519), which the first pass missed.
 - **Sperling's two books.** A rough comparison of twelve passages of the *Synopsis* with the *Institutiones* found 16-63% of the words in order, below clause 3's two-thirds, so they count apart. Added together they would lead by more.
 - **Sperling again in 1675.** The c. 1675 column is the 1664 printing of the *Institutiones*. The two snapshots will agree closely there, because the same course was still being reprinted.
 - **Stier.** His 1662 title says ninth edition and only six printings in the window were found. Nine would make a tie, which Sperling should still win, as professor of physics at Wittenberg teaching from his own book.
