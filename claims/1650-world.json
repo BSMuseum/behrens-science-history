@@ -21,7 +21,7 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "by": "Claude Opus 5.6"
   },
   "coverage": "Four regional texts on the world as a whole. Marandé, Abrégé (Lyon 1659), Part III, article Du Monde, pp. 236-243, with p. 246 on the end for which the heaven was made. Sperling, Synopsis physica (Wittenberg 1649), the closing summary De Mundo, pp. 272-274, with three pages of I.6 (pp. 42, 44, 45) and I.1 on whether nature is growing old (pp. 27-29). Philip of the Holy Trinity, Physics in particular (Cologne 1655) q. II, pp. 16-28, with q. V art. 7, pp. 83-84, on whether the heavens will stop. White, Institutiones peripateticae (London 1647) III.1 and III.18, pp. 78-80 and 120-122, V.8, pp. 178-185 (misnumbered), and paragraphs of II.2, V.14, V.17 and V.18; and his appendix on the beginning of the world, chs. I-II, V, VII, VIII, the end of XIII and XVIII §5-9, from the images, with the rest of chs. III-XVIII in the English translation of 1656 only. Sennert, Epitome (Oxford 1653) II.1, pp. 125-139; supplementary since 2026-12-25. Supplementary: Philip, Physics in common (Cologne 1654) q. XXIX arts. 1-5, pp. 780-795, and Sperling, Institutiones physicae (Wittenberg 1649), the closing summary, pp. 1325-1331. Read from the images except Philip, common, pp. 788, 789, 792, 793 and 795 (machine-read text). Of Philip's q. XXIX art. 6, on the first mover, only p. 797 was used; it is coded in 1650-god-providence. The matter of the heavens, whether they change, their figure, the place and rest of the earth and the arrangement of sun and planets are left to the heavens and the system of the world. Sennert's Auctarium was not looked at.",
@@ -1734,6 +1734,12 @@
      "kind": "premise",
      "detail": "two eternals cannot be unequal",
      "basis": "page"
+    },
+    {
+     "claim": "1650-system-145",
+     "kind": "premise",
+     "detail": "the earth has two halves, ours and that of the antipodes, and the sun cannot have lit both from eternity",
+     "basis": "page"
     }
    ]
   },
@@ -1967,6 +1973,12 @@
      "claim": "1650-matter-form-043",
      "kind": "premise",
      "detail": "human souls subsist by themselves and do not perish",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-rational-soul-007",
+     "kind": "premise",
+     "detail": "human souls cannot decay",
      "basis": "page"
     }
    ]
@@ -2329,6 +2341,12 @@
      "claim": "1650-heavens-010",
      "kind": "premise",
      "detail": "the heavens cannot decay and by nature last for ever",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-heavens-118",
+     "kind": "premise",
+     "detail": "the motion of the heavens will stop at the end",
      "basis": "page"
     }
    ]
@@ -3572,6 +3590,14 @@
      "read_from": "image",
      "section": "Physics in particular q. V"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-heavens-118",
+     "kind": "premise",
+     "detail": "the motion of the heavens, in which time has its seat, will stop",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -4503,6 +4529,14 @@
      "read_from": "image",
      "section": "Physics in particular q. II"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-elements-023",
+     "kind": "premise",
+     "detail": "earth is the least noble element, and each is nobler as it is higher",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -5166,7 +5200,15 @@
     "orig": "omnibus computatis melior & perfectior evasit mundus",
     "translation": "when all is reckoned up, the world came out better and more perfect",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-world-155",
+     "kind": "premise",
+     "detail": "long life came from the even temper of the first world",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-world-147",
@@ -5384,7 +5426,15 @@
     "orig": "tellurem transversam egit, quæ priùs axes cum eclipticæ axibus directos tenebat",
     "translation": "it drove the earth aslant, which before had held its axis straight with that of the ecliptic",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-system-029",
+     "kind": "premise",
+     "detail": "the tide turns the earth and changes how its axis stands",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-world-155",
@@ -5419,6 +5469,14 @@
      "read_from": "image",
      "work": "Appendix theologica de origine mundi",
      "section": "ch. XVIII §6-7"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-soul-009",
+     "kind": "premise",
+     "detail": "life lasts while moisture and heat keep their proportion",
+     "basis": "page"
     }
    ]
   },
