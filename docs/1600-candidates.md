@@ -1,6 +1,6 @@
 # c. 1600: candidate texts
 
-First pass 2026-12-27. Window 1585-1615 (R1 clause 4); first printed by 1600 (clause 12) and not before 1575 (clause 15). The texts are proposed here and chosen by the merge of the setup pull request.
+First pass 2026-12-27. Window 1585-1615 (R1 clause 4); first printed by 1600 (clause 12) and not before 1575 (clause 15). Bruce approved the texts and the topic list the same day, on pull request 268.
 
 ## How the counts were made
 
@@ -56,22 +56,23 @@ A course must first have been printed, or substantially revised, in 1575-1600. T
 - **Coimbra or Zabarella at Cologne.** Each has 5. The Cologne title pages of the Coimbra course say it was printed for the use of students of philosophy in Germany, and it is a Jesuit college course that covers nearly every topic. Zabarella's book is thirty separate treatises. Clause 5's test of use favours Coimbra.
 - **Britain.** The London issue of Case in 1612 is the Oxford sheets of 1599 with a new title page (p. 75 is the same setting, line for line), so he has one printing. Clause 7 asks for two.
 - **The fallback.** Italy has the most printings of any region outside the four. Toledo is too old and Pereira is used, so Zabarella takes the slot. Piccolomini's 2 is 67 per cent of his 3, so there is no tie.
-- **Zabarella's gaps.** He has nothing on ten topics. Clause 13 sends a fallback slot's gaps to the next region, which is Iberia, and there only to Oña, whose book is on the Physics: he reaches two (place and time; the world). Eight stay blank: the planets and the system of the world, water, the earth, meteors, minerals, the magnet, plants and animals.
-- **Piccolomini as the way to fill them.** The setup pull request asks Bruce whether Piccolomini, second in Italy, should fill Zabarella's gaps. This departs from clause 13. His indexes show the infinite, place and time (part 1), the world, the heavens and their movers, and the making of the world (part 2), generation and the elements (part 3), comets, the Milky Way, rain, rivers, the sea, winds, earthquakes, thunder, the rainbow, metals and fossils (part 4), and the soul, memory and the motion of animals (part 5). No chapter on plants or the magnet was seen. His scans (Munich, Venice 1600) open here; Oña's does not.
+- **Zabarella's gaps.** He has no section on ten topics: place and time, the world, the planets and the system of the world, water, the earth, meteors, minerals, the magnet, plants and animals. Clause 13 sends a fallback slot's gaps to the next region, which is Iberia, and there only to Oña, whose book is on the Physics. He would reach two (place and time; the world) and leave eight blank.
+- **Piccolomini fills them (Bruce, 2026-12-27).** This departs from clause 13, for this snapshot only; the rule is unchanged. He fills nine of the ten, place and time and the world among them, so Oña is not used. On plants he has a single chapter, on whether they can arise from rot. The magnet stays blank: he has no chapter on it, and no mention was found in the machine-read text of his five parts.
 - **Overlap with c. 1625.** Magirus and the Coimbra course are also the c. 1625 texts. The Magirus of 1600 has the short precepts only; he added the commentary from 1601. Twelve passages compared with Frankfurt 1616 show one work (clause 3), with the chapter on comets rewritten. The columns named in the 1600 indexes to the Coimbra Physics and De coelo agree with those of the later printings read for c. 1625.
 - **Magirus and Zabarella are not independent.** Magirus says in his dedication that he heard Zabarella teach at Padua and follows him.
 
 ## Reading the scans
 
-All but Oña can be read by a session with web access. Page offsets are in `data/texts.json`; they were checked on sample pages, not on every page, so read the number on every page cited.
+All the chosen texts can be read by a session with web access. Page offsets are in `data/texts.json`; they were checked on sample pages, not on every page, so read the number on every page cited.
 
 - **Munich (MDZ):** page image `https://api.digitale-sammlungen.de/iiif/image/v2/<bsb>_<5-digit canvas>/full/1200,/0/default.jpg`; machine-read text `https://api.digitale-sammlungen.de/ocr/<bsb>/<canvas>`.
 - **Zabarella (Internet Archive):** `https://archive.org/download/<id>/page/n<N>_w900.jpg`. The archive's text files do not download here, so search the machine-read text of the Munich copy (bsb10944274), whose pages are partly out of order, and read the image at the Internet Archive.
 - **Bodin:** the Munich scan shows pp. 372-451 twice, and the canvas offset jumps there.
 - **Coimbra:** numbered by columns, two to a page.
-- **Oña:** one PDF of 41 MB at the Universidade de Santiago de Compostela (Minerva). The record opens in a browser; the workspace cannot fetch the file. Its contents have not been looked at.
+- **Piccolomini:** five parts, each with its own leaf numbers and an index of chapters in front. The canvas is twice the folio plus 35, 23, 27, 15 and 23 for parts 1 to 5, and one more for the back of the leaf. The index of part 1 gives folios 35 too low for its last two books (the common properties of bodies, and motion).
+- **Not used:** Oña's one scan found is a PDF of 41 MB at the Universidade de Santiago de Compostela (Minerva, 10347/9204), which the workspace cannot fetch. It was not opened.
 
-## The proposed topic list (26)
+## The topic list (26)
 
 The 26 topics of c. 1625 under the same ids; they hold all 17 of c. 1575. None is added.
 
@@ -84,6 +85,6 @@ Expected blanks:
 
 - Magirus on God, angels and demons. The next courses in the region's count (Havenreuter, Scribonius) are to be checked first (clause 13).
 - The Coimbra course on plants.
-- Zabarella on the eight topics named above.
+- The Italian column on the magnet.
 
 Each topic's places in each text are in `data/snapshots.json`. They come from the books' own lists of contents and are confirmed when the entry is written.

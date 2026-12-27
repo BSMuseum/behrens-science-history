@@ -110,7 +110,7 @@ c. 1575 (window 1560-1590)
 | British Isles | empty under clause 7: Daneau, The wonderfull woorkmanship of the world (London 1578; second part 1580) has one edition | 1 | none | (supplementary) | IA bim_early-english-books-1475-1640_wonderfull-woorkmanship-_daneus-l_1578 |
 | Iberia (fallback under clause 8) | Soto OP, Super octo libros Physicorum | 7 (8) | Valerius (Low Countries) 8, tie broken by clause 5 | Salamanca 1582 | IA ARes312111, ARes312112 |
 
-c. 1600 (window 1585-1615). Counted in the USTC on 2026-12-27 (author, title-word and place searches); details in `texts.json` and `docs/1600-candidates.md`. Lower bounds. Proposed in the setup pull request and settled by its merge, with the ties for Bodin and for the Catholic German lands. Britain is empty, as c. 1575.
+c. 1600 (window 1585-1615). Counted in the USTC on 2026-12-27 (author, title-word and place searches); details in `texts.json` and `docs/1600-candidates.md`. Lower bounds. Approved by Bruce the same day, with the ties for Bodin and for the Catholic German lands. Britain is empty, as c. 1575.
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
 |---|---|---|---|---|---|
@@ -120,7 +120,7 @@ c. 1600 (window 1585-1615). Counted in the USTC on 2026-12-27 (author, title-wor
 | Catholic German lands | the Coimbra commentaries (Physics, with companion volumes under clause 11) | 5 | Zabarella 5 (a tie) | Cologne 1600; De generatione, Mainz 1600 | MDZ bsb11726223, bsb11726224, bsb11726225, bsb11217079, bsb11060650 |
 | British Isles | empty under clause 7: John Case, Lapis philosophicus (Oxford 1599) has one printing | 1 | Havenreuter (Cambridge 1594) 1 | (supplementary) Oxford 1599 | IA b30320690 |
 | Italy (fallback under clause 8) | Zabarella, De rebus naturalibus | 3 | Piccolomini 2; Toledo 6, older than 25 years; Pereira 4 (fills the French slot) | Treviso 1604 | IA bub_gb_IjM6_4suGrAC |
-| Iberia (for two topics, clause 13) | Pedro de Oña, on the Physics | 2 | none | Alcalá 1598 | USC Minerva 10347/9204, not reachable from the workspace |
+| Italy, nine topics Zabarella does not treat (a departure from clause 13, this snapshot only) | Piccolomini, Librorum ad scientiam de natura attinentium partes quinque | 2 | by clause 13: Pedro de Oña on the Physics (Alcalá 1592, 1598), for two topics | Venice 1600 | MDZ bsb10149821 to bsb10149825 |
 
 c. 1625 (window 1610-1640). Counted in the USTC on 2026-12-23 (a title census and author searches), with the BnF catalogue for Dupleix; details in `texts.json` and `docs/1625-candidates.md`. Lower bounds. The two German slots are ties under clause 5, settled by Bruce the same day. Britain was first counted as a tie at 2; an Oxford printing of Scheibler of 1628, found 2026-12-24, ended it, and Bruce chose him that day.
 
@@ -223,6 +223,8 @@ R1 v3 (clauses 1-10) approved by Bruce on 2026-11-16, including Britain c. 1575 
 2026-12-24: Scheibler, Philosophia compendiosa (Oxford 1628), is the British text for the whole c. 1625 snapshot, in place of Scribonius in Widdowes's English (Bruce). A third Oxford printing in the window ended the tie (clause 5). Widdowes is supplementary, and fills a topic on which Scheibler has no section (clause 13); so far that is only the influence of the stars.
 
 2026-12-25: clause 15 (no older than 25 years; R1 v10), Bruce. He had considered using the first editions of the books that proved most popular; the age limit keeps the count of printings around the date and avoids choosing by hindsight. Older texts labelled in the written snapshots: Titelmans and Melanchthon (1575), Magirus and the Coimbra commentaries (1625), Sperling (1675), Pourchot (1725), Nollet (1775). Rohault-Clarke (1725) and Soto (1575) pass as revised. Not settled: Koppe (1875), whose first printing was not found (earliest seen 1852, which would pass). First printings of most texts used for single topics are not checked.
+
+2026-12-27: the c. 1600 texts and topic list approved (Bruce, on pull request 268, all seven points as recommended). Britain is empty and Zabarella takes the slot (clauses 7 and 8). For this snapshot only, Piccolomini fills the topics among Zabarella's gaps that he treats, though clause 13 would send them to the next region; the clause is unchanged. France is read in Pereira for the general topics and Bodin for the rest. Pereira is kept, first printed one year inside the limit of clause 15. Coimbra takes the Catholic German tie with Zabarella. Magirus and Coimbra serve both c. 1600 and c. 1625. 26 topics, as c. 1625; magic is left out, and what natural philosophy is and how it is known is kept for Phase 2.
 
 ## Backfill status (1775)
 
