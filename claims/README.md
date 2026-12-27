@@ -110,6 +110,18 @@ c. 1575 (window 1560-1590)
 | British Isles | empty under clause 7: Daneau, The wonderfull woorkmanship of the world (London 1578; second part 1580) has one edition | 1 | none | (supplementary) | IA bim_early-english-books-1475-1640_wonderfull-woorkmanship-_daneus-l_1578 |
 | Iberia (fallback under clause 8) | Soto OP, Super octo libros Physicorum | 7 (8) | Valerius (Low Countries) 8, tie broken by clause 5 | Salamanca 1582 | IA ARes312111, ARes312112 |
 
+c. 1600 (window 1585-1615). Counted in the USTC on 2026-12-27 (author, title-word and place searches); details in `texts.json` and `docs/1600-candidates.md`. Lower bounds. Proposed in the setup pull request and settled by its merge, with the ties for Bodin and for the Catholic German lands. Britain is empty, as c. 1575.
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France, general topics | Pereira SJ, De communibus omnium rerum naturalium principiis | 4 | Coimbra 4 (fills the Catholic German slot); Toledo 3, older than 25 years | Lyon 1588 | MDZ bsb10192287 |
+| France, the other topics (clauses 5 and 13) | Bodin, Universae naturae theatrum | 2 | Champaignac 2 (a tie) | Lyon 1596 | MDZ bsb10192624 |
+| Protestant German lands | Magirus, Physica peripatetica | 12 | Valerius 4, older than 25 years; Havenreuter 3 or 4 | Frankfurt 1600 | MDZ bsb11109167 |
+| Catholic German lands | the Coimbra commentaries (Physics, with companion volumes under clause 11) | 5 | Zabarella 5 (a tie) | Cologne 1600; De generatione, Mainz 1600 | MDZ bsb11726223, bsb11726224, bsb11726225, bsb11217079, bsb11060650 |
+| British Isles | empty under clause 7: John Case, Lapis philosophicus (Oxford 1599) has one printing | 1 | Havenreuter (Cambridge 1594) 1 | (supplementary) Oxford 1599 | IA b30320690 |
+| Italy (fallback under clause 8) | Zabarella, De rebus naturalibus | 3 | Piccolomini 2; Toledo 6, older than 25 years; Pereira 4 (fills the French slot) | Treviso 1604 | IA bub_gb_IjM6_4suGrAC |
+| Iberia (for two topics, clause 13) | Pedro de Oña, on the Physics | 2 | none | Alcalá 1598 | USC Minerva 10347/9204, not reachable from the workspace |
+
 c. 1625 (window 1610-1640). Counted in the USTC on 2026-12-23 (a title census and author searches), with the BnF catalogue for Dupleix; details in `texts.json` and `docs/1625-candidates.md`. Lower bounds. The two German slots are ties under clause 5, settled by Bruce the same day. Britain was first counted as a tie at 2; an Oxford printing of Scheibler of 1628, found 2026-12-24, ended it, and Bruce chose him that day.
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
