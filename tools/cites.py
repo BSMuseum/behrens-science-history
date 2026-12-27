@@ -327,16 +327,17 @@ SPERLING_INST = [(28, 336, 24), (353, 495, 8), (497, 961, 10), (964, 980, 8), (1
 def SI(page, rf="unknown", section=None):
     return _cite(page, f"{MDZ}bsb10132030?page={_ranged('SI', _first(page), SPERLING_INST)}", rf, section)
 
-# Philip of the Holy Trinity, Summa philosophica, Cologne 1654-1655: Physics in common (MDZ bsb10046589), Physics in
-# particular (bsb10046590) and Metaphysics (bsb10046591). In the second, pp. 47-48 come twice (write the second as "48 bis"),
+# Philip of the Holy Trinity, Summa philosophica, Cologne 1654-1655: Physics in common, vol. 1 (MDZ bsb10046589; siglum P)
+# and Physics in particular, vol. 2 (bsb10046590; siglum P2), which are one text, and Metaphysics (bsb10046591).
+# In vol. 2, pp. 47-48 come twice (write the second as "48 bis"),
 # pp. 63-64, 253-254 and 573-574 are skipped in the numbering, and pp. 334-335 are missing.
 PHILIP_COMMUNI, PHILIP_METAPHYSICA = [(394, 797, -370)], [(398, 471, 0)]
 PHILIP_PARTICULARI = [(16, 48, 2), (49, 62, 4), (65, 252, 2), (255, 333, 0), (336, 336, -2), (337, 572, 0), (575, 660, -2)]
 def PC(page, rf="unknown", section=None):
-    return _cite(page, f"{MDZ}bsb10046589?page={_ranged('PC', _first(page), PHILIP_COMMUNI)}", rf, section)
+    return _cite(page, f"{MDZ}bsb10046589?page={_ranged('PC', _first(page), PHILIP_COMMUNI)}", rf, section, vol="1")
 def PP(page, rf="unknown", section=None):
     n = _first(str(page).split()[0]) + 4 if "bis" in str(page) else _ranged("PP", _first(page), PHILIP_PARTICULARI)
-    return _cite(page, f"{MDZ}bsb10046590?page={n}", rf, section)
+    return _cite(page, f"{MDZ}bsb10046590?page={n}", rf, section, vol="2")
 def PM(page, rf="unknown", section=None):
     return _cite(page, f"{MDZ}bsb10046591?page={_ranged('PM', _first(page), PHILIP_METAPHYSICA)}", rf, section)
 
