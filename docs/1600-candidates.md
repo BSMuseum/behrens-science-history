@@ -16,7 +16,7 @@ An edition is a year and place of printing. Every count is a lower bound: the Co
 | Region | Leader | Others |
 |---|---|---|
 | France | **Pereira**, *De communibus omnium rerum naturalium principiis*: Paris 1585, 1589; Lyon 1585, 1588 = 4 | Coimbra Physics (Lyon 1594, 1599, 1602, 1610) 4; Toledo Physics (Lyon 1587, 1588, 1598) 3; Bodin (Lyon 1596, 1597) 2; Champaignac (Bordeaux 1595, 1597) 2; Titelmans (Lyon 1588, 1596) 2 |
-| Protestant German lands | **Magirus**, *Physica peripatetica*: Frankfurt 1597, 1600, 1605, 1608, 1610, 1612; Lich 1601; Wittenberg 1606, 1607, 1609, 1612; Geneva 1611 = 12 | Valerius (Marburg 1591, 1593, 1598, 1607) 4; Havenreuter (Strasbourg 1589, 1593, 1600, perhaps 1605) 3 or 4; Scribonius (Basel 1585, 1587) 2; Bodin (Frankfurt 1597, Hanau 1605) 2 |
+| Protestant German lands | **Magirus**, *Physica peripatetica*: Frankfurt 1597, 1600, 1605, 1608, 1610, 1612; Lich 1601; Wittenberg 1606, 1607, 1609, 1612; Geneva 1611 = 12 | Scribonius (Basel 1585, 1587; Frankfurt 1587, 1593, 1600) 5; Valerius (Marburg 1591, 1593, 1598, 1607) 4; Havenreuter (Strasbourg 1589, 1593, 1600, perhaps 1605) 3 or 4; Bodin (Frankfurt 1597, Hanau 1605) 2 |
 | Catholic German lands | **Coimbra** Physics: Cologne 1596, 1600, 1602, 1607, 1609 = 5 | Zabarella (Cologne 1590, 1594, 1597, 1601, 1602) 5; Pereira (Cologne 1595, 1603, 1609) 3; Toledo (Cologne 1585, 1615) 2 |
 | British Isles | none: empty under clause 7 | Case, *Lapis philosophicus* (Oxford 1599) 1; Havenreuter (Cambridge 1594) 1; Velcurio (London 1588) 1 |
 | Italy (clause 8) | Toledo Physics (Venice 1586, 1589, 1594, 1600, 1606; Rome 1590) 6; Pereira (Rome 1585; Venice 1586, 1591, 1609) 4; **Zabarella** (Venice 1590, 1608; Treviso 1604) = 3 | Piccolomini (Venice 1596, 1600) 2; Coimbra (Venice 1602, 1606) 2 |
@@ -83,7 +83,7 @@ Left out:
 
 Expected blanks:
 
-- Magirus on God, angels and demons. The next courses in the region's count (Havenreuter, Scribonius) are to be checked first (clause 13).
+- Magirus on God, angels and demons. The next courses in the region's count (Scribonius, Havenreuter) are to be checked first (clause 13).
 - The Coimbra course on plants.
 - The Italian column on the magnet.
 
