@@ -21,7 +21,7 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "by": "Claude Opus 5.6"
   },
   "coverage": "Sperling VI.1-3, pp. 186-198, all from the page images (p. 199 in machine-read text). Marandé's articles on alteration, generation and corruption, mixture and temperament, with parts of those on motion, imperfect mixed bodies, vapours, the soul, the generative faculty and health, every cited page from the images. White II.6-8 from the images; from IV.1 and IV.4-7 and the appendix ch. 5 the cited pages from the images and the rest in the English of 1656. Philip q. IX-XI, XIV-XVI and XX-XXI in the Munich machine-read text, chiefly the conclusion of each article with its proofs, and in full q. IX art. 1, X art. 6, XI art. 4, XIV art. 1-2, XV art. 4, XVI art. 1-2 and 4 and XXI art. 1; the pages quoted and most of those cited then from the images, as read_from records. Philip q. XII-XIII (nutrition and growth) are left to the entries on the soul and the body, and Marandé on growth and health to the same. In quotations abbreviations are expanded and long s is written s.",
@@ -451,6 +451,12 @@
      "kind": "premise",
      "detail": "first matter cannot have two forms at once",
      "basis": "page"
+    },
+    {
+     "claim": "1650-matter-form-085",
+     "kind": "premise",
+     "detail": "first matter cannot have two forms at once",
+     "basis": "page"
     }
    ]
   },
@@ -556,7 +562,15 @@
     "orig": "nihil denique foret in rerum natura, sublata substantiæ constantia & firmitate",
     "translation": "there would, in short, be nothing in nature, if the constancy and firmness of substance were taken away",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-173",
+     "kind": "premise",
+     "detail": "motion can be divided without end, so a substance changed by it would always be flowing",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-generation-017",
@@ -842,6 +856,18 @@
      "claim": "1650-generation-089",
      "kind": "same-agent",
      "detail": "the heavens act as causes of what is made below",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-causes-019",
+     "kind": "premise",
+     "detail": "a cause is at least as perfect as its effect",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-heavens-116",
+     "kind": "premise",
+     "detail": "the forms of living things are more perfect than those of things without life",
      "basis": "page"
     }
    ]
@@ -1129,7 +1155,15 @@
     "orig": "nullam substantialem elementi alicujus formam in mixto reperiri, cùm forma constituat ens, ens autem ad motum sit institutum, motus verò totius sit, non singularum partium",
     "translation": "that no substantial form of any element is found in a mixed body, since a form constitutes a thing, a thing is set up for motion, and motion is of the whole, not of the single parts",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-104",
+     "kind": "premise",
+     "detail": "the whole is one thing, and its parts are not things in act",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-generation-033",
@@ -1528,6 +1562,14 @@
      "name": "Thomas Aquinas",
      "role": "followed"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-052",
+     "kind": "premise",
+     "detail": "first matter is a being in potency",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1705,7 +1747,15 @@
     "orig": "Tel est le serpent qui s'engendre de la graisse de la terre, par la chaleur du Soleil",
     "translation": "Such is the snake that is engendered from the fat of the earth by the heat of the sun",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-generation-009",
+     "kind": "instance",
+     "detail": "the earth had to be corrupted and lose its own form to receive that of the snake",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-generation-051",
@@ -1742,7 +1792,15 @@
     "orig": "Communis siderum influxus speciem non dat, & non magis ranam aut murem quam hominem aut equum generat.",
     "translation": "The common influence of the stars does not give the kind, and no more begets a frog or a mouse than a man or a horse.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-minerals-012",
+     "kind": "instance",
+     "detail": "one metal makes another metal",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-generation-052",
@@ -2707,6 +2765,12 @@
      "kind": "premise",
      "detail": "without mutual action there could be no mixture, and there is mixture",
      "basis": "page"
+    },
+    {
+     "claim": "1650-matter-form-097",
+     "kind": "premise",
+     "detail": "the matter of the heavens is of another kind and cannot be changed",
+     "basis": "page"
     }
    ]
   },
@@ -3399,7 +3463,15 @@
     "orig": "non potest eadem res numero à causa naturali reproduci; bene à Deo, cujus actio non transit",
     "translation": "the very same thing cannot be reproduced by a natural cause, but can be by God, whose action does not pass away",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-motion-083",
+     "kind": "premise",
+     "detail": "one and the same motion needs one and the same time",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-generation-104",

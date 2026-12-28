@@ -21,8 +21,8 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-26",
-   "by": "Claude"
+   "date": "2026-12-27",
+   "by": "Claude Opus 5.6"
   },
   "coverage": "Marandé, Abrégé (Lyon 1659), Part III, 'De l'Ame raisonnable', pp. 453 and 456-462, on the images. The leaf with pp. 454-455 is missing from the scan (canvas 439 is p. 453 and canvas 440 is p. 456). From its last words on p. 456 it was still reporting other people's views, on whether there is one mind for all. 'Mouvement animal & progressif', pp. 444-451, on the images. Part II (morals), pp. 122-138, 142-145, 151-154 and 161-168, on the images; pp. 139-141, 146-150, 155-160 and 169 were read in the library's machine text only, and nothing is cited from them. Sperling, Synopsis physica (Wittenberg 1649), IX.1-2, pp. 262-267, whole, on the images. Philip of the Holy Trinity, Physics in particular (Cologne 1655), q. XL-XLV (pp. 570-660): on the images, q. XL-XLII (except p. 606), XLIV.5-6 and XLV, with p. 608 and pp. 622-623. The rest of q. XLIII and XLIV.1-4, on how likenesses are made and what a thought is, were only looked through in the machine text and are not coded. White, Institutiones peripateticae (London 1647), II.22, IV.8-10 and V.1-4, pp. 72-74 and 144-169, whole, on the images, with the English version of 1656 as a help in reading. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649), IX.1-2, pp. 1289-1302, on the images. This is the chapter read for c. 1675 in the printing of 1664. Left to other entries: where the soul comes from and whether it can be parted from the body (matter and form); how many souls man has and where they are, for Marandé and Philip (the soul); whether beasts are free, and whether they recollect (animals); the heart as the seat of the passions, for White (the body).",
   "built_with": "Claude only",
@@ -173,7 +173,15 @@
     "orig": "la puissance qui doit connoistre la matiere, doit estre en soy dépoüillée de toute matiere",
     "translation": "the power that is to know matter must in itself be stripped of all matter",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-place-void-time-073",
+     "kind": "premise",
+     "detail": "two bodies cannot penetrate each other or fill one space, so the soul cannot be a body",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-rational-soul-002",
@@ -2627,6 +2635,14 @@
      "read_from": "image",
      "section": "IX.1"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-world-023",
+     "kind": "premise",
+     "detail": "all things are made for man",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -3131,6 +3147,14 @@
      "read_from": "image",
      "section": "Physics in particular q. XL art. 1"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-matter-form-077",
+     "kind": "premise",
+     "detail": "the rational soul is created by God",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -3351,6 +3375,12 @@
    },
    "cites": [
     {
+     "page": "168",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n185/mode/1up",
+     "read_from": "ocr",
+     "section": "Book V, lesson 4"
+    },
+    {
      "page": "169",
      "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutionum-peripateti_white-thomas-catholic_1647/page/n186/mode/1up",
      "read_from": "image",
@@ -3361,7 +3391,21 @@
     "orig": "Constans itaque est nullam mutationem ex naturæ vi in anima separata posse existere",
     "translation": "It is settled, then, that no change can come about in a separated soul by the force of nature",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-rational-soul-040",
+     "kind": "premise",
+     "detail": "the soul is one substance with the man",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-rational-soul-052",
+     "kind": "premise",
+     "detail": "the parted soul knows everything at once, so nothing can come to it anew",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-rational-soul-107",
@@ -3707,7 +3751,21 @@
     "orig": "il est plustost vn effet & vne vertu de la phantaisie, qu'vne faculté particuliere & distincte de la méme phantaisie",
     "translation": "it is rather an effect and a power of the fancy than a particular faculty distinct from that same fancy",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-magnet-091",
+     "kind": "premise",
+     "detail": "appetite was called an inward movement to show that it is an effect of the fancy, not a power of its own",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-inner-senses-026",
+     "kind": "premise",
+     "detail": "all the knowing powers of an animal are brought back to the one fancy",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-rational-soul-116",
@@ -3762,6 +3820,12 @@
      "claim": "1650-rational-soul-115",
      "kind": "premise",
      "detail": "car puis qu’elle n’est distincte: a power that is not apart from the fancy has the same seat",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-body-028",
+     "kind": "premise",
+     "detail": "the brain is the source of the animal spirits, which love and hate",
      "basis": "page"
     }
    ]

@@ -21,7 +21,7 @@
    "date": null
   },
   "rests_on": {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "by": "Claude Opus 5.6"
   },
   "coverage": "Four regional texts. Marandé, Abrégé (Lyon 1659), Part III, pp. 392-396 (light, colour), with pp. 300-301 (the rainbow), 385 and 391 (sight). Sperling, Synopsis physica (Wittenberg 1649), III.5, pp. 113-116, V.5, pp. 159-162, and V.10, p. 184. Philip of the Holy Trinity, Physics in particular (Cologne 1655), q. XXXIV arts. 1-5, pp. 476-491, with q. VI art. 2, pp. 89-90, and q. XXIII art. 4, p. 332. White, Institutiones peripateticae (London 1647), II.5 §5, II.10 §§7-10, II.19, III.3 §§3-4, III.8, III.12 §4, and the appendix chs. III-IV and XVIII. Supplementary: Sperling, Institutiones physicae (Wittenberg 1649), III.5, pp. 564-599, with V.5 and V.10 in part. Every page cited was read on the image; pages between them were read in machine-read text. The English translation of White (1656) was used to find passages. It adds words on light in II.10 §8 that the Latin of 1647 does not have, and nothing rests on them. Left to other topics: how sight works, its organ and the likenesses that things send (senses); whether the stars shine by their own light (heavens); how the rainbow is made (meteors); what the heavens do by their light (astrology). Not read closely: Philip q. XXXIV arts. 6-7.",
@@ -492,7 +492,15 @@
     "orig": "Il reste donc qu’elle soit vne qualité patible & materielle, mais la plus subtile de toutes.",
     "translation": "It remains, then, that it is a sensible and material quality, but the finest of all.",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1650-light-015",
+     "kind": "premise",
+     "detail": "it is neither a body nor a substance, so it remains that it is a quality",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1650-light-015",
@@ -1472,6 +1480,12 @@
      "answer": "no",
      "kind": "premise",
      "detail": "an instantaneous motion is a contradiction",
+     "basis": "page"
+    },
+    {
+     "claim": "1650-motion-028",
+     "kind": "premise",
+     "detail": "motion is a striving, an advance and a succession",
      "basis": "page"
     }
    ]
@@ -2865,6 +2879,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10132030?page=594",
      "read_from": "image",
      "section": "III.5"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1650-heavens-063",
+     "kind": "premise",
+     "detail": "creation ends in a substance, as was proved of the heavens",
+     "basis": "page"
     }
    ]
   },
