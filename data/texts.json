@@ -2112,14 +2112,14 @@
     "window": "1860-1890",
     "editions_in_window": null,
     "source": "Gallica records seen in search results, 2026-12-15: 16e éd. 1877, 18e éd. 1888. The BnF catalogue could not be reached (403), so the editions in the window are not counted.",
-    "note": "Janet, Traité élémentaire de philosophie (1879) and Rabier, Leçons de philosophie (1884) fail clause 12. Gallica shows this session a human check. Bruce put a copy of the Gallica PDF (34 MB) in his Google Drive on 2026-12-15; the connector returns only its first 85 PDF pages as machine-read text (the introduction and psychology chs. I-VII), and the printed page numbers do not survive in that text. The rest was not read. The Gallica PDF has two leading notice pages, so Gallica view = PDF page - 2 is likely, not checked."
+    "note": "Janet, Traité élémentaire de philosophie (1879) and Rabier, Leçons de philosophie (1884) fail clause 12. Read from the page images of Bruce's copy of the Gallica PDF (34 MB), 2026-12-15. Printed page = PDF page - 13; the PDF has two leading notice pages, so Gallica view f = page + 11 (checked: f14 is p. 3, f155 is p. 144)."
    },
    "scans": [
     {
      "repo": "Gallica",
      "id": "bpt6k76804f",
      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76804f",
-     "note": "16e éd., 1877; not reached from the session"
+     "note": "16e éd., 1877; read from Bruce's PDF copy; page links https://gallica.bnf.fr/ark:/12148/bpt6k76804f/f{view}.item"
     }
    ]
   },
@@ -2149,7 +2149,7 @@
     "window": "1860-1890",
     "editions_in_window": 5,
     "source": "Austrian National Library records, 2026-12-15: 1868, 1872, 1875 (two records), 1877, 1880.",
-    "note": "Rival: Drbal, Lehrbuch der empirischen Psychologie (Vienna; MDZ bsb11320575, 1875), not counted. Not read: the Austrian National Library's scan could not be reached from this session, and Bruce's Drive copy of it (pp. 1-232, 86 MB) has no text layer and is too large for the connector to download."
+    "note": "Rival: Drbal, Lehrbuch der empirischen Psychologie (Vienna; MDZ bsb11320575, 1875), not counted. Not read: the Austrian National Library's scan could not be reached from this session, and Bruce's Drive copy of it (pp. 1-232, 86 MB) has no text layer and is too large for the connector to download. No free scan found; the 5th edition (lindner-lehrbuch-1877) was read in its place, 2026-12-15."
    },
    "scans": [
     {
@@ -2157,6 +2157,43 @@
      "id": "+Z154119500",
      "url": "https://data.onb.ac.at/ABO/+Z154119500",
      "note": "ÖNB ABO record +Z154119500; not reached from the session"
+    }
+   ]
+  },
+  {
+   "id": "lindner-lehrbuch-1877",
+   "status": "read",
+   "snapshot": "1875",
+   "siglum": "Li",
+   "author": {
+    "name": "Gustav Adolf Lindner",
+    "dates": "1828-1887"
+   },
+   "title": "Lehrbuch der empirischen Psychologie als inductiver Wissenschaft",
+   "edition": "5. durchgesehene Aufl.",
+   "year": 1877,
+   "place": "Vienna",
+   "printer": "Carl Gerold's Sohn",
+   "language": "de",
+   "region": "Catholic German lands",
+   "tradition": {
+    "confession": "not checked",
+    "institution": "the Austrian Gymnasium course in psychology"
+   },
+   "genre": "textbook",
+   "selection": {
+    "rule": "R1 v9, clauses 5, 7, 12 and 14(d)",
+    "window": "1860-1890",
+    "editions_in_window": 5,
+    "source": "Austrian National Library records, 2026-12-15: 1868, 1872, 1875 (two records), 1877, 1880.",
+    "note": "Substitute for the 4th edition of 1875 (lindner-lehrbuch-1875), the plan's choice, of which no free scan was found (Bruce, 2026-12-15); the 5th, 'durchgesehene', edition of 1877 is in the window and the next in the series. Read from Bruce's copy of the ÖNB digitisation (PDF of 233 pages with no text layer; PDF page 1 carries two images), OCR'd whole with tesseract's German model on the Fraktur: printed page = PDF image index - 13; the ÖNB footer 'Seite N von 232' = PDF page - 1. Rival as before: Drbal, Lehrbuch der empirischen Psychologie (Vienna, 1875)."
+   },
+   "scans": [
+    {
+     "repo": "ÖNB",
+     "id": "AC10073263",
+     "url": "https://data.onb.ac.at/rec/AC10073263",
+     "note": "5. Aufl., 1877; the record has no page-level links, so cites give the record and the printed page"
     }
    ]
   },
