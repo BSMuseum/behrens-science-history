@@ -26,6 +26,10 @@
    "date": "2026-12-28",
    "by": "Claude (same session; not independent)",
    "result": "Every quotation was read from the page image; none rests on machine-read text alone."
+  },
+  "rests_on": {
+   "date": "2026-12-28",
+   "by": "Claude"
   }
  },
  "texts": {
@@ -212,7 +216,15 @@
     "orig": "nihil autem violentum in natura diuturnum esse potest: contra nihil diuturnius aut constantius motu cœlorum",
     "translation": "nothing violent in nature can last long; and nothing is more lasting or steadier than the motion of the heavens",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-056",
+     "kind": "premise",
+     "detail": "the heavens are moved by a soul that is their own",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-002",
@@ -275,7 +287,34 @@
     "orig": "omnium maximè probabilis est tertia opinio",
     "translation": "the third opinion is the most probable of all",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-006",
+     "kind": "premise",
+     "detail": "a round shape is among the things needed for turning, and the heaven has it by nature",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-011",
+     "kind": "premise",
+     "detail": "to be without heaviness and lightness is another",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-067",
+     "kind": "premise",
+     "detail": "to be a substance that cannot decay and has no contrary is another",
+     "basis": "page"
+    },
+    {
+     "question": "nature-active-passive",
+     "answer": "both",
+     "kind": "premise",
+     "detail": "a motion is natural also by a passive principle in the thing moved",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-003",
@@ -421,7 +460,22 @@
     "orig": "Motus igitur Cæli est verè naturalis, quoniam internum eius principium in Cœlo est",
     "translation": "The motion of the heaven, then, is truly natural, since its inner principle is in the heaven",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-036",
+     "kind": "premise",
+     "detail": "the orb exists in act and with a fixed nature by itself, and so leans to one motion only",
+     "basis": "page"
+    },
+    {
+     "question": "nature-active-passive",
+     "answer": "both",
+     "kind": "premise",
+     "detail": "nature is defined as a principle of motion, whether an active or a passive one",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-006",
@@ -467,6 +521,15 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=66",
      "read_from": "image",
      "section": "II.2"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "with straight sides the heaven would have a void outside it",
+     "basis": "page"
     }
    ]
   },
@@ -582,6 +645,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=66",
      "read_from": "image",
      "section": "II.2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-003",
+     "kind": "premise",
+     "detail": "it moves in a circle by nature and not in a straight line",
+     "basis": "page"
     }
    ]
   },
@@ -1017,7 +1088,28 @@
     "orig": "Astra non mouentur immoto cœlo",
     "translation": "The stars do not move while the heaven stands still",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "question": "void",
+     "answer": "none",
+     "kind": "premise",
+     "detail": "otherwise there would be a void in nature",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-069",
+     "kind": "premise",
+     "detail": "or a heavenly body would grow thin and close up again, as only bodies that decay do",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-105",
+     "kind": "premise",
+     "detail": "no body is moved of itself by several motions at once, so one of them must come from an orb",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-030",
@@ -1036,6 +1128,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=681",
      "read_from": "image",
      "section": "V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-106",
+     "kind": "premise",
+     "detail": "no body can be pulled by several motions of itself, so the planets need orbs",
+     "basis": "page"
     }
    ]
   },
@@ -1067,7 +1167,7 @@
     }
    ],
    "quote": {
-    "orig": "sed plures sunt reuera, eæque illustres & splendore & magnitudine, quas obseruarunt illi, qui in nouo orbe versus meridiem fuerunt",
+    "orig": "sed plures sunt reuera, eęque illustres & splendore & magnitudine, quas obseruarunt illi, qui in nouo orbe versus meridiem fuerunt",
     "translation": "but there are in fact more, notable in brightness and in size, observed by those who have been in the New World toward the south",
     "from_image": true
    }
@@ -1214,7 +1314,27 @@
     "orig": "Ex horum dogmatum confutatione manet probata opinio Auerrois, quam veram esse puto, quòd orbis Cœlestis sit corpus simplex, non constans ex materia & forma",
     "translation": "From the refutation of these doctrines the opinion of Averroes is left proved, and I think that it is true: that the heavenly orb is a simple body, not made of matter and form",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-matter-form-005",
+     "kind": "premise",
+     "detail": "matter is known only from the change of one substance into another, and there is none in the heaven",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-matter-form-029",
+     "kind": "premise",
+     "detail": "matter’s potency reaches to all forms alike, so no single form could satisfy the matter of a heaven",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-066",
+     "kind": "premise",
+     "detail": "whatever has matter can perish, and the heaven cannot",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-037",
@@ -1251,7 +1371,15 @@
     "orig": "Hæc tamen nullo modo nobis probatur, parumque est Aristotelica",
     "translation": "But we do not approve of this at all, and it is hardly Aristotelian",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-matter-form-003",
+     "kind": "premise",
+     "detail": "a movable being is made of matter and form",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-038",
@@ -1320,6 +1448,14 @@
      "section": "De coelo I c. 2 q. IV",
      "work": "conimbricenses-coelo-1600"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-matter-form-004",
+     "kind": "premise",
+     "detail": "a movable being is made of matter and form",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1369,7 +1505,7 @@
     }
    ],
    "quote": {
-    "orig": "siue cœlum sit compositum, siue simplex quædam substantia quemadmodum placet Auer.",
+    "orig": "siue cœlum sit compositum, siue simplex quędam substantia quemadmodum placet Auer.",
     "translation": "whether the heaven is composed or is some simple substance, as Averroes holds",
     "from_image": true
    }
@@ -1573,9 +1709,27 @@
    "id": "1600-heavens-045",
    "question": "aristotle-heavens-matter",
    "text": "Bo",
-   "stance": "not_taken_up",
+   "stance": "reports",
    "part": "dispute",
-   "statement": "Does not ask what Aristotle thought of it."
+   "statement": "Aristotle disagrees with himself. He thought that nothing in the heaven was mixed or composed, and so denied it any contrary qualities. Yet he writes that for something to have size and quality it is enough that a bodily substance lies under it, and the heaven is a bodily substance. He also calls matter the principle of decay.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "46",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=68",
+     "read_from": "image",
+     "section": "I"
+    }
+   ]
   },
   {
    "id": "1600-heavens-046",
@@ -1619,6 +1773,20 @@
      "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n185/mode/1up",
      "read_from": "image",
      "section": "De natura coeli ch. IX-XI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-036",
+     "kind": "premise",
+     "detail": "since the orb is not compounded but is a matter that exists by itself in act, it is another kind of matter from ours",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-066",
+     "kind": "premise",
+     "detail": "with the same matter as things below it could be turned into them and perish",
+     "basis": "page"
     }
    ]
   },
@@ -1664,6 +1832,14 @@
      "read_from": "image",
      "section": "V ch. X"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-067",
+     "kind": "premise",
+     "detail": "the heaven cannot decay, and with our matter it would",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1704,10 +1880,18 @@
     }
    ],
    "quote": {
-    "orig": "Primus Aristoteles, eam sententiam, cœlum esse distinctæ naturæ ab elementis, in scholis illustrem reddidit",
+    "orig": "Primus Aristoteles, eam sententiam, cęlum esse distinctæ naturæ ab elementis, in scholis illustrem reddidit",
     "translation": "Aristotle was the first to make famous in the schools the opinion that the heaven is of a nature distinct from the elements",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-068",
+     "kind": "premise",
+     "detail": "heavenly bodies do not change into those below, so they do not share a matter with them",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-049",
@@ -1747,7 +1931,15 @@
     "orig": "Primus Aristoteles eam sententiam, quæ tuetur cœlum esse distinctæ naturæ ab elementis, in scholis illustrem reddidit",
     "translation": "Aristotle was the first to make famous in the schools the opinion that the heaven is of a nature distinct from the elements",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-069",
+     "kind": "premise",
+     "detail": "the heavenly bodies are immortal, so their forms are not like those below",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-050",
@@ -1793,7 +1985,7 @@
     }
    ],
    "quote": {
-    "orig": "materia cœlorum ex aqua & igne constat, vt acutissimi naturæ interpretes Hebræi ex ipsius nominis שמים appellatione significant",
+    "orig": "materia cœlorum ex aqua & igne constat, vt acutissimi naturæ interpretes Hebręi ex ipsius nominis שמים appellatione significant",
     "translation": "the matter of the heavens is of water and fire, as the Hebrews, the keenest interpreters of nature, show by the very name shamayim",
     "from_image": true
    }
@@ -1846,6 +2038,14 @@
      "read_from": "image",
      "section": "De natura coeli ch. VII-VIII"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-005",
+     "kind": "premise",
+     "detail": "a form within the heaven would have to be the source of some motion, and only the mind moves it",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -1883,6 +2083,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=65",
      "read_from": "image",
      "section": "II.2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-063",
+     "kind": "premise",
+     "detail": "the heaven does not move itself, so a form within it would have nothing to do",
+     "basis": "page"
     }
    ]
   },
@@ -1928,6 +2136,14 @@
      "read_from": "image",
      "section": "De coelo II c. 5 q. V",
      "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-038",
+     "kind": "premise",
+     "detail": "the heavenly body is made of its first matter and its own bodily form",
+     "basis": "page"
     }
    ]
   },
@@ -2011,6 +2227,14 @@
      "read_from": "image",
      "section": "V"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-056",
+     "kind": "premise",
+     "detail": "a soul has been poured into each orb as into an animal",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2086,7 +2310,15 @@
     "orig": "Est animal intelligens continuè motum",
     "translation": "It is an animal that thinks and is always in motion",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-115",
+     "kind": "premise",
+     "detail": "Ezekiel and the Hebrews show that the heavens are living",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-057",
@@ -2158,6 +2390,14 @@
      "read_from": "image",
      "section": "II.2"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-052",
+     "kind": "premise",
+     "detail": "the source of motion in the heaven is the mind that stands by it",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2196,7 +2436,15 @@
     "orig": "nemini dubium esse arbitramur Cœlum esse animatum, & constare ex mente motrice, & corpore moto",
     "translation": "we think that nobody doubts that the heaven is animate, and consists of a mind that moves and a body that is moved",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-051",
+     "kind": "premise",
+     "detail": "the mind that moves the heaven is not the form of the orb but stands by it",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-060",
@@ -2227,7 +2475,15 @@
     "orig": "potest dici quodammodo animatum",
     "translation": "it can in a way be called animate",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-054",
+     "kind": "premise",
+     "detail": "the mind only stands by the orb, so the two are animate only when taken together",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-061",
@@ -2271,7 +2527,15 @@
     "orig": "nullus planeta orbiculari motu moueatur, sed omnes ouali figura",
     "translation": "no planet moves with a circular motion, but all in an oval figure",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-056",
+     "kind": "premise",
+     "detail": "the heavens and stars are living things, and so move by themselves",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-062",
@@ -2297,6 +2561,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=444",
      "read_from": "image",
      "section": "VII ch. VII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-039",
+     "kind": "premise",
+     "detail": "the heaven is a simple substance, and what moves must differ from what is moved",
+     "basis": "page"
     }
    ]
   },
@@ -2389,7 +2661,21 @@
     "orig": "Orbes cœlestes mouentur ab intelligentijs",
     "translation": "The heavenly orbs are moved by intelligences",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-057",
+     "kind": "premise",
+     "detail": "the heavens are without life, and to have the chief cause of one’s motion in oneself is a mark of life",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-120",
+     "kind": "premise",
+     "detail": "if they moved by their own forms they would be kept at rest by force after the judgment",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-065",
@@ -2421,6 +2707,14 @@
      "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n186/mode/1up",
      "read_from": "image",
      "section": "De natura coeli ch. XI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-005",
+     "kind": "premise",
+     "detail": "the heaven has only a passive principle of motion, so it needs something from outside to move it",
+     "basis": "page"
     }
    ]
   },
@@ -2544,6 +2838,14 @@
      "read_from": "image",
      "section": "II.3"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-113",
+     "kind": "premise",
+     "detail": "Scripture teaches that the heavens will wear out",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2636,6 +2938,20 @@
      "read_from": "image",
      "section": "I"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-040",
+     "kind": "premise",
+     "detail": "what is put together out of matter and form can come apart into them",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-050",
+     "kind": "premise",
+     "detail": "a heaven of water and fire is all the more open to decay",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2664,13 +2980,21 @@
     }
    ],
    "quote": {
-    "orig": "cælos vetustate consumendos periturosque, vel saltem in alium statum & formam transmutandos",
+    "orig": "cœlos vetustate consumendos periturosque, vel saltem in alium statum & formam transmutandos",
     "translation": "that the heavens will be worn out by age and will perish, or at least be changed into another state and form",
     "from_image": true
    },
    "between": [
     "destroyed",
     "substance-remains"
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-113",
+     "kind": "premise",
+     "detail": "the authority of Scripture tells against Aristotle here",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2723,7 +3047,15 @@
     "orig": "Astra corporaque cœlestia post diem iudicij non sunt dissoluenda, nec immutanda quoad substantiam: sunt tamen nouæ lucis accessione diuinitus illustranda",
     "translation": "The stars and heavenly bodies are not to be dissolved after the day of judgment, nor changed in substance; but God will light them up with new light",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-069",
+     "kind": "premise",
+     "detail": "the heavenly bodies are by nature indissoluble",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-073",
@@ -2890,6 +3222,14 @@
      "read_from": "image",
      "section": "II.2"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-104",
+     "kind": "premise",
+     "detail": "one orb cannot have several motions, and ten are found",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2937,6 +3277,14 @@
      "section": "De coelo II c. 5 q. I",
      "work": "conimbricenses-coelo-1600"
     }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-105",
+     "kind": "premise",
+     "detail": "one simple body cannot have two motions of itself, so each further motion needs a sphere",
+     "basis": "page"
+    }
    ]
   },
   {
@@ -2981,7 +3329,21 @@
     "orig": "decem esse orbes mobiles, quibus ignea corpora cursus ordinarios conficiunt",
     "translation": "that there are ten moving orbs, by which the fiery bodies run their regular courses",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-106",
+     "kind": "premise",
+     "detail": "each orb has one motion of its own, so the motions that are found need ten orbs",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-115",
+     "kind": "premise",
+     "detail": "the Hebrew sources give the number, in the ten curtains of the tabernacle",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-082",
@@ -2998,7 +3360,7 @@
    "stance": "holds",
    "part": "dispute",
    "answer": "elementary-water",
-   "statement": "There is real water above the heavens, in a still sphere that shuts in the whole world. It once flooded the world of the elements. It is as far from the starry heaven as that is from the ocean. It does not count as one of the heavens, since they are of water and fire and it is not.",
+   "statement": "There is real water above the heavens, in a still sphere that shuts in the whole world. The world of the elements is flooded from it, as he has shown earlier. It is as far from the starry heaven as that is from the ocean. It does not count as one of the heavens, since they are of water and fire and it is not.",
    "confidence": {
     "level": "asserted"
    },
@@ -3008,6 +3370,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=651",
      "read_from": "image",
      "section": "V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-050",
+     "kind": "premise",
+     "detail": "the heavens are of water and fire, and this sphere is of water only, so it is not one of them",
+     "basis": "page"
     }
    ]
   },
@@ -3071,7 +3441,15 @@
     "orig": "cùm nullæ in ijs stellæ fulgeant, sed admodum translucidi & perspicui sint, aquarum referunt similitudinem",
     "translation": "since no stars shine in them, and they are very clear and transparent, they look like water",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-049",
+     "kind": "premise",
+     "detail": "the heaven is not of the nature of the elements, so the waters need not be elementary water",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-085",
@@ -3305,7 +3683,7 @@
     }
    ],
    "quote": {
-    "orig": "Solem ideo חמה vocant, quòd calidus sit",
+    "orig": "Solem ob id חמה vocant, quòd calidus sit",
     "translation": "they call the sun chammah because it is hot",
     "from_image": true
    }
@@ -3353,6 +3731,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=75",
      "read_from": "image",
      "section": "II.4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-088",
+     "kind": "premise",
+     "detail": "the stars are dense, and so can take in light",
+     "basis": "page"
     }
    ]
   },
@@ -3469,6 +3855,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=447",
      "read_from": "image",
      "section": "VII ch. IX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-067",
+     "kind": "premise",
+     "detail": "heavens of one species would have matter as individuals have, and so could decay",
+     "basis": "page"
     }
    ]
   },
@@ -3879,7 +4273,7 @@
     }
    ],
    "quote": {
-    "orig": "Ad sacros Hebræorum fontes rerum abditarum arcana mihi reuocanda videntur: ab his enim certissima decreta hauriemus",
+    "orig": "Ad sacros Hebręorum fontes rerum abditarum arcana mihi reuocanda videntur: ab his enim certissima decreta hauriemus",
     "translation": "I think that the secrets of hidden things should be traced back to the sacred springs of the Hebrews, for from these we shall draw the surest decrees",
     "from_image": true
    }
@@ -3965,7 +4359,15 @@
     "orig": "cœlestia corpora, quæ motu naturali agitantur, tandem aliquando conquietura sunt",
     "translation": "the heavenly bodies, which are driven by a natural motion, will come to rest some day",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-001",
+     "kind": "premise",
+     "detail": "the heavenly bodies move by a natural motion, and every such motion tends to rest",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-120",
@@ -4139,7 +4541,7 @@
   },
   {
    "id": "1600-heavens-125",
-   "question": "heavens-for-man",
+   "question": "world-for-man",
    "text": "Bo",
    "stance": "holds",
    "part": "open",
@@ -4196,6 +4598,14 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=73",
      "read_from": "image",
      "section": "II.3-4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-028",
+     "kind": "premise",
+     "detail": "the stars are fixed in their orbs and move only by accident, so they can strike no sound",
+     "basis": "page"
     }
    ]
   },
@@ -4387,7 +4797,21 @@
     "orig": "nouam hanc stellam non physica, sed supernaturali generatione à Deo fuisse procreatam",
     "translation": "that this new star was brought forth by God, not by a physical but by a supernatural generation",
     "from_image": true
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-076",
+     "kind": "premise",
+     "detail": "the heaven is not fluid and cannot thicken into a star",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-090",
+     "kind": "premise",
+     "detail": "stars are denser parts of the heaven, so a new one would need the heaven to thicken",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1600-heavens-132",
@@ -4598,6 +5022,15 @@
      "read_from": "image",
      "section": "De coelo II c. 5 q. IV",
      "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "question": "violent-motion",
+     "answer": "yes",
+     "kind": "premise",
+     "detail": "violent is what the thing moved resists by its own form",
+     "basis": "page"
     }
    ]
   }
