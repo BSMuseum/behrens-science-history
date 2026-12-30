@@ -14,7 +14,8 @@ that no claim or placement of the snapshot cites, outside the front matter and m
 leaves from any cited page (see entry_link_warnings); a person's name that looks like another
 name already in use (see person_names).
 Person names: data/person_names.json lists the forms not to use and the bare names that fit
-several people; either is an error. A person without a role is an error too.
+several people; either is an error. A person without a role, or with a role
+outside PERSON_ROLES, is an error too.
 
 A siglum whose entry in a claims file's "texts" has "role": "supplementary" (a text read
 alongside the regional texts but filling no slot, R1 clause 2) may have claims, but is not
@@ -135,10 +136,10 @@ def name_words(name):
 
 def person_roles(files, reg):
     """(message, "error" | "notice") for the roles in the persons lists. A missing role is an error,
-    except for the mentions under "roles_pending" in data/person_names.json. Roles outside
-    PERSON_ROLES are counted in one notice."""
+    except for the mentions under "roles_pending" in data/person_names.json; so is a role outside
+    PERSON_ROLES."""
     pending = {(p["claim"], p["name"]): p["why"] for p in reg.get("roles_pending", [])}
-    out, other, hit = [], {}, set()
+    out, hit = [], set()
     for fn, C in files.items():
         for c in C["claims"]:
             for p in c.get("persons", []):
@@ -148,12 +149,10 @@ def person_roles(files, reg):
                     if key in pending:
                         hit.add(key); out.append((f"{fn} {key[0]}: person {key[1]} has no role yet: {pending[key]}", "notice"))
                     else: out.append((f"{fn} {key[0]}: person {key[1]} has no role ({', '.join(sorted(PERSON_ROLES))})", "error"))
-                elif role not in PERSON_ROLES: other[role] = other.get(role, 0) + 1
+                elif role not in PERSON_ROLES:
+                    out.append((f"{fn} {key[0]}: person {key[1]} has role {role}: use {', '.join(sorted(PERSON_ROLES))}", "error"))
     for cid, n in sorted(set(pending) - hit):
         out.append((f"person_names.json: {n} in {cid} is no longer without a role; remove it from roles_pending", "notice"))
-    if other:
-        out.append((f"{sum(other.values())} persons have a role outside {', '.join(sorted(PERSON_ROLES))}: "
-                    + ", ".join(f"{k} {v}" for k, v in sorted(other.items(), key=lambda x: -x[1])), "notice"))
     return out
 
 def person_names(files, reg):
