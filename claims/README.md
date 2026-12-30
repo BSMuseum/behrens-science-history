@@ -177,6 +177,15 @@ Decision (Bruce, 2026-11-21): the Grammar is the British text for all five topic
 
 Consequence for 1575 and 1675: clause 5 applies there too. Toledo's Physics commentary does not treat the heavens, the elements or the soul; his commentaries on those books are separate works, so those topics go to whatever course the count gives for them. To be worked out from the tables of contents before reading.
 
+c. 1700 (window 1685-1715). Counted on 2026-12-29 in the USTC (to 1700), the BnF, Swiss and Italian union catalogues, and Europeana with the Munich records; details in `texts.json` and `docs/1700-candidates.md`. Lower bounds; K10plus could not be reached. Proposed in the setup pull request and settled by its merge.
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France | Pourchot, Institutio philosophica | 3 | Barbay on Aristotle 3 (a tie) | Paris 1700 | MDZ bsb10046635, bsb10046636, bsb10046634 |
+| Protestant German lands | Suicer (Schweizer), Compendium physicae Aristotelico-Cartesianae | 3 | Sturm 2; Sperlette 2 | Basel 1691 | MDZ bsb11274528 |
+| Catholic German lands | Gervasius of Breisach OFMCap, Cursus philosophicus | 2 | Goudin 3, older than 25 years; no other course above 1 | Cologne 1699 | MDZ bsb10045869, bsb10045871 |
+| British Isles | Le Clerc, Physica | 4 | Rohault with Clarke's notes 3 (5 with the unrevised Latin); Bartholin 3 | Cambridge 1700 | IA bim_early-english-books-1641-1700_joannis-clerici-physica-_le-clerc-jean_1700 |
+
 c. 1725 (window 1710-1740). Proposed 2026-12-19, first-pass counts from K10plus (MARC records with edition statements, which carry VD18) for the German lands and from the BnF catalogue for France and Britain, with Internet Archive holdings; details in `texts.json` and `docs/1725-candidates.md`. The ESTC was not searched. Three slots are ties under clause 5; the texts below are the proposed tie-breaks.
 
 | Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
@@ -185,6 +194,17 @@ c. 1725 (window 1710-1740). Proposed 2026-12-19, first-pass counts from K10plus 
 | Protestant German lands | Wolff, Vernünfftige Gedancken von den Würckungen der Natur, with the Physiologie (clause 11) | 4-5 (Halle 1723, 1725, 1734, 1739; a 1737 record) | Thümmig, Institutiones philosophiae Wolfianae, 4 (a tie on the topics his experimental physics treats); Teichmeyer 3, Verdries 3 | Halle 1725 (2nd); Physiologie 1725 | MDZ bsb11109183, bsb10044803 |
 | Catholic German lands | Aler SJ, Philosophia tripartita | at least 4 (Cologne 1710, 1715, 1724, 1731) | Babenstuber OSB, Philosophia Thomistica Salisburgensis, 2 | Cologne: vol. 2 Physica 1715, vol. 3 De anima 1724 | MDZ bsb10008320, bsb10008321 |
 | British Isles | Rohault, System of Natural Philosophy, with Clarke's notes | 5 (Latin London 1710, 1718; English 1723, 1728-29, 1735) | Keill 5 and 's Gravesande, trans. Desaguliers, 5 (a three-way tie) | London 1723 (1st English) | IA rohaultssystemn00clargoog, rohaultssystemn02clargoog |
+
+c. 1750 (window 1735-1765). Counted on 2026-12-29 in the BnF, Swiss and Italian union catalogues, Europeana with the Munich records, and the Internet Archive for Britain; details in `texts.json` and `docs/1750-candidates.md`. Lower bounds; K10plus and the ESTC could not be reached. Proposed in the setup pull request and settled by its merge.
+
+| Region | Text | Editions in window (lower bound) | Runner-up | Edition to read | Scan |
+|---|---|---|---|---|---|
+| France, topics in the volumes printed by 1750 | Nollet, Leçons de physique expérimentale, t. 1-4 | 5 or 6 | Lemonnier 2 | Paris 1749-1750 | MDZ bsb11435626, bsb11435565, bsb11274886, bsb11252374 |
+| France, the other topics (clauses 5 and 13) | Lemonnier, Cursus philosophicus | 2 | Dagoumer 2, older than 25 years | Paris 1750 | ÖNB 108A9AA9, 108A9AB2, 108A9ACB, 108A9A91 |
+| Protestant German lands | Krüger, Naturlehre | 5 | Gottsched 6 (a tie); Hamberger 4 | Halle 1750, part 2 1748 | MDZ bsb10131373, bsb10131374 |
+| Catholic German lands | Zanchi SJ, Philosophia mentis et sensuum | 3 (2 if 1753 is a reissue) | Schnell, Buecher and Gufl 2 each | Vienna 1750 | MDZ bsb10008667, bsb10008668, bsb10008669 |
+| British Isles | Rowning, Compendious System | 7 or 8 | Martin 5 | London 1753 | IA (two volumes, in `texts.json`) |
+| British Isles, the topics Rowning does not treat | Martin, Philosophical Grammar | 5 | Desaguliers 3 | London 1748 | IA bim_eighteenth-century_the-philosophical-gramma_martin-benjamin_1748 |
 
 c. 1875 (window 1860-1890). Proposed 2026-12-15, first-pass counts (BnF catalogue for France; Europeana records of the Bayerische Staatsbibliothek, the Austrian National Library, the TIB and the Bodleian for the German lands; Internet Archive holdings for Britain); details in `texts.json` and `docs/1875-candidates.md`. Physics courses only; the other fields are counted when their topics are written (clause 14). Two readings are proposed with it: school level (upper classes, baccalauréat and university only) and the German line after 1871 (by the majority confession of the state of printing).
 
@@ -225,6 +245,8 @@ R1 v3 (clauses 1-10) approved by Bruce on 2026-11-16, including Britain c. 1575 
 2026-12-25: clause 15 (no older than 25 years; R1 v10), Bruce. He had considered using the first editions of the books that proved most popular; the age limit keeps the count of printings around the date and avoids choosing by hindsight. Older texts labelled in the written snapshots: Titelmans and Melanchthon (1575), Magirus and the Coimbra commentaries (1625), Sperling (1675), Pourchot (1725), Nollet (1775). Rohault-Clarke (1725) and Soto (1575) pass as revised. Not settled: Koppe (1875), whose first printing was not found (earliest seen 1852, which would pass). First printings of most texts used for single topics are not checked.
 
 2026-12-27: the c. 1600 texts and topic list approved (Bruce, on pull request 268, all seven points as recommended). Britain is empty and Zabarella takes the slot (clauses 7 and 8). For this snapshot only, Piccolomini fills the topics among Zabarella's gaps that he treats, though clause 13 would send them to the next region; the clause is unchanged. France is read in Pereira for the general topics and Bodin for the rest. Pereira is kept, first printed one year inside the limit of clause 15. Coimbra takes the Catholic German tie with Zabarella. Magirus and Coimbra serve both c. 1600 and c. 1625. 26 topics, as c. 1625; magic is left out, and what natural philosophy is and how it is known is kept for Phase 2.
+
+2026-12-29: c. 1700 and c. 1750 set up for Bruce's decision in one pull request: the ties for Pourchot (1700) and Krüger (1750), Le Clerc over Rohault with Clarke's notes, Nollet read only in the volumes printed by 1750 with Lemonnier for the rest, and the topic lists (27, and 28 with body in general and electricity added and magic left out). Settled by its merge.
 
 ## Backfill status (1775)
 
