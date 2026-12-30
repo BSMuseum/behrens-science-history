@@ -11,13 +11,16 @@ Dependency coverage: a coded claims file with too few rests_on links, or joined 
 of its snapshot, is an error (see THIN_DENSITY, ISOLATED_MIN_FILES and LEGACY_THIN below).
 Warnings (printed, not counted as errors): an entry page linking a page of one of its texts
 that no claim or placement of the snapshot cites, outside the front matter and more than two
-leaves from any cited page (see entry_link_warnings).
+leaves from any cited page (see entry_link_warnings); a person's name that looks like another
+name already in use (see person_names).
+Person names: data/person_names.json lists the forms not to use and the bare names that fit
+several people; either is an error.
 
 A siglum whose entry in a claims file's "texts" has "role": "supplementary" (a text read
 alongside the regional texts but filling no slot, R1 clause 2) may have claims, but is not
 required to cover the common-ground questions.
 """
-import json, os, re, sys, subprocess
+import difflib, json, os, re, sys, subprocess, unicodedata
 
 STANCES = {"holds", "rejects", "leans", "undecided", "reports", "declines", "not_taken_up", "not_found"}
 NEEDS_ANSWER = {"holds", "rejects", "leans"}
@@ -117,6 +120,63 @@ def entry_link_warnings(d, files):
             if p <= FRONT_MATTER_LEAVES: continue
             if any((b, p + i) in cited for i in range(-NEAR_PAGES, NEAR_PAGES + 1)): continue
             out.append(f"{os.path.relpath(ef, d)}: links {u}, which no claim or placement in the {snap} claims files cites")
+    return out
+
+NAME_SKIP = {"the", "of", "de", "von", "van", "du", "le", "la", "and", "da", "der", "del", "ibn", "al", "st", "saint",
+             "sj", "osb", "pope", "sir", "count", "lord", "comte", "some", "followers"}
+LOOKALIKE = 0.88           # similarity of two spellings above which a warning is printed
+
+def name_words(name):
+    """The words of a name in lower case, without accents, particles and titles."""
+    s = "".join(ch for ch in unicodedata.normalize("NFD", name) if not unicodedata.combining(ch)).lower()
+    s = s.replace("ø", "o").replace("ß", "ss")
+    return [w for w in re.findall(r"[a-z]+", s) if w not in NAME_SKIP]
+
+def person_names(files, reg):
+    """(message, "error" | "warning" | "notice") for the names in the persons lists, against
+    data/person_names.json. A variant is an error, as is a bare name that fits several people,
+    unless the person carries a note. Two names in use are a lookalike (warning) if the words of
+    one are all in the other, or their spellings are nearly the same, or they share a word and
+    have the same dates; pairs under "distinct" are passed over."""
+    accepted = {v: k for k, vs in reg.get("variants", {}).items() for v in vs}
+    ambiguous = reg.get("ambiguous", {})
+    distinct = {frozenset(p) for p in reg.get("distinct", [])}
+    pending = {(p["file"], p["name"]) for p in reg.get("pending", [])}
+    out, where, dates, hit = [], {}, {}, set()
+    for v, k in accepted.items():
+        if k in accepted: out.append((f"person_names.json: {k} is both an accepted name and a variant of {accepted[k]}", "error"))
+        if v in ambiguous: out.append((f"person_names.json: {v} is both a variant and ambiguous", "error"))
+    for fn, C in files.items():
+        for c in C["claims"]:
+            for p in c.get("persons", []):
+                p = p if isinstance(p, dict) else {"name": p}
+                n = p.get("name")
+                if not n: out.append((f"{fn} {c.get('id')}: person without a name", "error")); continue
+                if n in accepted:
+                    if (fn[:-5], n) in pending: hit.add((fn[:-5], n)); kind = "notice"
+                    else: kind = "error"
+                    out.append((f"{fn} {c.get('id')}: person {n}: use the accepted name {accepted[n]} (data/person_names.json)", kind))
+                    continue
+                if n in ambiguous:
+                    if not p.get("note"):
+                        out.append((f"{fn} {c.get('id')}: person {n} fits several people ({'; '.join(ambiguous[n])}): say which, or add a note why it cannot be settled", "error"))
+                    continue
+                where.setdefault(n, c.get("id"))
+                if p.get("dates"): dates.setdefault(n, set()).add(re.sub(r"[^0-9a-z]+", "-", p["dates"].lower()))
+    for f, n in sorted(pending - hit):
+        out.append((f"person_names.json: {n} is no longer in {f}; remove it from pending", "notice"))
+    words = {n: name_words(n) for n in where}
+    bucket = {}   # compare only names that share the first three letters of some word
+    for n, ws in words.items():
+        for w in {w[:3] for w in ws}: bucket.setdefault(w, set()).add(n)
+    pairs = {frozenset((a, b)) for ns in bucket.values() for a in ns for b in ns if a < b}
+    for pr in sorted(pairs - distinct, key=sorted):
+        a, b = sorted(pr)
+        A, B = set(words[a]), set(words[b])
+        if (A <= B or B <= A
+                or difflib.SequenceMatcher(None, " ".join(words[a]), " ".join(words[b])).ratio() >= LOOKALIKE
+                or (A & B and {x for x in dates.get(a, ()) if re.search(r"\d{3}", x)} & dates.get(b, set()))):
+            out.append((f"persons {a} ({where[a]}) and {b} ({where[b]}) look alike: use one name, or list the pair under distinct in data/person_names.json", "warning"))
     return out
 
 def main(d, check_urls):
@@ -232,6 +292,12 @@ def main(d, check_urls):
                 E(f"{fn}: common-ground question {q} lacks a claim (or not_found) for {sorted(required - have)}")
     # entry prose should link only pages that claims cite (warning, not error)
     warns = entry_link_warnings(d, files)
+    pn = os.path.join(dd, "person_names.json")
+    if os.path.exists(pn):
+        for msg, kind in person_names(files, json.load(open(pn, encoding="utf-8"))):
+            if kind == "error": E(msg)
+            elif kind == "warning": warns.append(msg)
+            else: print("NOTICE", msg)
     for w in warns: print("WARNING", w)
     for msg, kind in dependency_coverage(files):
         if kind == "error": E(msg)
