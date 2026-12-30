@@ -124,7 +124,7 @@ About once a week, or after a batch of entries:
 1. Merge the entry pull requests into a branch `merge/<date>`, resolving any clash of new question ids or answer codes between them (two branches may propose the same question under different ids; keep one and recode the other entry's claims).
 2. `python3 -I tools/fold_proposals.py` folds the registry changes into `data/` and deletes the proposals files; it prints the parts to apply by hand.
 3. Apply those: `data/snapshots.json`, the topic's row and the status line in `entries/<snapshot>/home.html`, the entry's place and title in `site/pages.json`, new helpers into `tools/cites.py`, and the status lines in `claims/README.md` and `docs/charter.md`.
-4. Run the checker and the builder and open a pull request. Bruce merges it; the site updates on its own.
+4. Run the checker and the builder and open a pull request. Bruce merges it; the site updates on its own. Settle each "look alike" warning on persons' names: give the person one name in the claims files and add the other form to `variants` in `data/person_names.json`, or list the pair under `distinct`.
 5. In the merge pull request's description, list the entries of the batch that were written while another topic of the same snapshot was open (their pull requests overlapped in time). Each needs a dependency pass (see "Dependencies").
 
 ## The verification pass
