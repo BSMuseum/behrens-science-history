@@ -104,7 +104,7 @@ def plant_options(c, codes, rng):
             w[j], w[j + 1] = w[j + 1], w[j]
             out.append(("quote-transcription", "quote.orig", orig, " ".join(w)))
     for k, p in enumerate(c.get("persons", [])):
-        if p.get("role") in ("followed", "opposed"):
+        if isinstance(p, dict) and p.get("role") in ("followed", "opposed"):
             out.append(("persons", f"persons.{k}.role", p["role"], "opposed" if p["role"] == "followed" else "followed"))
             break
     return out
