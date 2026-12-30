@@ -1,0 +1,356 @@
+{
+ "entry": "1600-system",
+ "made": {
+  "date": "2026-12-29",
+  "by": "Claude Opus 5.6"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (parts)",
+  "claims/README.md (parts)",
+  "docs/1600-candidates.md",
+  "data/questions.json",
+  "data/snapshots.json",
+  "claims/1625-system.json",
+  "claims/1600-heavens.json (open pull request 277)",
+  "working notes of the session that wrote 1600-heavens, which name Bodin's rejection of Copernicus, his ovals and his calling epicycles fictions"
+ ],
+ "predictions": [
+  {
+   "question": "earth-motion",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.97,
+   "why": "earlier notes on the heavens say he rejects Copernicus on pp. 581-2"
+  },
+  {
+   "question": "earth-motion",
+   "text": "M",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.97,
+   "why": "same work as the c. 1625 text; the theorem should already be in the 1600 precepts"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.99,
+   "why": "same course and columns as c. 1625"
+  },
+  {
+   "question": "earth-motion",
+   "text": "Pi",
+   "stance": "holds",
+   "answer": "at-rest",
+   "p": 0.65,
+   "why": "a Padua Aristotelian; but the chapters listed are on the planets, and the earth's rest may come elsewhere"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "copernican",
+   "p": 0.95,
+   "why": "earlier notes on the heavens say he rejects Copernicus on pp. 581-2"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "M",
+   "stance": "rejects",
+   "answer": "copernican",
+   "p": 0.6,
+   "why": "in the c. 1625 text, but perhaps in the commentary added from 1601 and not in the precepts"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "ptolemaic",
+   "p": 0.9,
+   "why": "ten orbs about a resting earth"
+  },
+  {
+   "question": "world-arrangement",
+   "text": "Pi",
+   "stance": "holds",
+   "answer": "ptolemaic",
+   "p": 0.9,
+   "why": "he wrote a treatise on the sphere on Ptolemy's plan"
+  },
+  {
+   "question": "planets-order",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "sun-fourth",
+   "p": 0.8,
+   "why": "the usual order; he is contrary enough to follow the Hebrews in another"
+  },
+  {
+   "question": "planets-order",
+   "text": "M",
+   "stance": "holds",
+   "answer": "sun-fourth",
+   "p": 0.95,
+   "why": "same work as the c. 1625 text; the theorem should already be in the 1600 precepts"
+  },
+  {
+   "question": "planets-order",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "sun-fourth",
+   "p": 0.97,
+   "why": "same course and columns as c. 1625"
+  },
+  {
+   "question": "planets-order",
+   "text": "Pi",
+   "stance": "holds",
+   "answer": "sun-fourth",
+   "p": 0.8,
+   "why": "the common order; he might give Aristotle's sun second as the philosophers' view"
+  },
+  {
+   "question": "planets-order",
+   "text": "M",
+   "stance": "rejects",
+   "answer": "sun-second",
+   "p": 0.6,
+   "why": "may be in the later commentary only"
+  },
+  {
+   "question": "venus-around-sun",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.7,
+   "why": "the usual order; he calls some planets attendants of the sun"
+  },
+  {
+   "question": "orbs-real",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "devices",
+   "p": 0.93,
+   "why": "earlier notes: epicycles are fictions"
+  },
+  {
+   "question": "orbs-real",
+   "text": "Pi",
+   "stance": "holds",
+   "answer": "real",
+   "p": 0.5,
+   "why": "a toss-up; Padua philosophers disliked eccentrics, but his Sfera uses them"
+  },
+  {
+   "question": "orbs-real",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "real",
+   "p": 0.95,
+   "why": "same course and columns as c. 1625"
+  },
+  {
+   "question": "orbit-shape",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "circles-and-epicycles",
+   "p": 0.5,
+   "why": "placeholder for his ovals: he denies circles, so I expect a new code; low"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "interposition",
+   "p": 0.95,
+   "why": "universal"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "M",
+   "stance": "holds",
+   "answer": "interposition",
+   "p": 0.97,
+   "why": "same work as the c. 1625 text; the theorem should already be in the 1600 precepts"
+  },
+  {
+   "question": "eclipse-cause",
+   "text": "Pi",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "the listed chapters do not name eclipses"
+  },
+  {
+   "question": "moon-light",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "from-sun",
+   "p": 0.8,
+   "why": "he says in the heavens entry that all stars shine by another's light"
+  },
+  {
+   "question": "moon-light",
+   "text": "M",
+   "stance": "holds",
+   "answer": "own",
+   "p": 0.8,
+   "why": "same work as the c. 1625 text; the theorem should already be in the 1600 precepts"
+  },
+  {
+   "question": "moon-light",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "own",
+   "p": 0.95,
+   "why": "same course and columns as c. 1625"
+  },
+  {
+   "question": "sun-size",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "larger",
+   "p": 0.95,
+   "why": "he likes numbers; gives Ptolemy's or another's figure"
+  },
+  {
+   "question": "sun-size",
+   "text": "M",
+   "stance": "holds",
+   "answer": "larger",
+   "p": 0.9,
+   "why": "same work as the c. 1625 text; the theorem should already be in the 1600 precepts"
+  },
+  {
+   "question": "moon-size",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.93,
+   "why": "as above"
+  },
+  {
+   "question": "earth-point",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "may keep a small parallax for the stars"
+  },
+  {
+   "question": "earth-support",
+   "text": "M",
+   "stance": "holds",
+   "answer": "own-weight",
+   "p": 0.75,
+   "why": "may be in the later commentary only"
+  },
+  {
+   "question": "planet-speed-why",
+   "text": "M",
+   "stance": "holds",
+   "answer": "larger-circle",
+   "p": 0.8,
+   "why": "same work as the c. 1625 text; the theorem should already be in the 1600 precepts"
+  },
+  {
+   "question": "planet-speed-why",
+   "text": "Pi",
+   "stance": "holds",
+   "answer": "first-mobile",
+   "p": 0.5,
+   "why": "Aristotle's reason in De coelo II 10"
+  },
+  {
+   "question": "planet-periods",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "venus-mercury-a-year",
+   "p": 0.7,
+   "why": "standard"
+  },
+  {
+   "question": "scripture-nature",
+   "text": "M",
+   "stance": "holds",
+   "answer": "authority",
+   "p": 0.55,
+   "why": "the psalm against Copernicus may be only in the commentary"
+  },
+  {
+   "question": "moon-spots",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "dense-and-rare",
+   "p": 0.95,
+   "why": "same course and columns as c. 1625"
+  },
+  {
+   "question": "moon-spots",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "p": 0.5,
+   "why": "not named in the list of contents as I know it"
+  },
+  {
+   "question": "torrid-zone",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "same course and columns as c. 1625"
+  },
+  {
+   "question": "simple-body-one-motion",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "one-own-motion",
+   "p": 0.9,
+   "why": "he uses it against the pupil's plan and probably against Copernicus"
+  },
+  {
+   "question": "passion-darkness",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "supernatural",
+   "p": 0.55,
+   "why": "a biblical reader writing on eclipses; may leave it out"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Bodin argues against Copernicus mainly from physics (one natural motion, falling bodies, the air) and not mainly from Scripture",
+   "p": 0.7
+  },
+  {
+   "text": "Bodin gives distances and sizes in numbers and uses them against other authors",
+   "p": 0.85
+  },
+  {
+   "text": "Piccolomini does not name Copernicus in the chapters read",
+   "p": 0.7
+  },
+  {
+   "text": "Piccolomini weighs whether the philosophers or the astronomers are to settle the number of the orbs",
+   "p": 0.65
+  },
+  {
+   "text": "Coimbra does not name Copernicus where it rejects the earth's motion",
+   "p": 0.8
+  },
+  {
+   "text": "Magirus's precepts of 1600 already call Copernicus learned while rejecting him",
+   "p": 0.5
+  },
+  {
+   "text": "No text gives Tycho's arrangement as an option",
+   "p": 0.85
+  },
+  {
+   "text": "Bodin differs from the others on the size or distance of at least one planet or of the heavens",
+   "p": 0.7
+  }
+ ]
+}
