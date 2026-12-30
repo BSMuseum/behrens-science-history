@@ -1,6 +1,6 @@
 {
  "schema": "hos-person-names/1",
- "note": "One name per person in the claims files' persons lists, checked by tools/check_claims.py. variants: accepted name -> forms not to use (error). ambiguous: a bare name that fits several people (error unless the person has a note saying why it cannot be settled). distinct: pairs that look alike but are different people or groups (silences the lookalike warning). pending: known variants left for now, by claims file (notice).",
+ "note": "One name per person in the claims files' persons lists, checked by tools/check_claims.py. variants: accepted name -> forms not to use (error). ambiguous: a bare name that fits several people (error unless the person has a note saying why it cannot be settled). distinct: pairs that look alike but are different people or groups (silences the lookalike warning). pending: known variants left for now, by claims file (notice). roles_pending: mentions whose role cannot be settled yet (notice; any other person without a role is an error).",
  "variants": {
   "Adolph Theodor Kupffer": [
    "Kupffer"
@@ -905,6 +905,13 @@
    "file": "1775-electricity",
    "name": "Giambatista Beccaria",
    "why": "verification run 2026-12-23-6321 (#159) is open on the file"
+  }
+ ],
+ "roles_pending": [
+  {
+   "claim": "1875-electricity-035",
+   "name": "Claude Pouillet",
+   "why": "the claim does not say what Langlebert does with him, and the page on Gallica could not be read"
   }
  ]
 }

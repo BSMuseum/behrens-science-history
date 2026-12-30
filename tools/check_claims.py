@@ -14,7 +14,7 @@ that no claim or placement of the snapshot cites, outside the front matter and m
 leaves from any cited page (see entry_link_warnings); a person's name that looks like another
 name already in use (see person_names).
 Person names: data/person_names.json lists the forms not to use and the bare names that fit
-several people; either is an error.
+several people; either is an error. A person without a role is an error too.
 
 A siglum whose entry in a claims file's "texts" has "role": "supplementary" (a text read
 alongside the regional texts but filling no slot, R1 clause 2) may have claims, but is not
@@ -122,6 +122,7 @@ def entry_link_warnings(d, files):
             out.append(f"{os.path.relpath(ef, d)}: links {u}, which no claim or placement in the {snap} claims files cites")
     return out
 
+PERSON_ROLES = {"followed", "opposed", "reported", "credited"}
 NAME_SKIP = {"the", "of", "de", "von", "van", "du", "le", "la", "and", "da", "der", "del", "ibn", "al", "st", "saint",
              "sj", "osb", "pope", "sir", "count", "lord", "comte", "some", "followers"}
 LOOKALIKE = 0.88           # similarity of two spellings above which a warning is printed
@@ -131,6 +132,29 @@ def name_words(name):
     s = "".join(ch for ch in unicodedata.normalize("NFD", name) if not unicodedata.combining(ch)).lower()
     s = s.replace("ø", "o").replace("ß", "ss")
     return [w for w in re.findall(r"[a-z]+", s) if w not in NAME_SKIP]
+
+def person_roles(files, reg):
+    """(message, "error" | "notice") for the roles in the persons lists. A missing role is an error,
+    except for the mentions under "roles_pending" in data/person_names.json. Roles outside
+    PERSON_ROLES are counted in one notice."""
+    pending = {(p["claim"], p["name"]): p["why"] for p in reg.get("roles_pending", [])}
+    out, other, hit = [], {}, set()
+    for fn, C in files.items():
+        for c in C["claims"]:
+            for p in c.get("persons", []):
+                p = p if isinstance(p, dict) else {"name": p}
+                key, role = (c.get("id"), p.get("name")), p.get("role")
+                if not role:
+                    if key in pending:
+                        hit.add(key); out.append((f"{fn} {key[0]}: person {key[1]} has no role yet: {pending[key]}", "notice"))
+                    else: out.append((f"{fn} {key[0]}: person {key[1]} has no role ({', '.join(sorted(PERSON_ROLES))})", "error"))
+                elif role not in PERSON_ROLES: other[role] = other.get(role, 0) + 1
+    for cid, n in sorted(set(pending) - hit):
+        out.append((f"person_names.json: {n} in {cid} is no longer without a role; remove it from roles_pending", "notice"))
+    if other:
+        out.append((f"{sum(other.values())} persons have a role outside {', '.join(sorted(PERSON_ROLES))}: "
+                    + ", ".join(f"{k} {v}" for k, v in sorted(other.items(), key=lambda x: -x[1])), "notice"))
+    return out
 
 def person_names(files, reg):
     """(message, "error" | "warning" | "notice") for the names in the persons lists, against
@@ -294,7 +318,8 @@ def main(d, check_urls):
     warns = entry_link_warnings(d, files)
     pn = os.path.join(dd, "person_names.json")
     if os.path.exists(pn):
-        for msg, kind in person_names(files, json.load(open(pn, encoding="utf-8"))):
+        reg = json.load(open(pn, encoding="utf-8"))
+        for msg, kind in person_names(files, reg) + person_roles(files, reg):
             if kind == "error": E(msg)
             elif kind == "warning": warns.append(msg)
             else: print("NOTICE", msg)
