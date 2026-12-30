@@ -1,6 +1,6 @@
 {
  "schema": "hos-snapshots/1",
- "updated": "2026-12-27 (1600 set up)",
+ "updated": "2026-12-29 (1700 and 1750 set up)",
  "grid": [
   "1250",
   "1300",
@@ -684,6 +684,492 @@
    ]
   },
   {
+   "id": "1750",
+   "window": "1735-1765",
+   "status": "set up 2026-12-29, texts and 28 topics proposed for Bruce's decision; no topic written yet",
+   "texts": {
+    "France": [
+     "nollet-lecons-1749",
+     "lemonnier-cursus-1750"
+    ],
+    "Protestant German lands": [
+     "krueger-naturlehre-1750",
+     "krueger-physiologie-1748"
+    ],
+    "Catholic German lands": "zanchi-philosophia-1750",
+    "British Isles": [
+     "rowning-system-1753",
+     "martin-grammar-1748"
+    ]
+   },
+   "texts_note": "Counts are lower bounds (docs/1750-candidates.md). France: Nollet 5 or 6, for the lessons printed by 1750; Lemonnier 2 for the rest. Protestant German lands: Krüger 5, a tie with Gottsched 6. Catholic German lands: Zanchi 3, or 2 if the 1753 volumes are a reissue. British Isles: Rowning 7 or 8; Martin 5 for the topics Rowning does not treat.",
+   "region_reading": "The Geneva printing of Mayr's Philosophia peripatetica (1746, 'Coloniae Allobrogum') counts with Switzerland, not Cologne.",
+   "level_reading": "Lemonnier, Krüger and Zanchi are university or college courses. Nollet's lessons are from his public courses, as c. 1775. Rowning was a Cambridge fellow; Martin wrote for schools and the public.",
+   "topic_source": "Proposed 2026-12-29. R1 clause 14(b): the topics of 1725 carried forward except magic, on which none of the texts has a section, with two added from the courses' own divisions: body in general, and electricity. The id body stays with the human body, as c. 1725, so body in general is body-general here; c. 1775 uses body for it. Places are read from the courses' own lists of contents in machine-read text. Martin's and some of Krüger's come from running heads and word searches. Each entry confirms its places on the images.",
+   "topics": [
+    {
+     "id": "body-general",
+     "title": "Body in general and its properties",
+     "source": "new since 1725: all four courses open with it. It is the topic c. 1775 calls body",
+     "sections": {
+      "France": "N I-II (extension, divisibility, figure, solidity, pores, spring), t. 1 from p. 1. L 3 pp. 24-55, 63-107",
+      "Protestant German lands": "K ch. 1, pp. 1-17; ch. 5 (attraction and cohesion), pp. 218-296",
+      "Catholic German lands": "t. 2, part II, diss. I, pp. 122-144; elastic bodies, pp. 370-373",
+      "British Isles": "R part I, ch. 1-3, pp. 7-19. M I (extension, solidity, density, hardness), about pp. 26-47, 110-121"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "matter-form",
+     "title": "The principles of bodies (matter and form)",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 3 pp. 25-62",
+      "Protestant German lands": "No section; ch. 1, pp. 1-17, to be checked",
+      "Catholic German lands": "t. 2, part I, diss. I (the systems of Aristotle, the atomists and Descartes, and the elements), pp. 1-44",
+      "British Isles": "No section found; M I, about pp. 26-36, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "causes",
+     "title": "Causes, nature, chance and fate (with monsters)",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 2 pp. 27-44 (causes), 215-265 (creation, concurrence, providence)",
+      "Protestant German lands": "No section found",
+      "Catholic German lands": "t. 1, Metaphysics I, diss. II, its pp. 49-80; God as cause, pp. 116-134",
+      "British Isles": "No section; M introduction, pp. 4-5 (first and second causes)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "place-void-time",
+     "title": "Place, the void and time",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 3 pp. 108-133 (place), 273-275 (duration)",
+      "Protestant German lands": "No section found; to be searched for",
+      "Catholic German lands": "t. 1, Metaphysics I, its pp. 25-43 (time and place); the void, t. 2 pp. 262-268",
+      "British Isles": "R part I, ch. 2 (the void), from p. 10"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "motion",
+     "title": "Motion and its communication (with the machines)",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N III-V, IX (laws of motion, collision, central forces, machines), t. 1-3. L 3 pp. 135-272",
+      "Protestant German lands": "K ch. 2, pp. 18-125",
+      "Catholic German lands": "t. 2, part II, diss. II, pp. 145-167, 211-227",
+      "British Isles": "R part I, ch. 4, 7-10, from p. 20"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "gravity",
+     "title": "Gravity (heaviness, and the fall of bodies)",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N VI, t. 2. L 4, the last chapters, on heaviness, falling bodies and the pendulum",
+      "Protestant German lands": "K ch. 3, pp. 126-162",
+      "Catholic German lands": "t. 2, part II, diss. II, ch. VI-XI, about pp. 168-210",
+      "British Isles": "R part I, ch. 5-6, from p. 24; ch. 3 (attraction), from p. 12"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "world",
+     "title": "The world as a whole (one or many; created or eternal)",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 4 pp. 1-14, and the origin of the world, from p. 95",
+      "Protestant German lands": "K ch. 13, from p. 768",
+      "Catholic German lands": "t. 3, part I, diss. I, sect. I, pp. 2-14",
+      "British Isles": "M II.1, about pp. 130-134"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "heavens",
+     "title": "The heavens, stars and comets",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 4 pp. 144-299",
+      "Protestant German lands": "K ch. 13; comets, pp. 860-866",
+      "Catholic German lands": "t. 3, diss. II, pp. 47-118",
+      "British Isles": "R part IV, ch. 1-2, from p. 11. M II, pp. 130-175"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "system",
+     "title": "The system of the world and the earth's motion",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 4 pp. 15-108 (Ptolemy, Copernicus, Tycho, Descartes and Newton examined)",
+      "Protestant German lands": "K ch. 13, from p. 768",
+      "Catholic German lands": "t. 3, diss. I, sect. II, pp. 15-46; what moves the stars, pp. 103-118",
+      "British Isles": "R part IV, ch. 1, 3-8, from p. 11"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "astrology",
+     "title": "The influence of the stars and judicial astrology",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "No heading found in L",
+      "Protestant German lands": "No section found",
+      "Catholic German lands": "t. 3, diss. II, ch. VIII, pp. 119-124",
+      "British Isles": "No section found"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 4, from about p. 329 (light, reflection, refraction, colours; Newton examined). Nollet's lessons on light were first printed in 1755",
+      "Protestant German lands": "K ch. 11, pp. 611-697",
+      "Catholic German lands": "t. 2, diss. III, sect. I, pp. 269-312",
+      "British Isles": "R part III. M I, about pp. 58-81"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "elements",
+     "title": "The elements and the chemists' principles",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 4 pp. 301-307",
+      "Protestant German lands": "No section; ch. 6, 7, 9 and 10 take fire, air, water and earth in turn",
+      "Catholic German lands": "t. 2, part I, diss. II, sect. I, pp. 45-70",
+      "British Isles": "No section found"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "generation",
+     "title": "Mixture, fermentation, generation and corruption",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 190-191 (mixed bodies); fermentation in L 4",
+      "Protestant German lands": "No section found; to be searched for",
+      "Catholic German lands": "t. 2, part I, diss. II, sect. II, pp. 71-121",
+      "British Isles": "R part II, diss. 8 (fermentation), from p. 170"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "fire",
+     "title": "Fire, heat and cold",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N XIII-XIV, t. 4 from p. 153. L 4 (fire, heat, cold)",
+      "Protestant German lands": "K ch. 6, pp. 297-347",
+      "Catholic German lands": "t. 2 pp. 50-55 (fire), 340-357 (heat and cold)",
+      "British Isles": "M I, about pp. 113-121 (heat and cold)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "air",
+     "title": "Air and its spring",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N X-XI, t. 3; the weight of the air, VII, t. 2 from p. 298. L 5 pp. 1-80",
+      "Protestant German lands": "K ch. 7, pp. 348-425",
+      "Catholic German lands": "t. 2 pp. 56-60, 246-261",
+      "British Isles": "R part II, ch. 3 and diss. 4 (the barometer), from p. 83. M III, about pp. 176-187"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "water",
+     "title": "Water and other fluids, the sea and springs",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N VII-VIII, XII, t. 2 from p. 227 and t. 4 pp. 1-152 (springs, p. 9; the salt sea, p. 57; ice and vapour). L 5 pp. 81-162",
+      "Protestant German lands": "K ch. 4, pp. 163-217; ch. 9, pp. 460-497",
+      "Catholic German lands": "t. 2 pp. 61-63, 228-245; t. 3 pp. 206-247 (the sea, the tides, springs, mineral waters)",
+      "British Isles": "R part II, ch. 1-4 and diss. 3 (springs), from p. 73. M IV, about pp. 259-289"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "earth",
+     "title": "The earth (its shape and mountains) and earthquakes",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 163-168; earthquakes, pp. 445-448",
+      "Protestant German lands": "K ch. 10, pp. 498-610; earthquakes, about pp. 557-559",
+      "Catholic German lands": "t. 3, diss. IV, pp. 174-205, 276-283",
+      "British Isles": "M IV.1, about pp. 219-235"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N XI (watery meteors), t. 3 from p. 367. L 5 from p. 438",
+      "Protestant German lands": "K ch. 12, pp. 698-767",
+      "Catholic German lands": "t. 3, diss. III, pp. 125-173 (with the northern lights)",
+      "British Isles": "R part II, diss. 5-7, pp. 115-169; part III, diss. 4 (the rainbow), from p. 189. M III, about pp. 188-218"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "minerals",
+     "title": "Minerals, metals and stones",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 409-437",
+      "Protestant German lands": "K ch. 10, pp. 498-562",
+      "Catholic German lands": "t. 3 pp. 248-275",
+      "British Isles": "M IV.2, about pp. 235-258"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magnet",
+     "title": "The magnet",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 169-189. Nollet's lesson on the magnet was first printed in 1764",
+      "Protestant German lands": "K ch. 10, pp. 563-586",
+      "Catholic German lands": "t. 2, diss. IV, sect. II, ch. III, pp. 383-394",
+      "British Isles": "R part I, ch. 3 (a passage only). M to be searched for"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "electricity",
+     "title": "Electricity",
+     "source": "new since 1725, from the courses' own divisions; the 1775 id",
+     "sections": {
+      "France": "Nollet, Essai sur l'électricité des corps (1746; read in the printing of 1750), companion under clause 11. L 5 pp. 418-420",
+      "Protestant German lands": "K ch. 10, pp. 587-610",
+      "Catholic German lands": "t. 2, diss. IV, sect. II, last chapter, pp. 395-413",
+      "British Isles": "M I.9, pp. 105-109. R part I, ch. 3 (a passage only)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "soul",
+     "title": "Life and the soul in general",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 274-319 (the vital functions)",
+      "Protestant German lands": "K2 ch. 1, pp. 1-42",
+      "Catholic German lands": "t. 3, part II, pp. 284-287",
+      "British Isles": "No section found; M IV on plants and animals to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "plants",
+     "title": "Plants",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 394-408",
+      "Protestant German lands": "K ch. 14, from p. 882",
+      "Catholic German lands": "t. 3, part II, diss. I, pp. 288-321",
+      "British Isles": "M IV, about pp. 290-302"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "animals",
+     "title": "Animals and the souls of brutes",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 191-273, 385-393 (the soul of beasts)",
+      "Protestant German lands": "K ch. 14, from p. 882",
+      "Catholic German lands": "t. 3, part II, diss. II, pp. 322-366",
+      "British Isles": "M IV, about pp. 336-363"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "body",
+     "title": "The human body (blood, nutrition, breathing, health and disease)",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 192-319",
+      "Protestant German lands": "K2 ch. 2-15, pp. 43-535; ch. 23-24, pp. 781-826",
+      "Catholic German lands": "t. 3, part II, diss. III, sect. I, pp. 367-404",
+      "British Isles": "M IV, about pp. 303-335"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "senses",
+     "title": "The senses and sensible qualities",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 5 pp. 320-384",
+      "Protestant German lands": "K2 ch. 16-22, pp. 536-781",
+      "Catholic German lands": "t. 3, diss. III, sect. II, pp. 405-446; tastes and smells, t. 2 pp. 329-338",
+      "British Isles": "R part III, ch. 5-6 (the eye and vision), from p. 53. M IV, about pp. 321-324"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "sound",
+     "title": "Sound",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "N XI, t. 3 from about p. 400. L 5 (hearing), pp. 331-342",
+      "Protestant German lands": "K ch. 8, pp. 426-459",
+      "Catholic German lands": "t. 2, diss. III, sect. II, ch. I-II, pp. 313-328",
+      "British Isles": "R part II, diss. 1, from p. 47. M I, about pp. 82-96"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "rational-soul",
+     "title": "The rational soul",
+     "source": "carried forward from 1725 (R1 clause 14b)",
+     "sections": {
+      "France": "L 2 pp. 275-end (its nature, powers, ideas, and union with the body)",
+      "Protestant German lands": "K2 ch. 1 and 22, pp. 1-42, 763-781",
+      "Catholic German lands": "t. 1, Metaphysics II, diss. III, its pp. 143-173; t. 3 pp. 447-455 (mind and body)",
+      "British Isles": "No section found; M to be checked"
+     },
+     "status": "planned"
+    }
+   ],
+   "topic_texts": {
+    "matter-form": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "causes": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "place-void-time": {
+     "France": "lemonnier-cursus-1750",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750."
+    },
+    "world": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "heavens": {
+     "France": "lemonnier-cursus-1750",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750."
+    },
+    "system": {
+     "France": "lemonnier-cursus-1750",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750."
+    },
+    "astrology": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "light": {
+     "France": "lemonnier-cursus-1750",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750."
+    },
+    "elements": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "generation": {
+     "France": "lemonnier-cursus-1750",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750."
+    },
+    "fire": {
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "earth": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "minerals": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "magnet": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "electricity": {
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Rowning has no section, so the cell passes to Martin; where neither has one it is blank. France: Nollet's Essai sur l'électricité des corps (first 1746; Paris 1750 on the Internet Archive, b33009387), a companion work under clause 11."
+    },
+    "soul": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "Protestant German lands": "krueger-physiologie-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank; the second part of Krüger's course."
+    },
+    "plants": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "animals": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank."
+    },
+    "body": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "Protestant German lands": "krueger-physiologie-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank; the second part of Krüger's course."
+    },
+    "senses": {
+     "France": "lemonnier-cursus-1750",
+     "Protestant German lands": "krueger-physiologie-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; the second part of Krüger's course."
+    },
+    "rational-soul": {
+     "France": "lemonnier-cursus-1750",
+     "British Isles": "martin-grammar-1748",
+     "Protestant German lands": "krueger-physiologie-1748",
+     "note": "R1 clauses 5 and 13: Nollet has no lesson on it in the volumes printed by 1750; Rowning has no section, so the cell passes to Martin; where neither has one it is blank; the second part of Krüger's course."
+    }
+   },
+   "sigla": {
+    "N": "nollet-lecons-1749",
+    "L": "lemonnier-cursus-1750",
+    "K": "krueger-naturlehre-1750",
+    "K2": "krueger-physiologie-1748",
+    "Z": "zanchi-philosophia-1750",
+    "R": "rowning-system-1753",
+    "M": "martin-grammar-1748"
+   },
+   "expected_blanks": {
+    "Protestant German lands": "Causes; the influence of the stars. Matter and form, place and time, the elements and mixture unless passages are found.",
+    "France": "The influence of the stars, unless a passage is found.",
+    "British Isles": "Causes; the influence of the stars; the elements. Life in general and the rational soul unless Martin supplies them."
+   },
+   "boundary_notes": {
+    "nollet-by-1750": "Only Nollet's lessons I-XIV (t. 1-4) were in print by 1750. Do not cite t. 5 (1755) or t. 6 (1764) here.",
+    "overlap-1775": "Nollet and Martin are also c. 1775 texts, in later editions. Say in the entry where the two snapshots rest on the same wording.",
+    "two-french-texts": "The text named in topic_texts fills the French cell; the other may be cited beside it.",
+    "rowning-parts": "Rowning's parts were printed and dated separately, and each has its own page numbers. Cite part, chapter or dissertation, and page.",
+    "lemonnier-scan": "Lemonnier's physics (t. 3-5) is at the Austrian National Library. The cloud workspace's shell cannot reach it; a session with a browser can, and the PDFs can be downloaded from the addresses in texts.json."
+   }
+  },
+  {
    "id": "1725",
    "window": "1710-1740",
    "status": "texts chosen under R1 v9 (setup pull request #130, merged by Bruce 2026-12-19, which approved the proposed tie-breaks: Pourchot over Polinière, Wolff over Thümmig, Rohault-Clarke over Keill and 's Gravesande) and the 27-topic list; all 27 topics published (the first eleven 2026-12-23, the rest 2026-12-24), not yet independently verified",
@@ -1048,6 +1534,365 @@
     "British Isles": "Rohault has no section on causes; neither have Keill or 's Gravesande, the next British courses in the count (from their chapter headings and a word search of the OCR), so the cell is blank under R1 clause 13 (1725-causes). Also blank: life and the soul (1725-soul), plants (1725-plants), animals (1725-animals) and the rational soul (1725-rational-soul), where Keill and 's Gravesande were checked by chapter headings only, and magic (1725-magic, by word search).",
     "France": "Magic: Pourchot has no section, and a word search of the OCR of Polinière (1734), next in the count, finds none (1725-magic). Pourchot's chapters on occult qualities and on angels are supplementary.",
     "Protestant German lands": "Magic: Wolff has no section, and a word search of the OCR of Thümmig (1740), next in the count, finds none (1725-magic)."
+   }
+  },
+  {
+   "id": "1700",
+   "window": "1685-1715",
+   "status": "set up 2026-12-29, texts and 27 topics proposed for Bruce's decision; no topic written yet",
+   "texts": {
+    "France": "pourchot-institutio-1700",
+    "Protestant German lands": "suicer-compendium-1691",
+    "Catholic German lands": "gervasius-cursus-1699",
+    "British Isles": "le-clerc-physica-1700"
+   },
+   "texts_note": "Counts are lower bounds (docs/1700-candidates.md). France: Pourchot 3, a tie with Barbay 3. Protestant German lands: Suicer 3, Sturm and Sperlette 2. Catholic German lands: Gervasius 2, the only course that passes clauses 7 and 15. British Isles: Le Clerc 4 against 3 for Rohault with Clarke's notes, or 5 with the unrevised Latin.",
+   "region_reading": "Basel and Copenhagen count with the Protestant German lands (clause 1). So does Solothurn, although it was a Catholic town: Gervasius's two printings there are not added to his count.",
+   "level_reading": "Pourchot, Gervasius and Le Clerc are college or university courses. Suicer's is for beginners.",
+   "topic_source": "Proposed 2026-12-29. R1 clause 14(b): the 25 topics of 1675 carried forward, with gravity and sound from the courses' own divisions, as c. 1725. That is the 27-topic list of 1725 under the same ids. Places are read from the courses' own indexes in machine-read text; Suicer has none, so his come from the question numbers and marginal headings. Each entry confirms its places on the images.",
+   "topics": [
+    {
+     "id": "matter-form",
+     "title": "Matter and form",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. I and II (Pythagoras and Plato, Aristotle's matter and form, Democritus and Epicurus, Descartes), t. 2 pp. 83-151",
+      "Protestant German lands": "pp. 4-27 (what body is; matter, form and nature)",
+      "Catholic German lands": "Physics, tract. II-III, t. 2 pp. 29-134",
+      "British Isles": "V.6 (forms and qualities), from p. 385; V.1, from p. 357"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "causes",
+     "title": "Causes, nature, chance and fate (with monsters)",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "No section in the Physics; Metaphysics I-II in t. 1 to be checked",
+      "Protestant German lands": "Ontosophia ch. XI (cause and effect), its pp. 24-28; nature, pp. 20-27",
+      "Catholic German lands": "Physics, tract. I and IV (nature and art; causes, God's concurrence, chance, fate and monsters), t. 2 pp. 7-28, 135-255; monsters, t. 3 p. 268",
+      "British Isles": "No section; his Ontologia (companion, clause 11) to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "place-void-time",
+     "title": "Divisibility, place, void and time",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. IV, ch. I, IV-V, t. 2 pp. 201-231, 254-264; the fear of the void, ch. XIV, pp. 368-390",
+      "Protestant German lands": "pp. 5-7 (space and the void), 28-35, 58-67",
+      "Catholic German lands": "Physics, tract. V-VI, t. 2 pp. 256-333",
+      "British Isles": "V.2-4 (extension and the void; solidity; divisibility), pp. 363-376"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "motion",
+     "title": "Motion and its communication (with reflection and refraction)",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. IV, ch. III, VI-IX, XII, t. 2 pp. 238-253, 265-316, 341-355",
+      "Protestant German lands": "pp. 36-57",
+      "Catholic German lands": "Physics, tract. VI, q. III, t. 2 from p. 334",
+      "British Isles": "V.5, pp. 377-384"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "gravity",
+     "title": "Gravity (heaviness and lightness, and the fall of bodies)",
+     "source": "new since 1675, from the courses' own divisions; the 1725 id",
+     "sections": {
+      "France": "Physics I, sect. IV, ch. X-XI, t. 2 pp. 317-340",
+      "Protestant German lands": "No heading found; p. 123 (the earth) to be checked",
+      "Catholic German lands": "Heaviness and lightness, among the elements' second qualities, t. 3 pp. 85-90",
+      "British Isles": "V.15, about pp. 468-476"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "world",
+     "title": "The world as a whole (one or many; created or eternal)",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. I, preface and ch. I, t. 3 pp. 1-19",
+      "Protestant German lands": "pp. 68-75",
+      "Catholic German lands": "Tract. on the world, q. I (its unity, creation, paradise, end and eternity), t. 3 pp. 1-17",
+      "British Isles": "I.1, from p. 1"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "heavens",
+     "title": "The heavens, stars and comets (with the waters above the heavens)",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. II, ch. I-VII, t. 3 pp. 46-87",
+      "Protestant German lands": "pp. 84-115 (vortices, stars, planets, comets, moon, eclipses, new stars)",
+      "Catholic German lands": "Q. II-III, t. 3 pp. 18-58; comets, pp. 170-171",
+      "British Isles": "I.4-12, pp. 20-74"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "system",
+     "title": "The system of the world and the earth's motion",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. I, ch. II-IV, t. 3 pp. 19-45",
+      "Protestant German lands": "pp. 84-93 (vortices), 117-123 (the earth)",
+      "Catholic German lands": "Q. III, art. 1, t. 3 from p. 31; the earth's motion, pp. 97-101",
+      "British Isles": "I.2-4 (Ptolemy; Copernicus and Descartes; the vortices), pp. 5-26"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "astrology",
+     "title": "The influence of the stars and judicial astrology",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. II, ch. VIII, t. 3 pp. 88-97",
+      "Protestant German lands": "No section found",
+      "Catholic German lands": "Q. III, art. 10-13 (influence, critical days, horoscopes, chiromancy), t. 3 pp. 59-68",
+      "British Isles": "No section found"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "light",
+     "title": "Light and colours",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. V, ch. II-IV, t. 2 pp. 402-425",
+      "Protestant German lands": "pp. 88-94 (shining bodies), 209-215",
+      "Catholic German lands": "Q. on the senses, art. 2-3, t. 3 pp. 314-319",
+      "British Isles": "V.7-9, pp. 391-417"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "elements",
+     "title": "The elements and the chemists' principles",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. III, ch. I, IV and V, t. 2 pp. 152-163, 175-194",
+      "Protestant German lands": "pp. 76-83 (Descartes's three), 118 (Aristotle's four)",
+      "Catholic German lands": "Q. IV-V, t. 3 pp. 69-96",
+      "British Isles": "No section found; V.6 (forms and qualities), from p. 385, to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "generation",
+     "title": "Generation, corruption, mixture and alteration",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. III, ch. VI-VII, t. 2 pp. 195-199",
+      "Protestant German lands": "pp. 153-157, 166 (mixed bodies)",
+      "Catholic German lands": "Tract. I of part III, t. 3 pp. 105-165",
+      "British Isles": "No section found; V.6 to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "fire",
+     "title": "Fire, heat and cold",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. III, ch. II; sect. V, ch. VII-VIII, t. 2 pp. 164-171, 443-458",
+      "Protestant German lands": "pp. 142-155",
+      "Catholic German lands": "Q. V, art. 1, t. 3 pp. 90-92; the first qualities, pp. 73-81",
+      "British Isles": "II.3 (fire), pp. 82-92; V.13 (heat and cold)"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "air",
+     "title": "Air and its spring",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. III, ch. III; sect. IV, ch. XIV, t. 2 pp. 172-174, 368-390",
+      "Protestant German lands": "pp. 136-141",
+      "Catholic German lands": "Q. V, art. 2, t. 3 pp. 93-94",
+      "British Isles": "III.1, pp. 156-162"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "water",
+     "title": "Water, the sea and springs",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics I, sect. III, ch. IV; sect. IV, ch. XIII; sect. V, ch. IX, t. 2 pp. 175-179, 356-367, 459-464; Physics II, sect. IV, ch. II-IV, t. 3 pp. 191-209",
+      "Protestant German lands": "pp. 130-135",
+      "Catholic German lands": "Q. V, art. 2, t. 3 pp. 93-94; tides, rivers and springs, pp. 183-186",
+      "British Isles": "II.7-8, about pp. 134-155"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "earth",
+     "title": "The earth and earthquakes",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. IV, ch. I, V, t. 3 pp. 176-190, 210-212",
+      "Protestant German lands": "pp. 118-129",
+      "Catholic German lands": "Q. V, art. 3-4, t. 3 pp. 95-101; earthquakes, pp. 186-187",
+      "British Isles": "II.1 and 3, from p. 75, and pp. 82-92"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "meteors",
+     "title": "Meteors",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. III, ch. II-V, t. 3 pp. 156-174",
+      "Protestant German lands": "pp. 156-165",
+      "Catholic German lands": "Tract. II, on meteors, t. 3 pp. 166-190",
+      "British Isles": "III.2-5, pp. 163-209"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "minerals",
+     "title": "Minerals, metals and stones",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. V, ch. I-III, V, t. 3 pp. 213-227, 246-258",
+      "Protestant German lands": "pp. 166-173",
+      "Catholic German lands": "Last question on meteors, art. 1, t. 3 pp. 191-196; alchemy, t. 2 pp. 25-28",
+      "British Isles": "II.2, 4-5, pp. 76-81, 93-124"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magnet",
+     "title": "The magnet",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics II, sect. V, ch. IV, t. 3 pp. 228-245",
+      "Protestant German lands": "No section: Sturm or Sperlette, next in the count, to be checked",
+      "Catholic German lands": "No heading found; to be searched for",
+      "British Isles": "II.6, about pp. 125-133"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "soul",
+     "title": "Life and the soul in general",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics III, preface and sect. I, ch. I, t. 3 pp. 259-263",
+      "Protestant German lands": "pp. 174-176",
+      "Catholic German lands": "Part IV, tract. I-II, t. 3 pp. 197-270",
+      "British Isles": "No section found; IV.12 to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "plants",
+     "title": "Plants",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics III, sect. I, t. 3 pp. 260-290",
+      "Protestant German lands": "pp. 176-182",
+      "Catholic German lands": "No heading; the vegetative soul, t. 3 pp. 247-270, to be checked",
+      "British Isles": "IV.1-2, pp. 210-234"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "animals",
+     "title": "Animals and the souls of brutes",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics III, sect. II, t. 3 pp. 291-339",
+      "Protestant German lands": "pp. 183-203",
+      "Catholic German lands": "The sensitive soul, t. 3 from p. 291; generation from rot, t. 2 pp. 179-185",
+      "British Isles": "IV.3-7, pp. 235-304; IV.12 (how men and brutes differ), from p. 349"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "body",
+     "title": "The human body (blood, nutrition, breathing, health and disease)",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics III, sect. III, ch. I-V; sect. IV-V, t. 3 pp. 340-404, 463-507",
+      "Protestant German lands": "pp. 183-191, 228-234",
+      "Catholic German lands": "Tract. II, q. I-IV (nutrition, growth, generation, anatomy), t. 3 pp. 247-290",
+      "British Isles": "IV.7-9, 11, pp. 286-321, 336-348"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "senses",
+     "title": "The senses and sensible qualities",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Physics III, sect. III, ch. II, VI-XII, t. 3 pp. 352-360, 405-462; Physics I, sect. V, ch. I, VI, t. 2 pp. 391-401, 439-442",
+      "Protestant German lands": "pp. 198-227",
+      "Catholic German lands": "Tract. III, q. I-III (outer and inner senses, sleep and dreams), t. 3 pp. 291-342",
+      "British Isles": "IV.10, pp. 322-335; V.7, 11-13"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "sound",
+     "title": "Sound",
+     "source": "new since 1675, from the courses' own divisions; the 1725 id",
+     "sections": {
+      "France": "Physics I, sect. V, ch. V, t. 2 pp. 426-438; hearing, t. 3 pp. 419-423",
+      "Protestant German lands": "pp. 216-219",
+      "Catholic German lands": "Tract. III, q. II, art. 5-6, t. 3 pp. 322-325",
+      "British Isles": "V.10, pp. 418-425"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "rational-soul",
+     "title": "The rational soul",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "Metaphysics II, sect. III, t. 1 pp. 446-519",
+      "Protestant German lands": "pp. 234-252",
+      "Catholic German lands": "Tract. IV, t. 3 pp. 352-395",
+      "British Isles": "IV.12, pp. 349-356; his Pneumatologia (companion, clause 11) to be checked"
+     },
+     "status": "planned"
+    },
+    {
+     "id": "magic",
+     "title": "Magic",
+     "source": "carried forward from 1675 (R1 clause 14b)",
+     "sections": {
+      "France": "No section; occult qualities, t. 2 from p. 470, are supplementary",
+      "Protestant German lands": "No section",
+      "Catholic German lands": "Physics, tract. I, q. II, art. 3-4 (magic; alchemy and the philosophers' stone), t. 2 pp. 20-28; the sympathetic powder, t. 3 pp. 133-135",
+      "British Isles": "No section; the Pneumatologia to be checked"
+     },
+     "status": "planned"
+    }
+   ],
+   "topic_texts": {},
+   "sigla": {
+    "Po": "pourchot-institutio-1700",
+    "Su": "suicer-compendium-1691",
+    "Ge": "gervasius-cursus-1699",
+    "LC": "le-clerc-physica-1700"
+   },
+   "expected_blanks": {
+    "France": "Magic. Causes, unless the metaphysics supplies it.",
+    "Protestant German lands": "The influence of the stars; magic. The magnet passes to Sturm or Sperlette if one has a section (clause 13).",
+    "Catholic German lands": "The magnet, unless a passage is found.",
+    "British Isles": "The influence of the stars; the elements; generation; magic. Causes, unless the Ontologia supplies it."
+   },
+   "boundary_notes": {
+    "overlap-1725": "Pourchot is also the c. 1725 French text, there in the edition of 1733. Say in the entry where the two rest on the same wording, and where the later edition changed.",
+    "suicer-voice": "Suicer writes question and answer. His position is in the answer.",
+    "le-clerc-method": "Le Clerc often sets out several hypotheses and declines to choose. Code that as undecided or declines, not as holding the one he explains at most length."
    }
   },
   {
