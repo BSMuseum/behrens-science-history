@@ -20,9 +20,11 @@ def citations(snapshot):
         topic = os.path.basename(fn)[len(snapshot) + 1:-5]
         for c in F["claims"]:
             for p in c.get("persons", []):
+                if isinstance(p, str):  # a bare name, as in ten 1875 files
+                    p = {"name": p, "role": "role not recorded"}
                 d = by[p["name"]]
                 d["texts"].add(c["text"]); d["claims"] += 1; d["roles"][p.get("role")] += 1
-                d["topics"].add(topic); d["dates"] = p.get("dates")
+                d["topics"].add(topic); d["dates"] = p.get("dates") or d["dates"]
     return by
 
 

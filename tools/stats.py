@@ -79,6 +79,8 @@ def stats(entries, info):
                 for r in c.get("reasons", []):
                     reason[r["kind"]] += 1
                 for p in c.get("persons", []):
+                    if isinstance(p, str):  # a bare name, as in ten 1875 files
+                        p = {"name": p, "role": "role not recorded"}
                     person[f'{p.get("name")} ({p.get("role")})'] += 1
                 if c["stance"] == "holds" and c.get("answer"):
                     held[(topic, c["question"])][reg].add(c["answer"])
