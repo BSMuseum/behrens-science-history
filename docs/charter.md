@@ -30,6 +30,25 @@ Last updated 2026-11-17 (project renamed from "History of Science" to "Behrens S
 - Bruce runs more than one chat tab on this project at once (2026-11-14: one tab did water while another did gravity and the system of the world). Before publishing or writing this charter, read the current version again and change only your own parts.
 - Bruce asks one tab to review another's entry for consistency and likeness to the rest, then to fix what it found (water on 2026-11-14, motion on 2026-11-15). The conventions below under "Entry conventions" came out of those reviews.
 
+## Starting a new phase
+
+Phase 1 was written snapshot by snapshot, each entry asking what its own books raised, and the questions common to all were settled only after nine snapshots were begun. By then 4,605 of 10,256 cells were open (3,609 never asked, 996 called silent on a partial reading), and all nine had to be gone back to. These steps are meant to avoid that in the later phases (proposed 2026-12-31).
+
+1. **Three snapshots first, far apart.** After the texts are chosen, write three snapshots spread across the phase's span (for a phase from 1500 to 1900, about 1550, 1700 and 1850), asking whatever the books raise. Nothing else in the phase is written until step 3 is done. Near neighbours would make the list too much like one period.
+2. **Reuse before adding.** Start from the questions already in the registry. A subject that moved between fields keeps its question: medicine's vital heat is Phase 1's `vital-heat`.
+3. **Settle the core list.** Draft it by a stated rule from those three snapshots, by how widely a question was asked and taken up and never by whether its answer changed. Any added by judgment are marked. Bruce approves the list. Phase 1's thresholds assume nine snapshots, so each phase sets its own.
+4. **Go back at once** and settle the core cells of the three, while there are only three.
+5. **Then the other snapshots,** with the core list in hand from the first page. A snapshot is finished when its cells are settled, not when its topics are published.
+6. **Test the coding early.** Where one book serves two snapshots, code it twice independently and compare. Verify at least one entry of each of the three first snapshots by the verification pass before step 5, so that a habit of error is found before it is repeated.
+7. **Review the list once** at about the middle of the phase, and settle what is added in every snapshot already finished.
+
+What this means for each kind of phase:
+
+- **New subjects (Phases 2-6).** All seven steps. Phase 2 (method and its assumptions) already has a start in the 21 core questions of the theme `method`. In Phase 6 (sacred chronology and prophecy) most questions will be new, so step 2 yields little and step 3 matters most.
+- **New regions (Phases 7 and 8).** No new list. Their books are asked the core questions of every phase done by then, from the start. That makes the cost predictable: up to 298 lookups for each region and snapshot from Phase 1 alone.
+- **Before printing (Phase 9).** The core lists apply, less the questions with a `from` date. Questions that only these books raise are drafted by steps 1 and 3 and are not owed by the later snapshots unless Bruce says so.
+- **What is left of Phase 1** (1700 and 1750, then 1500, 1525, 1550, 1800, 1850 and 1900). Steps 5 to 7, with the list as it stands.
+
 ## Method that works
 
 1. Find the edition on Internet Archive (advancedsearch API) and note the identifier.

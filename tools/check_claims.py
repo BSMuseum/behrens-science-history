@@ -21,7 +21,7 @@ A siglum whose entry in a claims file's "texts" has "role": "supplementary" (a t
 alongside the regional texts but filling no slot, R1 clause 2) may have claims, but is not
 required to cover the common-ground questions.
 """
-import difflib, json, os, re, sys, subprocess, unicodedata
+import difflib, importlib.util, json, os, re, sys, subprocess, unicodedata
 
 STANCES = {"holds", "rejects", "leans", "undecided", "reports", "declines", "not_taken_up", "not_found"}
 NEEDS_ANSWER = {"holds", "rejects", "leans"}
@@ -202,6 +202,29 @@ def person_names(files, reg):
             out.append((f"persons {a} ({where[a]}) and {b} ({where[b]}) look alike: use one name, or list the pair under distinct in data/person_names.json", "warning"))
     return out
 
+def core_questions(dd, qs):
+    """Errors in data/core_questions.json, and open cells in snapshots marked core_complete."""
+    p = os.path.join(dd, "core_questions.json")
+    if not os.path.exists(p): return []
+    core = json.load(open(p, encoding="utf-8"))["questions"]
+    snaps = json.load(open(os.path.join(dd, "snapshots.json"), encoding="utf-8"))
+    out, seen = [], set()
+    for q in core:
+        if q["id"] in seen: out.append(f"core_questions.json: {q['id']} repeated")
+        seen.add(q["id"])
+        if q["id"] not in qs: out.append(f"core_questions.json: unknown question {q['id']}")
+        if q.get("by") not in {"main", "later", "judgment"}: out.append(f"core_questions.json: {q['id']} has bad by {q.get('by')}")
+        if "from" in q and q["from"] not in snaps["grid"]: out.append(f"core_questions.json: {q['id']} from {q['from']} is not a snapshot of the grid")
+    done = [s["id"] for s in snaps["snapshots"] if s.get("core_complete")]
+    if done and not out:
+        spec = importlib.util.spec_from_file_location("core_gaps", os.path.join(os.path.dirname(os.path.abspath(__file__)), "core_gaps.py"))
+        g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
+        cells = g.cells()[0]
+        for y in done:
+            for (r, q), st in cells[y].items():
+                if st in ("unasked", "unproved"): out.append(f"snapshot {y} is marked core_complete but {q} is {st} for {r}")
+    return out
+
 def main(d, check_urls):
     errs = []
     E = lambda m: errs.append(m)
@@ -295,6 +318,9 @@ def main(d, check_urls):
                 if not any(ci.get("read_from") == "image" for ci in c.get("cites", [])): E(f"{where}: quotation but no citation read from the image")
                 if qu.get("orig") is None and qu.get("lang") != "en" and not qu.get("note"): E(f"{where}: original missing without a note")
             if not c.get("statement"): E(f"{where}: no statement")
+            if "searched" in c:
+                if c["searched"] != "book" or st != "not_taken_up": E(f"{where}: searched can only be \"book\", on a not_taken_up claim")
+                if not c.get("note"): E(f"{where}: searched needs a note naming the books, parts and words searched")
             mine = allc.get(cid)
             for k, dep in enumerate(c.get("rests_on", [])):
                 w = f"{where} rests_on[{k}]"
@@ -313,6 +339,7 @@ def main(d, check_urls):
         for (q, part), have in cover.items():
             if part in ("common",) and not required <= have:
                 E(f"{fn}: common-ground question {q} lacks a claim (or not_found) for {sorted(required - have)}")
+    for m in core_questions(dd, qs): E(m)
     # entry prose should link only pages that claims cite (warning, not error)
     warns = entry_link_warnings(d, files)
     pn = os.path.join(dd, "person_names.json")

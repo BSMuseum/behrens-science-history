@@ -31,6 +31,8 @@ A session told to work on the project takes the next topic as follows, so that t
 
 A session asked for a particular topic still checks step 2 first and stops if the topic is taken.
 
+A session told to fill gaps takes a gap batch instead (see "The core questions").
+
 ## Predictions before reading
 
 Right after the claim, and before opening any page, scan or OCR of the entry's texts, the session writes down what it expects the texts to say, commits `predictions/<snapshot>-<topic>.json` by itself as the branch's second commit, and pushes it. The point is to measure what the reading adds to what a well-read person (or model) already expects: where predictions come out right, the entry mostly adds citations and specifics; where they come out wrong, it adds knowledge. It should take a few minutes, not a reading of its own.
@@ -97,6 +99,26 @@ The checker treats thin coding as an error (since 2026-12-13): fewer than one li
 The pull request description gives the counts: links coded, and how many go to other topics.
 
 **Topics written in parallel.** A session cannot link to a topic being written at the same time, or to one whose pull request is still open, because those claims are not on `main`. After a batch of parallel entries is merged, each entry of the batch gets a dependency pass: a session checks out `main` with the whole batch in it, runs the tool for the entry, reads the entry's cited pages again for joins to the other topics of the batch (both ways), and opens a pull request `Dependencies <snapshot>-<topic>` that changes only `rests_on` items, the marker, and cites where a join's page was not cited. The merge pass lists the entries of a batch that need one.
+
+## The core questions
+
+`data/core_questions.json` lists the questions put to every region's books in every snapshot (rules in `claims/README.md`, "Core questions").
+
+**In a new entry.** Run `python3 -I tools/core_gaps.py <snapshot>` before reading. The entry answers, for each of its regional texts, every core question on its subject, whether or not the text gives it a heading. It uses the wording already in `data/questions.json` and does not propose a near copy. Where a text is silent, either search the whole book and say so in the claim (`"searched": "book"`), or leave the field out for a gap batch. A core question that no topic of the snapshot covers also goes to a gap batch.
+
+**Gap batches** settle the cells left open in snapshots already written.
+
+1. A batch is one theme of one snapshot, on a branch `gaps/<snapshot>-<theme>` (themes as `core_gaps.py` prints them), claimed by an empty commit and a draft pull request as a topic is. Only one gap batch is open in a snapshot at a time, since batches add to the same claims files; different snapshots can run side by side. Take 1675 first, then 1775, which has the most open cells, then the others in date order. 1600 waits until all its topics are published.
+2. List the batch's cells with `python3 -I tools/core_gaps.py <snapshot> --asked`. If that is more than about 60, do the unasked ones first and leave the unproved ones to a second batch.
+3. Work book by book, not question by question. Read the book's contents and index once against the whole list, then search its text for what is left. Read every cited page on the image.
+4. Add each answer as a claim to the claims file of the topic it fits, with the next free number. Code what the page says before looking at how other snapshots coded the same question. If no existing code fits, propose one (and check back).
+5. For a silent region write one `not_taken_up` claim with `"searched": "book"` and the note. If an older `not_taken_up` claim on the question exists, add the field and the note to it instead.
+6. If the search shows an existing claim to be wrong, above all a false "not taken up", correct it with a dated `note`.
+7. Code `rests_on` for the new claims, both ways.
+8. In the entry's prose correct only what the new claims make false, and fill any cell of its tables that they answer. Do not rewrite it.
+9. The pull request description gives the batch's cells before and after (answered, silent, unproved, unasked), the older claims corrected, and any `from` date a book contradicts.
+
+**The same book in two snapshots.** Where a printing of one book serves in two snapshots, code the second without looking at the first, then compare the two and settle every difference on the page. It is the cheapest test there is of the coding. On 2026-12-30 it found the false "not taken up" claims in 1675 and 1725.
 
 ## Checking back after a new question or code
 
@@ -219,7 +241,7 @@ For verifier `x`, each request gives the model the question's wording, its answe
 
 `main` accepts changes only through pull requests, and only Bruce merges them. Sessions open pull requests; they never merge one, their own or anyone else's, and never add or remove labels.
 
-A pull request that changes the research plan fails the **plan-files** check until Bruce reviews it and adds the label `approved-plan-change`. The plan is the charter's scope and method, the rules and format in `claims/README.md` (questions, claims, dependencies, rule R1, decisions), the existing questions and answer codes in `data/questions.json`, the grid, regions and chosen texts in `data/snapshots.json`, this file, the checker, the fold script and everything under `.github/`. The full list is in `.github/scripts/plan_files.py`. An entry, verification or merge pull request should not touch any of it; if one needs to, it says so in its description and leaves the decision to Bruce.
+A pull request that changes the research plan fails the **plan-files** check until Bruce reviews it and adds the label `approved-plan-change`. The plan is the charter's scope, method and steps for a new phase, the rules and format in `claims/README.md` (questions, claims, core questions, dependencies, rule R1, decisions), the list in `data/core_questions.json`, the existing questions and answer codes in `data/questions.json`, the grid, regions and chosen texts in `data/snapshots.json`, this file, the checker, the fold script and everything under `.github/`. The full list is in `.github/scripts/plan_files.py`. An entry, verification or merge pull request should not touch any of it; if one needs to, it says so in its description and leaves the decision to Bruce.
 
 ## Rules that hold everywhere
 

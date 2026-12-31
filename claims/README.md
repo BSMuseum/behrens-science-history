@@ -45,6 +45,20 @@ Coverage rule: for every common-ground question and every row of the "where each
 
 The entry block also carries `placement` (where each text puts the topic), which feeds the boundaries diagram, `verification` (status `unverified` or `checked`, by, date, and for `checked` the `run` and the `record`, `verification/<entry>/<run>/score.json`), filled by the verification pass (`CONTRIBUTING.md`), which logs every check so that error rates can be computed, and `rests_on` (date, by), which says the file's dependencies have been coded (below).
 
+## Core questions
+
+Snapshots can be compared only on questions put to all of them. Up to 2026-12-30 each entry asked what its own books raised, so a third of the questions (500 of 1,452) were asked in one snapshot only, and an answer could seem to vanish because nobody had asked for it. `data/core_questions.json` lists the questions put to every region's books in every snapshot. It records what was taught; it is no judgment about why a teaching changed, which this project does not study.
+
+- **Which questions.** The selection rules are in the file. They use how many snapshots asked a question and how many books took it up. Whether its answer changed was left out on purpose, since choosing questions for their changes would build the finding into the list. Six were added by judgment and are marked so.
+- **`from`.** The earliest snapshot whose books are asked. Absent means all. It is set only where the question depends on something not yet known (the height of the mercury in the tube, from 1650). It is not the date of a discovery or of its acceptance. When in doubt leave it out: too early wastes a lookup, too late hides an answer. If a book before that date turns out to answer the question, the date is wrong and is reported for Bruce's decision.
+- **A cell** is one core question for one region in one snapshot. It is settled when a regional book has a claim that holds, leans, rejects, is undecided, reports or declines, or when the region's books are shown to be silent.
+- **Silence.** `not_taken_up` says only that the parts read do not raise the question. To settle a cell it also needs `"searched": "book"`, and a `note` that names the books, the parts and the words searched. Search the contents and the index, then the text by its own words for the thing, in the book's language and its older spellings, through every volume of the region's course for that snapshot. The OCR may be used to search, but not to quote. Without a usable text to search, leave the field out.
+- **Which books.** Only the regional books already chosen for the snapshot. No new book is brought in to fill a silence.
+- **Comparisons.** A statement that a teaching appeared, spread or disappeared between snapshots, here or in work built on this one, rests on settled cells only. The other questions stay: they belong to their entries, and each entry goes on asking whatever its books raise.
+- **Changing the list.** A question is added, dropped or re-dated only by Bruce's decision. An added question is owed by every snapshot already finished. The list is reviewed once 1700 and 1750 are written, and again when the rest of Phase 1 is, because questions prominent only in a period not yet read cannot be on it.
+
+`python3 -I tools/core_gaps.py` counts the cells; with a snapshot it lists the unasked ones. When all of a snapshot's cells are settled, `"core_complete": "<date>"` is added to it in `data/snapshots.json`, and from then on the checker makes an open cell an error. How the cells are filled: `CONTRIBUTING.md`, "The core questions".
+
 ## Dependencies between claims
 
 Added 2026-11-25 for the project's research question: as taught knowledge grew more interconnected, did it narrow the range of explanations schools could defend, and when ideas fell, did they fall one at a time or as a structure? Two of its three measures need these data: how densely each text's positions rest on one another, snapshot by snapshot, and whether positions that rest on a position disappear with it in the next snapshot. (The third, how many distinct answers the regions give to each question, comes from the existing fields.)
@@ -297,6 +311,8 @@ The other nineteen topics: written 2026-12-03 to 2026-12-10 on their own branche
 Corrections to the 1675 plan found in the light entry: Sperling's light chapter is pp. 495-526 (canvases 513-544), not pp. 594-600, which are Book IV, on water and the earth; Le Grand's colours are pp. 511-513, not about p. 519, at /page/n = page + 60. The MDZ viewer links (`www.digitale-sammlungen.de/en/view/...`) time out from the workspace (40 s each), so `check_claims.py --urls` stalls on them; the MDZ API and image server respond, and the Internet Archive links return 200.
 
 2026-12-30: checking back. A new question or answer code is checked against the claims already on `main` (`CONTRIBUTING.md`, "Checking back after a new question or code"). Two questions split: `fall-acceleration` keeps the rule by which a falling body's speed grows, and `fall-acceleration-cause` takes the reason; `metals-origin` is now about metals and ores only, and stones and rocks go to `stones-origin`. Old codes stay listed and are marked retired in the `coding` notes. Approved by Bruce 2026-12-30.
+
+2026-12-31: core questions. 298 questions are put to every region's books in every snapshot (`data/core_questions.json`; rules under "Core questions"), and `not_taken_up` settles one only with `"searched": "book"`. Later phases get their own lists by the steps in the charter, "Starting a new phase". Bruce asked for the list on 2026-12-31; the rules are approved by the merge of the pull request that added this line.
 
 ## Entries (1575)
 
