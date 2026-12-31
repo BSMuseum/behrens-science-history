@@ -1,0 +1,396 @@
+{
+ "entry": "1600-fire",
+ "made": {
+  "date": "2026-12-30",
+  "by": "Claude"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (parts)",
+  "claims/README.md (parts)",
+  "data/questions.json",
+  "data/snapshots.json",
+  "claims/1625-fire.json",
+  "the claims on fire, heat and cold in the ten merged 1600 entries",
+  "claims/1600-elements.json on pull request 282 and claims/1600-generation.json on pull request 290, which cite Bodin pp. 145-155, Magirus pp. 77-80 and Zabarella pp. 285-297",
+  "working notes of the sessions that wrote those two entries"
+ ],
+ "predictions": [
+  {
+   "question": "fire-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.9,
+   "why": "he counts fire the simplest of the elements (1600-elements)"
+  },
+  {
+   "question": "fire-nature",
+   "text": "M",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.98,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "fire-nature",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.98,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fire-nature",
+   "text": "Z",
+   "stance": "holds",
+   "answer": "element",
+   "p": 0.97,
+   "why": "a treatise on the circular motion of the element of fire"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "he calls it the hottest of the elements (1600-elements)"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fire-hottest",
+   "text": "Z",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "1600-elements: fire alone has the highest heat"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "Z",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.97,
+   "why": "the treatise supposes it"
+  },
+  {
+   "question": "fire-sphere",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "his ratios need fire above air, though he writes against Aristotle"
+  },
+  {
+   "question": "fire-sphere-turns",
+   "text": "Z",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.96,
+   "why": "the title of the treatise"
+  },
+  {
+   "question": "fire-sphere-turns",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "fire-sphere-turns",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "1600-astrology: the moon's globe drags the fire round"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "M",
+   "stance": "holds",
+   "answer": "too-rare",
+   "p": 0.9,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "too-rare",
+   "p": 0.5,
+   "why": "a usual answer if he holds the sphere"
+  },
+  {
+   "question": "elemental-fire-unseen",
+   "text": "Z",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "not needed for the motion of fire"
+  },
+  {
+   "question": "fire-sphere-harmless",
+   "text": "M",
+   "stance": "holds",
+   "answer": "no-consuming",
+   "p": 0.93,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary; 1600-elements has the same thought"
+  },
+  {
+   "question": "fire-sphere-harmless",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "restrained",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fire-sphere-harmless",
+   "text": "Z",
+   "stance": "not_taken_up",
+   "p": 0.75,
+   "why": "not needed for the motion of fire"
+  },
+  {
+   "question": "elemental-fire-fuel",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "elemental-fire-fuel",
+   "text": "M",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.75,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "elemental-fire-fuel",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.5,
+   "why": "the common view, if he raises it"
+  },
+  {
+   "question": "flame-nature",
+   "text": "M",
+   "stance": "holds",
+   "answer": "impure-fire",
+   "p": 0.92,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "flame-nature",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "impure-fire",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "flame-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "impure-fire",
+   "p": 0.6,
+   "why": "flame as burning smoke or oily air"
+  },
+  {
+   "question": "fire-food",
+   "text": "M",
+   "stance": "holds",
+   "answer": "contrary-matter",
+   "p": 0.6,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "fire-food",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "oil",
+   "p": 0.55,
+   "why": "fatty matter is what burns for him: greasy air turns to fire (1600-elements)"
+  },
+  {
+   "question": "antiperistasis",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "antiperistasis-foreign",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.97,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "antiperistasis-how",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "form-defends",
+   "p": 0.97,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "antiperistasis-how",
+   "text": "Co",
+   "stance": "rejects",
+   "answer": "images-return",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "cellars-warm",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "enclosed-exhalations",
+   "p": 0.96,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fire-in-bodies",
+   "text": "Co",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fire-in-bodies",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "1600-elements: fire lies in act in every compound body, quiet until stirred"
+  },
+  {
+   "question": "fires-one-kind",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "fires-one-kind",
+   "text": "M",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "the c. 1625 text has it; it may stand in the precepts of 1600 or only in the later commentary"
+  },
+  {
+   "question": "volcano-cause",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "kindled-sulphur",
+   "p": 0.96,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "underground-fire-kindling",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "pent-exhalations",
+   "p": 0.96,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "lime-heat",
+   "text": "Co",
+   "stance": "holds",
+   "answer": "hidden-fire",
+   "p": 0.95,
+   "why": "same course as c. 1625, in the Cologne printing of 1600"
+  },
+  {
+   "question": "heat-nature",
+   "text": "Z",
+   "stance": "holds",
+   "answer": "quality",
+   "p": 0.93,
+   "why": "the first qualities; one kind of heat"
+  }
+ ],
+ "expected": [
+  {
+   "text": "Coimbra c. 1600 holds every position coded from it on fire c. 1625",
+   "p": 0.93
+  },
+  {
+   "text": "Zabarella's main question is whether the turning of fire is natural to it, against its nature or beyond its nature, and he answers that it is neither natural nor violent in the strict sense",
+   "p": 0.75
+  },
+  {
+   "text": "Zabarella names Averroes, Alexander, Philoponus or Simplicius as holders of rival opinions on the turning of fire",
+   "p": 0.85
+  },
+  {
+   "text": "Zabarella uses comets as the sign that the upper fire and air go round with the heaven",
+   "p": 0.7
+  },
+  {
+   "text": "Bodin brings in the salamander or the pyrausta, an animal that lives in fire",
+   "p": 0.55
+  },
+  {
+   "text": "Bodin says that smoke is kindled exhalation or that flame is burning smoke",
+   "p": 0.7
+  },
+  {
+   "text": "Magirus's chapter on fire in 1600 has the same precepts as c. 1625, without the commentary that proves fire an element",
+   "p": 0.8
+  },
+  {
+   "text": "The sharpest dispute is over how the sphere of fire moves round with the heaven",
+   "p": 0.55
+  },
+  {
+   "text": "Cardano is named as an opponent, for denying the element of fire, in at least two of the texts",
+   "p": 0.55
+  },
+  {
+   "text": "At least six new questions will be needed, most of them for Zabarella",
+   "p": 0.8
+  }
+ ]
+}
