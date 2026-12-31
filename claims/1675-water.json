@@ -177,15 +177,7 @@
     "orig": "c'est la Mer qui fournit d'eau à toutes les fontaines",
     "from_image": true,
     "tr": "it is the sea that supplies water to all the springs"
-   },
-   "rests_on": [
-    {
-     "claim": "1675-water-064",
-     "kind": "premise",
-     "detail": "the rivers run into the sea without swelling it",
-     "basis": "entry"
-    }
-   ]
+   }
   },
   {
    "id": "1675-water-002",
@@ -233,15 +225,7 @@
     "orig": "Mare autem origo, caput, & hospitium fluminum, rivorum, ac fontium est.",
     "from_image": true,
     "tr": "But the sea is the origin, head and lodging of rivers, streams and springs."
-   },
-   "rests_on": [
-    {
-     "claim": "1675-water-066",
-     "kind": "premise",
-     "detail": "all rivers enter the sea, and the sea does not overflow",
-     "basis": "entry"
-    }
-   ]
+   }
   },
   {
    "id": "1675-water-003",
@@ -332,15 +316,7 @@
     "from_image": true,
     "tr": "It must therefore be held that the water, in the hollows and caverns into which it has been driven by its weight and fluidity, is resolved into vapours by the force of subterranean heat, and rises through the passages it finds everywhere.",
     "note": "The sentence runs over the page: p. 341 ends at vi, with caloris as catchword."
-   },
-   "rests_on": [
-    {
-     "claim": "1675-water-065",
-     "kind": "premise",
-     "detail": "the rivers run into the sea without swelling it",
-     "basis": "entry"
-    }
-   ]
+   }
   },
   {
    "id": "1675-water-005",
@@ -2206,12 +2182,12 @@
   },
   {
    "id": "1675-water-064",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "R",
-   "answer": "no",
+   "answer": "returns-underground",
    "stance": "holds",
    "part": "open",
-   "statement": "The rivers enter the sea continually and do not swell it, which shows that the sea supplies the springs.",
+   "statement": "The rivers enter the sea continually and do not swell it, from which he concludes that the sea supplies water to all the springs.",
    "confidence": {
     "level": "asserted"
    },
@@ -2220,18 +2196,19 @@
      "vol": "2",
      "page": "275",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=279",
-     "read_from": "ocr"
+     "read_from": "image"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded under sea-diminishing, which the passage does not raise."
   },
   {
    "id": "1675-water-065",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "L",
-   "answer": "no",
+   "answer": "returns-underground",
    "stance": "holds",
    "part": "open",
-   "statement": "The rivers run into the sea without swelling it beyond its wont, and its state stays the same because fresh water enters as salt water leaves through the earth's cavities.",
+   "statement": "The rivers run into the sea without swelling it beyond its wont. Nothing hinders the same quantity of water from going back from the sea to the roots of the mountains and, after various circuits, flowing down again into the sea, as the blood returns to the heart.",
    "confidence": {
     "level": "asserted"
    },
@@ -2239,20 +2216,45 @@
     {
      "page": "340",
      "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n400/mode/1up",
-     "read_from": "ocr"
+     "read_from": "image"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Ecclesiastes 1:7"
     },
+    {
+     "kind": "analogy",
+     "detail": "the circulation of the blood"
+    }
+   ],
+   "note": "Corrected 2026-12-30: was coded under sea-diminishing, which the passage does not raise. Page 360, cited before, is about the sea's saltness (now 1675-water-093)."
+  },
+  {
+   "id": "1675-water-093",
+   "question": "sea-getting-salter",
+   "text": "L",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Though heat breeds salt in the sea, it grows no salter over so many ages, because a great abundance of fresh water keeps entering it and the salt water keeps flowing out through the cavities of the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
     {
      "page": "360",
      "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n420/mode/1up",
-     "read_from": "ocr"
+     "read_from": "image"
     }
    ]
   },
   {
    "id": "1675-water-066",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "S",
-   "answer": "no",
+   "answer": "returns-underground",
    "stance": "holds",
    "part": "open",
    "statement": "All rivers enter the sea, and the sea does not overflow; to the place whence the rivers go out they return.",
@@ -2269,9 +2271,10 @@
     {
      "page": "573",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=591",
-     "read_from": "ocr"
+     "read_from": "image"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded under sea-diminishing, which the passage does not raise."
   },
   {
    "id": "1675-water-067",
@@ -2807,10 +2810,10 @@
    "id": "1675-water-087",
    "question": "earth-motion",
    "text": "R",
-   "answer": "turns-daily",
+   "answer": "turns-and-circles-sun",
    "stance": "holds",
    "part": "why",
-   "statement": "The earth's turning brings each part of the ocean under the moon once in about twenty-four hours, which with the opposite point makes two tides a day.",
+   "statement": "The earth's turning brings each part of the ocean under the moon once in about twenty-four hours, which with the opposite point makes two tides a day. This chapter needs only the daily turning; the yearly motion he teaches elsewhere (1675-system-013).",
    "confidence": {
     "level": "asserted"
    },
@@ -2819,18 +2822,26 @@
      "vol": "2",
      "page": "147",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=151",
-     "read_from": "ocr"
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "99",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=103",
+     "read_from": "image",
+     "section": "II.24 art. XIV"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded turns-daily, which denies the yearly motion."
   },
   {
    "id": "1675-water-088",
    "question": "earth-motion",
    "text": "L",
-   "answer": "turns-daily",
+   "answer": "turns-and-circles-sun",
    "stance": "holds",
    "part": "why",
-   "statement": "The earth is carried round its own centre in twenty-four hours, so the moon's place over the sea changes every six hours.",
+   "statement": "The earth is carried round its own centre in twenty-four hours, so the moon's place over the sea changes every six hours. This chapter needs only the daily turning; the yearly motion he teaches elsewhere (1675-system-014).",
    "confidence": {
     "level": "asserted"
    },
@@ -2838,9 +2849,16 @@
     {
      "page": "363",
      "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n423/mode/1up",
-     "read_from": "ocr"
+     "read_from": "image"
+    },
+    {
+     "page": "325",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n385/mode/1up",
+     "read_from": "image",
+     "section": "VI a. 3-4"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded turns-daily, which denies the yearly motion."
   },
   {
    "id": "1675-water-089",
