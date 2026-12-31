@@ -62,7 +62,7 @@
    ],
    "result": "22 unquoted claims that rested on the free model's transcription and translation, read again from the library OCR of the cited pages (MDZ page OCR; IA hOCR search text), with three page images where the point turned on a word. 12 confirmed as written; 8 corrected (006, 044 and 045 mistranslated; 049 lacked p. 342; 005 had a reason not on the page; 016 'holds' for what the page only implies; 019 'asserted' for a hedged statement; 020 named Descartes and called water's particles long, neither on the page; 045 also lacked Basil); 2 set to not_taken_up (009 and 012: neither text says whether natural water is pure, and Le Grand calls distilled sea water 'aqua pura, fontanæ, aut fluviali omnino similis'). See the section 'Check of the unquoted claims' in the report."
   },
-  "coverage": "One text per region on water as an element, its qualities and fluidity, the sea's saltness, the tides and springs. read_from records what was read: 'image' where Claude read the page image (every quoted page, in the quotation check); 'ocr' where the claim rests on the free vision model's transcription and translation of the page image (not on MDZ or IA OCR). Exception: in the 22 claims listed under claim_check, every citation was read again on 2026-11-23, and there 'ocr' means the library OCR (MDZ page OCR, IA hOCR search text) read by Claude, and 'image' the page image. Every quotation was checked against its page image by Claude before publication. Not covered: Rohault's salt chapter between pp. 176 and 189 (the forming of salt grains); Sperling's wonders of waters (pp. 578-582, 588-590) beyond what is cited; Goudin's article on the divisions of the elements (II q. 3 a. 2, pp. 128-132) beyond what is cited, and his earthquakes (III q. 3 a. 3 § 4, pp. 281-285); Le Grand's article on the magnet and the rest of Part VI. Core questions of the theme air-and-water added 2026-12-31 (gap batch): the claims whose note says so. Every page they cite was read from the image; where they say a book is silent, the whole book was searched in machine-read text."
+  "coverage": "One text per region on water as an element, its qualities and fluidity, the sea's saltness, the tides and springs. read_from records what was read: 'image' where Claude read the page image (every quoted page, in the quotation check); 'ocr' where the claim rests on the free vision model's transcription and translation of the page image (not on MDZ or IA OCR). Exception: in the 22 claims listed under claim_check, every citation was read again on 2026-11-23, and there 'ocr' means the library OCR (MDZ page OCR, IA hOCR search text) read by Claude, and 'image' the page image. Every quotation was checked against its page image by Claude before publication. Not covered: Rohault's salt chapter between pp. 176 and 189 (the forming of salt grains); Sperling's wonders of waters (pp. 578-582, 588-590) beyond what is cited; Goudin's article on the divisions of the elements (II q. 3 a. 2, pp. 128-132) beyond what is cited, and his earthquakes (III q. 3 a. 3 § 4, pp. 281-285); Le Grand's article on the magnet and the rest of Part VI. Core questions of the theme air-and-water added 2026-12-31 (gap batch): the claims whose note says so. Every page they cite was read from the image; where they say a book is silent, the whole book was searched in machine-read text. A second batch of 2026-12-31 settled the cells the first had left unproved (notes that name it)."
  },
  "texts": {
   "R": {
@@ -75,11 +75,11 @@
   },
   "G": {
    "text": "goudin-philosophia-1681",
-   "parts": "t. 3, physics part 2 q. III, 'De Mundo Elementari', pp. 122-132 (MDZ canvas = page + 24); physics part 3 q. III a. III § IV, on the meteors formed in water and earth and the origin of springs and rivers, pp. 273-285 (canvas = page + 26). Added 2026-12-31 (core questions): t. 3 pp. 224 and 262; t. 2 (Bologna 1686) p. 346 (/page/n = page + 25)."
+   "parts": "t. 3, physics part 2 q. III, 'De Mundo Elementari', pp. 122-132 (MDZ canvas = page + 24); physics part 3 q. III a. III § IV, on the meteors formed in water and earth and the origin of springs and rivers, pp. 273-285 (canvas = page + 26). Added 2026-12-31 (core questions): t. 3 pp. 224 and 262; t. 2 (Bologna 1686) p. 346 (/page/n = page + 25). Second batch: t. 3 pp. 208, 214, 226 and 227."
   },
   "L": {
    "text": "legrand-institutio-1675",
-   "parts": "Part VI a. VII, on springs, pp. 340-344; a. XI, on water, pp. 359-361; a. XII, on the tide of the sea, pp. 361-365 (IA /page/n = page + 60). Added 2026-12-31 (core questions): IV a. VII, p. 179; IV a. XIX, p. 212; VII a. XXI, p. 456 (/page/n = page + 59 up to p. 288)."
+   "parts": "Part VI a. VII, on springs, pp. 340-344; a. XI, on water, pp. 359-361; a. XII, on the tide of the sea, pp. 361-365 (IA /page/n = page + 60). Added 2026-12-31 (core questions): IV a. VII, p. 179; IV a. XIX, p. 212; VII a. XXI, p. 456 (/page/n = page + 59 up to p. 288). Second batch: VI a. IX, pp. 349-350; IV a. XIX, p. 211, from the image of a second scan of the same edition (IA bim_early-english-books-1641-1700_institutio-philosophiae-_le-grand-antoine_1675, /page/n248)."
   }
  },
  "placement": [
@@ -528,23 +528,52 @@
    "id": "1675-water-012",
    "question": "water-purity",
    "text": "L",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "common",
-   "statement": "Le Grand does not say whether natural water is pure. Sea water drawn off in an alembic over a gentle fire gives pure water, wholly like spring or river water, the salt staying at the bottom of the vessel (p. 360); salt found in wells far from the sea is sea water that has reached them unfiltered through cracks in the earth (p. 343).",
+   "statement": "Waters running through the earth often carry off fine particles of the rocks they pass. Many springs, though their water is bright and clear, hold a great store of stony exhalations: a stream in Auvergne slowly turns its bed to stone, other springs line their channels with a crust, and a water at Rome stopped its own pipe with alabaster. Some wells far from the sea are salt, from sea water that reached them unfiltered through cracks in the earth. Yet sea water drawn off in an alembic gives pure water, and that is wholly like spring or river water.",
    "cites": [
     {
-     "page": "360",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n420/mode/1up",
+     "page": "349",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n409/mode/1up",
      "read_from": "image",
-     "section": "VI a. 11"
+     "section": "VI a. IX §§ 2-3"
+    },
+    {
+     "page": "350",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n410/mode/1up",
+     "read_from": "image",
+     "section": "VI a. IX § 3"
     },
     {
      "page": "343",
      "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n403/mode/1up",
-     "read_from": "ocr",
-     "section": "VI a. 7"
+     "read_from": "image",
+     "section": "VI a. VII § 11"
+    },
+    {
+     "page": "360",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n420/mode/1up",
+     "read_from": "image",
+     "section": "VI a. XI § 6"
     }
-   ]
+   ],
+   "answer": "no",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the Auvergne stream, springs that crust their channels, the pipe at Rome"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "qui quamvis nitidis limpidisque aquis scateant, magnam tamen illorum copiam continent",
+    "from_image": true,
+    "tr": "which, though they gush with bright and clear waters, yet hold a great store of them"
+   },
+   "note": "Corrected 2026-12-31 (core questions, air-and-water, second batch): set to 'not taken up' on 2026-11-23 from pp. 343 and 360. Pp. 349-350, in the article on stones, were not then read. Coded 'leans' because he says it of many springs, and on p. 360 likens spring and river water to pure water."
   },
   {
    "id": "1675-water-013",
@@ -1035,9 +1064,46 @@
    "id": "1675-water-031",
    "question": "fluidity",
    "text": "G",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Not in the sections read."
+   "statement": "Flesh is a mean between earth, dry in the highest degree, and water, fluid in the highest degree; water is elsewhere the element moist in the highest degree. The dry is what keeps easily within its own bounds and with difficulty within another's. Flame, being dry, keeps its own bounds and does not flow away like water. Fluid bodies are those least tenacious of their own shape and union, and were made so for the ease of motion.",
+   "answer": "moist-quality",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=232",
+     "read_from": "image",
+     "section": "physics part 3, q. II a. II"
+    },
+    {
+     "page": "214",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=238",
+     "read_from": "image",
+     "section": "physics part 3, q. II a. III"
+    },
+    {
+     "page": "226",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=250",
+     "read_from": "image",
+     "section": "physics part 3, q. III a. I"
+    },
+    {
+     "page": "227",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=251",
+     "read_from": "image",
+     "section": "physics part 3, q. III a. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "inter terram summè siccam, & aquam summè fluidam",
+    "from_image": true,
+    "tr": "between earth dry in the highest degree and water fluid in the highest degree"
+   },
+   "note": "Corrected 2026-12-31 (core questions, air-and-water, second batch): was 'not taken up' from the sections then read. Coded 'leans' because he puts 'fluid' where his doctrine has 'moist' and nowhere asks what makes a body fluid. The definition of the dry on p. 226 stands in an objection; his answer on p. 227 accepts it."
   },
   {
    "id": "1675-water-032",
@@ -4094,13 +4160,19 @@
    },
    "cites": [
     {
+     "page": "211",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutio-philosophiae-_le-grand-antoine_1675/page/n248/mode/1up",
+     "read_from": "image",
+     "section": "IV a. XIX § 6"
+    },
+    {
      "page": "212",
      "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n271/mode/1up",
      "read_from": "image",
      "section": "IV a. XIX § 8"
     }
    ],
-   "note": "Added 2026-12-31: core questions, air-and-water. Coded 'leans': he speaks of a wet cloth, not of a narrow tube. The article puts the rise in the bent tube down to the push of the air, but its p. 211, with most of the account of that tube, is missing from the scan.",
+   "note": "Added 2026-12-31: core questions, air-and-water. Coded 'leans': he speaks of a wet cloth, not of a narrow tube. The article puts the rise in the bent tube down to the push of the air, and p. 211, missing from the scan and read on 2026-12-31 in a second scan of the edition, bears this out: the water falling from the longer arm drives the air from its place, and the air presses on the water in the vessel.",
    "rests_on": [
     {
      "claim": "1675-air-024",
@@ -4179,16 +4251,23 @@
    "text": "L",
    "stance": "not_taken_up",
    "part": "open",
-   "statement": "Not found in the parts of the book that survive in the scan. He says only that no more than a little water rises through the pores of a sponge.",
+   "statement": "Not taken up. He says only that no more than a little water rises through the pores of a sponge.",
    "cites": [
     {
      "page": "341",
      "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n401/mode/1up",
      "read_from": "image",
      "section": "VI a. VII § 4"
+    },
+    {
+     "page": "211",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_institutio-philosophiae-_le-grand-antoine_1675/page/n248/mode/1up",
+     "read_from": "image",
+     "section": "IV a. XIX"
     }
    ],
-   "note": "Added 2026-12-31: core questions, air-and-water. The whole book was searched, but p. 211, in the article on siphons and filtering (IV a. XIX), is missing from the scan and is where the point would fall. So the silence is not claimed."
+   "note": "Core questions, air-and-water, second batch, 2026-12-31. Searched: Le Grand, Institutio (1675), entire: table of articles, then the text, in both scans, with p. 211 read on the image of the second, by machine text, for tubul-, tub-, fistul-, canal-, siphon, philtr-, filtr-, spongi-, limb-, pann-. The first batch left this open because p. 211, in the article on siphons and filtering, is missing from the scan it used. The page is in the second scan and is about the bent tube.",
+   "searched": "book"
   },
   {
    "id": "1675-water-131",
@@ -4420,7 +4499,7 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Not taken up.",
-   "note": "Added 2026-12-31: core questions, air-and-water. Searched: Le Grand, Institutio (1675), entire: table of articles, then the text. Le Grand's p. 211 is missing from the scan., by machine text, for comprim-, compress-, condens- near aqua. In the compression fountain the air is pressed and the water driven out (pp. 368-369).",
+   "note": "Added 2026-12-31: core questions, air-and-water. Searched: Le Grand, Institutio (1675), entire: table of articles, then the text. Le Grand's p. 211 is missing from the scan., by machine text, for comprim-, compress-, condens- near aqua. In the compression fountain the air is pressed and the water driven out (pp. 368-369). P. 211 was read on 2026-12-31 in a second scan (IA bim_early-english-books-1641-1700_institutio-philosophiae-_le-grand-antoine_1675, n248) and has nothing on this.",
    "searched": "book"
   }
  ]
