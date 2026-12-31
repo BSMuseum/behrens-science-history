@@ -315,6 +315,7 @@ Corrections to the 1675 plan found in the light entry: Sperling's light chapter 
 2026-12-31: core questions. 298 questions are put to every region's books in every snapshot (`data/core_questions.json`; rules under "Core questions"), and `not_taken_up` settles one only with `"searched": "book"`. Later phases get their own lists by the steps in the charter, "Starting a new phase". Bruce asked for the list on 2026-12-31; the rules are approved by the merge of the pull request that added this line.
 2026-12-31: gap batches take one region's books at a time instead of one theme across four regions (Bruce), so that a book is opened for all its open questions together (`CONTRIBUTING.md`, "The core questions").
 2026-12-31: all 55 questions recommended by the question sample added to the core list (Bruce), which makes 353. 22 of them are new and start without answer codes. They were added before the first batch by region so that no book has to be opened twice for them.
+2026-12-31: a session whose gap batch is ready but not merged goes on to the next snapshot that has no open gap batch, and does not start another region of the same snapshot (`CONTRIBUTING.md`, "When a book or a batch is finished"). `tools/book_search.py` moved into the repository from the Claude project. Bruce asked for both; the wording of the rule is approved by the merge of the pull request that added this line.
 
 ## Entries (1575)
 
