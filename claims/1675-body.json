@@ -895,7 +895,9 @@
      "read_from": "ocr",
      "section": "IV.26 art. XII"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for humeur, bile, fiel, pituite, flegme, melancolie, temperament. The gall is a juice that helps the food change, and flegme is only a product of distilling."
   },
   {
    "id": "1675-body-020",
@@ -1022,9 +1024,15 @@
    "id": "1675-body-023",
    "question": "life-heat-moisture",
    "text": "R",
-   "stance": "not_taken_up",
+   "answer": "yes",
+   "stance": "leans",
    "part": "common",
-   "statement": "Rohault's Part IV has no chapter on life and death or on the ages; the natural heat (ch. XV) is said only to last all our life.",
+   "statement": "He answers for the heat only. The natural heat lasts all our life, and most animals die when they are kept from breathing for a while; the air very likely cools the blood so that it is fit to feed the kind of fire that is in the left cavity of the heart. He does not mention the moisture.",
+   "confidence": {
+    "level": "probable",
+    "printed": "fort vray-semblable",
+    "translation": "very likely"
+   },
    "cites": [
     {
      "vol": "2",
@@ -1032,6 +1040,34 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=389",
      "read_from": "image",
      "section": "IV.15 art. I"
+    },
+    {
+     "vol": "2",
+     "page": "389",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=397",
+     "read_from": "image",
+     "section": "IV.18 art. III"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "afin qu'il devienne propre à servir de nourriture à cette espece de feu qui est dans la cavité gauche du cœur",
+    "translation": "so that it becomes fit to serve as food for that kind of fire which is in the left cavity of the heart",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, France): it had been not taken up (\"Rohault's Part IV has no chapter on life and death or on the ages; the natural heat (ch. XV) is said only to last all our life.\"). The old claim cited only chapter XV; the feeding of the heart's fire is in chapter XVIII, on breathing.",
+   "rests_on": [
+    {
+     "claim": "1675-body-059",
+     "kind": "premise",
+     "detail": "the vital heat is a kind of fire in the heart",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-body-005",
+     "kind": "premise",
+     "detail": "breathing keeps up that heat",
+     "basis": "page"
     }
    ]
   },
@@ -2036,7 +2072,15 @@
     "orig": "sert comme d'eau forte",
     "from_image": true,
     "tr": "serves as a strong water"
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1675-elements-076",
+     "kind": "same-agent",
+     "detail": "the moving parts of a liquid dissolve hard bodies, as strong waters do",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-body-049",
@@ -3485,6 +3529,467 @@
      "section": "VIII a. 7 §3"
     }
    ]
+  },
+  {
+   "id": "1675-body-089",
+   "question": "animal-motion-cause",
+   "text": "R",
+   "answer": "inflation",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The animal spirits, of which the brain is the reservoir, flow into one nerve rather than another as their own shape and agitation, an object striking the senses, or in us the inclination to move decides; they pass on into a muscle, which grows thicker and shorter by the structure common to all muscles, and its tendon pulls the part it is fastened to. In this, he says, there is nothing obscure in what is called the moving faculty.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Nicolas Steno",
+     "role": "credited",
+     "note": "for the arrangement of the threads in the muscles"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "354",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=362",
+     "read_from": "image",
+     "section": "IV.3 art. VI"
+    },
+    {
+     "vol": "2",
+     "page": "355",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=363",
+     "read_from": "image",
+     "section": "IV.3 art. VI"
+    },
+    {
+     "vol": "2",
+     "page": "387",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=395",
+     "read_from": "image",
+     "section": "IV.17 art. IV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "lequel, à cause de la structure commune de tous les muscles, se grossissant alors & se racourcissant, fait que le tendon tire à soy la partie du corps à laquelle il est attaché",
+    "translation": "which, because of the structure common to all muscles, then growing thicker and shorter, makes the tendon pull to itself the part of the body to which it is attached",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France.",
+   "rests_on": [
+    {
+     "claim": "1675-body-054",
+     "kind": "premise",
+     "detail": "the animal spirits are what flows into the muscle",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-body-090",
+   "question": "blood-composition",
+   "text": "R",
+   "answer": "chyle-changed",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Blood is chyle that has been boiled in the heart. The boiling changes the shape and the arrangement of the chyle's parts, and that change is what reddens it. Blood left to stand is seen to be full of a watery serum.",
+   "confidence": {
+    "level": "probable",
+    "printed": "J'estime donc qu'il est bien plus croyable",
+    "translation": "I judge then that it is much more believable"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "406",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=414",
+     "read_from": "image",
+     "section": "IV.22 art. II"
+    },
+    {
+     "vol": "2",
+     "page": "408",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=416",
+     "read_from": "image",
+     "section": "IV.23 art. III"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "que le chile se rougit par le changement que l'ébullition qu'il acquiert dans le cœur cause dans la figure & dans l'arrangement de ses parties",
+    "translation": "that the chyle reddens by the change that the boiling it takes on in the heart causes in the shape and in the arrangement of its parts",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France.",
+   "rests_on": [
+    {
+     "claim": "1675-body-035",
+     "kind": "premise",
+     "detail": "blood is made in the heart, and from chyle",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-body-091",
+   "question": "contagion",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Illness comes from how we live and from things outside us (vol. 2 p. 414), and what is breathed out from a foul place can do harm (vol. 2 pp. 298–299); nothing is said of a disease passing from one person to another.",
+   "cites": [
+    {
+     "vol": "2",
+     "page": "298",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=304",
+     "read_from": "image",
+     "section": "III.13 art. XI"
+    },
+    {
+     "vol": "2",
+     "page": "299",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=305",
+     "read_from": "image",
+     "section": "III.13 art. XI"
+    },
+    {
+     "vol": "2",
+     "page": "414",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=422",
+     "read_from": "image",
+     "section": "IV.25 art. VII"
+    }
+   ],
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for contagion, contagieux, peste, infect, communiquer, maladie, fiévre."
+  },
+  {
+   "id": "1675-body-092",
+   "question": "life-definition",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. He never says what life is. In passing he calls our body one that lives and lasts only in change, and by a continual change (vol. 2 p. 408).",
+   "cites": [
+    {
+     "vol": "2",
+     "page": "408",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=416",
+     "read_from": "image",
+     "section": "IV.23"
+    }
+   ],
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for vie, vivre, vivant, animé, mort."
+  },
+  {
+   "id": "1675-body-093",
+   "question": "organic-body",
+   "text": "R",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The body has many parts that serve us like tools, to do certain actions that we could not do without them, as the hand for writing; these are the parts called organic. The soul stays in the body as long as the body is fitted to do its functions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=183",
+     "read_from": "image",
+     "section": "I.18 art. IV"
+    },
+    {
+     "vol": "2",
+     "page": "347",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=355",
+     "read_from": "image",
+     "section": "IV.1 art. III"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ce sont ces parties que l'on appelle des parties organiques",
+    "translation": "these are the parts that are called organic parts",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France. Leans: he describes the human body and does not lay down that every living body must be organic."
+  },
+  {
+   "id": "1675-body-094",
+   "question": "poison-action",
+   "text": "R",
+   "answer": "corrupts-blood",
+   "stance": "leans",
+   "part": "open",
+   "statement": "He does not say what poison is, but gives a case of how one harms. What is breathed out from a foul place or from some poisonous herbs is drawn in with the breath, passes into the lungs, and corrupts our blood more easily than it could by touching the outside of the body. Two remedies that are good apart become a poison when taken together.",
+   "confidence": {
+    "level": "probable",
+    "printed": "il est fort croyable",
+    "translation": "it is very believable"
+   },
+   "cites": [
+    {
+     "page": "159",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=199",
+     "read_from": "image",
+     "section": "I.20 art. XXV"
+    },
+    {
+     "vol": "2",
+     "page": "298",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=304",
+     "read_from": "image",
+     "section": "III.13 art. XI"
+    },
+    {
+     "vol": "2",
+     "page": "299",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=305",
+     "read_from": "image",
+     "section": "III.13 art. XII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il nous peut nuire beaucoup plus, & corrompre plus aisément nostre sang",
+    "translation": "it can harm us much more, and corrupt our blood more easily",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-body-095",
+   "question": "secretion",
+   "text": "R",
+   "answer": "sieved-through-pores",
+   "stance": "holds",
+   "part": "open",
+   "statement": "By sieving through pores of the right size, with no attracting power. The brain gives us the animal spirits as a very fine sieve gives the finest flour, sweat leaves the blood through the pores of the arteries, and urine may pass into the kidneys as flour goes through a baker's sieve, though he suspects another duct for it, not yet known. The body is fed in the same way: parts of the blood slip in single file out of the pores of the small arteries, form threads like the fibres of flesh, and push the old fibres on.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=393",
+     "read_from": "image",
+     "section": "IV.16 art. VI"
+    },
+    {
+     "vol": "2",
+     "page": "387",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=395",
+     "read_from": "image",
+     "section": "IV.17"
+    },
+    {
+     "vol": "2",
+     "page": "409",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=417",
+     "read_from": "image",
+     "section": "IV.23 art. III–IV"
+    },
+    {
+     "vol": "2",
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=419",
+     "read_from": "image",
+     "section": "IV.23 art. VI"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "à la production desquels le cerveau ne concourt point autrement, que fait un crible fort serré pour nous donner la plus fine fleur de farine",
+    "translation": "to whose production the brain contributes no otherwise than a very close sieve does in giving us the finest flour",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France.",
+   "rests_on": [
+    {
+     "claim": "1675-body-001",
+     "kind": "premise",
+     "detail": "the blood is driven through the arteries at each beat",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-place-void-time-010",
+     "kind": "same-agent",
+     "detail": "fine matter passes through the pores of bodies",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-body-096",
+   "question": "servant-faculties",
+   "text": "R",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The common account has each part of the body draw to itself what it needs from the blood and change it into itself, by secret powers called attractive and assimilative. That offends reason: it does not agree with the circulation of the blood, and it supposes powers that no one understands. Nor do the milky veins suck in the chyle.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the account does not fit the circulation of the blood, and leaves the powers it names unexplained"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "384",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=392",
+     "read_from": "image",
+     "section": "IV.16 art. IV–V"
+    },
+    {
+     "vol": "2",
+     "page": "404",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=412",
+     "read_from": "image",
+     "section": "IV.21 art. IX"
+    },
+    {
+     "vol": "2",
+     "page": "409",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=417",
+     "read_from": "image",
+     "section": "IV.23 art. III"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "une vertu attractrice, & une vertu assimilatrice, que l'on ne comprend point du tout",
+    "translation": "an attractive power and an assimilative power, which are not understood at all",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France.",
+   "rests_on": [
+    {
+     "claim": "1675-body-001",
+     "kind": "premise",
+     "detail": "the circulation is what the old account of nourishment does not agree with",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-body-097",
+   "question": "sleep-cause",
+   "text": "R",
+   "answer": "spirits-stopped",
+   "stance": "holds",
+   "part": "open",
+   "statement": "As waking lies in a plenty of spirits, sleep must come from a dearth of them. The pores of the brain through which the spirits flow into the nerves are no longer held open and close by themselves, so that the nerves grow slack and carry nothing to the brain. It follows on a great using up of the spirits, though its beginning can be voluntary.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "393",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=401",
+     "read_from": "image",
+     "section": "IV.19 art. III"
+    },
+    {
+     "vol": "2",
+     "page": "394",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=402",
+     "read_from": "image",
+     "section": "IV.19 art. IV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "causée par une disette & un manquement d'esprits, qui fait que les pores du cerveau, par où les esprits ont accoûtumé de couler dans les nerfs",
+    "translation": "caused by a dearth and a lack of spirits, which makes the pores of the brain, through which the spirits are used to flow into the nerves",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France.",
+   "rests_on": [
+    {
+     "claim": "1675-body-054",
+     "kind": "premise",
+     "detail": "the animal spirits hold the way from the brain to the nerves open",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-body-098",
+   "question": "spirit-kinds",
+   "text": "R",
+   "answer": "two",
+   "stance": "leans",
+   "part": "open",
+   "statement": "He names two in passing. The animal spirits are the finest parts of the blood, strained by the brain; the vital spirits move through the body and keep up its ordinary heat, and they slow down in the shivering of a fever. He never counts them and has no natural spirits.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=393",
+     "read_from": "image",
+     "section": "IV.17 art. I"
+    },
+    {
+     "vol": "2",
+     "page": "387",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=395",
+     "read_from": "image",
+     "section": "IV.17"
+    },
+    {
+     "vol": "2",
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=424",
+     "read_from": "image",
+     "section": "IV.26 art. III"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les Esprits Vitaux se mouvant dans le corps beaucoup moins vîte que de coustume",
+    "translation": "the vital spirits moving in the body much less fast than usual",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-body-099",
+   "question": "temperaments-number",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. He speaks of different temperaments (vol. 2 p. 406) and of the one physicians call laudable (vol. 2 p. 419), and gives no number.",
+   "cites": [
+    {
+     "vol": "2",
+     "page": "406",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=414",
+     "read_from": "image",
+     "section": "IV.22"
+    },
+    {
+     "vol": "2",
+     "page": "419",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=427",
+     "read_from": "image",
+     "section": "IV.26 art. XII"
+    }
+   ],
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for temperament, complexion, sanguin, bilieux, melancolique, louable."
   }
  ]
 }
