@@ -7,9 +7,10 @@ code from the pull request. Exit status 1 if the plan changes.
 The plan is:
   whole files   CONTRIBUTING.md, LICENSE, CITATION.cff, tools/check_claims.py,
                 tools/fold_proposals.py, tools/verify_setup.py, tools/score_verification.py,
+                tools/core_gaps.py, data/core_questions.json,
                 everything under .github/
-  sections      docs/charter.md: "Scope decisions", "Method that works"
-                claims/README.md: "Questions", "Claims", "Dependencies between claims",
+  sections      docs/charter.md: "Scope decisions", "Starting a new phase", "Method that works"
+                claims/README.md: "Questions", "Claims", "Core questions", "Dependencies between claims",
                 "Rule R1 for choosing texts", "Decisions"
   registries    data/questions.json: the conventions; any existing question removed, or
                 its wording, theme, parent or an existing answer code's label changed
@@ -23,11 +24,11 @@ the plan and change freely.
 import json, re, subprocess, sys
 
 WHOLE = ["CONTRIBUTING.md", "LICENSE", "CITATION.cff", "tools/check_claims.py", "tools/fold_proposals.py",
-         "tools/verify_setup.py", "tools/score_verification.py"]
+         "tools/verify_setup.py", "tools/score_verification.py", "tools/core_gaps.py", "data/core_questions.json"]
 WHOLE_DIRS = [".github/"]
 SECTIONS = {
-    "docs/charter.md": ["Scope decisions", "Method that works"],
-    "claims/README.md": ["Questions", "Claims", "Dependencies between claims", "Rule R1 for choosing texts", "Decisions"],
+    "docs/charter.md": ["Scope decisions", "Starting a new phase", "Method that works"],
+    "claims/README.md": ["Questions", "Claims", "Core questions", "Dependencies between claims", "Rule R1 for choosing texts", "Decisions"],
 }
 
 def show(rev, path):
