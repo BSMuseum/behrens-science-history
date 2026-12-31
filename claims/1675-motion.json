@@ -395,15 +395,53 @@
    "id": "1675-motion-007",
    "question": "motion-kinds",
    "text": "R",
-   "stance": "not_taken_up",
+   "answer": "reduce-to-local",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Rohault treats only local motion and does not ask whether other changes are motions.",
+   "statement": "Aristotle also calls growth, lessening and alteration motions, and he was right to consider them under that name, since they are in fact only results of local motion. A tree can grow only by the local motion and joining of small parts, and nothing can change in a body if the parts whose arrangement makes its nature do not change place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed",
+     "note": "in calling these changes motions; the reason given is Rohault's own"
+    }
+   ],
    "cites": [
     {
-     "page": "60",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=100",
-     "read_from": "ocr",
-     "section": "I.10"
+     "page": "138",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=178",
+     "read_from": "image",
+     "section": "I.17 art. I"
+    },
+    {
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=179",
+     "read_from": "image",
+     "section": "I.17 art. IV"
+    },
+    {
+     "page": "140",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=180",
+     "read_from": "image",
+     "section": "I.17 art. V"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il a eu raison de les considerer sous ce nom, puis qu'en effet ce ne sont que des suittes du mouvement local",
+    "translation": "he was right to consider them under this name, since in fact they are only results of local motion",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, France): it had been not taken up (\"Rohault treats only local motion and does not ask whether other changes are motions.\"). It is said at the start of chapter XVII, on growth and alteration.",
+   "rests_on": [
+    {
+     "claim": "1675-generation-039",
+     "kind": "premise",
+     "detail": "alteration cannot happen without local motion",
+     "basis": "page"
     }
    ]
   },
@@ -760,7 +798,9 @@
      "read_from": "ocr",
      "section": "I.10"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for violent, naturel, contre nature, inclination, force with mouvement. He denies only that moving bodies have any inclination to come to rest (vol. 1 pp. 70-71)."
   },
   {
    "id": "1675-motion-016",
@@ -3810,6 +3850,246 @@
     }
    ],
    "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-104",
+   "question": "action-reaction",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. A body that pushes another loses as much of its motion as it gives (vol. 1 pp. 71-72); that the other acts back on it he does not say.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for reaction, action, agir, resistance, choc with égal, contraire, mutuel, reciproque.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-105",
+   "question": "balance",
+   "text": "R",
+   "answer": "equal-motions",
+   "stance": "holds",
+   "part": "open",
+   "statement": "When two bodies on a balance or lever are to each other inversely as their distances from the fixed point, any movement must carry them through lines inversely as their masses, so the motion of one would be exactly equal to that of the other. There is then no more reason to say that A going down raises B than that B going down raises A, and they stay in perfect balance. This should serve as the foundation of mechanics. The same reason holds the liquid level in the two unequal branches of a siphon.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "sufficient-reason",
+     "detail": "no more reason for one to go down than the other"
+    },
+    {
+     "kind": "mathematics",
+     "detail": "the lines described are inversely as the masses"
+    }
+   ],
+   "cites": [
+    {
+     "page": "65",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=105",
+     "read_from": "image",
+     "section": "I.10 art. X"
+    },
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=106",
+     "read_from": "image",
+     "section": "I.10 art. X-XI"
+    },
+    {
+     "page": "68",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=108",
+     "read_from": "image",
+     "section": "I.10 art. XI"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le mouvement de l'un de ces corps sera precisément égal au mouvement de l'autre",
+    "translation": "the motion of one of these bodies will be exactly equal to the motion of the other",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-060",
+     "kind": "premise",
+     "detail": "motion is reckoned by the matter moved and the line it runs through",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-106",
+   "question": "force-composition",
+   "text": "R",
+   "answer": "parallelogram",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Draw the two lines the body would follow if each cause acted alone, divide each into as many parts as the time, and complete the figure. At the end of each part of the time the body must be where the two lines drawn for that moment meet, since only there does it satisfy both causes at once. When each simple motion is even, the compound motion is made in a straight line, which in his figure runs from one corner to the opposite one; when they are uneven, in a line curved according to their unevenness.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "the crossing of the lines drawn for each part of the time"
+    }
+   ],
+   "cites": [
+    {
+     "page": "115",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=155",
+     "read_from": "image",
+     "section": "I.14 art. I"
+    },
+    {
+     "page": "116",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=156",
+     "read_from": "image",
+     "section": "I.14 art. II"
+    },
+    {
+     "page": "118",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=158",
+     "read_from": "image",
+     "section": "I.14 art. III-IV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Lors que chaque mouvement simple est égal, comme il est supposé dans la premiere figure, le mouvement composé se fait dans une ligne droite",
+    "translation": "When each simple motion is even, as it is supposed in the first figure, the compound motion is made in a straight line",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France. He speaks of the motion the two causes give and does not name the diagonal, which he draws."
+  },
+  {
+   "id": "1675-motion-107",
+   "question": "friction",
+   "text": "R",
+   "answer": "stirs-parts",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Two hard bodies that rub each other stir each other's parts, so much that they could burn whoever touches them and even catch fire: the wheel and axle of a coach driven fast in dry weather, a drill in hard wood, iron under the file, a saw that does not clear its cut. In all these nothing new has come to the bodies but motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "coach axles, drills, files and saws grow hot"
+    }
+   ],
+   "cites": [
+    {
+     "page": "224",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=264",
+     "read_from": "image",
+     "section": "I.23 art. XVIII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "deux corps durs qui se frottent mutuellement, agitent aussi mutuellement leurs parties",
+    "translation": "two hard bodies that rub each other mutually also stir each other's parts mutually",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-fire-017",
+     "kind": "instance",
+     "detail": "the heat raised by rubbing is a motion of the insensible parts",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France. He does not say what rubbing takes from the motion of the whole body, nor what it depends on."
+  },
+  {
+   "id": "1675-motion-108",
+   "question": "inertia-force",
+   "text": "R",
+   "answer": "passive-property",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing tends of itself to its own destruction, and each thing is of itself determined to go on in its way of being: what is at rest can never of itself begin to move, nor what moves of itself stop. A change always comes from an outside cause and is in proportion to the force of what makes it. A ball stops because of the greater or less resistance of the bodies it meets, to which it gives up its motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=73",
+     "read_from": "image",
+     "section": "I.5 art. VIII"
+    },
+    {
+     "page": "34",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=74",
+     "read_from": "image",
+     "section": "I.5 art. X"
+    },
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=109",
+     "read_from": "image",
+     "section": "I.11 art. I"
+    },
+    {
+     "page": "71",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=111",
+     "read_from": "image",
+     "section": "I.11 art. VI"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "chaque chose est déterminée d'elle-mesme, à continuer dans sa façon d'estre",
+    "translation": "each thing is of itself determined to continue in its way of being",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-049",
+     "kind": "premise",
+     "detail": "things stay in the same state because nothing tends to its own destruction",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France. Coded on the code's second half: he names no force by which a body resists. 'Resistance' is his word for what bodies in the way do."
+  },
+  {
+   "id": "1675-motion-109",
+   "question": "perpetual-motion",
+   "text": "R",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Few of those who have looked for perpetual motion have seen water rise in a very narrow tube without fancying they had found it at last: bend the narrow branch a little below the height the water reaches, and it should pour back into the wide one for ever. They are certainly mistaken. The outflowing branch of a siphon must be the longer, which is not so here, and at the mouth of the narrow branch the water meets the push of the air and is kept from passing.",
+   "confidence": {
+    "level": "certain",
+    "printed": "il est certain",
+    "translation": "it is certain"
+   },
+   "cites": [
+    {
+     "page": "214",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=254",
+     "read_from": "image",
+     "section": "I.22 art. LXXXVI"
+    },
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=255",
+     "read_from": "image",
+     "section": "I.22 art. LXXXVI-LXXXVII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est certain que ceux là se trompent qui font cette conjecture",
+    "translation": "it is certain that those are mistaken who make this conjecture",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France. Coded reports: he refutes this one device and does not say whether every perpetual motion is impossible."
   }
  ]
 }

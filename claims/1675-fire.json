@@ -654,7 +654,9 @@
      "read_from": "ocr",
      "section": "I.23"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for feu, flamme with lumiere, éclairer, lumineux. Fire is for him a body whose earthy parts swim in the first element and push the second on every side, and light is that push (vol. 2 pp. 262-264)."
   },
   {
    "id": "1675-fire-016",
@@ -1692,17 +1694,58 @@
    "id": "1675-fire-043",
    "question": "flame-air",
    "text": "R",
-   "stance": "not_taken_up",
+   "answer": "air-feeds",
+   "stance": "rejects",
    "part": "dispute",
-   "statement": "Not in the chapter on heat and cold.",
+   "statement": "The air cannot be enough to keep up a fire: its parts are too delicate to drive off the second element, which is always striving to choke it, and that needs the parts of an earthy body. Air does move toward a flame, but only because it is dragged along by the first element that flows in to replace what has gone off with the smoke, and to fill the place of the wood that has turned to fire. Fires kindled underground may be choked at once for want of vents to let out their smoke.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "230",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=270",
+     "vol": "2",
+     "page": "264",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=268",
      "read_from": "image",
-     "section": "I.23"
+     "section": "III.9 art. VI-VII"
+    },
+    {
+     "vol": "2",
+     "page": "265",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=269",
+     "read_from": "image",
+     "section": "III.9 art. VII"
+    },
+    {
+     "vol": "2",
+     "page": "270",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=274",
+     "read_from": "image",
+     "section": "III.9 art. XVIII"
+    },
+    {
+     "vol": "2",
+     "page": "273",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=277",
+     "read_from": "image",
+     "section": "III.9 art. XXV"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Ce que les parties de l'air ne pouvant faire, pour être trop delicates, il s'ensuit qu'il ne peut suffire pour entretenir le feu",
+    "translation": "Which the parts of the air being unable to do, because they are too delicate, it follows that it cannot be enough to keep up the fire",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-fire-040",
+     "kind": "premise",
+     "detail": "what feeds fire must have parts able to push off the second element",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, France): it had been not taken up (\"Not in the chapter on heat and cold.\"). It is in the chapter on underground fires (III.9)."
   },
   {
    "id": "1675-fire-044",
@@ -2150,17 +2193,24 @@
    "id": "1675-fire-056",
    "question": "antiperistasis",
    "text": "R",
-   "stance": "not_taken_up",
+   "stance": "declines",
    "part": "dispute",
-   "statement": "Not raised in the chapter on heat and cold.",
+   "statement": "Antiperistasis is one of the specious words, with sympathy, antipathy, desire of union and contrariety, that he will not use anywhere in the treatise, nor accept from others unless they mark very clearly and distinctly what they mean by it.",
    "cites": [
     {
-     "page": "217",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=257",
-     "read_from": "ocr",
-     "section": "I.23"
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=65",
+     "read_from": "image",
+     "section": "I.4 art. I"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "nous ne nous servirons point dans tout ce Traité de ces mots specieux d'antiperistase, de sympathie, d'antipathie",
+    "translation": "we will make no use in this whole treatise of those specious words antiperistasis, sympathy, antipathy",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, France): it had been not taken up (\"Not raised in the chapter on heat and cold.\"). It is said in the chapter on words (I.4), not in the one on heat and cold."
   },
   {
    "id": "1675-fire-057",
@@ -2568,6 +2618,16 @@
     "from_image": true,
     "tr": "there has been invented in our time an instrument called a thermometer"
    }
+  },
+  {
+   "id": "1675-fire-069",
+   "question": "calx-weight",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for chaux, calcin-, cendre, poids, peser, augment- with metal, metaux, plomb, estain, antimoine.",
+   "searched": "book"
   }
  ]
 }
