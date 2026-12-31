@@ -67,7 +67,7 @@
  "texts": {
   "R": {
    "text": "rohault-traite-1675",
-   "parts": "vol. 2: Part II, last chapter, 'Du Flux & du Reflux de la Mer', pp. 140-152; Part III ch. III 'De l'Eau', pp. 169-175; ch. IV 'Du Sel', pp. 175-176, 181-182, 189-191; ch. X 'Des Fontaines', pp. 275-282 (MDZ bsb10131889, canvas = page + 4)"
+   "parts": "vol. 1: Part I ch. XXII, on hard and liquid bodies, pp. 171-173 (MDZ bsb10131888, canvas = page + 40); vol. 2: Part II, last chapter, 'Du Flux & du Reflux de la Mer', pp. 140-152; Part III ch. III 'De l'Eau', pp. 169-175; ch. IV 'Du Sel', pp. 175-176, 181-182, 189-191; ch. X 'Des Fontaines', pp. 275-282 (MDZ bsb10131889, canvas = page + 4)"
   },
   "S": {
    "text": "sperling-institutiones-1664",
@@ -884,10 +884,10 @@
    ],
    "rests_on": [
     {
-     "claim": "1675-water-019",
+     "claim": "1675-water-106",
      "kind": "premise",
-     "detail": "pliant parts glide over the tongue without shaking it",
-     "basis": "entry"
+     "detail": "the parts of water bend easily, so they only glide over the tongue",
+     "basis": "page"
     }
    ]
   },
@@ -990,10 +990,10 @@
    },
    "rests_on": [
     {
-     "claim": "1675-water-019",
+     "claim": "1675-water-106",
      "kind": "premise",
-     "detail": "a heap of little cords, moved by the second element, must be liquid",
-     "basis": "entry"
+     "detail": "the parts of such a heap are very delicate and easily moved",
+     "basis": "page"
     }
    ]
   },
@@ -1449,6 +1449,12 @@
      "kind": "premise",
      "detail": "the sea water that feeds the springs cannot rise above the sea by its weight",
      "basis": "entry"
+    },
+    {
+     "claim": "1675-water-113",
+     "kind": "premise",
+     "detail": "the sea is not higher than the mountain springs, so something must raise the water",
+     "basis": "page"
     }
    ]
   },
@@ -1663,7 +1669,15 @@
     "from_image": true,
     "tr": "no rain is so great that it wets the earth more than ten feet deep",
     "note": "Quoted from Seneca."
-   }
+   },
+   "rests_on": [
+    {
+     "claim": "1675-water-102",
+     "kind": "premise",
+     "detail": "rain does not go below ten feet, so it cannot feed the rivers",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-water-047",
@@ -1773,6 +1787,12 @@
      "kind": "premise",
      "detail": "the water reaches the springs as vapour, and salt does not rise in vapour",
      "basis": "entry"
+    },
+    {
+     "claim": "1675-water-103",
+     "kind": "premise",
+     "detail": "since salt does not rise in vapour",
+     "basis": "page"
     }
    ]
   },
@@ -2923,6 +2943,749 @@
      "read_from": "ocr"
     }
    ]
+  },
+  {
+   "id": "1675-water-094",
+   "question": "salt-water-heavier",
+   "text": "S",
+   "answer": "salt-or-earth-in-it",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sea water is thicker and heavier than other waters because salt is mixed with it. Loaded ships sink more easily in fresh water than in salt, and an egg that sinks in fresh water floats in salt.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "loaded ships; eggs"
+    }
+   ],
+   "cites": [
+    {
+     "page": "580",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=598",
+     "read_from": "image",
+     "section": "IV.3 q. III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-010",
+     "kind": "premise",
+     "detail": "one water is heavier than another because it is less pure; hence sea water",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-095",
+   "question": "water-tastes-source",
+   "text": "S",
+   "answer": "ground-passed",
+   "stance": "holds",
+   "part": "open",
+   "statement": "As a pure element water has no kinds, but in its impurity it has very many: sweet, salt, sulphurous, vitriolic, iron, aluminous. A mineral water arises when some mineral joins the water as a breath, a vapour or a tincture, and its effect shows which. Rotting leaves can give water powers too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "571",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=589",
+     "read_from": "image",
+     "section": "IV.3 ad praec. II"
+    },
+    {
+     "page": "589",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=607",
+     "read_from": "image",
+     "section": "IV.3 q. VI"
+    },
+    {
+     "page": "590",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=608",
+     "read_from": "image",
+     "section": "IV.3 q. VI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-010",
+     "kind": "premise",
+     "detail": "water has different kinds only so far as it is impure",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-096",
+   "question": "tides-moon-how",
+   "text": "S",
+   "answer": "hidden-quality",
+   "stance": "leans",
+   "part": "open",
+   "statement": "As iron follows the magnet, so the water goes with the moon. The words he copies from Scaliger say that the magnet should have troubled those Peripatetics who asked how the moon can move water that she does not touch.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the magnet moves iron without touching it"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484-1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "585",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=603",
+     "read_from": "image",
+     "section": "IV.3 q. V"
+    },
+    {
+     "page": "587",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=605",
+     "read_from": "image",
+     "section": "IV.3 q. V"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-097",
+   "question": "tides-cause-known",
+   "text": "S",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The cause has always been anxiously sought and found by few, and Scaliger did not hesitate to own his ignorance. Sperling calls it a most tangled matter, and will still try to clear it up in two conclusions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484-1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "584",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=602",
+     "read_from": "image",
+     "section": "IV.3 q. V"
+    },
+    {
+     "page": "586",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=604",
+     "read_from": "image",
+     "section": "IV.3 q. V"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-098",
+   "question": "spring-tides-cause",
+   "text": "S",
+   "answer": "more-moonlight",
+   "stance": "leans",
+   "part": "open",
+   "statement": "As the moon gains more or less light, so the sea spreads more or less in its flow, or draws back.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "587",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=605",
+     "read_from": "image",
+     "section": "IV.3 q. V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-035",
+     "kind": "instance",
+     "detail": "said of the moon as mistress of the humours, the outward cause of the tide",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one. The 1649 printing (p. 667) has 'influxu suo', by her influx; this one has 'in fluxu suo', in its flow."
+  },
+  {
+   "id": "1675-water-099",
+   "question": "wax-vessel-fresh",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A small vessel or hollow balls of wax, stopped and let down into the sea, gather fresh water. The thinner water creeps through the narrow passages of the wax, and the thicker substance of the salt stays behind.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "583",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=601",
+     "read_from": "image",
+     "section": "IV.3 q. IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-058",
+     "kind": "instance",
+     "detail": "the saltness comes only from the substance of salt in the water; hence the wax vessel",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-100",
+   "question": "sea-origin",
+   "text": "S",
+   "answer": "made-by-god",
+   "stance": "holds",
+   "part": "open",
+   "statement": "God gathered the waters under the heaven into one place, and called the gathering of the waters seas. That is the true origin of the sea.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 1:9-10"
+    }
+   ],
+   "cites": [
+    {
+     "page": "572",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=590",
+     "read_from": "image",
+     "section": "IV.3 q. I"
+    },
+    {
+     "page": "573",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=591",
+     "read_from": "image",
+     "section": "IV.3 q. I"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-101",
+   "question": "marvellous-waters",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "There are waters that light candles, turn things to stone, make men drunk or sick of wine, kill birds that fly over, and change the colour of sheep. We see all this and more in waters, not without amazement. The cause is very hard to give; it seems probable that they are full of one kind of atoms or another.",
+   "confidence": {
+    "level": "asserted",
+    "note": "'Probabile videtur' (p. 580) is said of the cause, not of the wonders."
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Ovid",
+     "dates": "43 BC-AD 17/18",
+     "role": "followed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "578",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=596",
+     "read_from": "image",
+     "section": "IV.3 q. II"
+    },
+    {
+     "page": "579",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=597",
+     "read_from": "image",
+     "section": "IV.3 q. II"
+    },
+    {
+     "page": "580",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=598",
+     "read_from": "image",
+     "section": "IV.3 q. II"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-102",
+   "question": "rain-reaches-springs",
+   "text": "S",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The rain that falls does not wet the earth below ten feet. With Seneca: all the moisture is used up in the first crust and goes no lower.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Seneca speaks as a digger of vineyards"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Michele Zanardi",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "573",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=591",
+     "read_from": "image",
+     "section": "IV.3 q. I"
+    },
+    {
+     "page": "574",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=592",
+     "read_from": "image",
+     "section": "IV.3 q. I"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-103",
+   "question": "vapour-leaves-salt",
+   "text": "R",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Salt does not rise in vapour with the parts of fresh water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "278",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=282",
+     "read_from": "image",
+     "section": "III.10 art. VIII"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-104",
+   "question": "tide-under-moon",
+   "text": "R",
+   "answer": "lower",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The places under the moon and opposite to her are the most pressed, and there the air drives the ocean's water from the equator toward the poles. When the pressure moves on, the water falls back by its own weight to where it was driven from. Between the tropics the tide is hardly to be noticed. He does not say outright that the sea there stands lower.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=146",
+     "read_from": "image",
+     "section": "II last ch. art. VIII"
+    },
+    {
+     "vol": "2",
+     "page": "146",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=150",
+     "read_from": "image",
+     "section": "II last ch. art. XV-XVI"
+    },
+    {
+     "vol": "2",
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=151",
+     "read_from": "image",
+     "section": "II last ch. art. XVI"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-032",
+     "kind": "instance",
+     "detail": "the pressure is greatest there and drives the water out",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-105",
+   "question": "spring-tides-cause",
+   "text": "R",
+   "answer": "narrow-whirl",
+   "stance": "holds",
+   "part": "open",
+   "statement": "At new and full moon the moon is in the least diameter of the vortex that has the earth at its centre. She then narrows the air about the earth more than at any other time, and the waters are driven toward the poles with more force.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "148",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=152",
+     "read_from": "image",
+     "section": "II last ch. art. XX"
+    },
+    {
+     "vol": "2",
+     "page": "149",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=153",
+     "read_from": "image",
+     "section": "II last ch. art. XX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-032",
+     "kind": "instance",
+     "detail": "more narrowing, more pressure on the waters",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-106",
+   "question": "fluid-particles",
+   "text": "R",
+   "answer": "eel-shaped",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The matter of the first element, caught in the long, narrow, winding pores of the earth, comes to rest there and takes their shape. A heap of such bodies, like little cords and very pliant, could well be what we call water, since it has every property that we find in water.",
+   "confidence": {
+    "level": "probable",
+    "printed": "il y a lieu de croire",
+    "translation": "there is reason to believe"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "all the properties of water are found in it"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "169",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=173",
+     "read_from": "image",
+     "section": "III.3 art. I"
+    },
+    {
+     "vol": "2",
+     "page": "170",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=174",
+     "read_from": "image",
+     "section": "III.3 art. I-II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-place-void-time-001",
+     "kind": "premise",
+     "detail": "everything being full, the pores of the earth must be filled",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-elements-021",
+     "kind": "premise",
+     "detail": "they are filled with the matter of the first element",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-107",
+   "question": "fluid-internal-motion",
+   "text": "R",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Liquidity consists in the continual agitation of the insensible parts of the liquid body. In a glass of water at rest on a table some parts move down and as many up, some to the right and others to the left, though the senses show nothing. A finger meets no resistance, because the parts it touches are already moving.",
+   "confidence": {
+    "level": "asserted",
+    "printed": "j'estime que",
+    "translation": "I judge that"
+   },
+   "reasons": [
+    {
+     "kind": "sufficient-reason",
+     "detail": "no more effective cause can be imagined for the sensible motion of a liquid"
+    },
+    {
+     "kind": "explanatory-scope",
+     "detail": "the chief properties of hard and liquid bodies follow from it"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=211",
+     "read_from": "image",
+     "section": "I.22 art. X"
+    },
+    {
+     "vol": "1",
+     "page": "172",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=212",
+     "read_from": "image",
+     "section": "I.22 art. X"
+    },
+    {
+     "vol": "1",
+     "page": "173",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=213",
+     "read_from": "image",
+     "section": "I.22 art. XIII"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one. The English of 1723 (p. 122) has 'I therefore conclude'."
+  },
+  {
+   "id": "1675-water-108",
+   "question": "seas-without-tides",
+   "text": "R",
+   "answer": "far-from-moon-path",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Seas outside the tropics have no tide if they have no passage to the ocean, or only a very narrow one. The moon does not pass over their waters and cannot press them. So it is not strange that the Dead Sea, the Black Sea and the Baltic have none.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "150",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=154",
+     "read_from": "image",
+     "section": "II last ch. art. XXIV"
+    },
+    {
+     "vol": "2",
+     "page": "151",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=155",
+     "read_from": "image",
+     "section": "II last ch. art. XXIV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-032",
+     "kind": "instance",
+     "detail": "the moon does not pass over them, so they cannot be pressed",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-109",
+   "question": "seas-without-tides",
+   "text": "R",
+   "answer": "small-or-shut-in",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A small water that the moon's body covers whole is pressed alike everywhere and can neither rise nor fall, as with the lakes and rivers between the tropics. The strait of Gibraltar is only three or four leagues wide, and what enters in six hours is little for so deep and wide a sea as the Mediterranean.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "150",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=154",
+     "read_from": "image",
+     "section": "II last ch. art. XXIII"
+    },
+    {
+     "vol": "2",
+     "page": "151",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=155",
+     "read_from": "image",
+     "section": "II last ch. art. XXV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-032",
+     "kind": "instance",
+     "detail": "the tide needs some waters pressed and others not",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-110",
+   "question": "torrid-sea-saltier",
+   "text": "R",
+   "answer": "more-evaporation",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The sun gives more heat near the equator, and so more of the parts of fresh water keep rising there in vapour, and fall again as rain only very far away. The ocean is also much wider between the tropics, and yet fewer rivers run into it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=195",
+     "read_from": "image",
+     "section": "III.4 art. XXXVI"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-111",
+   "question": "tides-in-springs",
+   "text": "R",
+   "answer": "sea-channels",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Some springs run while the sea flows and stop while it ebbs. This is easy to explain if a channel leads from the sea to the mountain, with sea water a little way in and air in the rest. The rising sea pushes the air and its vapours to the head of the spring. When it ebbs, the air goes back and carries off the vapours that could have thickened into water, and the spring is dry.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "281",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=285",
+     "read_from": "image",
+     "section": "III.10 art. XV"
+    },
+    {
+     "vol": "2",
+     "page": "282",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=286",
+     "read_from": "image",
+     "section": "III.10 art. XV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-water-040",
+     "kind": "instance",
+     "detail": "the spring runs when vapours come to its head and thicken into water",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-112",
+   "question": "petrifying-springs",
+   "text": "R",
+   "answer": "stony-matter-fills-pores",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Some springs turn wood, bones and mushrooms to stone only because they hold much of the earthy matter that binds coarser parts into sandstone, stone and marble, as is seen in the pipes that bring the waters of Arcueil and Issy to Paris. It stops in the pores of these bodies and fills them.",
+   "confidence": {
+    "level": "certain",
+    "printed": "une preuve indubitable",
+    "translation": "an indubitable proof"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "things so changed no longer look porous, and are much harder and heavier"
+    },
+    {
+     "kind": "observation",
+     "detail": "the deposit in the water pipes from Arcueil and Issy"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "280",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=284",
+     "read_from": "image",
+     "section": "III.10 art. XIII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-minerals-065",
+     "kind": "premise",
+     "detail": "the earthy matter said a little before to bind sand and clay into stone",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
+  },
+  {
+   "id": "1675-water-113",
+   "question": "sea-higher",
+   "text": "R",
+   "answer": "higher",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "Hardly any opinion is more absurd than that of the philosophers who think that the sea's surface stands higher than the mountain springs. The rivers that go back to the sea would then climb instead of going down.",
+   "confidence": {
+    "level": "certain",
+    "printed": "On ne peut gueres trouver d'opinion plus absurde",
+    "translation": "One can hardly find a more absurd opinion"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the rivers would run uphill to the sea"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "277",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=281",
+     "read_from": "image",
+     "section": "III.10 art. IV"
+    }
+   ],
+   "note": "Added 2026-12-31: asked of the other printing, not of this one."
   }
  ]
 }
