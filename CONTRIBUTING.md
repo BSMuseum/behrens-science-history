@@ -98,6 +98,16 @@ The pull request description gives the counts: links coded, and how many go to o
 
 **Topics written in parallel.** A session cannot link to a topic being written at the same time, or to one whose pull request is still open, because those claims are not on `main`. After a batch of parallel entries is merged, each entry of the batch gets a dependency pass: a session checks out `main` with the whole batch in it, runs the tool for the entry, reads the entry's cited pages again for joins to the other topics of the batch (both ways), and opens a pull request `Dependencies <snapshot>-<topic>` that changes only `rests_on` items, the marker, and cites where a join's page was not cited. The merge pass lists the entries of a batch that need one.
 
+## Checking back after a new question or code
+
+A new question or answer code can be a better home for claims already on `main`, in any snapshot. If nobody looks, the same teaching is coded one way in early entries and another way in later ones, and an idea seems to appear or vanish when only the coding changed. (Bruce, 2026-12-30; prompted by the 1675 and 1725 claims that rivers do not swell the sea, left under `sea-diminishing` after `sea-not-overflowing` was added.)
+
+1. An entry that proposes a new code reads the statements of every claim on that question. An entry that proposes a new question reads the statements of every claim on its parent question and on the existing questions nearest to it.
+2. It lists the claims that may now belong under the new question or code in its proposals file, as `check_back`, and does not change them: `[ { "claim": "...", "to": "<question>" or "<question>: <code>", "why": "..." } ]`. If there are none, it gives an empty list.
+3. The merge pass rereads the cited page of each claim listed and recodes it if the page bears it out, with a `note` giving the date and the old coding. It then follows the claim's `rests_on` links in both directions.
+
+A claim is moved because of what its page says, never because of how a count or a comparison between snapshots would come out.
+
 ## The proposals file
 
 ```json
@@ -111,6 +121,7 @@ The pull request description gives the counts: links coded, and how many go to o
   "home":        "the change to the snapshot's home view: the topic row and the status line",
   "page_title":  "the entry's browser-tab title, e.g. 'Air and Its Spring c. 1675'",
   "cites":       "helpers to move into tools/cites.py, if any",
+  "check_back":  "earlier claims that may belong under a new question or code (see 'Checking back')",
   "notes":       "anything else"
 }
 ```
@@ -123,9 +134,10 @@ About once a week, or after a batch of entries:
 
 1. Merge the entry pull requests into a branch `merge/<date>`, resolving any clash of new question ids or answer codes between them (two branches may propose the same question under different ids; keep one and recode the other entry's claims).
 2. `python3 -I tools/fold_proposals.py` folds the registry changes into `data/` and deletes the proposals files; it prints the parts to apply by hand.
-3. Apply those: `data/snapshots.json`, the topic's row and the status line in `entries/<snapshot>/home.html`, the entry's place and title in `site/pages.json`, new helpers into `tools/cites.py`, and the status lines in `claims/README.md` and `docs/charter.md`.
-4. Run the checker and the builder and open a pull request. Bruce merges it; the site updates on its own. Settle each "look alike" warning on persons' names: give the person one name in the claims files and add the other form to `variants` in `data/person_names.json`, or list the pair under `distinct`.
-5. In the merge pull request's description, list the entries of the batch that were written while another topic of the same snapshot was open (their pull requests overlapped in time). Each needs a dependency pass (see "Dependencies").
+3. Check back: reread and, where the page bears it out, recode the claims listed in each `check_back` (see "Checking back after a new question or code").
+4. Apply those: `data/snapshots.json`, the topic's row and the status line in `entries/<snapshot>/home.html`, the entry's place and title in `site/pages.json`, new helpers into `tools/cites.py`, and the status lines in `claims/README.md` and `docs/charter.md`.
+5. Run the checker and the builder and open a pull request. Bruce merges it; the site updates on its own. Settle each "look alike" warning on persons' names: give the person one name in the claims files and add the other form to `variants` in `data/person_names.json`, or list the pair under `distinct`.
+6. In the merge pull request's description, list the entries of the batch that were written while another topic of the same snapshot was open (their pull requests overlapped in time). Each needs a dependency pass (see "Dependencies").
 
 ## The verification pass
 

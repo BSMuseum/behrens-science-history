@@ -1260,14 +1260,59 @@
    ],
    "drawn_from": [
     "1775-gravity:common",
-    "1675-motion:dispute",
     "1575-motion:dispute",
     "1875-gravity:common",
     "1825-gravity:common",
-    "1725-gravity:common",
-    "1725-gravity:dispute",
+    "1725-gravity:dispute"
+   ],
+   "coding": "Code here only the rule by which the speed grows (uniformly-with-time, with-distance). What makes it grow goes under fall-acceleration-cause, split off on 2026-12-30; the other codes listed here are retired."
+  },
+  {
+   "id": "fall-acceleration-cause",
+   "theme": "heaviness",
+   "status": "persistent",
+   "parent": "fall-acceleration",
+   "wording": "Why does a falling body go faster as it falls?",
+   "answers": [
+    {
+     "code": "nearing-its-place",
+     "label": "Faster as it nears its natural place"
+    },
+    {
+     "code": "medium-helps",
+     "label": "The air resists at the start and then, set moving by the falling body, helps it on"
+    },
+    {
+     "code": "gathered-impetus",
+     "label": "An impetus that the motion itself keeps adding helps the form along"
+    },
+    {
+     "code": "continued-push",
+     "label": "What makes the body heavy keeps pushing it, and each push adds to the speed it already has"
+    },
+    {
+     "code": "air-behind",
+     "label": "The air behind, thickened and heavy, comes down after the body to prevent a void, adds its weight and pushes it on"
+    },
+    {
+     "code": "degrees-to-limit",
+     "label": "It gains speed because a finite mover must take it through every slower degree, and stops gaining at the speed its mover can give"
+    },
+    {
+     "code": "force-unspent",
+     "label": "What is left of the force that threw it up holds it back at first, and dies away as it falls (Hipparchus)"
+    },
+    {
+     "code": "air-gives-way",
+     "label": "The air below is already going down when the body reaches it, and so resists less and less; it does not push the body"
+    }
+   ],
+   "drawn_from": [
+    "1575-motion:dispute",
     "1625-motion:dispute",
-    "1650-motion:dispute"
+    "1650-motion:dispute",
+    "1675-motion:dispute",
+    "1725-gravity:common"
    ]
   },
   {
@@ -4823,7 +4868,7 @@
    "id": "metals-origin",
    "theme": "earth",
    "status": "persistent",
-   "wording": "How are metals and stones produced in the earth?",
+   "wording": "How are metals and their ores produced in the earth?",
    "names": [
     "la: succus lapidificus",
     "de: Schwaden",
@@ -4892,7 +4937,8 @@
     "1725-minerals:dispute",
     "1625-minerals:common",
     "1650-minerals:dispute"
-   ]
+   ],
+   "coding": "Metals and ores only (since 2026-12-30). A passage on how stones or rocks form goes under stones-origin; petrifying-juice and igneous are retired here. A passage that treats metals and stones together is coded here."
   },
   {
    "id": "minerals-grow",
@@ -13000,13 +13046,19 @@
     {
      "code": "water-makes-set",
      "label": "Water makes loose or moist matter set: it gives the wet that dry stuff wants, draws out what loosens it, or stops its outer pores so that the inside dries"
+    },
+    {
+     "code": "igneous",
+     "label": "Formed or consolidated by heat, not laid down from water (Hutton)"
     }
    ],
    "drawn_from": [
     "1675-minerals:dispute",
     "1725-minerals:dispute",
     "1625-minerals:common",
-    "1650-minerals:dispute"
+    "1650-minerals:dispute",
+    "1775-earth:dispute",
+    "1825-earth:dispute"
    ]
   },
   {
