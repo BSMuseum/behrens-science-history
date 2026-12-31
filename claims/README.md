@@ -313,6 +313,7 @@ Corrections to the 1675 plan found in the light entry: Sperling's light chapter 
 2026-12-30: checking back. A new question or answer code is checked against the claims already on `main` (`CONTRIBUTING.md`, "Checking back after a new question or code"). Two questions split: `fall-acceleration` keeps the rule by which a falling body's speed grows, and `fall-acceleration-cause` takes the reason; `metals-origin` is now about metals and ores only, and stones and rocks go to `stones-origin`. Old codes stay listed and are marked retired in the `coding` notes. Approved by Bruce 2026-12-30.
 
 2026-12-31: core questions. 298 questions are put to every region's books in every snapshot (`data/core_questions.json`; rules under "Core questions"), and `not_taken_up` settles one only with `"searched": "book"`. Later phases get their own lists by the steps in the charter, "Starting a new phase". Bruce asked for the list on 2026-12-31; the rules are approved by the merge of the pull request that added this line.
+2026-12-31: gap batches take one region's books at a time instead of one theme across four regions (Bruce), so that a book is opened for all its open questions together (`CONTRIBUTING.md`, "The core questions").
 
 ## Entries (1575)
 
