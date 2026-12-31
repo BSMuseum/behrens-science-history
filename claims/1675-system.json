@@ -428,7 +428,9 @@
    "text": "S",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Not raised. In his book on the heavens Sperling calls the planets' two contrary motions a hypothesis of the mathematicians and makes all the stars move from east to west, the planets more slowly than the fixed stars (pp. 464-465)."
+   "statement": "Not raised. In his book on the heavens Sperling calls the planets' two contrary motions a hypothesis of the mathematicians and makes all the stars move from east to west, the planets more slowly than the fixed stars (pp. 464-465).",
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for retrogradus, statio, stationarius, regredi, planetae."
   },
   {
    "id": "1675-system-009",
@@ -531,9 +533,36 @@
    "id": "1675-system-012",
    "question": "orbit-shape",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "shifting-daily-circles",
+   "stance": "leans",
    "part": "common",
-   "statement": "Not raised in the question on the earth's rest or in the book on the heavens."
+   "statement": "The sun has one single motion, from east to west, but it turns aside tomorrow from the circle it described in the sky today. The planets all go the same way, and those slower than the fixed stars fall behind them a little each day, until a whole circle is made up. The double motion of the mathematicians is only a hypothesis. No eccentric or epicycle is granted to nature.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "465",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=483",
+     "read_from": "image",
+     "section": "III.4 q. VII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "à circulo quem hodiè Sol descripsit in Cœlo, cras deflectit, hinc geminus ille motus, sed hypotheticus",
+    "translation": "from the circle that the sun described in the sky today it turns aside tomorrow; hence that twin motion, but a hypothetical one",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-system-063",
+     "kind": "premise",
+     "detail": "the planets move of themselves and only from east to west",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not raised in the question on the earth's rest or in the book on the heavens.\"). The section had been read for the entry without this passage being weighed for the question."
   },
   {
    "id": "1675-system-013",
@@ -3049,6 +3078,151 @@
     }
    ],
    "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-system-063",
+   "question": "daily-motion",
+   "text": "S",
+   "answer": "stars-own-motion",
+   "stance": "holds",
+   "part": "open",
+   "statement": "There is no first moving sphere that carries the rest round. He calls that motion worse than tyrannical and the sphere a non-being in nature. The stars are not dragged by the heaven but go freely through it of themselves, all from east to west, the fixed stars faster and the planets slower.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the motion of the stars is natural, and so comes from within and not from without"
+    }
+   ],
+   "cites": [
+    {
+     "page": "464",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=482",
+     "read_from": "image",
+     "section": "III.4 q. VII"
+    },
+    {
+     "page": "465",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=483",
+     "read_from": "image",
+     "section": "III.4 q. VII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "stellasq; non à cœlo tractas & raptas, sed à seipsis motas liberè in cælo progredi statuimus",
+    "translation": "we lay down that the stars are not drawn and dragged by the heaven, but go freely in the heaven, moved by themselves",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-heavens-036",
+     "kind": "premise",
+     "detail": "the motion of the stars comes from their own inner principle",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-heavens-031",
+     "kind": "premise",
+     "detail": "the heaven is fluid and lets them pass",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-system-064",
+   "question": "eclipse-cause",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Eclipses are named among the works of natural fate (pp. 248, 257), and those who say that they are now more frequent and more dreadful are mocked (p. 1161). Their cause is not given.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for eclipsis, obscuratio, defectus solis, umbra terrae, interpositio, coniunctio, oppositio."
+  },
+  {
+   "id": "1675-system-065",
+   "question": "stars-size-distance",
+   "text": "S",
+   "answer": "tychonic-measures",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The sun is bigger than all the other stars, and the moon is not bigger than Saturn, Jupiter or Mars but much smaller than any of them. Scripture calls it a great light for its shining, not its body. The distance comes only in Tycho Brahe's words, quoted with approval: the eighth sphere is fourteen thousand half-diameters of the earth away.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Tycho Brahe",
+     "dates": "1546-1601",
+     "role": "followed",
+     "note": "his letter to Rothmann, quoted at length"
+    }
+   ],
+   "cites": [
+    {
+     "page": "449",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=467",
+     "read_from": "image",
+     "section": "III.4 q. I"
+    },
+    {
+     "page": "617",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=635",
+     "read_from": "image",
+     "section": "IV.4 q. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Luna tn. nec Saturno, nec Jove nec Marte major est: sed omnibus hisce minor longè",
+    "translation": "The moon, however, is not greater than Saturn, or Jupiter, or Mars, but far smaller than all of these",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-system-066",
+   "question": "stellar-parallax",
+   "text": "S",
+   "answer": "not-observed",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The matter comes up only in Tycho Brahe's letter against the earth's yearly motion, quoted with approval. The followers of Copernicus must put the fixed stars so far off that the whole yearly circle vanishes beside their distance, more than seven hundred times that of Saturn from the sun, with nothing between, and must make a star of the third size as big as that circle. That no yearly shift is seen is taken for granted, but the great distance is mocked as an escape.",
+   "confidence": {
+    "level": "possible"
+   },
+   "persons": [
+    {
+     "name": "Tycho Brahe",
+     "dates": "1546-1601",
+     "role": "followed",
+     "note": "his second doubt against Copernicus"
+    },
+    {
+     "name": "Nicolaus Copernicus",
+     "dates": "1473-1543",
+     "role": "opposed",
+     "note": "the triple motion of the earth"
+    }
+   ],
+   "cites": [
+    {
+     "page": "609",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=627",
+     "read_from": "image",
+     "section": "IV.4 q. III"
+    },
+    {
+     "page": "610",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=628",
+     "read_from": "image",
+     "section": "IV.4 q. III"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands. The code's second half, that the stars are too far off, is the answer he mocks."
   }
  ]
 }
