@@ -1,0 +1,373 @@
+{
+ "questions": [
+  {
+   "id": "air-moved-colder",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Does air grow warmer or colder when it is moved?",
+   "names": [
+    "la: an aer motu refrigeretur"
+   ],
+   "answers": [
+    {
+     "code": "colder",
+     "label": "Colder, the more violently it moves"
+    },
+    {
+     "code": "warmer",
+     "label": "Warmer, as the highest air is by the turning of the heaven"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:dispute"
+   ]
+  },
+  {
+   "id": "ground-air-turned",
+   "theme": "heavens",
+   "status": "persistent",
+   "parent": "upper-air-turned",
+   "wording": "Does the turning of the heavens carry round the air and the sea near the earth as well?",
+   "names": [
+    "la: motus coeli ad terram usque perveniens"
+   ],
+   "answers": [
+    {
+     "code": "yes-slowly",
+     "label": "Yes, but slowly and weakly"
+    },
+    {
+     "code": "no",
+     "label": "No: the lower air does not go round"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:dispute"
+   ]
+  },
+  {
+   "id": "middle-air-renewed",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "middle-air-cold",
+   "wording": "Is the cold air at the height where clouds form always being replaced by other air?",
+   "names": [
+    "la: non eidem aeri numero"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: its parts perish or turn to water, and others take their place"
+    },
+    {
+     "code": "no",
+     "label": "No: the same air stays there"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:dispute"
+   ]
+  },
+  {
+   "id": "vapour-to-water",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "cloud-condensation",
+   "wording": "When a vapour turns back into water, does its own nature bring it back, or the cold round it?",
+   "names": [
+    "la: vapor in aquam redit"
+   ],
+   "answers": [
+    {
+     "code": "own-nature",
+     "label": "Its own nature: it was water and goes back to its cold once the heat has gone, though the place may give the first push"
+    },
+    {
+     "code": "outer-cold",
+     "label": "The cold of the air round it"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:dispute"
+   ]
+  },
+  {
+   "id": "cold-from-absence",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "parent": "cold-nature",
+   "wording": "Can cold come from the mere absence of what makes heat?",
+   "names": [
+    "la: an frigus causam privativam habeat"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: a real quality needs a real cause (many, as reported)"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:dispute"
+   ]
+  },
+  {
+   "id": "two-heats-at-once",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "middle-air-cold",
+   "wording": "Can the air have two sets of heat or cold at once, one of its own and one from outside?",
+   "names": [
+    "la: calor naturalis et adventitius"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes (Albert the Great, as reported)"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "warm-thing-condenses",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "cloud-condensation",
+   "wording": "Can a thing that is itself warm turn a vapour to water?",
+   "names": [
+    "la: operculum stillicidii"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes, if it is less warm than the vapour"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "air-freezes",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "parent": "freezing-cause",
+   "wording": "Can air itself freeze?",
+   "names": [
+    "la: cur aer non congeletur"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes (Theophrastus, as reported)"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "air-coldest-when",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Is air colder when it is thin and clear, or when it is thick and misty?",
+   "names": [
+    "la: aer tenuior, densior"
+   ],
+   "answers": [
+    {
+     "code": "thin-clear",
+     "label": "When it is thin and clear"
+    },
+    {
+     "code": "thick-misty",
+     "label": "When it is thick and misty (Theophrastus, as reported)"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "weather-height",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "mountains-above-weather",
+   "wording": "How many miles above the earth do winds, clouds and rain reach?",
+   "names": [
+    "la: quousque ventorum vis generetur"
+   ],
+   "answers": [
+    {
+     "code": "three-at-most",
+     "label": "Two or three miles at the most"
+    },
+    {
+     "code": "hundreds",
+     "label": "Hundreds of miles (others, as reported)"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "storms-raised",
+   "theme": "meteors",
+   "status": "persistent",
+   "parent": "storm-spirits",
+   "wording": "Why does a storm rise when a stone is thrown into certain lakes, or when a ship carries a mummy?",
+   "names": [
+    "la: de lacu Pyrenaeo; de momia"
+   ],
+   "answers": [
+    {
+     "code": "by-demons",
+     "label": "Demons raise it"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "air-in-mixing",
+   "theme": "matter",
+   "status": "persistent",
+   "parent": "mixture-cause",
+   "wording": "What does air do in the making of a mixed body?",
+   "names": [
+    "la: usus aeris in mixtione"
+   ],
+   "answers": [
+    {
+     "code": "thins-and-binds",
+     "label": "It goes through the whole, thins the earthy parts, puffs up the watery ones and lets the rest unite"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  },
+  {
+   "id": "levity-kinds",
+   "theme": "heaviness",
+   "status": "persistent",
+   "parent": "levity",
+   "wording": "Is the lightness of air of the same kind as the lightness of fire?",
+   "names": [
+    "la: sintne levitas aeris et ignis eiusdem speciei"
+   ],
+   "answers": [
+    {
+     "code": "different",
+     "label": "No, of a different kind, as their motions and places are"
+    },
+    {
+     "code": "same",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1600-air:open"
+   ]
+  }
+ ],
+ "answers": {
+  "middle-region-cold": [
+   {
+    "code": "own-nature",
+    "label": "Air is cold by its own nature, and shows it most in its middle"
+   }
+  ],
+  "breath-cold-warm": [
+   {
+    "code": "motion-cools",
+    "label": "Air driven hard grows colder by its motion"
+   }
+  ]
+ },
+ "drawn_from": {
+  "air-breathing": [
+   "1600-air:common"
+  ],
+  "air-changes-cause": [
+   "1600-air:common"
+  ],
+  "air-height": [
+   "1600-air:dispute"
+  ],
+  "air-nature": [
+   "1600-air:common"
+  ],
+  "air-pestilence": [
+   "1600-air:dispute"
+  ],
+  "air-place": [
+   "1600-air:common"
+  ],
+  "air-regions": [
+   "1600-air:common"
+  ],
+  "air-regions-change": [
+   "1600-air:dispute"
+  ],
+  "air-weight": [
+   "1600-air:dispute"
+  ],
+  "antiperistasis-foreign": [
+   "1600-air:open"
+  ],
+  "breath-cold-warm": [
+   "1600-air:dispute"
+  ],
+  "elements-weigh-in-place": [
+   "1600-air:dispute"
+  ],
+  "inflated-skin": [
+   "1600-air:dispute"
+  ],
+  "middle-air-cold": [
+   "1600-air:dispute"
+  ],
+  "middle-region-cold": [
+   "1600-air:dispute"
+  ],
+  "mountains-above-weather": [
+   "1600-air:common"
+  ],
+  "pure-air-good": [
+   "1600-air:open"
+  ],
+  "unnatural-lasting": [
+   "1600-air:dispute"
+  ],
+  "upper-air-turned": [
+   "1600-air:common"
+  ]
+ },
+ "texts": [],
+ "texts_notes": "Checked on the images. bodin-theatrum-1596 (bsb10192624): canvas = page + 22 at pp. 148 and 155-181. magirus-physica-1600 (bsb11109167): canvas = page + 16 at pp. 80-83. conimbricenses-generatione-1600 (bsb11060650): canvas = page + 20 at p. 401. conimbricenses-coelo-1600 (bsb11726225): canvas = (odd column + 21) / 2 for De coelo, (odd column + 621) / 2 for the Meteorologica and (odd column + 785) / 2 for the Parva naturalia bound with it. zabarella-naturalibus-1604: Internet Archive /page/n = page + 40 at pp. 277-284.",
+ "snapshot": "Topic air: status written, entry 1600-air. Sections confirmed on the images: Bodin II, pp. 155-181; Magirus III.3, pp. 80-83; Coimbra, Meteorologica tract. I c. 2, cols. 6-9, De coelo IV c. 6 q. 2, cols. 529-530, and the Problems on air, cols. 541-544, De respiratione c. 3, cols. 59-60; Zabarella, De regionibus aeris, pp. 277-284. To add: Coimbra, De coelo III c. 5 q. 3, col. 474 (the depth of the air), and De generatione II c. 3 q. 5, p. 401 (the cold of the middle air). No cell is changed.",
+ "home": "Topic row 'Air': link to #air, status read the entry; the status line's count goes up by one.",
+ "page_title": "Air c. 1600",
+ "cites": "Page-to-scan rules are in the texts records and texts_notes.",
+ "notes": "Links by question and answer, to be turned into claim ids once 1600-elements is merged: air-qualities hot-and-moist (Magirus, Zabarella), antiperistasis yes and elements-pure no (Coimbra). Bodin's cold and dry air (air-qualities cold-and-dry, a new code in 1600-elements) could not be linked by question and answer, because its code is not on main yet; the dependency pass should link middle-region-cold (Bodin) to it. antiperistasis-foreign has two Coimbra claims in this snapshot that disagree: yes in the Meteorologica (here) and no in De generatione (1600-fire), where the authors say they had held the other view elsewhere. For the topics still to come: Bodin's winds (pp. 159-171, 179-181) are left to meteors and his earthquakes (pp. 174-177) to the earth, as the plan's labels and the other three texts divide them. Coimbra on what vapours are (Meteorologica tract. I c. 1) is left to meteors, and on what moves the lungs, whether breathing is voluntary and whether fishes breathe (De respiratione) to the human body and the animals. Magirus on air as food for the spirits is told inside air-breathing and can be coded as air-feeds-spirits with the human body."
+}
