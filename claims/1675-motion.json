@@ -395,15 +395,53 @@
    "id": "1675-motion-007",
    "question": "motion-kinds",
    "text": "R",
-   "stance": "not_taken_up",
+   "answer": "reduce-to-local",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Rohault treats only local motion and does not ask whether other changes are motions.",
+   "statement": "Aristotle also calls growth, lessening and alteration motions, and he was right to consider them under that name, since they are in fact only results of local motion. A tree can grow only by the local motion and joining of small parts, and nothing can change in a body if the parts whose arrangement makes its nature do not change place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "followed",
+     "note": "in calling these changes motions; the reason given is Rohault's own"
+    }
+   ],
    "cites": [
     {
-     "page": "60",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=100",
-     "read_from": "ocr",
-     "section": "I.10"
+     "page": "138",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=178",
+     "read_from": "image",
+     "section": "I.17 art. I"
+    },
+    {
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=179",
+     "read_from": "image",
+     "section": "I.17 art. IV"
+    },
+    {
+     "page": "140",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=180",
+     "read_from": "image",
+     "section": "I.17 art. V"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il a eu raison de les considerer sous ce nom, puis qu'en effet ce ne sont que des suittes du mouvement local",
+    "translation": "he was right to consider them under this name, since in fact they are only results of local motion",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, France): it had been not taken up (\"Rohault treats only local motion and does not ask whether other changes are motions.\"). It is said at the start of chapter XVII, on growth and alteration.",
+   "rests_on": [
+    {
+     "claim": "1675-generation-039",
+     "kind": "premise",
+     "detail": "alteration cannot happen without local motion",
+     "basis": "page"
     }
    ]
   },
@@ -760,7 +798,9 @@
      "read_from": "ocr",
      "section": "I.10"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for violent, naturel, contre nature, inclination, force with mouvement. He denies only that moving bodies have any inclination to come to rest (vol. 1 pp. 70-71)."
   },
   {
    "id": "1675-motion-016",
@@ -3409,6 +3449,647 @@
      "section": "disp. III q. VI a. II"
     }
    ]
+  },
+  {
+   "id": "1675-motion-092",
+   "question": "law-of-nature",
+   "text": "R",
+   "answer": "god-set-rule",
+   "stance": "holds",
+   "part": "open",
+   "statement": "That things stay in the same state unless an outside cause changes them is a law of nature. The laws of nature were set by its Author, and by them we see all things governed: by those laws the motion Tycho gives to the mass of the heavens would have to slow down and stop in the end.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Tycho Brahe",
+     "role": "opposed",
+     "note": "his system needs a motion that the laws of nature would end"
+    }
+   ],
+   "cites": [
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=109",
+     "read_from": "image",
+     "section": "I.11 art. I"
+    },
+    {
+     "vol": "2",
+     "page": "95",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=99",
+     "read_from": "image",
+     "section": "II.24 art. IX"
+    },
+    {
+     "vol": "2",
+     "page": "96",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=100",
+     "read_from": "image",
+     "section": "II.24 art. IX"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "suivant les loix de la Nature, qu'il a luy-mesme établies, & par lesquelles nous voyons que toutes les choses se gouvernent",
+    "translation": "following the laws of nature, which he himself has established, and by which we see that all things are governed",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-093",
+   "question": "second-causes",
+   "text": "R",
+   "answer": "creatures-act",
+   "stance": "holds",
+   "part": "open",
+   "statement": "It would not be philosophy to have God work miracles at every moment and to run to his power without end. God created matter with a certain quantity of motion and since then lends only his ordinary concourse; what is left to physics is to study the second, or natural, causes of motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "68",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=108",
+     "read_from": "image",
+     "section": "I.10 art. XIII"
+    },
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=109",
+     "read_from": "image",
+     "section": "I.10 art. XIII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ce ne seroit pas philosopher que de luy faire faire à tous momens des miracles, & d'avoir perpetuellement recours à sa puissance",
+    "translation": "it would not be to philosophize to have him work miracles at every moment, and to have recourse perpetually to his power",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-052",
+     "kind": "premise",
+     "detail": "God having given matter its motion once, the rest falls to second causes",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-motion-056",
+     "kind": "premise",
+     "detail": "he only conserves the same quantity of motion by his ordinary concourse",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-094",
+   "question": "attraction-observed",
+   "text": "R",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "When people say the magnet draws iron, sight shows them nothing but iron moving toward the magnet. Attraction in the philosophers' sense, a cause of motion different from impulsion, is a thing of which we have no idea, and where we fancy we see it we are looking at a true impulsion: a horse draws a cart by pushing on its collar, and pumps and siphons work by the pressure of what is outside them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "what is seen is only local motion"
+    },
+    {
+     "kind": "analogy",
+     "detail": "the horse and its collar"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=225",
+     "read_from": "image",
+     "section": "III.8 art. XI"
+    },
+    {
+     "vol": "2",
+     "page": "222",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=226",
+     "read_from": "image",
+     "section": "III.8 art. XIII"
+    },
+    {
+     "page": "76",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=116",
+     "read_from": "image",
+     "section": "I.11 art. XIV"
+    },
+    {
+     "page": "77",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=117",
+     "read_from": "image",
+     "section": "I.11 art. XV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "quand on dit que l'ayman attire le fer, la veuë ne nous découvre autre chose sinon que le fer se meut localement vers l'ayman",
+    "translation": "when it is said that the magnet draws iron, sight shows us nothing else but that the iron moves locally toward the magnet",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-037",
+     "kind": "premise",
+     "detail": "impulsion is the only way we conceive clearly by which one body moves another",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-095",
+   "question": "fall-acceleration",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up as a rule. A falling body gains new degrees of speed at every moment, and its fall is the harder the higher it began; it may reach a speed that can grow no more (vol. 2 pp. 137-138). He gives no proportion to the time or the distance.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for vitesse, chute, descendre, augmente, degrez with temps, espace, proportion, quarré, impairs. Why it grows is 1675-motion-029.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-096",
+   "question": "fall-speed-weight",
+   "text": "R",
+   "answer": "hardly",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Two men of the same size who jump together from a bridge do not fall faster for taking hands. The parts of a heavy body are like so many equal bodies, none more disposed than another to fall quickly, so together they fall no faster than one alone. A body of a hundred pounds will fall no faster than one of a single pound, or if there is some difference it will be almost imperceptible; experience confirms it, against Aristotle.",
+   "confidence": {
+    "level": "certain",
+    "printed": "il suit évidemment",
+    "translation": "it follows evidently"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "two men who join hands as they jump from a bridge"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "a body can add to another's speed only if it moves faster"
+    },
+    {
+     "kind": "experiment",
+     "detail": "said to confirm it, with no trial described"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "role": "opposed",
+     "note": "that a body falls the faster in proportion as it is heavier"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "138",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=142",
+     "read_from": "image",
+     "section": "II.28 art. XVIII"
+    },
+    {
+     "vol": "2",
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=143",
+     "read_from": "image",
+     "section": "II.28 art. XVIII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "un corps qui pesera, par exemple, cent livres, ne décendra pas plus vîte qu'un autre qui ne pesera qu'une livre; ou s'il y a quelque difference, elle sera presque imperceptible",
+    "translation": "a body that weighs, for example, a hundred pounds will not fall faster than another that weighs only one pound; or if there is some difference, it will be almost imperceptible",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-097",
+   "question": "gravity-centre",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. He explains the balance by the motions the two weights would have (vol. 1 pp. 65-66), without a centre of gravity.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for centre with pesanteur, gravité, poids, équilibre; levier, balance, appuy.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-098",
+   "question": "gravity-essential",
+   "text": "R",
+   "answer": "not-essential",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Heaviness, like lightness, hardness, heat, sound and colour, is an accident of matter: we know these things well enough to know that matter can be without any one of them. What cannot be separated from matter is extension, having parts, figure and impenetrability.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "we see material things without hardness, others without heat, and so of the rest"
+    }
+   ],
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=78",
+     "read_from": "image",
+     "section": "I.7 art. II"
+    },
+    {
+     "page": "39",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=79",
+     "read_from": "image",
+     "section": "I.7 art. II-III"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il n'y a pas une de ces choses qui soit inseparable de la matiere",
+    "translation": "there is not one of these things that is inseparable from matter",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-matter-form-013",
+     "kind": "premise",
+     "detail": "only extension and what goes with it cannot be separated from matter",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-099",
+   "question": "gravity-reach",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Weight is for him the quality by which earthly bodies tend to the body of the earth (vol. 2 p. 94), made by the matter turning round the earth; whether it reaches the moon or the planets he does not ask.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for pesanteur, peser, pesant with Lune, Planetes, cieux, celeste, distance.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-100",
+   "question": "pendulum-period",
+   "text": "R",
+   "answer": "length-and-gravity",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A weight hung in the air from a cord and drawn aside makes all its swings, wide ones and narrow ones, in equal times, as can be tried by counting pulse beats through twenty swings and the twenty after. Pendulums of equal length, all else being equal, keep the same time; of unequal ones the shorter are the quicker, and their vibrations are to each other inversely as the square roots of their lengths.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "counting pulse beats over sets of twenty swings"
+    },
+    {
+     "kind": "experiment",
+     "detail": "several pendulums set swinging together"
+    }
+   ],
+   "cites": [
+    {
+     "page": "286",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=326",
+     "read_from": "image",
+     "section": "I.26 art. XLIII"
+    },
+    {
+     "page": "287",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=327",
+     "read_from": "image",
+     "section": "I.26 art. XLIII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "leurs vibrations sont entr'elles en raison reciproque des racines quarrées de leur longueur",
+    "translation": "their vibrations are to one another in the reciprocal ratio of the square roots of their length",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France. He names the length only and says nothing of gravity; coded as 1725-gravity-010, which is the same case."
+  },
+  {
+   "id": "1675-motion-101",
+   "question": "weight-latitude",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for pesanteur, poids, peser, pendule with Equateur, ligne, Pole, païs, latitude, Cayenne.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-102",
+   "question": "weight-latitude-cause",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for pesanteur, poids, peser, pendule with Equateur, ligne, Pole, païs, latitude, Cayenne.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-103",
+   "question": "weight-matter",
+   "text": "R",
+   "answer": "less-subtle-matter",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A body's weight is in proportion to the quantity of fluid matter that forces it down, so the larger it is the heavier, but only when all else is equal. All earthly bodies have pores holding some of that matter, which pulls the other way, and the air whose place the body takes holds some earthly matter too; only the surplus counts. That is why bodies of equal size weigh unequally, and some that look large weigh little.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=140",
+     "read_from": "image",
+     "section": "II.28 art. XIV-XV"
+    },
+    {
+     "vol": "2",
+     "page": "137",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131889?page=141",
+     "read_from": "image",
+     "section": "II.28 art. XV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La pesanteur d'un corps est donc proportionnée à la quantité de la matiere fluide qui l'oblige à descendre",
+    "translation": "The weight of a body is therefore proportioned to the quantity of the fluid matter that obliges it to descend",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-earth-010",
+     "kind": "premise",
+     "detail": "bodies are forced down by the subtle matter that strives more to leave the centre",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-104",
+   "question": "action-reaction",
+   "text": "R",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. A body that pushes another loses as much of its motion as it gives (vol. 1 pp. 71-72); that the other acts back on it he does not say.",
+   "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for reaction, action, agir, resistance, choc with égal, contraire, mutuel, reciproque.",
+   "searched": "book"
+  },
+  {
+   "id": "1675-motion-105",
+   "question": "balance",
+   "text": "R",
+   "answer": "equal-motions",
+   "stance": "holds",
+   "part": "open",
+   "statement": "When two bodies on a balance or lever are to each other inversely as their distances from the fixed point, any movement must carry them through lines inversely as their masses, so the motion of one would be exactly equal to that of the other. There is then no more reason to say that A going down raises B than that B going down raises A, and they stay in perfect balance. This should serve as the foundation of mechanics. The same reason holds the liquid level in the two unequal branches of a siphon.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "sufficient-reason",
+     "detail": "no more reason for one to go down than the other"
+    },
+    {
+     "kind": "mathematics",
+     "detail": "the lines described are inversely as the masses"
+    }
+   ],
+   "cites": [
+    {
+     "page": "65",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=105",
+     "read_from": "image",
+     "section": "I.10 art. X"
+    },
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=106",
+     "read_from": "image",
+     "section": "I.10 art. X-XI"
+    },
+    {
+     "page": "68",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=108",
+     "read_from": "image",
+     "section": "I.10 art. XI"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le mouvement de l'un de ces corps sera precisément égal au mouvement de l'autre",
+    "translation": "the motion of one of these bodies will be exactly equal to the motion of the other",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-060",
+     "kind": "premise",
+     "detail": "motion is reckoned by the matter moved and the line it runs through",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-motion-106",
+   "question": "force-composition",
+   "text": "R",
+   "answer": "parallelogram",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Draw the two lines the body would follow if each cause acted alone, divide each into as many parts as the time, and complete the figure. At the end of each part of the time the body must be where the two lines drawn for that moment meet, since only there does it satisfy both causes at once. When each simple motion is even, the compound motion is made in a straight line, which in his figure runs from one corner to the opposite one; when they are uneven, in a line curved according to their unevenness.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "the crossing of the lines drawn for each part of the time"
+    }
+   ],
+   "cites": [
+    {
+     "page": "115",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=155",
+     "read_from": "image",
+     "section": "I.14 art. I"
+    },
+    {
+     "page": "116",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=156",
+     "read_from": "image",
+     "section": "I.14 art. II"
+    },
+    {
+     "page": "118",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=158",
+     "read_from": "image",
+     "section": "I.14 art. III-IV"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Lors que chaque mouvement simple est égal, comme il est supposé dans la premiere figure, le mouvement composé se fait dans une ligne droite",
+    "translation": "When each simple motion is even, as it is supposed in the first figure, the compound motion is made in a straight line",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France. He speaks of the motion the two causes give and does not name the diagonal, which he draws."
+  },
+  {
+   "id": "1675-motion-107",
+   "question": "friction",
+   "text": "R",
+   "answer": "stirs-parts",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Two hard bodies that rub each other stir each other's parts, so much that they could burn whoever touches them and even catch fire: the wheel and axle of a coach driven fast in dry weather, a drill in hard wood, iron under the file, a saw that does not clear its cut. In all these nothing new has come to the bodies but motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "coach axles, drills, files and saws grow hot"
+    }
+   ],
+   "cites": [
+    {
+     "page": "224",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=264",
+     "read_from": "image",
+     "section": "I.23 art. XVIII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "deux corps durs qui se frottent mutuellement, agitent aussi mutuellement leurs parties",
+    "translation": "two hard bodies that rub each other mutually also stir each other's parts mutually",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-fire-017",
+     "kind": "instance",
+     "detail": "the heat raised by rubbing is a motion of the insensible parts",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France. He does not say what rubbing takes from the motion of the whole body, nor what it depends on."
+  },
+  {
+   "id": "1675-motion-108",
+   "question": "inertia-force",
+   "text": "R",
+   "answer": "passive-property",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing tends of itself to its own destruction, and each thing is of itself determined to go on in its way of being: what is at rest can never of itself begin to move, nor what moves of itself stop. A change always comes from an outside cause and is in proportion to the force of what makes it. A ball stops because of the greater or less resistance of the bodies it meets, to which it gives up its motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=73",
+     "read_from": "image",
+     "section": "I.5 art. VIII"
+    },
+    {
+     "page": "34",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=74",
+     "read_from": "image",
+     "section": "I.5 art. X"
+    },
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=109",
+     "read_from": "image",
+     "section": "I.11 art. I"
+    },
+    {
+     "page": "71",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=111",
+     "read_from": "image",
+     "section": "I.11 art. VI"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "chaque chose est déterminée d'elle-mesme, à continuer dans sa façon d'estre",
+    "translation": "each thing is of itself determined to continue in its way of being",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-049",
+     "kind": "premise",
+     "detail": "things stay in the same state because nothing tends to its own destruction",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, France. Coded on the code's second half: he names no force by which a body resists. 'Resistance' is his word for what bodies in the way do."
+  },
+  {
+   "id": "1675-motion-109",
+   "question": "perpetual-motion",
+   "text": "R",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Few of those who have looked for perpetual motion have seen water rise in a very narrow tube without fancying they had found it at last: bend the narrow branch a little below the height the water reaches, and it should pour back into the wide one for ever. They are certainly mistaken. The outflowing branch of a siphon must be the longer, which is not so here, and at the mouth of the narrow branch the water meets the push of the air and is kept from passing.",
+   "confidence": {
+    "level": "certain",
+    "printed": "il est certain",
+    "translation": "it is certain"
+   },
+   "cites": [
+    {
+     "page": "214",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=254",
+     "read_from": "image",
+     "section": "I.22 art. LXXXVI"
+    },
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10131888?page=255",
+     "read_from": "image",
+     "section": "I.22 art. LXXXVI-LXXXVII"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est certain que ceux là se trompent qui font cette conjecture",
+    "translation": "it is certain that those are mistaken who make this conjecture",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, France. Coded reports: he refutes this one device and does not say whether every perpetual motion is impossible."
   }
  ]
 }
