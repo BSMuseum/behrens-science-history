@@ -289,9 +289,9 @@
   },
   {
    "id": "1725-water-005",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "Po",
-   "answer": "no",
+   "answer": "evaporates",
    "stance": "holds",
    "part": "common",
    "statement": "About as much water always falls back into the sea from rivers and rain as is drawn out of it. So there is a perpetual circulation that is never broken.",
@@ -317,13 +317,14 @@
      "read_from": "image",
      "section": "Physics II, sect. IV, ch. IV"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded under sea-diminishing, which the passage does not raise."
   },
   {
    "id": "1725-water-006",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "W",
-   "answer": "no",
+   "answer": "evaporates",
    "stance": "holds",
    "part": "common",
    "statement": "All the rivers carry their water to the sea and it grows no fuller. Over the whole sea, taking one place with another, as much evaporates each day as the rivers bring in.",
@@ -343,13 +344,14 @@
      "read_from": "image",
      "section": "III.9 §352"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded under sea-diminishing, which the passage does not raise."
   },
   {
    "id": "1725-water-007",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "RC",
-   "answer": "no",
+   "answer": "returns-underground",
    "stance": "holds",
    "part": "common",
    "statement": "Rohault: the rivers run continually into the sea, yet never swell it.",
@@ -364,15 +366,17 @@
      "read_from": "image",
      "section": "III.10"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded under sea-diminishing, which the passage does not raise."
   },
   {
    "id": "1725-water-008",
-   "question": "sea-diminishing",
+   "question": "sea-not-overflowing",
    "text": "A",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Not in the parts read."
+   "statement": "Not in the parts read.",
+   "note": "Corrected 2026-12-30: moved with the other texts from sea-diminishing."
   },
   {
    "id": "1725-water-009",
@@ -1665,12 +1669,10 @@
     "orig": "we may easily conclude, that the Sea furnishes all the Fountains with Water.",
     "from_image": true
    },
-   "rests_on": [
+   "reasons": [
     {
-     "claim": "1725-water-007",
-     "kind": "premise",
-     "detail": "the rivers run continually into the sea, yet never swell it",
-     "basis": "page"
+     "kind": "observation",
+     "detail": "springs do not dry up; the sea is not swollen by the rivers"
     }
    ]
   },
@@ -4327,10 +4329,10 @@
    "id": "1725-water-145",
    "question": "earth-motion",
    "text": "RC",
-   "answer": "turns-daily",
+   "answer": "turns-and-circles-sun",
    "stance": "holds",
    "part": "why",
-   "statement": "Rohault: there are two tides a day because the earth, by turning, brings the same part of the ocean under the moon and then opposite to her.",
+   "statement": "Rohault: there are two tides a day because the earth, by turning, brings the same part of the ocean under the moon and then opposite to her. This chapter needs only the daily turning; the yearly motion he teaches elsewhere (1725-system-035).",
    "confidence": {
     "level": "asserted"
    },
@@ -4341,8 +4343,16 @@
      "url": "https://archive.org/details/rohaultssystemn02clargoog/page/n122/mode/1up",
      "read_from": "image",
      "section": "II, last chapter"
+    },
+    {
+     "vol": "2",
+     "page": "62",
+     "url": "https://archive.org/details/rohaultssystemn02clargoog/page/n67/mode/1up",
+     "read_from": "image",
+     "section": "II.24"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded turns-daily, which denies the yearly motion."
   },
   {
    "id": "1725-water-146",
@@ -4367,10 +4377,10 @@
    "id": "1725-water-147",
    "question": "earth-motion",
    "text": "W",
-   "answer": "turns-daily",
+   "answer": "turns-and-circles-sun",
    "stance": "holds",
    "part": "why",
-   "statement": "The earth turns on its axis from west to east, against the flow of the sea.",
+   "statement": "The earth turns on its axis from west to east, against the flow of the sea. This chapter needs only the daily turning; the yearly motion he teaches elsewhere (1725-system-033).",
    "confidence": {
     "level": "asserted"
    },
@@ -4380,6 +4390,12 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=564",
      "read_from": "image",
      "section": "III.9 §352"
+    },
+    {
+     "page": "264",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109183?page=300",
+     "read_from": "image",
+     "section": "II.6 §175"
     }
    ],
    "rests_on": [
@@ -4389,7 +4405,8 @@
      "detail": "he refers to the proof of the earth’s motion (§ 175)",
      "basis": "page"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-30: was coded turns-daily, which denies the yearly motion."
   },
   {
    "id": "1725-water-148",
