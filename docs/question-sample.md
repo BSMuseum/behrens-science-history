@@ -12,6 +12,8 @@ Fifteen books from the subjects of Phases 2 to 6 were read for the questions the
 | D. New, and not found in them | 19 |
 | All | 315 |
 
+**Decision (Bruce, 2026-12-31):** all 55 recommended questions are added to the core list.
+
 **I recommend adding 55 questions to the core list:** 22 new ones and 33 that already have an id. Over the nine snapshots begun they add 1,980 cells (55 questions, 4 regions, 9 snapshots). Claims on `main` already answer 339 of these, which leaves 1,641 to settle. The table as a whole would go from 10,256 cells to 12,236. I propose no `from` date for any of them, because a search that finds nothing does not show that a book is silent.
 
 The bar, applied the same way to every question:

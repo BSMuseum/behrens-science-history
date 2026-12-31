@@ -213,7 +213,7 @@ def core_questions(dd, qs):
         if q["id"] in seen: out.append(f"core_questions.json: {q['id']} repeated")
         seen.add(q["id"])
         if q["id"] not in qs: out.append(f"core_questions.json: unknown question {q['id']}")
-        if q.get("by") not in {"main", "later", "judgment"}: out.append(f"core_questions.json: {q['id']} has bad by {q.get('by')}")
+        if q.get("by") not in {"main", "later", "judgment", "sample"}: out.append(f"core_questions.json: {q['id']} has bad by {q.get('by')}")
         if "from" in q and q["from"] not in snaps["grid"]: out.append(f"core_questions.json: {q['id']} from {q['from']} is not a snapshot of the grid")
     done = [s["id"] for s in snaps["snapshots"] if s.get("core_complete")]
     if done and not out:

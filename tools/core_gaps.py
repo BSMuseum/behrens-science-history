@@ -3,6 +3,8 @@
 Usage: python3 -I tools/core_gaps.py                    a table of counts for the snapshots begun
        python3 -I tools/core_gaps.py <snapshot>         the unasked cells of one snapshot, by theme (works before any entry is written)
        python3 -I tools/core_gaps.py <snapshot> --asked also the unproved cells
+       python3 -I tools/core_gaps.py <snapshot> --books         each region's books and its open cells (a gap batch is one region)
+       python3 -I tools/core_gaps.py <snapshot> --region france [--asked]   one region's cells only
 
 A cell is one core question (data/core_questions.json) for one region in one snapshot. It is
   answered   a regional book has a claim that holds, leans, rejects, is undecided, reports or declines
@@ -61,6 +63,20 @@ def cells():
     stray = {k[:2] for k in seen if k[1] not in slots.get(k[0], [])}
     return out, written, stray
 
+def slug(region):
+    """The region as branch names give it: "Catholic German lands" is catholic-german."""
+    return region.lower().removesuffix(" lands").replace(" ", "-")
+
+def books(y):
+    """{region: its books in snapshot y, main course first, then those that fill single topics}"""
+    s = next(s for s in load("data/snapshots.json")["snapshots"] if s["id"] == y)
+    out = {r.split(" (")[0]: [] for r, v in s["texts"].items() if v}
+    for m in [s["texts"]] + list((s.get("topic_texts") or {}).values()):
+        for r, v in m.items():
+            b = out.get(r.split(" (")[0])
+            if b is not None and v: b += [t for t in (v if isinstance(v, list) else [v]) if t not in b]
+    return out
+
 def main(args):
     out, written, stray = cells()
     for y, r in sorted(stray, key=str): print(f"NOTE {y}: a regional book of {r} fills no slot; its claims are not counted")
@@ -76,11 +92,21 @@ def main(args):
         return 0
     y = args[0]
     if y not in out: print(f"no chosen texts for {y}"); return 1
+    if "--books" in args:
+        n = {r: collections.Counter(s for (x, _), s in out[y].items() if x == r) for r in books(y)}
+        for r, b in books(y).items():
+            print(f"{slug(r)} | unasked {n[r]['unasked']} | unproved {n[r]['unproved']} | {'; '.join(b)}")
+        return 0
+    only = None
+    if "--region" in args:
+        i = args.index("--region") + 1
+        only = {slug(r): r for r in books(y)}.get(args[i] if i < len(args) else "")
+        if not only: print("--region needs one of: " + ", ".join(map(slug, books(y)))); return 1
     Q = {q["id"]: q for q in load("data/questions.json")["questions"]}
     want = {"unasked"} | ({"unproved"} if "--asked" in args else set())
     rows = collections.defaultdict(list)
     for (r, q), s in out[y].items():
-        if s in want: rows[(Q.get(q, {}).get("theme", "?"), q)].append(r + ("" if s == "unasked" else " (unproved)"))
+        if s in want and only in (None, r): rows[(Q.get(q, {}).get("theme", "?"), q)].append(r + ("" if s == "unasked" else " (unproved)"))
     for (th, q), rs in sorted(rows.items()):
         print(f"{th} | {q} | {Q.get(q, {}).get('wording', '')} | {'; '.join(rs)}")
     print(f"{sum(map(len, rows.values()))} cells, {len(rows)} questions")
