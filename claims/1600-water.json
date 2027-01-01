@@ -5248,22 +5248,53 @@
    "id": "1600-water-170",
    "question": "sea-freezes",
    "text": "Co",
-   "stance": "leans",
+   "stance": "holds",
    "part": "open",
-   "answer": "no",
-   "statement": "Salt water is warmer, and is much less gripped by winter’s cold than rivers are. So ships are not held up. They do not say that it never freezes.",
+   "answer": "yes",
+   "statement": "Plutarch, Gellius and Macrobius deny it. They say that only river and marsh water floating on the sea is frozen. Their reason does not convince, for near the poles in winter neither the sea’s warmth nor its earthy matter can stop it, and earthy matter even helps freezing. Herodotus, Bede, Pomponius Mela and Olaus Magnus tell of frozen seas, where ships are held fast. Thomas says that the surface sets but not the depths. So experience seems to have settled that it does freeze.",
    "confidence": {
-    "level": "asserted"
+    "level": "probable"
    },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "reports of frozen northern seas"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Plutarch",
+     "dates": "c. 46-after 119",
+     "role": "opposed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Olaus Magnus",
+     "dates": "1490–1557",
+     "role": "followed"
+    }
+   ],
    "cites": [
     {
-     "page": "119",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=370",
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
      "read_from": "image",
-     "section": "Meteorologica tract. X c. 5",
+     "section": "Meteorologica tract. VII c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "71",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=346",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 7",
      "work": "conimbricenses-coelo-1600"
     }
-   ]
+   ],
+   "note": "2027-01-01: was leans, no. Tract. VII c. 7, not read for the entry, asks the question outright. What was coded came from a remark in tract. VIII that salt water is less gripped by cold."
   },
   {
    "id": "1600-water-171",
@@ -6619,6 +6650,60 @@
     "translation": "are poetical and fabulous",
     "from_image": true
    }
+  },
+  {
+   "id": "1600-water-210",
+   "question": "hot-water-freezes-sooner",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Water that has been heated and set out under a cold sky is chilled more strongly and faster. Heat thins it and makes it rare, and what is rare lies more open to its enemy and takes its force at once, while what is dense resists longer. So rain that holds some heat sets more easily as hail.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-water-211",
+   "question": "ice-volume",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "less",
+   "statement": "The liquid shrinks when it freezes, and there is less of it when it is loosened again. By the pressing together some of its finer parts go off in vapour.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
   }
  ]
 }
