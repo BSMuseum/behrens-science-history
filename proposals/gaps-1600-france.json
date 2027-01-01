@@ -226,6 +226,160 @@
    "drawn_from": [
     "1600-meteors:open"
    ]
+  },
+  {
+   "id": "ambergris-origin",
+   "theme": "earth",
+   "status": "persistent",
+   "parent": "amber-origin",
+   "wording": "What is ambergris, and where does it come from?",
+   "names": [
+    "la: num ambarum e cetaceo spermate oriatur"
+   ],
+   "answers": [
+    {
+     "code": "tree-gum",
+     "label": "The tears of trees, like amber"
+    },
+    {
+     "code": "whale-seed",
+     "label": "The seed of whales"
+    }
+   ],
+   "drawn_from": [
+    "1600-minerals:open"
+   ]
+  },
+  {
+   "id": "metals-weight-order",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "In what order do the metals stand by their weight?",
+   "names": [
+    "la: quæ metallorum gravitatis proportio"
+   ],
+   "answers": [
+    {
+     "code": "gold-quicksilver-lead",
+     "label": "Gold, quicksilver, lead, silver, copper, iron, tin"
+    }
+   ],
+   "drawn_from": [
+    "1600-minerals:open"
+   ]
+  },
+  {
+   "id": "iron-quench",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Why does red-hot iron grow hard when it is plunged in cold water?",
+   "names": [
+    "la: cur ferrum candens aqua mersum duritiem acquirit"
+   ],
+   "answers": [
+    {
+     "code": "cold-packs",
+     "label": "The cold presses its parts together"
+    },
+    {
+     "code": "water-enters",
+     "label": "The water goes into its pores"
+    },
+    {
+     "code": "moisture-leaves",
+     "label": "Its moisture and softness go off with the steam"
+    }
+   ],
+   "drawn_from": [
+    "1600-minerals:open"
+   ]
+  },
+  {
+   "id": "bronze-wounds",
+   "theme": "earth",
+   "status": "persistent",
+   "wording": "Why do wounds made by bronze heal more easily than those made by iron?",
+   "names": [
+    "la: cur ære incisa facilius curantur quam ferro"
+   ],
+   "answers": [
+    {
+     "code": "hidden-power",
+     "label": "Copper has a hidden power against rot and poison"
+    },
+    {
+     "code": "lightness",
+     "label": "Because copper is light"
+    }
+   ],
+   "drawn_from": [
+    "1600-minerals:open"
+   ]
+  },
+  {
+   "id": "needle-takes-side",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "parent": "magnet-direction",
+   "wording": "Does a needle turn to the quarter that the side of the magnet on which it was rubbed once faced in the rock?",
+   "names": [
+    "la: acus ab ea parte magnetis attrita"
+   ],
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes: rubbed on the north side it turns north, and on the south side south"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1600-magnet:open"
+   ]
+  },
+  {
+   "id": "magnet-reach",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "parent": "magnet-cause",
+   "wording": "How far does the magnet's force reach?",
+   "names": [
+    "la: quousque pertinet vis magnetis"
+   ],
+   "answers": [
+    {
+     "code": "half-foot",
+     "label": "About half a foot, more in a good or large stone, and weaker with distance"
+    }
+   ],
+   "drawn_from": [
+    "1600-magnet:open"
+   ]
+  },
+  {
+   "id": "iron-hung-in-air",
+   "theme": "electricity-and-magnet",
+   "status": "persistent",
+   "parent": "magnet-cause",
+   "wording": "Can iron be made to hang in the air between magnets, as is told of temples and of Muhammad's coffin?",
+   "names": [
+    "la: statua ferrea in aere pensilis"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: it would fly to the magnet, or fall"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1600-magnet:open"
+   ]
   }
  ],
  "answers": {
@@ -302,10 +456,82 @@
     "code": "ptolemaic-measures",
     "label": "The fixed stars stand some ten thousand diameters of the earth away, and the brightest is more than a hundred times as large as the earth"
    }
+  ],
+  "mineral-classes": [
+   {
+    "code": "metallic-and-stony",
+    "label": "Metallic and stony, with half-metals, chalks and meltable salts between them"
+   }
+  ],
+  "stones-origin": [
+   {
+    "code": "dry-exhalation",
+    "label": "From a dry exhalation of the earth (Aristotle)"
+   }
+  ],
+  "metal-composition": [
+   {
+    "code": "divine-power",
+    "label": "Neither the elements nor sulphur and mercury account for them: some more divine power makes them what they are, and it is not understood"
+   }
+  ],
+  "art-nature": [
+   {
+    "code": "worse-not-better",
+    "label": "It can give a natural thing a worse form, and never a better one"
+   }
+  ],
+  "calx-weight": [
+   {
+    "code": "light-part-driven-off",
+    "label": "Fire drives off a light, airy part, and what is left is closer and heavier"
+   }
+  ],
+  "rust-cause": [
+   {
+    "code": "more-dregs",
+    "label": "The metals that rust have more waste matter in them"
+   }
+  ],
+  "gem-tests": [
+   {
+    "code": "false-heavier",
+    "label": "False gems of glass and lead are much heavier and soon take dirt and grease"
+   }
+  ],
+  "magnet-cause": [
+   {
+    "code": "likeness",
+    "label": "A likeness between the magnet and iron"
+   }
+  ],
+  "magnet-variation": [
+   {
+    "code": "same-everywhere",
+    "label": "It strays from true north, and by the same amount everywhere"
+   }
+  ],
+  "earth-size": [
+   {
+    "code": "miles-22500",
+    "label": "About 22,500 miles round, 62½ to a degree (Ptolemy)"
+   }
+  ],
+  "earths-nature": [
+   {
+    "code": "mixed-not-element",
+    "label": "Mixed bodies dug from the ground, not the element earth"
+   }
+  ],
+  "earth-support": [
+   {
+    "code": "rests-on-waters",
+    "label": "The waters, on which the land floats"
+   }
   ]
  },
  "texts": [],
- "texts_notes": "bodin-theatrum-1596: the leaf with pp. 214-215 (O4) is missing from MDZ bsb10192624; canvas 235 is p. 213 and canvas 236 is p. 216. The Frankfurt edition of 1597 (MDZ bsb00033052, canvas = page + 22 at pp. 213-216) keeps the same pages and supplies it. The same gap in the offset note of texts.json should be explained.",
+ "texts_notes": "bodin-theatrum-1596: two openings were skipped in MDZ bsb10192624: pp. 214-215 (canvas 235 is p. 213 and canvas 236 is p. 216) and pp. 270-271 (canvas 289 is p. 269 and canvas 290 is p. 272). The Frankfurt edition of 1597 (MDZ bsb00033052, canvas = page + 22 at pp. 213-216) keeps the same pages and supplies them. These gaps in the offset note of texts.json should be explained.",
  "check_back": [
   {
    "claim": "1575-meteors-038",
@@ -321,6 +547,21 @@
    "claim": "1625-meteors-043",
    "to": "rainbow-flood-sign: by-gods-will",
    "why": "Magirus says that the bow was a natural thing first and was made a sign afterwards."
+  },
+  {
+   "claim": "1625-magnet-012",
+   "to": "magnet-cause: likeness",
+   "why": "Magirus gives sympathy and likeness of substance together. Bodin rejects likeness, so the two should be comparable; it may need a second claim."
+  },
+  {
+   "claim": "1625-minerals-031",
+   "to": "stones-origin: dry-exhalation",
+   "why": "Dupleix makes stones of exhalations and vapours thickened by cold and baked by heat; now leans coagulated-earth."
+  },
+  {
+   "claim": "1625-minerals-032",
+   "to": "stones-origin: dry-exhalation",
+   "why": "Magirus makes stones of a dry earthy exhalation glued by watery oiliness; now holds coagulated-earth."
   }
  ],
  "notes": "First part of the batch gaps/1600-france, read by book (CONTRIBUTING.md, 'Reading 1600 by book'). The snapshot has no page for meteors yet."

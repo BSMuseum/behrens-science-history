@@ -1,0 +1,893 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1600-magnet",
+  "snapshot": "1600",
+  "topic": "magnet",
+  "title": "Occult qualities and the magnet",
+  "site": {
+   "page": "c-1600",
+   "view": "#magnet"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-31",
+   "by": "Claude",
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 243-249, read in full on the images. Magirus and the Coimbra commentaries have still to be read; neither Zabarella nor Piccolomini has a section. Every `part` is provisional until the page is written.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-31",
+   "by": "Claude (same session; not independent)",
+   "result": "Every quotation was read from the page image; none rests on machine-read text alone."
+  },
+  "rests_on": {
+   "date": "2026-12-31",
+   "by": "Claude"
+  }
+ },
+ "texts": {
+  "Bo": {
+   "text": "bodin-theatrum-1596",
+   "parts": "Book II, pp. 243-249, the master’s answers on the magnet, with pp. 233 and 266 on hidden powers (MDZ canvas = page + 20)"
+  }
+ },
+ "placement": [
+  {
+   "text": "Bo",
+   "where": "In the second book, among the stones, between the stones that grow in animals and amber.",
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=263",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1600-magnet-001",
+   "question": "magnet-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "unknown",
+   "statement": "He gladly owns that he does not know the cause at all. But he thinks that the false reasons of others should be refuted, so that men may look harder into nature or not be ashamed to confess that they do not know. It is better to admire the majesty of the great Craftsman in silence than to go mad with reasons.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "ego libenter fateor me causam penitus ignorare",
+    "translation": "I gladly confess that I am wholly ignorant of the cause",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-magnet-002",
+   "question": "magnet-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "likeness",
+   "statement": "Most people think that the magnet and iron are joined by a likeness. It is not well argued. Metals are more like metals than like stones, yet no metal draws another. Copper and iron are so alike that one easily turns into the other, and neither draws the other. And what has amber in common with chaff?",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "Things far more alike than the magnet and iron do not draw each other."
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=263",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-minerals-032",
+     "kind": "premise",
+     "detail": "copper and iron turn into each other",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-003",
+   "question": "magnet-cause",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "effluvia",
+   "statement": "No smell, vapour or breath is felt to come from it. Democritus put it down to atoms, and nearly all philosophers laughed at him. Yet a breath would be a better reason than a soul. The breath of naphtha draws a flame from far off. Alexander does not accept this, but it is likelier than what he thinks.",
+   "confidence": {
+    "level": "probable",
+    "printed": "veriùs tamē ab expiratione quàm ab anima ratio repetenda esset",
+    "translation": "yet the reason would more truly be sought in a breath than in a soul"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "Naphtha draws flame across a long space, and amber draws chaff only when it has been warmed by rubbing and can be smelt."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-020",
+     "kind": "premise",
+     "detail": "rubbed amber draws by a breath that can be smelt",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-004",
+   "question": "magnet-attracts",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "iron-only",
+   "statement": "The magnet draws no metal but iron, and is drawn by none. An Ethiopian magnet draws another magnet, the heavier the lighter, and iron that has been rubbed on a good one draws other iron.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=263",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=265",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-005",
+   "question": "magnet-drawing-agent",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "magnet-acts",
+   "statement": "It is not easy to judge which draws which. If the iron is much heavier it pulls the magnet, and if much lighter the magnet pulls it, so Alexander is wrong to deny that iron draws the magnet. But one can tell that iron is drawn by the magnet. An old or badly beaten magnet loses its force, and then no iron draws the least bit of it.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Vter ab vtro trahatur nō facilè iudicari potest",
+    "translation": "Which is drawn by which cannot easily be judged"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Iron does not draw a magnet that has lost its force."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=265",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-007",
+     "kind": "premise",
+     "detail": "a magnet loses its force with age",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-006",
+   "question": "magnet-soul",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "It wastes away with age, and dies under heavy blows as if by a violent death. So it might seem to be a living body with a span of life, as Thales said. But the reason would more truly be sought in a breath than in a soul.",
+   "confidence": {
+    "level": "probable",
+    "printed": "vt videatur esse corpus animatum",
+    "translation": "so that it may seem to be a living body"
+   },
+   "persons": [
+    {
+     "name": "Thales",
+     "dates": "c. 624–c. 546 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-007",
+     "kind": "premise",
+     "detail": "it ages and can be killed",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-magnet-003",
+     "kind": "premise",
+     "detail": "a breath is the likelier reason",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-007",
+   "question": "magnet-loss",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spirits-fail",
+   "statement": "Its force wastes with old age. A two-pound magnet that moved an ounce key last year will not move it ten years from now. Hammers and heavy blows take it away, as if the soul leapt out and left a dead body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "The same magnet no longer moves the same key after ten years."
+    }
+   ],
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "note": "He speaks of age, death and a soul leaping out by way of comparison."
+  },
+  {
+   "id": "1600-magnet-008",
+   "question": "magnet-poles",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "like-repel-unlike-attract",
+   "statement": "Float a piece of magnet on wood in water. Turn to its south side the south side of another, and it flees to the other side of the vessel. Turn the north side to the south side and it comes at once, and the two are coupled by a wonderful agreement of nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Two pieces of magnet, one floating on wood."
+    }
+   ],
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=266",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "lapis natans refugiet in oppositam vasis aquei partem",
+    "translation": "the floating stone will flee to the opposite part of the water vessel",
+    "from_image": true
+   },
+   "note": "North and south are the sides that faced north and south in the rock."
+  },
+  {
+   "id": "1600-magnet-009",
+   "question": "magnet-ends",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "One side of a magnet drives a needle away and the other draws it. So the stone’s north and south sides can be found with a needle stuck through a reed in water, or with a compass.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=266",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-008",
+     "kind": "premise",
+     "detail": "like sides flee and unlike sides come together",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-010",
+   "question": "magnet-iron-kin",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "A stone is less like a metal than one metal is like another. But its weight shows that it has metallic matter in it, though it cannot be melted. And wherever there is magnet there are iron mines, though not the other way about.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=263",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=265",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-011",
+   "question": "magnet-direction",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "heavens",
+   "statement": "He would have given the needle’s wonderful turning aside to the pole star, if that star did not run round the pole of the world. At its farthest it is only four degrees away, and the needle keeps still in the place that it has taken.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "The pole star is never more than four degrees from the pole."
+    }
+   ],
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=266",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "247",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=267",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-014",
+     "kind": "premise",
+     "detail": "the needle stands still, twelve and a half degrees off",
+     "basis": "page"
+    }
+   ],
+   "note": "He gives no cause of his own for the turning."
+  },
+  {
+   "id": "1600-magnet-012",
+   "question": "needle-takes-side",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The magnet does not point to the north more than to the other quarters. A needle rubbed gently on the side of the stone that faced north in the rock turns the rubbed end to the north. Rub it on the south side and it turns south, and the east and west sides have no less force. The stone cannot turn itself to the quarters, and only the iron needle does.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Needles rubbed on the different sides of the stone."
+    }
+   ],
+   "cites": [
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=265",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=266",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-013",
+   "question": "artificial-magnets",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-touch",
+   "statement": "A needle rubbed gently on a magnet takes its force, and iron rubbed on a good magnet draws other iron. The force spreads by contagion from one key to the next.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=265",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "247",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=267",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-023",
+     "kind": "same-agent",
+     "detail": "the magnet’s force spreads by contagion, like the torpedo’s",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-014",
+   "question": "magnet-variation",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "same-everywhere",
+   "statement": "The needle does not point quite to true north. It strays toward the east by about twelve and a half degrees, more than a thirtieth part of the circle. It does just the same beyond the equator, as the Spaniards and English who have sailed round the world agree. Those who say that it changes past the Azores, or strays by forty-five degrees in some longitude, have no experience of sailing and are not to be believed.",
+   "confidence": {
+    "level": "certain",
+    "printed": "neq; enim inexpertis nauigationum adhibenda fides est",
+    "translation": "for no trust is to be given to those without experience of voyages"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The Spaniards and English who have sailed round the world."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Francesco Guicciardini",
+     "dates": "1483–1540",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=266",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "247",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=267",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-015",
+   "question": "magnet-dip",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not say that the needle dips.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. His pages on stones, metals and the magnet (II, pp. 223-269) were read in full on the images. Machine-read text of the whole book searched for acus*, inclin*, deprim* and magnes*."
+  },
+  {
+   "id": "1600-magnet-016",
+   "question": "magnet-through-bodies",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The two magnets act on each other though the wood of the water vessel lies between them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=266",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-017",
+   "question": "magnet-reach",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "half-foot",
+   "statement": "About half a foot, and farther if the stone is good or large. Red ones are the best. Its force grows less as the distance grows. Keys or needles hang from it in a chain if the heavier ones are nearer, and a needle torn from the rest cannot hang in the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "247",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=267",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-018",
+   "question": "iron-hung-in-air",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "People say that Dinocrates was to vault a temple with magnet so that an iron statue should hang in the air, and the same of Muhammad’s coffin. It is false. If the vault had such force the statue would fly up to the ceiling, and when the magnet wasted with age it would fall.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-007",
+     "kind": "premise",
+     "detail": "the magnet wastes with age",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-magnet-017",
+     "kind": "premise",
+     "detail": "nothing torn from the magnet can hang in the air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-019",
+   "question": "magnet-hindered",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "That a diamond holds back the magnet is as false as that garlic juice takes its force away, or that strings of lamb’s gut and wolf’s gut can never be tuned together. These were handed down as true, and experience has shown them to be false.",
+   "confidence": {
+    "level": "certain",
+    "printed": "quæ tradita pro veris experientia magistra rerum falsa esse comprobauit",
+    "translation": "which, handed down as true, experience, the teacher of things, has proved to be false"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "They have been tried."
+    }
+   ],
+   "cites": [
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-020",
+   "question": "electric-cause",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "effluvia",
+   "statement": "Amber draws chaff only when it has been warmed by rubbing, for then its sweet breath can be smelt. So the drawing seems to come from a breath, as with naphtha and flame.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Quæ ratio tametsi non probatur Alexandro Aphrodisiensi, veri tamen similior est",
+    "translation": "This reason, though Alexander of Aphrodisias does not approve it, is nevertheless more like the truth"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The smell of amber is felt when it is rubbed."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-021",
+   "question": "electric-classes",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Amber is the only body that he names as drawing when it is rubbed. He does not ask whether others do.",
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. His pages on stones, metals and the magnet (II, pp. 223-269) were read in full on the images. Machine-read text of the whole book searched for succin*, pale*, frict* and attrit*."
+  },
+  {
+   "id": "1600-magnet-022",
+   "question": "electric-magnetic-kin",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "akin",
+   "statement": "He puts the two side by side. Neither can be explained by likeness, and a breath is the likelier cause of both. Amber draws only when it is warm, and its breath can be smelt, while no breath is felt from the magnet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=264",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-magnet-020",
+     "kind": "premise",
+     "detail": "amber draws by a breath",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-magnet-003",
+     "kind": "premise",
+     "detail": "a breath is the likelier reason for the magnet too",
+     "basis": "page"
+    }
+   ],
+   "note": "He uses amber as evidence about the magnet and does not ask whether they are one kind of drawing."
+  },
+  {
+   "id": "1600-magnet-023",
+   "question": "torpedo-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "quality-spread",
+   "statement": "The force of the torpedo spreads by contagion from the hook to the line, from the line to the rod, then to the fisherman’s hand and arm and whole body. So the magnet touches the nearest key with its contagion, and that one the next.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "248",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "quod vtriusque vis contagione diffunditur",
+    "translation": "that the force of both is spread by contagion",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-magnet-024",
+   "question": "occult-qualities",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "There are powers in gems, in copper and in the magnet that are hidden from us. The maker has hidden them so that we should wonder at him and have the pleasure of finding them out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "233",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=253",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "249",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=269",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "266",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=286",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-minerals-011",
+     "kind": "instance",
+     "detail": "the powers of gems",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-magnet-001",
+     "kind": "instance",
+     "detail": "the cause of the magnet’s drawing is not known",
+     "basis": "page"
+    }
+   ]
+  }
+ ]
+}
