@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search the full text of the books cited by Behrens Science History, offline.
+"""Search the full text of the books read for Behrens Science History, offline.
 
     python3 -I tools/book_search.py FOLDER update            fetch the text of every cited book (online)
     python3 -I tools/book_search.py FOLDER update --year 1675      only the books of one year (and --book, as below)
@@ -30,8 +30,8 @@ misread letter. "Nothing found" is not proof that a book is silent: try the book
 It holds only books scanned at Munich or the Internet Archive, not those at Gallica, Vienna,
 Hannover or Dresden.
 
-Books come from the project's claims files on GitHub (main), so new years are picked up by running
-update again. Safe to stop (Ctrl-C) and rerun. Needs Python 3.8 or later and nothing else.
+Books come from the project's claims files on GitHub (main), and from the scans listed for a year's
+chosen books that no claim cites yet. Run update again to pick up new ones. Safe to stop (Ctrl-C) and rerun. Needs Python 3.8 or later and nothing else.
 """
 import argparse, collections, concurrent.futures, gzip, html, io, json, os, re, sqlite3, sys, time
 import unicodedata, urllib.error, urllib.request, zipfile
@@ -91,6 +91,16 @@ def volumes():
                 if not m: continue
                 v = out.setdefault(m[1], {"years": set(), "texts": collections.Counter()})
                 v["years"].add(n[7:11]); v["texts"][t] += 1
+    # the chosen books no claim cites yet, from the scans listed for them
+    cited = {(y, t) for v in out.values() for y in v["years"] for t in v["texts"]}
+    for s in json.loads(z.read(names["data/snapshots.json"]))["snapshots"]:
+        for ids in (s.get("texts") or {}).values():
+            for t in [ids] if isinstance(ids, str) else ids or []:
+                if (s["id"], t) in cited: continue
+                for scan in (texts.get(t) or {}).get("scans") or []:
+                    if scan.get("repo") not in ("MDZ", "IA"): continue
+                    v = out.setdefault(scan["id"], {"years": set(), "texts": collections.Counter()})
+                    v["years"].add(s["id"]); v["texts"][t] += 1
     for v in out.values():
         t = texts.get(v["texts"].most_common(1)[0][0]) or {}
         v["years"] = sorted(v["years"]); del v["texts"]
