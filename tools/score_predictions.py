@@ -6,7 +6,7 @@
 
 Reads predictions/<entry>.json and claims/<entry>.json; writes nothing. A file with
 "against": "<snapshot>" is scored against all the claims files of that snapshot
-(CONTRIBUTING.md, "Reading 1600 by book").
+(CONTRIBUTING.md, "Reading by book").
 
 A prediction is about one text (entry siglum) on one question. It scores
 1 if the claims bear it out, 0 if they show something else, and is left

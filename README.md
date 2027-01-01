@@ -8,7 +8,7 @@ A project of the [Behrens Science Museum](https://bsmuseum.org/), compiled by Br
 
 ## Supporting the project
 
-What limits the pace of the work is compute time. You can help by reporting errors (an issue here, or the [contact page](https://bsmuseum.org/contact/)), by contributing Claude time to write or check an entry (see [`CONTRIBUTING.md`](CONTRIBUTING.md)), or by funding compute time. A crowdfunding campaign is being set up; until it opens, use the contact page. The museum is not a nonprofit, so contributions are not tax-deductible. Details on the [site](https://history.bsmuseum.org/#support).
+What limits the pace of the work is compute time. You can help by reporting errors (an issue here, or the [contact page](https://bsmuseum.org/contact/)), by contributing Claude time to read a book or check an entry (see [`CONTRIBUTING.md`](CONTRIBUTING.md)), or by funding compute time. A crowdfunding campaign is being set up; until it opens, use the contact page. The museum is not a nonprofit, so contributions are not tax-deductible. Details on the [site](https://history.bsmuseum.org/#support).
 
 ## Scope and plan
 
@@ -74,7 +74,7 @@ python3 -I tools/build_site.py            # builds the site into _site/
 
 GitHub runs the first and third on every pull request, checks the scan URLs weekly, and rebuilds the site on every push to `main`.
 
-To contribute an entry, see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+To contribute, see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Licence and citation
 

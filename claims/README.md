@@ -57,7 +57,7 @@ Snapshots can be compared only on questions put to all of them. Up to 2026-12-30
 - **Comparisons.** A statement that a teaching appeared, spread or disappeared between snapshots, here or in work built on this one, rests on settled cells only. The other questions stay: they belong to their entries, and each entry goes on asking whatever its books raise.
 - **Changing the list.** A question is added, dropped or re-dated only by Bruce's decision. An added question is owed by every snapshot already finished. The list is reviewed once 1700 and 1750 are written, and again when the rest of Phase 1 is, because questions prominent only in a period not yet read cannot be on it.
 
-`python3 -I tools/core_gaps.py` counts the cells; with a snapshot it lists the unasked ones. When all of a snapshot's cells are settled, `"core_complete": "<date>"` is added to it in `data/snapshots.json`, and from then on the checker makes an open cell an error. How the cells are filled: `CONTRIBUTING.md`, "The core questions".
+`python3 -I tools/core_gaps.py` counts the cells; with a snapshot it lists the unasked ones. When all of a snapshot's cells are settled, `"core_complete": "<date>"` is added to it in `data/snapshots.json`, and from then on the checker makes an open cell an error. How the cells are filled: `CONTRIBUTING.md`, "Reading by book" and "The core questions".
 
 ## Dependencies between claims
 
@@ -316,6 +316,8 @@ Corrections to the 1675 plan found in the light entry: Sperling's light chapter 
 2026-12-31: gap batches take one region's books at a time instead of one theme across four regions (Bruce), so that a book is opened for all its open questions together (`CONTRIBUTING.md`, "The core questions").
 2026-12-31: all 55 questions recommended by the question sample added to the core list (Bruce), which makes 353. 22 of them are new and start without answer codes. They were added before the first batch by region so that no book has to be opened twice for them.
 2026-12-31: a session whose gap batch is ready but not merged goes on to the next snapshot that has no open gap batch, and does not start another region of the same snapshot (`CONTRIBUTING.md`, "When a book or a batch is finished"). `tools/book_search.py` moved into the repository from the Claude project. Bruce asked for both; the wording of the rule is approved by the merge of the pull request that added this line.
+
+2027-01-01: every snapshot is read by book, never by topic (Bruce). One claim covers all of a region's books in a snapshot, each read from front to back; the limit of about 100 cells, which ended a batch where a topic ended, is dropped, and a session that stops hands the same pull request to the next. 1700 and 1750 are read this way from the start, and their pages are written afterwards. It replaces the two rules of 2026-12-31 above on what a batch is and what comes after one (`CONTRIBUTING.md`, "Reading by book"). The order of the snapshots and the other details are approved by the merge of the pull request that added this line.
 
 ## Entries (1575)
 
