@@ -588,7 +588,9 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1198",
      "read_from": "image"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for mundus, mundi plures, mundos, alius mundus, infiniti mundi."
   },
   {
    "id": "1675-world-012",
@@ -767,16 +769,48 @@
    "id": "1675-world-017",
    "question": "world-bounds",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "finite",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not raised in the summary on the world. In his Book II Sperling makes the infinite a mere non-being in physics, since every natural body has its bounds (1675-place-void-time-053).",
+   "statement": "The heaven holds the greatest of bodies and goes round the whole frame of the elements, but its size is not infinite: once you reach its edge there is nothing more to take. In physics the infinite is a mere non-being, since every natural body, great or small, has its bounds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the infinite is that of which something can always be taken beyond what you have; it is not so in the heaven"
+    }
+   ],
    "cites": [
     {
-     "page": "1156",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1198",
-     "read_from": "image"
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=442",
+     "read_from": "image",
+     "section": "III.3 ad praec. III"
+    },
+    {
+     "page": "277",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=295",
+     "read_from": "image",
+     "section": "II.1 q. V"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Infinita tamen quantitas ea non est",
+    "translation": "Yet that quantity is not infinite",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-place-void-time-053",
+     "kind": "premise",
+     "detail": "nothing in nature is actually infinite",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not raised in the summary on the world. In his Book II Sperling makes the infinite a mere non-being in physics, since every natural body has its bounds (1675-place-void-time-053).\")."
   },
   {
    "id": "1675-world-018",
@@ -1010,9 +1044,45 @@
    "id": "1675-world-023",
    "question": "world-figure",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "sphere",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not raised in the summary on the world."
+   "statement": "The heaven, which encloses all the rest, is round. A body has some figure wherever it has size; the heaven's is one and lasting; and the round one suits union best, since like things draw together into a ball, as drops of water do out of love of themselves. The proofs of the Coimbra commentators from the outermost heaven are turned away first.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "drops of water roll themselves into balls, and fire gathers itself when it meets an enemy"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "the round figure is the fittest for union"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the Coimbra commentators",
+     "role": "opposed",
+     "note": "their proofs of the heaven's roundness, though their words on love of union are praised"
+    }
+   ],
+   "cites": [
+    {
+     "page": "442",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=460",
+     "read_from": "image",
+     "section": "III.3 q. II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Cæli figura rotunda est. Hæc enim unioni ac conjunctioni quàm maximè accommoda",
+    "translation": "The figure of the heaven is round. For this is by far the best fitted for union and joining",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not raised in the summary on the world.\")."
   },
   {
    "id": "1675-world-024",
@@ -1404,16 +1474,42 @@
    "id": "1675-world-036",
    "question": "world-beginning",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "The summary makes the world God's work and denies any matter before it, but does not ask whether it began in time.",
+   "statement": "The eternity of the world is a human invention, false and at odds with God, who is truth. The first lights and the first bodies are the work of the days of creation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "what does not agree with God and nature is feigned and false"
+    }
+   ],
    "cites": [
     {
-     "page": "1157",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1199",
-     "read_from": "image"
+     "page": "5",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=23",
+     "read_from": "image",
+     "section": "Prologue q. I"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Talia inventa, sunt Mundi æternitas, Ignis sub concavo Lunæ contentus",
+    "translation": "Such inventions are the eternity of the world, and a fire held under the hollow of the moon",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-world-001",
+     "kind": "premise",
+     "detail": "the world is God's work",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"The summary makes the world God's work and denies any matter before it, but does not ask whether it began in time.\")."
   },
   {
    "id": "1675-world-037",
@@ -1898,7 +1994,9 @@
    "text": "S",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Not in the summary, which mocks the reckonings of the world's end but gives no age."
+   "statement": "Not in the summary, which mocks the reckonings of the world's end but gives no age.",
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for chronologia, anni mundi, mundi exordium, diluvium, creatio, senium mundi."
   },
   {
    "id": "1675-world-050",
@@ -2484,9 +2582,48 @@
    "id": "1675-world-068",
    "question": "matter-conserved",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not in the summary on the world."
+   "statement": "When a horse dies, nothing of its matter is annihilated. It is resolved into the elements and the other material principles it was made of, which by themselves are unchanging and imperishable. Flour and lime that vanish into the air are only scattered. It is the form that perishes: the horse's soul goes back to nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "smoke, flour and lime are scattered, not destroyed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "120",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=138",
+     "read_from": "image",
+     "section": "I.3 q. IV"
+    },
+    {
+     "page": "729",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=747",
+     "read_from": "image",
+     "section": "V.2 q. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Equus ergò cum moritur non annihilatur, sed in Elementa & alia principia materialia è quibus constat resolvitur",
+    "translation": "So a horse, when it dies, is not annihilated, but is resolved into the elements and the other material principles of which it consists",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-elements-047",
+     "kind": "premise",
+     "detail": "the elements are never destroyed or changed into one another",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not in the summary on the world.\"). Found in Book I, outside the chapter read for the entry."
   },
   {
    "id": "1675-world-069",

@@ -554,17 +554,28 @@
    "id": "1675-senses-019",
    "question": "retina-image",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "pupil",
+   "stance": "leans",
    "part": "common",
-   "statement": "Sperling names the eye as the organ of sight and names none of its parts.",
+   "statement": "In the middle of the eye is a black circle called the pupil, which shows images like a mirror. The iris and the white of the eye stand round it. No inner part of the eye is named as the place of the picture.",
+   "confidence": {
+    "level": "probable"
+   },
    "cites": [
     {
-     "page": "1068",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1086",
+     "page": "1144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1162",
      "read_from": "image",
-     "section": "VIII.3 on precept VII"
+     "section": "IX.3, on the eye"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "In medio oculi niger circulus conspicitur, qui pupilla dicitur, ac speculi instar imagines repræsentat",
+    "translation": "In the middle of the eye a black circle is seen, which is called the pupil, and which shows images like a mirror",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Sperling names the eye as the organ of sight and names none of its parts.\"). From the description of the outward parts of man, not from the chapter on the senses."
   },
   {
    "id": "1675-senses-020",
@@ -1985,7 +1996,9 @@
      "read_from": "image",
      "section": "VIII.3 on precept VII"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for oculus, crystallinus, retina, nervus opticus, pupilla, humor, visio."
   },
   {
    "id": "1675-senses-065",
@@ -2133,7 +2146,9 @@
      "read_from": "image",
      "section": "VIII.3 on precept VII"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for oculi duo, gemini oculi, nervus opticus, res una, geminata."
   },
   {
    "id": "1675-senses-070",
@@ -2210,17 +2225,48 @@
    "id": "1675-senses-073",
    "question": "common-sense-seat",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "brain-unplaced",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "The inner senses receive the species brought by the outer ones 'in the skull'; no part of the brain is named.",
+   "statement": "The inner senses take in, within the skull, the images that the outer senses bring. With Galen and the physicians against Aristotle he makes the brain, and not the heart, the first seat of sensing. No part of the brain is given to the common sense.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the nerves and the animal spirits come from the brain"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed",
+     "note": "the brain is the first seat of sense"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed",
+     "note": "the heart as the first seat of sense"
+    }
+   ],
    "cites": [
     {
      "page": "1065",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1083",
      "read_from": "image",
-     "section": "VIII.3 precept XII"
+     "section": "VIII.3 precepts XI-XVI"
+    },
+    {
+     "page": "1080",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1098",
+     "read_from": "image",
+     "section": "VIII.3 q. VII"
     }
-   ]
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"The inner senses receive the species brought by the outer ones 'in the skull'; no part of the brain is named.\")."
   },
   {
    "id": "1675-senses-074",
@@ -4212,6 +4258,110 @@
     "from_image": true
    },
    "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-senses-142",
+   "question": "dream-cause",
+   "text": "S",
+   "answer": "images-moved",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The phantasy, awake in sleep, shapes dreams either from the images left by the work of the outer senses, or according to the state of the heart, the stomach, the liver, the humours and the whole animal. Some dreams are therefore called animal and others natural.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1072",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1090",
+     "read_from": "image",
+     "section": "VIII.3 on precept XVIII"
+    },
+    {
+     "page": "1073",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1091",
+     "read_from": "image",
+     "section": "VIII.3 on precept XIX"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-animals-014",
+     "kind": "premise",
+     "detail": "in sleep the spirits no longer flow to the outer senses",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-senses-143",
+   "question": "fish-hear",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Water is named among the bodies that carry sound (p. 1068), but he does not say whether fish hear.",
+   "cites": [
+    {
+     "page": "1068",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1086",
+     "read_from": "image",
+     "section": "VIII.3 on precept VIII"
+    }
+   ],
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for pisces, auditus, aures, sonus, surdus, mutus, natare."
+  },
+  {
+   "id": "1675-senses-144",
+   "question": "memory-seat",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Memory is the servant of the phantasy and keeps the images that it has received and judged (p. 1065). No place in the brain is given to it.",
+   "cites": [
+    {
+     "page": "1065",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1083",
+     "read_from": "image",
+     "section": "VIII.3 precepts XI-XVI"
+    }
+   ],
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for memoria, cerebrum, ventriculus cerebri, occiput, phantasia, species retinere."
+  },
+  {
+   "id": "1675-senses-145",
+   "question": "touch-organ",
+   "text": "S",
+   "answer": "membranes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The organ of touch is chiefly the skin, and above all that of the palm. Its full organ is the membranes, by which parts without skin, such as the brain and the bones, are touched too. Touch has no outer medium, since the organ must touch the thing itself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1065",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1083",
+     "read_from": "image",
+     "section": "VIII.3 precepts XI-XVI"
+    },
+    {
+     "page": "1069",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1087",
+     "read_from": "image",
+     "section": "VIII.3 on precept XI"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Est verò organum præcipuum cutis, & illa quidem quæ in volâ manus est: adæquatum verò membranæ",
+    "translation": "The chief organ is the skin, and that in the palm of the hand: but the full organ is the membranes",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
   }
  ]
 }

@@ -368,23 +368,48 @@
    "id": "1675-body-004",
    "question": "blood-circulation",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "no",
+   "stance": "leans",
    "part": "common",
-   "statement": "Sperling's chapter on the human body describes only the outward parts, 'not what lies hidden within but what lies open outside'; the motion of the blood is not taken up, and neither the circulation nor Harvey is named anywhere in the book (search of the OCR of the whole volume).",
+   "statement": "He does not raise the dispute, but the old picture stands. Blood is spread by the great, small and middling veins into the whole body. The natural spirit made in the liver goes out through the veins, and the vital spirit made in the heart through the arteries. The heart takes its blood from the veins and the liver.",
+   "confidence": {
+    "level": "probable"
+   },
    "cites": [
     {
-     "page": "1141",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1159",
+     "page": "571",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=589",
      "read_from": "image",
-     "section": "IX.3, on precept II"
+     "section": "IV.3 ad praec. I"
+    },
+    {
+     "page": "1086",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1104",
+     "read_from": "image",
+     "section": "VIII.4, to precept V"
+    },
+    {
+     "page": "1087",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1105",
+     "read_from": "image",
+     "section": "VIII.4 q. II"
     }
    ],
    "quote": {
     "lang": "la",
-    "orig": "Non quæ latent intus, sed quæ patent extus memorabimus.",
-    "from_image": true,
-    "tr": "We shall record not what lies hidden within, but what lies open outside."
-   }
+    "orig": "sangvis in corpore animalis per venas, magnas, parvas, mediocres, in totum corpus dispersus est",
+    "translation": "the blood in an animal's body is spread by the veins, great, small and middling, into the whole body",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-body-040",
+     "kind": "premise",
+     "detail": "the liver makes the blood",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Sperling's chapter on the human body describes only the outward parts, 'not what lies hidden within but what lies open outside'; the motion of the blood is not taken up, and neither the circulation nor Harvey is named anywhere in the book (search of the OCR of the whole volume).\")."
   },
   {
    "id": "1675-body-005",
@@ -903,17 +928,34 @@
    "id": "1675-body-020",
    "question": "four-humours",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not taught in the chapter; Sperling says only, of the Adam's apple, that it stands out in men of a drier temperament and that women are moister than men.",
+   "statement": "Everyone knows the division of the human temperament, and of any animal's, into sanguine, choleric, phlegmatic and melancholic: hot and wet, hot and dry, cold and wet, cold and dry. The blood itself is commonly fourfold in the same way.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "1155",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1173",
+     "page": "916",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=934",
      "read_from": "image",
-     "section": "IX.3 q. VII on the Adam's apple"
+     "section": "VI.3 on precepts VI-VIII"
+    },
+    {
+     "page": "1084",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1102",
+     "read_from": "image",
+     "section": "VIII.4 precept VII"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "distinctio temperamenti humani, imò animalis cuiusvis, in Sanguineum, Cholericũ, Plegmaticũ & Melancholicũ",
+    "translation": "the division of the human temperament, indeed of any animal's, into sanguine, choleric, phlegmatic and melancholic",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not taught in the chapter; Sperling says only, of the Adam's apple, that it stands out in men of a drier temperament and that women are moister than men.\")."
   },
   {
    "id": "1675-body-021",
@@ -1469,17 +1511,36 @@
    "id": "1675-body-034",
    "question": "heart-motion-cause",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "heart-itself",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Not taken up; the heart appears only as the seat of the vital faculty.",
+   "statement": "The heart does move, but by a natural motion and not by the motion of an animal. It is therefore not the first mover in the animal. Natural motion, for him, comes from within.",
+   "confidence": {
+    "level": "probable"
+   },
    "cites": [
     {
-     "page": "1142",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1160",
+     "page": "1087",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1105",
      "read_from": "image",
-     "section": "IX.3, on precept IV"
+     "section": "VIII.4 q. II"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Movetur quidem cor, sed motu naturali, non animali",
+    "translation": "The heart is indeed moved, but by a natural motion, not an animal one",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-012",
+     "kind": "premise",
+     "detail": "what moves by nature is moved by itself",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not taken up; the heart appears only as the seat of the vital faculty.\"). The page prints 'naaurali'."
   },
   {
    "id": "1675-body-035",
@@ -2233,17 +2294,34 @@
    "id": "1675-body-053",
    "question": "digestion-cause",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "concoction",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not taken up; the passage on atoms says only that food becomes chyle in the stomach.",
+   "statement": "A cooking power, servant of the nourishing one, cooks the food that has been drawn in and held and makes it fit for the living body. In sleep the inborn heat turns inward and makes the first cooking, into chyle, go better.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "724",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=742",
+     "page": "1006",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1024",
      "read_from": "image",
-     "section": "V.2"
+     "section": "VII.4 precepts VIII-XIV"
+    },
+    {
+     "page": "1072",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1090",
+     "read_from": "image",
+     "section": "VIII.3 on precept XVIII"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "alimentum attractum & retentum coquens & viventi idoneum reddens",
+    "translation": "cooking the food that has been drawn in and held, and making it fit for the living thing",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Not taken up; the passage on atoms says only that food becomes chyle in the stomach.\"). The page gives the servant powers for plants; sleep and chyle are said of animals."
   },
   {
    "id": "1675-body-054",
@@ -3990,6 +4068,252 @@
    ],
    "searched": "book",
    "note": "Added 2026-12-31: core questions, France. Searched: Rohault, Traité (Paris 1675), vols. 1 and 2 entire: preface and chapter tables, then the text, by machine text, for temperament, complexion, sanguin, bilieux, melancolique, louable."
+  },
+  {
+   "id": "1675-body-100",
+   "question": "blood-composition",
+   "text": "S",
+   "answer": "chyle-in-liver",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Blood is made of chyle, and chyle of food and drink. The chyle made in the stomach is cooked into blood in the liver. The blood is commonly counted as fourfold: blood in the narrow sense, and the choleric, the phlegmatic and the melancholic.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "893",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=911",
+     "read_from": "image",
+     "section": "VI.1 q. IV"
+    },
+    {
+     "page": "1084",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1102",
+     "read_from": "image",
+     "section": "VIII.4 precept VII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Sangvis è chylo. Chylus è cibo & potu",
+    "translation": "Blood is from chyle, chyle from food and drink",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-body-040",
+     "kind": "premise",
+     "detail": "the liver makes the blood",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-body-101",
+   "question": "contagion",
+   "text": "S",
+   "answer": "poison-effluvia",
+   "stance": "holds",
+   "part": "open",
+   "statement": "From one person with the plague it spreads by contact and a hidden taint from house to house and from town to town. Poisonous effluvia rise from caves, wells, pools and unburied bodies. They are smallest parts, and kill many, fast.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "plague passes from house to house"
+    }
+   ],
+   "cites": [
+    {
+     "page": "561",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=579",
+     "read_from": "image",
+     "section": "IV.2 q. VI"
+    },
+    {
+     "page": "562",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=580",
+     "read_from": "image",
+     "section": "IV.2 q. VI"
+    },
+    {
+     "page": "741",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=759",
+     "read_from": "image",
+     "section": "V.2, on atoms"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Et ex uno peste infecto per contagium & μίασμα quoddam occultum, pestis de domo in domum, de civitate in civitatem, de gente in gentem, diffunditur",
+    "translation": "And from one infected with plague, by contagion and a certain hidden taint, the plague spreads from house to house, from city to city, from people to people",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-air-074",
+     "kind": "premise",
+     "detail": "the air carries poisonous effluvia",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-body-102",
+   "question": "poison-action",
+   "text": "S",
+   "answer": "own-hidden-quality",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A poison kills the strongest men by a quality of its own. It works neither by heating nor by cooling, wetting or drying, but by a way of acting that belongs to it, The asp's bite leaves no mark, and its poison taints the bite past healing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484-1558",
+     "role": "followed",
+     "note": "poisons have properties foreign to the qualities of the elements"
+    }
+   ],
+   "cites": [
+    {
+     "page": "301",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=319",
+     "read_from": "image",
+     "section": "II.3 q. II"
+    },
+    {
+     "page": "302",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=320",
+     "read_from": "image",
+     "section": "II.3 q. II"
+    },
+    {
+     "page": "741",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=759",
+     "read_from": "image",
+     "section": "V.2, on atoms"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-magic-001",
+     "kind": "premise",
+     "detail": "hidden qualities are as real as manifest ones",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-animals-042",
+     "kind": "instance",
+     "detail": "venom acts by a hidden quality",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-body-103",
+   "question": "secretion",
+   "text": "S",
+   "answer": "natural-powers",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The nourishing power has four servants. One draws the food in by straight fibres, one holds it by slanting fibres, one cooks it and makes it fit, and one drives out by crosswise fibres what is useless and left over. He gives them for the living body in general and does not take up the glands or the juices one by one.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "1006",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1024",
+     "read_from": "image",
+     "section": "VII.4 precepts VIII-XIV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "inepta & supervacua per fibras transversas expellens",
+    "translation": "driving out by crosswise fibres what is unfit and superfluous",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-plants-016",
+     "kind": "instance",
+     "detail": "the drawing power raises the sap",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-body-104",
+   "question": "servant-faculties",
+   "text": "S",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The nourishing power is served by a drawing, a holding, a cooking and an expelling power, and the begetting power by a shaping one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "1006",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=1024",
+     "read_from": "image",
+     "section": "VII.4 precepts VIII-XIV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Altrici inserviunt Attractrix, Retentrix, Concoctrix, & Expultrix",
+    "translation": "The nourishing power is served by the drawing, the holding, the cooking and the expelling powers",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Taught in the chapter on plants, of the vegetative soul."
+  },
+  {
+   "id": "1675-body-105",
+   "question": "temperaments-number",
+   "text": "S",
+   "answer": "eight-and-one",
+   "stance": "holds",
+   "part": "open",
+   "statement": "One is even, by weight, and the rest uneven. The uneven are eight: four simple, hot, wet, cold and dry, and four compound, hot and wet, hot and dry, cold and wet, cold and dry. No more pairs are possible, since hot and cold, or wet and dry, cannot be joined.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "only so many pairings of the qualities are possible"
+    }
+   ],
+   "cites": [
+    {
+     "page": "915",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=933",
+     "read_from": "image",
+     "section": "VI.3 on precepts VI-VII"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1675-generation-068",
+     "kind": "premise",
+     "detail": "no temperament with everything in equal weight is found in nature",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
   }
  ]
 }

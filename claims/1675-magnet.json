@@ -1696,7 +1696,9 @@
    "text": "S",
    "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Not in the passages read."
+   "statement": "He says only that the needle points to the pole 'as if fixed in balance', and that it sometimes strays from the line (p. 296).",
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for magnes, acus, nautica, polus, inclinare, declinare, aequilibrium, pyxis. It had read: \"Not in the passages read.\""
   },
   {
    "id": "1675-magnet-043",
@@ -1773,17 +1775,34 @@
    "id": "1675-magnet-045",
    "question": "magnet-poles",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "draw-as-like",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Sperling says that magnet draws magnet as it draws iron, without speaking of poles.",
+   "statement": "Magnet draws magnet, as like goes to like. Poles that push each other away are not spoken of. Iron hung between two magnets of the same strength and size stays at rest in mid air, leaning to neither.",
+   "confidence": {
+    "level": "probable"
+   },
    "cites": [
     {
      "page": "950",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=968",
      "read_from": "image",
      "section": "VI.5 q. IV"
+    },
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=339",
+     "read_from": "image",
+     "section": "II.4 ad praec. VI"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Simile enim ad simile quantum post fertur",
+    "translation": "For like is carried to like as far as it can",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Sperling says that magnet draws magnet as it draws iron, without speaking of poles.\"). The page prints 'post' for 'potest'."
   },
   {
    "id": "1675-magnet-046",
@@ -1864,17 +1883,48 @@
    "id": "1675-magnet-049",
    "question": "magnet-attracts",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "iron-only",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Sperling speaks only of iron.",
+   "statement": "Iron, and another magnet: the magnet is steeped in the spirits of iron, and so, as magnet draws magnet, magnet draws iron, since like goes to like as far as it can. Rusty or impure iron, or iron smeared with garlic or onion juice, is not drawn. No other body is named.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "sufficient-reason",
+     "detail": "like tends to like"
+    }
+   ],
    "cites": [
     {
-     "page": "949",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=967",
+     "page": "950",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=968",
      "read_from": "image",
      "section": "VI.5 q. IV"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "ut magnes magnetem trahit, sic & magnes ferrum",
+    "translation": "as magnet draws magnet, so also magnet draws iron",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-magnet-002",
+     "kind": "premise",
+     "detail": "the magnet is full of the spirits of iron",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-magnet-016",
+     "kind": "premise",
+     "detail": "like is carried to like",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Sperling speaks only of iron.\")."
   },
   {
    "id": "1675-magnet-050",
@@ -2012,7 +2062,9 @@
      "read_from": "ocr",
      "section": "VI.7"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for succinum, electrum, gagates, palea, festuca, attrahere, trahere, fricare."
   },
   {
    "id": "1675-magnet-056",
@@ -2055,7 +2107,9 @@
    "text": "S",
    "stance": "not_taken_up",
    "part": "open",
-   "statement": "Not in the passages read."
+   "statement": "Not in the passages read.",
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for succinum, electrum, gagates, palea, magnes, attrahere."
   },
   {
    "id": "1675-magnet-059",
@@ -2097,6 +2151,16 @@
     "from_image": true
    },
    "note": "Added 2026-12-31: core questions, France."
+  },
+  {
+   "id": "1675-magnet-060",
+   "question": "electric-classes",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Amber is listed among the bitumens (p. 975) and its drawing of light bodies is not mentioned.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for succinum, electrum, gagates, palea, festuca, attrahere, trahere, fricare, vitrum."
   }
  ]
 }
