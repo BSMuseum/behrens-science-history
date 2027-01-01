@@ -2724,17 +2724,47 @@
    "id": "1675-generation-070",
    "question": "temperament-weight",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "no",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Goudin names temperament but does not ask whether one by weight exists.",
+   "statement": "Some physicians say that a temper could be so even that no quality at all prevails, brought to a mathematician's equality. The commoner opinion, with Thomas, denies it, and he agrees. That such a body would find no place in the world proves nothing, he says; the better reason is that there is no mixing unless one ruling quality acts on the others and brings them to a mean. So a temper is called even when none of them stands out much.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "mixing needs a quality that rules"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    }
+   ],
    "cites": [
     {
-     "page": "208",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=232",
+     "page": "233",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=257",
      "read_from": "image",
-     "section": "III q. II a. II"
+     "section": "III q. III a. II"
+    },
+    {
+     "page": "234",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=258",
+     "read_from": "image",
+     "section": "III q. III a. II"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "mixtio non fit, nisi una qualitas dominans agat in alias, eas ad medium reducendo & continendo; ergo necesse est unam cæteris prævalere",
+    "translation": "mixing does not come about unless one ruling quality acts on the others, bringing them to the mean and holding them there; so one must prevail over the rest",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"Goudin names temperament but does not ask whether one by weight exists.\"). The answer is in the article on perfect mixed bodies."
   },
   {
    "id": "1675-generation-071",
@@ -3458,14 +3488,28 @@
     "translation": "a son is begotten like his father, and gets, as far as can be, a like temperament",
     "from_image": true
    },
-   "note": "Added 2026-12-31: core questions, Catholic German lands. The mother's imagination, which the code names among the causes, is not one of his."
+   "note": "Added 2026-12-31: core questions, Catholic German lands. The mother's imagination, which the code names among the causes, is not one of his.",
+   "rests_on": [
+    {
+     "claim": "1675-plants-051",
+     "kind": "premise",
+     "detail": "seed is made from food and not from bits of every member",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-causes-032",
+     "kind": "premise",
+     "detail": "too much, too little or unfit matter turns nature from its aim",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-generation-090",
    "question": "animals-from-eggs",
    "text": "G",
-   "answer": "yes",
-   "stance": "rejects",
+   "answer": "no",
+   "stance": "holds",
    "part": "open",
    "statement": "No. Imperfect animals arise of themselves, by the fruitfulness of the elements helped by the heat of heaven. The rest come of seed, and by two ways: some bring a living animal into the light, and some lay an egg that is shaped into a chick when warmth is applied. All two-footed animals but man lay eggs, and four-footed ones commonly bear live young. Birds could not fly if they carried their young until they were fully formed.",
    "confidence": {
@@ -3503,7 +3547,15 @@
     "translation": "For of animals some are viviparous, that is, they bring forth a living animal into the light; and some are oviparous",
     "from_image": true
    },
-   "note": "Added 2026-12-31: core questions, Catholic German lands. He does not name the opinion that all animals come from eggs; the code is denied by his division."
+   "note": "Added 2026-12-31: core questions, Catholic German lands. He does not name the opinion that all animals come from eggs; his division denies it.",
+   "rests_on": [
+    {
+     "claim": "1675-animals-033",
+     "kind": "premise",
+     "detail": "imperfect animals arise without seed",
+     "basis": "page"
+    }
+   ]
   },
   {
    "id": "1675-generation-091",
@@ -3565,7 +3617,15 @@
     "translation": "that feeding moisture of plants cannot be pure water but must be something mixed, that is, a rather fat juice made of a mixing of elements thinned and tempered",
     "from_image": true
    },
-   "note": "Added 2026-12-31: core questions, Catholic German lands."
+   "note": "Added 2026-12-31: core questions, Catholic German lands.",
+   "rests_on": [
+    {
+     "claim": "1675-plants-002",
+     "kind": "premise",
+     "detail": "no pure element feeds a living thing",
+     "basis": "page"
+    }
+   ]
   }
  ]
 }
