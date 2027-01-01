@@ -20,15 +20,15 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books X-XII, pp. 546-682, in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.7-10, pp. 24-37, whole, from the images. Coimbra, Physics (Cologne 1600), the columns named above: every column cited here read from the image, the rest in the machine-read text. Piccolomini, Ad scientiam de natura (Venice 1600), part 1, on the common properties, fols. 176r-193v, whole in the machine-read text, with every folio cited here read from the image. Not read closely: Pereira on mathematical abstraction and the squaring of the circle (pp. 584-594), on the senses of eternity (pp. 659-663) and on the discrete time of angels (pp. 678-682); the Coimbra expositions of Aristotle's chapters, the question whether angels can make a void (cols. 86-90) except in outline, and VI c. 2 cols. 235-240; Piccolomini on the months, days and hours (fols. 189v-191v). The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. God's being everywhere and beyond the heaven is also read from the same Coimbra columns in the entry on God, angels and demons. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\").",
+  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books X-XII, pp. 546-682, in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.7-10, pp. 24-37, whole, from the images. Coimbra, Physics (Cologne 1600), the columns named above: every column cited here read from the image, the rest in the machine-read text. Piccolomini, Ad scientiam de natura (Venice 1600), part 1, on the common properties, fols. 176r-193v, whole in the machine-read text, with every folio cited here read from the image. Not read closely: Pereira on mathematical abstraction and the squaring of the circle (pp. 584-594), on the senses of eternity (pp. 659-663) and on the discrete time of angels (pp. 678-682); the Coimbra expositions of Aristotle's chapters, the question whether angels can make a void (cols. 86-90) except in outline, and VI c. 2 cols. 235-240; Piccolomini on the months, days and hours (fols. 189v-191v). The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. God's being everywhere and beyond the heaven is also read from the same Coimbra columns in the entry on God, angels and demons. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\"). Zabarella, De rebus naturalibus (Treviso 1604), and Piccolomini, Librorum ad scientiam de natura attinentium partes quinque (Venice 1600), were worked through by book for all topics on 2027-01-01. Whole on the images: Zabarella pp. 167-175, 351-440 and 475-555, Piccolomini Part 4 ff. 1-27 and 53-60 and Part 5 ff. 31v-34r, 55-59 and 109v-132. Elsewhere the likely pages. The machine-read text of both books was then searched by word for every core question still open. Not read: most of Piccolomini’s commentary on the Physics in Part 1, and his three books on the mind in Part 5 (ff. 59v-109r) beyond the leaf cited.",
   "built_with": "Claude only",
   "quote_check": {
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "by": "Claude (same session; not independent)",
    "result": "Every quotation was read from the page image; none rests on machine-read text alone."
   },
   "rests_on": {
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "by": "Claude"
   }
  },
@@ -48,6 +48,11 @@
   "Pi": {
    "text": "piccolomini-scientia-1600",
    "parts": "Part 1, the book on the common properties of physical bodies, chs. 1-26, fols. 176r-193v (MDZ canvas = 2 x folio + 35 for the recto, + 36 for the verso)"
+  },
+  "Z": {
+   "text": "zabarella-naturalibus-1604",
+   "role": "supplementary",
+   "parts": "Single passages in De accretione et nutritione, pp. 407 and 415-417, found while reading the book through for all topics. Piccolomini is the Italian text for this topic. Cited from the reading by book of 2027-01-01: pp. 407, 415-417"
   }
  },
  "placement": [
@@ -4513,6 +4518,57 @@
     }
    ],
    "note": "P. 646 is misprinted 662."
+  },
+  {
+   "id": "1600-place-void-time-136",
+   "question": "penetration",
+   "text": "Z",
+   "stance": "holds",
+   "part": "common",
+   "answer": "never",
+   "statement": "Two bodies cannot be in one place. All philosophers have judged it impossible. Wine and water, food and flesh seem to do it, but they go into each other’s pores and lie side by side.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "pores and tiny parts account for every case"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "407",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n446/mode/1up",
+     "read_from": "image",
+     "section": "De accretione et nutritione ch. 14"
+    },
+    {
+     "page": "415",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n454/mode/1up",
+     "read_from": "image",
+     "section": "De accretione et nutritione ch. 19-21"
+    },
+    {
+     "page": "416",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n455/mode/1up",
+     "read_from": "image",
+     "section": "De accretione et nutritione ch. 19-21"
+    },
+    {
+     "page": "417",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n456/mode/1up",
+     "read_from": "image",
+     "section": "De accretione et nutritione ch. 19-21"
+    }
+   ]
   }
  ]
 }

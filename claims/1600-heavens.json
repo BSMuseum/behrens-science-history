@@ -20,15 +20,15 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts and one more. Bodin, Theatrum (Lyon 1596), Book V, pp. 549-594 whole in machine text, and Book I, pp. 44-50; every page cited here read from the image. Magirus, Physica (Frankfurt 1600) II.2-5, pp. 43-66: whole, from the images except p. 66 (machine text). Coimbra, De coelo (Cologne 1600): the columns cited, read from the image. Zabarella, De natura coeli (in De rebus naturalibus, Treviso 1604), pp. 137-147: whole, from the images. Pereira, De communibus principiis (Lyon 1588), supplementary: pp. 296-303 and 413-422; pp. 298-299 and 421-422 in machine text only. Read in machine text only: Bodin pp. 560, 563-565, 567-570, 574-576, 580, 588-608. Not read for this entry: the parts of the Coimbra questions between the columns cited, on which the claims follow the c. 1625 reading of the same columns. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. Bodin's planets, his case against Copernicus, and Magirus II.6 belong to the topic on the sun, moon and planets. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\").",
+  "coverage": "Four regional texts and one more. Bodin, Theatrum (Lyon 1596), Book V, pp. 549-594 whole in machine text, and Book I, pp. 44-50; every page cited here read from the image. Magirus, Physica (Frankfurt 1600) II.2-5, pp. 43-66: whole, from the images except p. 66 (machine text). Coimbra, De coelo (Cologne 1600): the columns cited, read from the image. Zabarella, De natura coeli (in De rebus naturalibus, Treviso 1604), pp. 137-147: whole, from the images. Pereira, De communibus principiis (Lyon 1588), supplementary: pp. 296-303 and 413-422; pp. 298-299 and 421-422 in machine text only. Read in machine text only: Bodin pp. 560, 563-565, 567-570, 574-576, 580, 588-608. Not read for this entry: the parts of the Coimbra questions between the columns cited, on which the claims follow the c. 1625 reading of the same columns. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. Bodin's planets, his case against Copernicus, and Magirus II.6 belong to the topic on the sun, moon and planets. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\"). Zabarella, De rebus naturalibus (Treviso 1604), and Piccolomini, Librorum ad scientiam de natura attinentium partes quinque (Venice 1600), were worked through by book for all topics on 2027-01-01. Whole on the images: Zabarella pp. 167-175, 351-440 and 475-555, Piccolomini Part 4 ff. 1-27 and 53-60 and Part 5 ff. 31v-34r, 55-59 and 109v-132. Elsewhere the likely pages. The machine-read text of both books was then searched by word for every core question still open. Not read: most of Piccolomini’s commentary on the Physics in Part 1, and his three books on the mind in Part 5 (ff. 59v-109r) beyond the leaf cited.",
   "built_with": "Claude only",
   "quote_check": {
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "by": "Claude (same session; not independent)",
    "result": "Every quotation was read from the page image; none rests on machine-read text alone."
   },
   "rests_on": {
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "by": "Claude"
   }
  },
@@ -52,7 +52,11 @@
   },
   "Z": {
    "text": "zabarella-naturalibus-1604",
-   "parts": "De natura coeli, ch. I-XI, pp. 137-147, whole (archive.org leaf n = page + 40)"
+   "parts": "De natura coeli, ch. I-XI, pp. 137-147, whole (archive.org leaf n = page + 40). Cited from the reading by book of 2027-01-01: pp. 186, 291"
+  },
+  "Pi": {
+   "text": "piccolomini-scientia-1600",
+   "parts": "Part 2, De coelo ch. 13, 25-28, 37 and 43, ff. 51v-52r, 61v-64r, 70v-71r and 75v-76v; Part 3, De effectione et perpessione ch. 4, f. 47v; Part 4, Meteors. Cited from the reading by book of 2027-01-01: Part 2 ff. 23r, 28v, 51v, 52r, 61v, 63r, 68r, 68v, 70v, 71r, 75v, 76r, 76v; Part 3 ff. 47v; Part 4 ff. 3v, 6v, 54r, 54v"
   }
  },
  "placement": [
@@ -165,6 +169,24 @@
      "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n177/mode/1up",
      "read_from": "image",
      "section": "De natura coeli ch. I-II"
+    }
+   ]
+  },
+  {
+   "text": "Pi",
+   "where": "The book on the heaven is the second of the second part, between the book on the world and the one on the movers of the heavens.",
+   "cites": [
+    {
+     "page": "51v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=126",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 13"
+    },
+    {
+     "page": "70v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=164",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 37"
     }
    ]
   }
@@ -4175,9 +4197,21 @@
    "id": "1600-heavens-112",
    "question": "new-observations",
    "text": "Z",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "why",
-   "statement": "Goes by the principles of Aristotle and does not speak of observations."
+   "statement": "Aristotle put the sun second, just above the moon, and the astronomers have since found by observation that it is fourth. Aristotle’s argument that the sun heats us by its nearness falls with that. Zabarella says openly that he has found no way to save it.",
+   "cites": [
+    {
+     "page": "291",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n331/mode/1up",
+     "read_from": "image",
+     "section": "De calore coelesti ch. 7"
+    }
+   ],
+   "answer": "observations",
+   "confidence": {
+    "level": "asserted"
+   }
   },
   {
    "id": "1600-heavens-113",
@@ -5458,6 +5492,612 @@
    ],
    "searched": "book",
    "note": "The Coimbra commentaries of Cologne and Mainz 1600, all four books: the Physica in two parts, De coelo with the Meteorologica and the Parva naturalia, De generatione and De anima. The parts named in the coverage of this topic were read on the images, and the machine-read text of every page of all four books was searched for parallaxis and diversitas aspectus."
+  },
+  {
+   "id": "1600-heavens-153",
+   "question": "new-stars",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "kindled-breath",
+   "statement": "Burning smoke that lasts, without hair or beard, looks like a star and is none. So new stars sometimes appear in a clear sky and in time go out of sight. He names no year.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149824?page=28",
+     "read_from": "image",
+     "section": "Part 4, Meteors ch. 8"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-154",
+   "question": "heavens-animate",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "yes",
+   "statement": "The heaven lives an eminent life, and its light and motion have a vital power. Otherwise it could not give life to things without life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "living things come from rot, where nothing else alive is near"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "54r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149824?page=123",
+     "read_from": "image",
+     "section": "Part 4, De ortis ex putri ch. 3"
+    },
+    {
+     "page": "54v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149824?page=124",
+     "read_from": "image",
+     "section": "Part 4, De ortis ex putri ch. 3"
+    },
+    {
+     "page": "3v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149824?page=22",
+     "read_from": "image",
+     "section": "Part 4, Meteors ch. 4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-animals-166",
+     "kind": "premise",
+     "detail": "only a living thing can give life",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-155",
+   "question": "fixed-stars",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "lights-in-a-sphere",
+   "statement": "The stars that are not planets all keep the same distance from one another and turn alike, and so they are set in one sphere, the eighth. They are the denser parts of it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "they keep their distances from one another"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "61v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=146",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 25"
+    },
+    {
+     "page": "63r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=149",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 27"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-system-144",
+     "kind": "premise",
+     "detail": "the eighth sphere holds them",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-156",
+   "question": "stars-matter",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "denser-heaven",
+   "statement": "A star is a denser part of its own orb and of the same kind of body. He found it hard that so bright a thing should come from thickening alone. So he adds that in each orb there is a variety without mixture, such as the parts of the earth have through mixture.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "51v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=126",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 13"
+    },
+    {
+     "page": "52r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=127",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 13"
+    },
+    {
+     "page": "63r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=149",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 27"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-system-143",
+     "kind": "premise",
+     "detail": "a star is a part of its orb",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-157",
+   "question": "heavens-medium",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "solid-spheres",
+   "statement": "The orbs touch one another, and nothing lies between. They are perfectly round and smooth, and have none of the dryness of earthly things. So one turns round another with the greatest ease and without hurt.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "their substance is free of earthly roughness"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149823?page=122",
+     "read_from": "image",
+     "section": "Part 3, De effectione et perpessione ch. 4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-place-void-time-019",
+     "kind": "premise",
+     "detail": "nothing empty lies between",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-158",
+   "question": "heavens-harmony",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "There is no sound where there is neither striking nor air, nor forced motion, and the heaven has none of these. If there were one we should hear it. What Pythagoras and the Platonists said of it is a figure. There is a harmony in the heavens of ratios, which the mind takes in and not the ear.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "sound needs a blow and air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "followed"
+    },
+    {
+     "name": "Simplicius",
+     "dates": "c. 490–c. 560",
+     "role": "opposed"
+    },
+    {
+     "name": "Pythagoras",
+     "dates": "c. 570–c. 495 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "70v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=164",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 37"
+    },
+    {
+     "page": "71r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=165",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 37"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-159",
+   "question": "heavens-motion-cease",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "at-judgment",
+   "statement": "By human reason the matter is so doubtful that nothing can be held for sure. With the theologians he holds firmly that the heaven will rest at a set time, and will not perish but be kept in a better state. Then the elements, cleansed by fire, will no longer change into one another, and man will remain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the theologians teach it"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Simplicius",
+     "dates": "c. 490–c. 560",
+     "role": "followed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "opposed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "75v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=174",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 43"
+    },
+    {
+     "page": "76r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=175",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 43"
+    },
+    {
+     "page": "76v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=176",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 43"
+    },
+    {
+     "page": "23r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=69",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 25"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-system-130",
+     "kind": "premise",
+     "detail": "reason leaves it doubtful and the theologians settle it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-160",
+   "question": "if-heaven-stopped",
+   "text": "Pi",
+   "stance": "leans",
+   "part": "open",
+   "answer": "stay-unchanged",
+   "statement": "He thinks that mortal things could remain if the heaven stood still, but that they would not change into one another, since the common cause of change would be gone. Averroes and Simplicius judge so. But human reason cannot see clearly how things below hang on those above, and nothing certain can be said.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the heaven stopped"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "followed"
+    },
+    {
+     "name": "Simplicius",
+     "dates": "c. 490–c. 560",
+     "role": "followed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "opposed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "75v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=174",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 43"
+    },
+    {
+     "page": "76r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=175",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 43"
+    },
+    {
+     "page": "76v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=176",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 43"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-astrology-135",
+     "kind": "premise",
+     "detail": "the heaven is the common cause of change",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-161",
+   "question": "orbs-real",
+   "text": "Z",
+   "stance": "undecided",
+   "part": "open",
+   "statement": "The astronomers put in eccentric circles and epicycles. If there are such, the motion of the stars on them is not simple but mixed, for they come nearer to the middle and go farther from it. He leaves it open whether there are.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "186",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n226/mode/1up",
+     "read_from": "image",
+     "section": "De motu gravium et levium II ch. 6"
+    }
+   ],
+   "between": [
+    "devices",
+    "real"
+   ]
+  },
+  {
+   "id": "1600-heavens-162",
+   "question": "stellar-parallax",
+   "text": "Pi",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised.",
+   "searched": "book",
+   "note": "Zabarella, De rebus naturalibus (Treviso 1604), and Piccolomini, Librorum ad scientiam de natura attinentium partes quinque (Venice 1600), all five parts. Zabarella pp. 167-175, 351-440 and 475-555 and Piccolomini Part 4 ff. 1-27 and 53-60 and Part 5 ff. 31-34, 55-59 and 109-132 read whole on the images, and the likely pages elsewhere. The machine-read text of the whole of both books, with their printed indexes, searched for parallaxis, aspectus, stella fixa, distantia."
+  },
+  {
+   "id": "1600-heavens-163",
+   "question": "heavens-motion-natural",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "natural",
+   "statement": "The heaven leans to turning, and so its motion is by nature. But the leaning does not come to act without a mover, a mind. So it may be called natural, or of the soul, or divine, as one looks at it. It is the same mind that gives the motion its evenness and lastingness.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "followed"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Julian of Tralles",
+     "role": "opposed"
+    },
+    {
+     "name": "Herminus",
+     "role": "opposed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "reported"
+    },
+    {
+     "name": "Simplicius",
+     "dates": "c. 490–c. 560",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "68r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=159",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 34"
+    },
+    {
+     "page": "68v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=160",
+     "read_from": "image",
+     "section": "Part 2, De coelo ch. 34"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-system-108",
+     "kind": "premise",
+     "detail": "the leaning needs a mind to bring it to act",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-164",
+   "question": "heavens-figure",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "sphere",
+   "statement": "The world is rounded into an exact circle, and no unevenness has a place in it. Plato gives it twelve faces as well, but only as a likeness, for the twelve spheres or the twelve signs.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "28v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=80",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 32"
+    }
+   ]
+  },
+  {
+   "id": "1600-heavens-165",
+   "question": "heavens-weight",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "heavens-weight"
+   ]
+  },
+  {
+   "id": "1600-heavens-166",
+   "question": "daily-motion",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "daily-motion"
+   ]
+  },
+  {
+   "id": "1600-heavens-167",
+   "question": "fixed-star-motions",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "fixed-star-motions"
+   ]
+  },
+  {
+   "id": "1600-heavens-168",
+   "question": "stars-carried",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "stars-carried"
+   ]
+  },
+  {
+   "id": "1600-heavens-169",
+   "question": "stars-number",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "stars-number"
+   ]
   }
  ]
 }
