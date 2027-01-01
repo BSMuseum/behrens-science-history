@@ -35,7 +35,7 @@
  "texts": {
   "Bo": {
    "text": "bodin-theatrum-1596",
-   "parts": "Book II, pp. 182-203, the master's answers on water, islands, springs, the tides, the salt of the sea and hot springs (MDZ canvas = page + 22), and Book V, pp. 610-611, on the moon and the tides (canvas = page + 96)"
+   "parts": "Book II, pp. 182-203, the master's answers on water, islands, springs, the tides, the salt of the sea and hot springs (MDZ canvas = page + 22), and Book V, pp. 610-611, on the moon and the tides (canvas = page + 96); pp. 142 and 147-148 for single questions"
   },
   "M": {
    "text": "magirus-physica-1600",
@@ -5800,6 +5800,371 @@
      "work": "conimbricenses-coelo-1600"
     }
    ]
+  },
+  {
+   "id": "1600-water-188",
+   "question": "water-composition",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "simple",
+   "statement": "Most people think that the elements we have are themselves made of elements, and that no pure one exists in nature. If that were true they would not be elements. Fire would have to be mixed with water and water with fire. Water is an element, and an element is the first thing in nature put together from matter and form.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=164",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Est primum ex materia & forma concretum naturæ rudimentum",
+    "translation": "It is the first rudiment of nature made up of matter and form",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-elements-074",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-water-189",
+   "question": "water-purity",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "People are led astray because they see water clouded with mud. Once it rests a little the earth settles out, and dry earth gives its water off as vapour. Spring and well water is the purest. Rivers mix with cloudy earth by the wind or by their own flow. The open sea is the clearer the further it is from the shallows, because it throws its dirt on the shore.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "muddy water clears when it stands"
+    }
+   ],
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=164",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=206",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "197",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=219",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-water-188",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "He means that water is pure where nothing has been stirred into it, not that all water is found so."
+  },
+  {
+   "id": "1600-water-190",
+   "question": "suction-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "prevent-void",
+   "statement": "In siphons and pipes water is snatched upward against its nature, because nature can bear nothing empty of body. The safety of the whole lies in everything being quite full of bodies. So that motion is against the water’s own nature and yet agrees with nature, as in a good commonwealth the public good goes before the private. Water of itself never rises higher than its source, and if it does, it is to avoid a void or two bodies in one place. He does not ask where it stops.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "siphons and pipes"
+    },
+    {
+     "kind": "analogy",
+     "detail": "the public good and the private"
+    }
+   ],
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=169",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "148",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=170",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=215",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Quoniam fuga vacui aquarum molem sursum rapit, vt ex elicibus ac tubulis intelligitur",
+    "translation": "Because the flight from the void snatches the mass of water upward, as is understood from siphons and pipes",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-water-191",
+   "question": "buoyancy",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "displaced-weight",
+   "statement": "A loaded ship sinks just so far as the weight of the waters that give way to the ship’s bulk. He thinks that the lands sink into the waters that hold them up by the same rule. A raw egg sinks in fresh water and hangs between the two when it comes to salt. Ash is lighter than water by a thirty-sixth part and floats until it is soaked. But a broad dish of cast bronze floats, though bronze is heavier than water. He weighed them in one vessel: ash 72, fresh water 74, salt water 90, dry earth 92, sea salt 106.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "weighing water, earth, ash and salt in one bronze vessel"
+    },
+    {
+     "kind": "observation",
+     "detail": "a loaded ship, an egg, a bronze dish"
+    }
+   ],
+   "cites": [
+    {
+     "page": "184",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=206",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "185",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=207",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=208",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "nauis onusta tantùm immergitur, quantùm pondus est aquarum quæ in ambitu nauis dimensioni cedunt",
+    "translation": "a loaded ship sinks as much as is the weight of the waters that yield round about to the bulk of the ship",
+    "from_image": true
+   },
+   "note": "Said of things that float. He does not say that a sunken body loses weight."
+  },
+  {
+   "id": "1600-water-192",
+   "question": "fluid-pressure",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "In any liquid the upper part presses and drives the lower. The heavy weight of the land that lies on the seas forces water up through caves and all the veins of the earth, and makes it leap out even above the ridges of the highest mountains. It does not rise higher than the place it comes from.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "springs on mountains"
+    }
+   ],
+   "cites": [
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=214",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=215",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-system-061",
+     "kind": "premise",
+     "detail": "the land floats on the waters and weighs on them",
+     "basis": "page"
+    }
+   ],
+   "note": "He does not speak of pressing sideways."
+  },
+  {
+   "id": "1600-water-193",
+   "question": "water-compressible",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "Water can become a little denser or rarer, but only within measure. Press it in a syringe even slightly and it must spurt out or burst the pipe. Frozen it is closer and firmer, but hardly by a hundredth part.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "water pressed in a syringe"
+    }
+   ],
+   "cites": [
+    {
+     "page": "259",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=279",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "si aquam per syringa presseris aliquantulum, aquam exilire, aut fistulam rumpi necesse est",
+    "translation": "if you press water a little in a syringe, the water must spurt out or the pipe burst",
+    "from_image": true
+   },
+   "note": "Said to show that earth and water cannot be packed so tightly as to weigh as much as gold (1600-minerals-027)."
+  },
+  {
+   "id": "1600-water-194",
+   "question": "ice-volume",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "less",
+   "statement": "Water draws into itself as it freezes and takes up less room than when it is liquid, hardly more than a hundredth part less. So do all bodies that set. Candale told him the same of the metals, which are a little smaller when they are solid than when they are melted.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "François de Foix de Candale",
+     "dates": "1512–1594",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "159",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=181",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "229",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=249",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "259",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=279",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "261",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=281",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "omnia corporea, quæ concreuerūt, minùs occupant loci quàm liquata",
+    "translation": "all bodily things that have set take up less room than when they are melted",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-water-195",
+   "question": "ice-floats",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "lightest-freezes",
+   "statement": "Only the surface of the water freezes, or the part next to it, and that is the lightest part of the water. That is why ice thrown into water floats. Ice from the bottom of a river, if there could be any, would be heavier than the water above and would sink.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "229",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=249",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "verùm quoniam sola superficies, aut superficiei proxima pars gelu concrescit, quæ pars est aquæ leuissima, propterea glacies in aquam proiecta fluitare consueuit",
+    "translation": "but since only the surface, or the part nearest the surface, freezes, which is the lightest part of the water, for that reason ice thrown into water usually floats",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-water-194",
+     "kind": "premise",
+     "detail": "ice is closer than water, so it ought to sink",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-water-196",
+   "question": "efflux-speed",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Neither gives a rule. Bodin says only that narrow mouths throw water or blood up with more force, as the makers of fountains know.",
+   "cites": [
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=521",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for fistul*, tubul*, syring*, foram*, clepsydr*, siphon*, dolium, salient* and effl*."
+  },
+  {
+   "id": "1600-water-197",
+   "question": "fluidity",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Bodin says that water cannot last without its moisture, as fire cannot without heat. Neither asks what makes a body fluid.",
+   "cites": [
+    {
+     "page": "183",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=205",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for fluid*, fluor*, liquid*, liquor*, lique*, difflu* and humid* with termin*."
   }
  ]
 }

@@ -1,0 +1,695 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1600-inner-senses",
+  "snapshot": "1600",
+  "topic": "inner-senses",
+  "title": "The Inner Senses, Memory, Sleep and Dreams",
+  "site": {
+   "page": "c-1600",
+   "view": "#inner-senses"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2027-01-01",
+   "by": "Claude",
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading by book\"); no page written yet"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): IV, pp. 466-467, read in full on the images, with pp. 341-342 (sleep), 373 and 389 (the mother’s longing), 508-509 (the seat of memory) and 529, 542-544 (dreams sent from outside). What beasts remember and what winter sleep is are in 1600-animals. Magirus, the Coimbra commentaries and Zabarella have still to be read. Every `part` is provisional until the page is written.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2027-01-01",
+   "by": "Claude (same session; not independent)",
+   "result": "Every quotation was read from the page image; none rests on machine-read text alone."
+  },
+  "rests_on": {
+   "date": "2027-01-01",
+   "by": "Claude"
+  }
+ },
+ "texts": {
+  "Bo": {
+   "text": "bodin-theatrum-1596",
+   "parts": "Book IV, pp. 466-467, the master’s answers on the common sense, the fancy and memory, with single pages of Book III on sleep (MDZ canvas = page + 18 for pp. 272-371, + 98 from p. 372; pp. 372-451 were photographed twice, and the second set is cited)"
+  }
+ },
+ "placement": [
+  {
+   "text": "Bo",
+   "where": "In the fourth book, straight after the outer senses. The common sense, the fancy, memory and appetite take three pages, and lead on to the will and the intellect. Sleep has no section; it comes up with the dormouse in the third book.",
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1600-inner-senses-001",
+   "question": "long-sleepers",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Epimenides and others are said to have slept for sixty years, or three hundred. It is plain that they were alive, since they neither rotted nor showed any sign of age when they woke. Most people think it a fable, but it is no more one than the dormouse. The old philosophers doubted only the cause. He finds no likely reason for it in nature. Later he says that no one can live so long without food and drink, so that they must have been carried off in ecstasy.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the dormouse sleeps for three months and lives"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Epimenides",
+     "dates": "7th or 6th century BC",
+     "role": "reported"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported",
+     "note": "He did not doubt the histories, only their cause."
+    },
+    {
+     "name": "Chrysippus",
+     "dates": "c. 279–c. 206 BC",
+     "role": "reported",
+     "note": "Named with Aristotle."
+    }
+   ],
+   "cites": [
+    {
+     "page": "341",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=359",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "342",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=360",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "502",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=600",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "sed vt sexaginta quisquam annos dormiat nulla mihi ratio probabilis occurrit",
+    "translation": "but that anyone should sleep for sixty years, no likely reason occurs to me",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-animals-046",
+     "kind": "premise",
+     "detail": "what the dormouse does a man may do",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-rational-soul-037",
+     "kind": "premise",
+     "detail": "the soul can leave a living body",
+     "basis": "page"
+    }
+   ],
+   "note": "P. 502 gives Epimenides seventy-five years of sleep and a life of 177, and adds the seven sleepers of Diocletian’s time. Aristotle denied that sleepers grow old; Bodin says that they must, if they are fed and grow."
+  },
+  {
+   "id": "1600-inner-senses-002",
+   "question": "sleep-length",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "six-hours",
+   "statement": "The dormouse sleeps through a quarter of the year, so that men may see that a quarter of the day is set for their own sleep. That is six hours. Babies and children sleep longer and old people less. Heavy sleep in the old and short sleep in the young are signs of death.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "three months of the year are as six hours of the day"
+    }
+   ],
+   "cites": [
+    {
+     "page": "341",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=359",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-003",
+   "question": "sleep-ages",
+   "text": "Bo",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Sleep is very good for babies and children and deadly to the old, and the more wakeful an old man is, the longer he seems likely to live. He gives no cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "341",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=359",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "342",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=360",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "The one code of the question is a cause, which he does not give."
+  },
+  {
+   "id": "1600-inner-senses-004",
+   "question": "common-sense-work",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "compares",
+   "statement": "Most people call the common sense the fancy. It is truer to say that it is the soul’s sensing power that tells apart the differences of things sensed: white from bitter, stinking from sweet, a harmony from what is cold. No single sense can do that, except one common to all.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported",
+     "note": "He has it a little otherwise."
+    }
+   ],
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "vim esse sensibilem animæ, quæ sensibilium differentias segregat",
+    "translation": "it is the sensing power of the soul, which separates the differences of things sensed",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-inner-senses-005",
+   "question": "inner-senses",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "not-senses",
+   "statement": "Avicenna’s five inner senses, over and above the common sense, are an invention and make a hard question darker. If there were other senses in the inmost parts of the soul, they would need another kind of objects, and organs apart from the outer ones. That is absurd. What answers to the outer organs are the inner powers of the soul: the common sense, the fancy, memory, appetite, intellect and will.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "inner senses would need objects and organs of their own"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Avicenna",
+     "dates": "c. 980–1037",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "profectò commenta sunt hominis, disputationem per se obscuram ac difficilem magis ac magis conturbantis",
+    "translation": "surely they are the inventions of a man who muddles more and more a debate dark and difficult in itself",
+    "from_image": true
+   },
+   "note": "He still counts the common sense as the sixth sense (p. 448)."
+  },
+  {
+   "id": "1600-inner-senses-006",
+   "question": "fancy-a-motion",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "The fancy is the imagining power of the soul, which gathers up the images that the senses have perceived. Aristotle defines it as a motion that comes from the sense in act. But he allows four kinds of motion and no more, and it is none of them. Nothing is so contrary to imagining as motion, and nothing is more needed for it than rest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "it is none of Aristotle’s own four kinds of motion"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "nihil tam contrarium sit imaginationi quàm motus, nihil magis necessarium quàm quies",
+    "translation": "nothing is so contrary to imagining as motion, and nothing more necessary than rest",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-soul-016",
+     "kind": "premise",
+     "detail": "it is a power of the soul",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-007",
+   "question": "dream-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "images-moved",
+   "statement": "The senses work in a waking animal and with the thing present. The fancy works when sense is lost and the thing is taken away. It keeps the sleeper busy by offering him images of the forms he has taken in through the senses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "phantasia verò sensu amisso ac semoto sensibili, dormientem exercet, oblatis phantasmatibus",
+    "translation": "but the fancy, when sense is lost and the thing sensed is removed, keeps the sleeper busy by offering him images",
+    "from_image": true
+   },
+   "note": "He does not use the word dream here and names nothing that moves the images."
+  },
+  {
+   "id": "1600-inner-senses-008",
+   "question": "dream-seat",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "phantasy-alone",
+   "statement": "The images that busy a sleeper are offered by the fancy, and that is the fancy’s own work.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-007",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-009",
+   "question": "memory-what",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "kept-forms",
+   "statement": "Memory is a lasting hold on forms or images that the senses have stamped on the fancy as if with seals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "Est habitus formarum, siue imaginum, in phantasia ab ipsis sensibus quasi sigillis expressarum",
+    "translation": "It is a habit of forms, or images, stamped in the fancy by the senses themselves as if by seals",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-inner-senses-010",
+   "question": "memory-knows",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "only-keeps",
+   "statement": "Memory is a hold on the images in the fancy. He counts it among the soul’s inner powers and gives it nothing to know of its own.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-009",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-011",
+   "question": "memory-strong",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "strong-pleasure-or-pain",
+   "statement": "Memory is the stronger the stronger the thing sensed was, and pleasure or pain always goes with it. So those who want a memory of what to seek or shun to sit deep in the mind are used to striking in some pleasure or pain with it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-012",
+   "question": "inner-senses-distinct",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The common sense tells apart what the senses bring, the fancy gathers and offers images, and memory is a hold on those images. He lists them as separate powers of one soul.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-soul-016",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-013",
+   "question": "dream-sources",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "natural-divine-demonic",
+   "statement": "The fancy offers the sleeper its own images. But in sleep, too, the active intellect is joined to the receiving one. Then it teaches, warns, frightens, chastens and enlightens, and sometimes tells of things to come. Toward dawn it sends truer prophecies. Prophecy from the good angel is true, and from the evil one it is lying.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Moses Maimonides",
+     "dates": "c. 1138–1204",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "466",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=564",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "529",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=627",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "542",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=640",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "543",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=641",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "544",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=642",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-rational-soul-048",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "Put together from separate places. He never lists the kinds of dreams."
+  },
+  {
+   "id": "1600-inner-senses-014",
+   "question": "memory-seat",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "not-in-brain",
+   "statement": "The pupil says that the tools of memory and of images are in the brain. That is Aristotle’s opinion, the master says. If it rested on a likely reason, animals without heart or brain would have no memory. But countless swarms of insects have no particle of either, and are very strong in memory, better than most men. Bees and ants come home from the furthest places and after the longest times.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "insects without a brain find their way home"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "508",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=606",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "509",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=607",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "oporteret eas animantes, quæ corde vel cerebro vacant, memoria vacare",
+    "translation": "animals that lack a heart or a brain would have to lack memory",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-soul-029",
+     "kind": "premise",
+     "detail": "the soul is spread through the whole body",
+     "basis": "page"
+    }
+   ],
+   "note": "He has the nerves of the senses run to the brain (p. 508)."
+  },
+  {
+   "id": "1600-inner-senses-015",
+   "question": "common-sense-seat",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no-seat",
+   "statement": "If there were other senses in the inmost parts of the soul, they would need organs apart from the outer ones, and that is absurd. The common sense, the fancy and memory are powers of the soul, and the soul is spread through the whole body as a form through its matter. Insects, which have no brain, have memory.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "467",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=565",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "508",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=606",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "509",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=607",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-005",
+     "kind": "premise",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-inner-senses-014",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "He also calls the brain the fountain of all the senses (p. 462)."
+  },
+  {
+   "id": "1600-inner-senses-016",
+   "question": "imagination-body",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "marks-offspring",
+   "statement": "The young take after what the females have before their eyes, and above all what they have loved most warmly. So come the many colours of beasts, and of pigeons and hens, which drink in the colours set before them at home in the heat of their lust. Hares and partridges in the snowy Alps are white. The strength of the seed is a likely reason too, but the mother’s longing is the stronger.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Vtraque ratio probabilis est, efficacior tamen à fœminarum concipientium appetitu similitudines deriuari",
+    "translation": "Both reasons are likely, but it is the more telling that likenesses come from the longing of the females as they conceive"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "tame birds are of many colours, and wild ones of one"
+    }
+   ],
+   "cites": [
+    {
+     "page": "373",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=471",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "389",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=487",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-animals-065",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-017",
+   "question": "sleep-cause",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Bodin counts sleep and waking among the works of the soul that do not hang on the will, and calls sleep good for children and deadly for the old. Neither says what brings it on.",
+   "cites": [
+    {
+     "page": "342",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=360",
+     "read_from": "image",
+     "section": "III, IV"
+    },
+    {
+     "page": "445",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=543",
+     "read_from": "image",
+     "section": "III, IV"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for somn*, sopor*, dormi* and vigil*."
+  }
+ ]
+}

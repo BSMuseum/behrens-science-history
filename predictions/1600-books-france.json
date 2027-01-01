@@ -1,0 +1,838 @@
+{
+ "entry": "1600-books-france",
+ "against": "1600",
+ "made": {
+  "date": "2026-12-31",
+  "by": "Claude"
+ },
+ "read_before": [
+  "CONTRIBUTING.md",
+  "docs/charter.md (parts)",
+  "claims/README.md (parts)",
+  "data/questions.json",
+  "data/snapshots.json",
+  "data/texts.json",
+  "Bodin's claims in claims/1600-air, -astrology, -generation, -god-providence and -water",
+  "the question lists (not the codings) of the ten topics in the c. 1575, 1625 and 1650 claims files"
+ ],
+ "expected": [
+  {
+   "text": "Bodin names Aristotle as opposed in at least half of the ten topics",
+   "p": 0.9
+  },
+  {
+   "text": "Bodin makes comets the souls or spirits of great men",
+   "p": 0.6
+  },
+  {
+   "text": "Bodin gives some middle kind between each two ranks of things (zoophytes, coral, bats)",
+   "p": 0.85
+  },
+  {
+   "text": "Bodin says little or nothing on what sleep is",
+   "p": 0.6
+  },
+  {
+   "text": "Most silences in Bodin fall among questions first raised after 1650",
+   "p": 0.9
+  }
+ ],
+ "predictions": [
+  {
+   "question": "meteor-matter",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "earth-exhalations",
+   "p": 0.8,
+   "why": "common ground of the period"
+  },
+  {
+   "question": "vapour-rise",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "heat-and-motion",
+   "p": 0.7,
+   "why": "sun draws vapour up"
+  },
+  {
+   "question": "fiery-meteors",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "inflammable-exhalations",
+   "p": 0.5,
+   "why": "but he already gives wandering lights to demons"
+  },
+  {
+   "question": "comets-matter",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "exhalations",
+   "p": 0.75,
+   "why": "he mocks Aristotle's exhalation; remembered for making comets souls of great men"
+  },
+  {
+   "question": "comets-place",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "above-moon",
+   "p": 0.5,
+   "why": "writes after 1577"
+  },
+  {
+   "question": "comets-portend",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "calamities follow comets"
+  },
+  {
+   "question": "comet-tail",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "little optics"
+  },
+  {
+   "question": "galaxy-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "many-stars",
+   "p": 0.5,
+   "why": "against Aristotle's meteor"
+  },
+  {
+   "question": "snow-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "frozen-vapour",
+   "p": 0.75,
+   "why": "air freezes vapours"
+  },
+  {
+   "question": "hail-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "frozen-drops",
+   "p": 0.75,
+   "why": "same"
+  },
+  {
+   "question": "winds-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "dry-exhalation",
+   "p": 0.7,
+   "why": "against Aristotle"
+  },
+  {
+   "question": "winds-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "sun-heat",
+   "p": 0.5,
+   "why": "natural part; violent winds from demons"
+  },
+  {
+   "question": "lightning",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "burning-exhalation",
+   "p": 0.5,
+   "why": "with demons"
+  },
+  {
+   "question": "thunder-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "quenched-fire",
+   "p": 0.5,
+   "why": "likely refutes an ancient view"
+  },
+  {
+   "question": "thunderstone",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "likes prodigies"
+  },
+  {
+   "question": "lightning-spares",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "strikes-resistance",
+   "p": 0.5,
+   "why": "stock problem"
+  },
+  {
+   "question": "lightning-immunity",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "laurel; stock"
+  },
+  {
+   "question": "rainbow",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "refraction-reflection-drops",
+   "p": 0.5,
+   "why": "reads Vitellio"
+  },
+  {
+   "question": "rainbow-before-flood",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "Hebrew commentators"
+  },
+  {
+   "question": "halo-cause",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "brief on optics"
+  },
+  {
+   "question": "parhelia-cause",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "p": 0.6,
+   "why": "same"
+  },
+  {
+   "question": "dew-falls",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "falls",
+   "p": 0.6,
+   "why": "common view"
+  },
+  {
+   "question": "rain-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "condensed-to-water",
+   "p": 0.6,
+   "why": "cold thickens vapours"
+  },
+  {
+   "question": "prodigious-rains",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "prodigy",
+   "p": 0.55,
+   "why": "likes demons"
+  },
+  {
+   "question": "meteors-providence",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "god-also",
+   "p": 0.95,
+   "why": "his whole aim"
+  },
+  {
+   "question": "cloud-condensation",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "cold-middle-region",
+   "p": 0.9,
+   "why": "already in 1600-air"
+  },
+  {
+   "question": "meteors-portend",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "signs from God"
+  },
+  {
+   "question": "earthquakes-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "enclosed-exhalation",
+   "p": 0.9,
+   "why": "already in 1600-god-providence"
+  },
+  {
+   "question": "mineral-classes",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "stones-gems-metals-middle",
+   "p": 0.5,
+   "why": "guess"
+  },
+  {
+   "question": "metals-origin",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "exhalations",
+   "p": 0.55,
+   "why": "against Aristotle's Meteora III"
+  },
+  {
+   "question": "metal-composition",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "sulphur-mercury",
+   "p": 0.65,
+   "why": "chemists' view"
+  },
+  {
+   "question": "metals-number",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "seven-with-quicksilver",
+   "p": 0.5,
+   "why": "planet match"
+  },
+  {
+   "question": "metals-planets",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "his numerology"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "doubts alchemists; kinds are fixed"
+  },
+  {
+   "question": "gold-making",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.65,
+   "why": "doubts alchemists"
+  },
+  {
+   "question": "gem-virtues",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "period belief"
+  },
+  {
+   "question": "stones-live",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.6,
+   "why": "ladder of nature"
+  },
+  {
+   "question": "minerals-forming",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "mines refill"
+  },
+  {
+   "question": "crystal-ice",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "stock refutation"
+  },
+  {
+   "question": "quicksilver-metal",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "guess"
+  },
+  {
+   "question": "mineral-forms",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "own-form",
+   "p": 0.7,
+   "why": "power from above the elements"
+  },
+  {
+   "question": "magnet-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "sympathy",
+   "p": 0.5,
+   "why": "hidden power"
+  },
+  {
+   "question": "magnet-attracts",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "iron-only",
+   "p": 0.6,
+   "why": "common"
+  },
+  {
+   "question": "magnet-direction",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "heavens",
+   "p": 0.5,
+   "why": "pole star"
+  },
+  {
+   "question": "magnet-variation",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "varies",
+   "p": 0.5,
+   "why": "sailors reported it by 1596"
+  },
+  {
+   "question": "magnet-hindered",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "garlic story"
+  },
+  {
+   "question": "occult-qualities",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "secret of God"
+  },
+  {
+   "question": "electric-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "sympathy",
+   "p": 0.5,
+   "why": "amber and chaff"
+  },
+  {
+   "question": "artificial-magnets",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "by-touch",
+   "p": 0.55,
+   "why": "needle"
+  },
+  {
+   "question": "plants-feel",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.75,
+   "why": "ladder of nature"
+  },
+  {
+   "question": "plant-sexes",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.55,
+   "why": "palms"
+  },
+  {
+   "question": "plant-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "four-by-stem",
+   "p": 0.6,
+   "why": "Theophrastus"
+  },
+  {
+   "question": "kind-change",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "wheat into darnel"
+  },
+  {
+   "question": "plant-food",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "mixed-moisture",
+   "p": 0.5,
+   "why": "common"
+  },
+  {
+   "question": "zoophytes-kind",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "between",
+   "p": 0.85,
+   "why": "he loves links in the chain"
+  },
+  {
+   "question": "brute-reason",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "no",
+   "p": 0.6,
+   "why": "he praises beasts' wit"
+  },
+  {
+   "question": "brute-knowledge",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "by-sense",
+   "p": 0.8,
+   "why": "common"
+  },
+  {
+   "question": "animals-from-eggs",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "p": 0.85,
+   "why": "too early"
+  },
+  {
+   "question": "perfect-from-rot",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.7,
+   "why": "already excepts larger animals"
+  },
+  {
+   "question": "four-humours",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "Galenic"
+  },
+  {
+   "question": "blood-maker",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "liver",
+   "p": 0.75,
+   "why": "moon and liver"
+  },
+  {
+   "question": "digestion-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "concoction",
+   "p": 0.8,
+   "why": "common"
+  },
+  {
+   "question": "spirit-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "three",
+   "p": 0.7,
+   "why": "common"
+  },
+  {
+   "question": "heart-primacy",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "heart",
+   "p": 0.5,
+   "why": "sun and heart"
+  },
+  {
+   "question": "air-breathing",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "cools",
+   "p": 0.95,
+   "why": "already in 1600-air"
+  },
+  {
+   "question": "life-heat-moisture",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "common"
+  },
+  {
+   "question": "soul-needed",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "common"
+  },
+  {
+   "question": "soul-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "three",
+   "p": 0.7,
+   "why": "common"
+  },
+  {
+   "question": "soul-number-man",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "one",
+   "p": 0.55,
+   "why": "may have several"
+  },
+  {
+   "question": "soul-seat",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "everywhere-alike",
+   "p": 0.55,
+   "why": "body-like soul has a place"
+  },
+  {
+   "question": "soul-a-body",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "only God is without body"
+  },
+  {
+   "question": "soul-immortal",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.85,
+   "why": "but the wicked may perish"
+  },
+  {
+   "question": "soul-separable",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.9,
+   "why": "spirits outlive bodies"
+  },
+  {
+   "question": "immortality-provable",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.7,
+   "why": "he forces atheists by physics"
+  },
+  {
+   "question": "soul-origin",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "created",
+   "p": 0.55,
+   "why": "Hebrew sources could give pre-existing"
+  },
+  {
+   "question": "mind-body-union",
+   "text": "Bo",
+   "stance": "rejects",
+   "answer": "as-form",
+   "p": 0.6,
+   "why": "against Aristotle's entelechy"
+  },
+  {
+   "question": "vision-reception",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "emission",
+   "p": 0.5,
+   "why": "already coded in light if at all"
+  },
+  {
+   "question": "senses-number",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "five",
+   "p": 0.9,
+   "why": "common"
+  },
+  {
+   "question": "touch-organ",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "nerve",
+   "p": 0.6,
+   "why": "physicians"
+  },
+  {
+   "question": "smell-organ",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "mammillary-processes",
+   "p": 0.6,
+   "why": "Galen"
+  },
+  {
+   "question": "odour-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "vapour",
+   "p": 0.55,
+   "why": "physicians"
+  },
+  {
+   "question": "hearing-organ",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "inborn-air",
+   "p": 0.5,
+   "why": "common"
+  },
+  {
+   "question": "inner-senses",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "three",
+   "p": 0.5,
+   "why": "common sense, fancy, memory"
+  },
+  {
+   "question": "common-sense-seat",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "front-of-brain",
+   "p": 0.6,
+   "why": "physicians"
+  },
+  {
+   "question": "memory-seat",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "back-of-brain",
+   "p": 0.65,
+   "why": "physicians"
+  },
+  {
+   "question": "sleep-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "food-vapours",
+   "p": 0.5,
+   "why": "common, if raised"
+  },
+  {
+   "question": "dream-sources",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "natural-divine-demonic",
+   "p": 0.8,
+   "why": "Demonomanie"
+  },
+  {
+   "question": "will-free",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "already in astrology"
+  },
+  {
+   "question": "will-indifference",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.6,
+   "why": "stress on freedom"
+  },
+  {
+   "question": "innate-ideas",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "principles",
+   "p": 0.55,
+   "why": "seeds of knowledge"
+  },
+  {
+   "question": "intellect-organ",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.7,
+   "why": "common"
+  },
+  {
+   "question": "separated-soul-knowing",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "clearer-thoughts",
+   "p": 0.5,
+   "why": "souls become angels"
+  },
+  {
+   "question": "aristotle-soul-immortal",
+   "text": "Bo",
+   "stance": "holds",
+   "answer": "no",
+   "p": 0.55,
+   "why": "uses against him"
+  },
+  {
+   "question": "gold-making",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "morally-impossible",
+   "p": 0.55,
+   "why": "known for a cautious no"
+  },
+  {
+   "question": "metal-transmutation",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "possible in principle"
+  },
+  {
+   "question": "immortality-provable",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.75,
+   "why": "Jesuit after Lateran V"
+  },
+  {
+   "question": "aristotle-soul-immortal",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.5,
+   "why": "debated"
+  },
+  {
+   "question": "soul-immortal",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "yes",
+   "p": 0.95,
+   "why": "Jesuit"
+  },
+  {
+   "question": "intellect-one",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "each-own",
+   "p": 0.8,
+   "why": "against Averroes"
+  },
+  {
+   "question": "mind-body-union",
+   "text": "Pe",
+   "stance": "holds",
+   "answer": "as-form",
+   "p": 0.85,
+   "why": "Council of Vienne"
+  }
+ ]
+}

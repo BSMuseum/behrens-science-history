@@ -1,0 +1,2241 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1600-meteors",
+  "snapshot": "1600",
+  "topic": "meteors",
+  "title": "Meteors, comets and the Milky Way",
+  "site": {
+   "page": "c-1600",
+   "view": "#meteors"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-31",
+   "by": "Claude",
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. Magirus, the Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens).",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-31",
+   "by": "Claude (same session; not independent)",
+   "result": "Every quotation was read from the page image; none rests on machine-read text alone."
+  },
+  "rests_on": {
+   "date": "2026-12-31",
+   "by": "Claude"
+  }
+ },
+ "texts": {
+  "Bo": {
+   "text": "bodin-theatrum-1596",
+   "parts": "Book II, pp. 155-181 (winds) and 202-222 (clouds to comets), the master’s answers, with pp. 31, 133, 240 and 305 (MDZ canvas = page + 22 to p. 213, + 20 at pp. 216-269, + 18 at pp. 288-371). Pp. 214-215 from the Frankfurt reprint of 1597 (bsb00033052, canvas = page + 22)"
+  }
+ },
+ "placement": [
+  {
+   "text": "Bo",
+   "where": "In the second book, in two places. The winds come with the air, since wind is air in motion. Clouds, lightning, the rainbow and comets come after water, as the unstable bodies made from the elements. Stones and metals, the stable ones, follow.",
+   "cites": [
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=155",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "159",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=181",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=225",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "222",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=242",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1600-meteors-001",
+   "question": "meteor-matter",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "earth-exhalations",
+   "statement": "The unstable bodies of the air have two rudiments, vapour and exhalation. Dew, cloud, mist, hoar-frost, snow, hail, lightning, thunder, rainbows and rings are mixed out of these. They are called unstable because they arise and pass away in a moment.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=155",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=225",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=230",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "huius duo sunt rudimenta, scilicet vapor, & exhalatio: à quibus aëriæ impressiones miscentur",
+    "translation": "of this there are two rudiments, namely vapour and exhalation, from which the impressions in the air are mixed",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-002",
+   "question": "meteor-classes",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He lists the things of the air and says how vapour and exhalation join to make them, but does not sort them into classes.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for meteor*, impressio*, genera, species, lampades (pp. 133, 203, 208)."
+  },
+  {
+   "id": "1600-meteors-003",
+   "question": "meteors-mixed-bodies",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "perfectly-mixed",
+   "statement": "Those who call vapours, clouds, dew, snow, hail and lightning imperfectly mixed are mistaken. All of them are physical bodies put together of matter and form, and nothing more is needed for the perfect nature of a physical body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "They have matter and form."
+    }
+   ],
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=225",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "nihil autem ad corporis Physici naturam perfectam ampliùs desideratur",
+    "translation": "and nothing more is wanted for the perfect nature of a physical body",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-004",
+   "question": "vapour-rise",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "exhalation-carries",
+   "statement": "No vapour at all goes up without an exhalation. Vapour is denser than air. The exhalation is hotter and lighter, and like smoke it goes up by its fiery nature, however thick it is, and draws the vapour with it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "Smoke rises because of its fiery nature, however dense it is."
+    }
+   ],
+   "cites": [
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=229",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Nihil vaporis omnino sine exhalatione sursum subleuatur",
+    "translation": "No vapour at all is raised up without exhalation",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-005",
+   "question": "cloud-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "raised-fog",
+   "statement": "A cloud is a body set together from exhalation and vapour in the icy region of the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=225",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Est igitur nubes corpus ab exhalatione & vapore concretum in gelida regione aeris",
+    "translation": "A cloud, then, is a body set together from exhalation and vapour in the icy region of the air",
+    "from_image": true
+   },
+   "note": "The code fits a gathering of vapours held high in the air. He does not say that a fog is the same thing."
+  },
+  {
+   "id": "1600-meteors-006",
+   "question": "cloud-condensation",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cold-middle-region",
+   "statement": "Vapour and exhalation stiffen into a cloud in the icy region of the air. Without that cold they would be scattered.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=179",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=225",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=229",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-034",
+     "kind": "premise",
+     "detail": "the middle air is truly cold, and clouds stiffen there",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-meteors-004",
+     "kind": "premise",
+     "detail": "the exhalation has carried the vapour up",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-007",
+   "question": "cloud-particles",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not ask what the smallest parts of a cloud are.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for vesic*, bull*, gutt*, atom* (the atoms of pp. 240 and 305 are of dust, and the others belong to other subjects)."
+  },
+  {
+   "id": "1600-meteors-008",
+   "question": "rain-cause",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "condensed-to-water",
+   "statement": "Rain is what falls from clouds when they have been dissolved. The vapours are gathered into clouds, and the gathered clouds turn liquid. It is like a still, which gives back in drops no more moisture than it took in.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "A still gives back no more moisture than it was given."
+    }
+   ],
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=225",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "213",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=235",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "214",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=236",
+     "read_from": "image",
+     "section": "II",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 214-215, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    }
+   ],
+   "quote": {
+    "orig": "Quæ ex nubibus deorsum dissolutis decidit",
+    "translation": "That which falls down from clouds when they are dissolved",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-meteors-006",
+     "kind": "premise",
+     "detail": "the vapours have first been gathered into clouds",
+     "basis": "page"
+    }
+   ],
+   "note": "He says that clouds are dissolved and made liquid, not by what. The comparison with the still decides the code."
+  },
+  {
+   "id": "1600-meteors-009",
+   "question": "rain-other-source",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "waters-above-heavens",
+   "statement": "Some rain comes from the waters above the heavens. The sun, the dry earth, plants and animals use up water that never comes back, so the waters below would have run out long ago if nothing made them good. Rain pours down on the driest sands of Libya after long drought. And the great floods that all philosophers admit, and the forty days of rain that stood fifteen cubits over the highest mountains, can have come from nowhere else.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Heavy rain falls in the driest deserts of Libya."
+    },
+    {
+     "kind": "analogy",
+     "detail": "A still never gives back more water than it took in, so vapour alone could not have made the Flood."
+    },
+    {
+     "kind": "scripture",
+     "detail": "The windows of heaven were opened (Genesis); the drought under Ahab and the prayers of Elijah."
+    }
+   ],
+   "cites": [
+    {
+     "page": "213",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=235",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "214",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=236",
+     "read_from": "image",
+     "section": "II",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 214-215, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    }
+   ],
+   "quote": {
+    "orig": "sequitur aquarum elementarium detrimenta ab aquis supracælestibus sarciri",
+    "translation": "it follows that the losses of the elementary waters are made good from the waters above the heavens",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-083",
+     "kind": "premise",
+     "detail": "there is real water above the heavens",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-010",
+   "question": "rain-other-source",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "vapours-only",
+   "statement": "Aristotle holds that rain never falls from anything but vapours carried up. He has no probable reason. If it were so, the going up and coming down of water would always be a circle, and nothing would be used up by drought, heat, plants and animals.",
+   "confidence": {
+    "level": "certain",
+    "printed": "nulla tamen probabili ratione",
+    "translation": "yet with no probable reason"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "213",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=235",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-009",
+     "kind": "premise",
+     "detail": "much water is used up and does not come back as vapour",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-011",
+   "question": "dew-falls",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "several-sources",
+   "statement": "There are two kinds of dew. One flows down from above. The other sweats out at the tips of leaves, above all of grasses and vines, while the face of the leaf is dry. Most people do not notice, and have confused this moisture with the dew of heaven.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The tips of grass and vine leaves are wet while the rest of the leaf is dry."
+    }
+   ],
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=226",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Duplex, alter quidem deorsum diffluens, alter ab extremis stirpium foliis exudans",
+    "translation": "Twofold: one flowing downward, the other sweating out from the tips of the leaves of plants",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-012",
+   "question": "snow-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "drops-lightly-frozen",
+   "statement": "Snow is a frothy rain, very lightly frozen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=226",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Spumosus imber leuissimè congelatus",
+    "translation": "A frothy shower very lightly frozen",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-013",
+   "question": "snow-white",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "air-frozen-in",
+   "statement": "Perhaps because very pure air is shut up in clear water from the sky. Froth turns white in the same way, unless it is dyed. So the whiteness comes not only from the air shut in the froth but most of all from the very bright water.",
+   "confidence": {
+    "level": "probable",
+    "printed": "An ab aere purissimo aqua cœlesti ac pellucida concluso?",
+    "translation": "Is it from very pure air shut up in clear water from the sky?"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "Froth looks white unless a foreign colour dyes it, as blood on snow makes it red."
+    }
+   ],
+   "cites": [
+    {
+     "page": "206",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=228",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-012",
+     "kind": "premise",
+     "detail": "snow is a froth",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-014",
+   "question": "snow-warms",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "covers-from-frost",
+   "statement": "Snow warms the ground by what it brings about, not by what it is, for it is icy. It covers the crops and tender plants in the hardest frosts so that they do not die, and as it melts little by little it feeds the fields. Nothing makes land more fruitful. God’s goodness is plain in it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "So that crops and plants should not die of cold."
+    }
+   ],
+   "cites": [
+    {
+     "page": "205",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=227",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-015",
+   "question": "frost-harm",
+   "text": "Bo",
+   "stance": "declines",
+   "part": "open",
+   "statement": "Hoar-frost burns the buds of vines and trees to dry ash and turns corn as black as charcoal dust. Theophrastus thinks it is a freezing. But plants killed by cold wither slowly and keep their moisture, and these do not. He owns that he does not know the cause at all. God has done many things as if against the laws of nature, so that men should wonder at him and love him.",
+   "confidence": {
+    "level": "none"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Psalm 147 puts snow like wool and frost like ashes among God’s wonders."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "205",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=227",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "206",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=228",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "causam verò me penitùs ignorare profiteor",
+    "translation": "but I confess that I am wholly ignorant of the cause",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-016",
+   "question": "hail-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "frozen-drops",
+   "statement": "Hail is rain very densely frozen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=226",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Est imber densissimè concretus",
+    "translation": "It is a shower very densely set",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-017",
+   "question": "hail-where",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "middle-region",
+   "statement": "Hail and snow come down from the icy region of the air, and so they chill the air below. In summer the cold rules above and sets the hail hard there.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=226",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=229",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-034",
+     "kind": "premise",
+     "detail": "the middle air is the truly cold one",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-018",
+   "question": "hail-season",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cold-above-in-summer",
+   "statement": "In winter the cold of the air is spread downward, and so it is less cold higher up, and clouds turn to snow. In summer the heat presses from below and the cold rules more strongly above, and hail sets hard. For the same reason the densest hail falls under the equator, and never snow. Many Spaniards died of cold crossing the highest ridges of Peru while the plain below was burning.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The Spaniards who froze on the mountains of Peru, under the equator."
+    }
+   ],
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=226",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-017",
+     "kind": "premise",
+     "detail": "hail is made in the cold air above",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-019",
+   "question": "hail-season",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "warm-cloud-takes-cold",
+   "statement": "Aristotle thinks that the cloud that pours out hail is warmer, and with its passages open lets the cold in. That reason is colder than hail itself.",
+   "confidence": {
+    "level": "certain",
+    "printed": "quæ ratio ipsa grandine frigidior est",
+    "translation": "a reason colder than hail itself"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "204",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=226",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "quæ ratio ipsa grandine frigidior est",
+    "translation": "a reason colder than hail itself",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-020",
+   "question": "winds-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "dry-exhalation",
+   "statement": "Wind cannot come from an exhalation. What is light goes straight up, and winds blow aslant and often downward. Exhalations are hot and dry, and winds are very cold. In the hottest summer, when the earth gapes and exhales most, the air is stillest, as Aristotle himself admits. Nothing moves itself, and an exhalation is only smoky air. Living things running hard barely stir the air, so how should a breath that no one can feel raise storms? And two opposite winds could not blow at once.",
+   "confidence": {
+    "level": "certain",
+    "printed": "fieri nullo modo posse, vt ventus ab exhalatione oriatur",
+    "translation": "it can in no way happen that wind should arise from an exhalation"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The air is stillest in the hottest summer, when exhalations are most plentiful."
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "Whatever is moved is moved by another."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "160",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=182",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "161",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=183",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "162",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=184",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=193",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Omnis exhalatio sursum sua leuitate fertur: ventus obliquo motu ac sæpe deorsum deiicitur: non est igitur ventus ab exhalatione",
+    "translation": "Every exhalation is carried up by its lightness; wind is thrown aslant and often downward; therefore wind is not from an exhalation",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-air-029",
+     "kind": "premise",
+     "detail": "moved air grows colder, and winds are very cold",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-021",
+   "question": "winds-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sun-drives",
+   "statement": "The ordinary winds have their beginning from the sun, which governs the air as the moon governs the sea. At sunrise the wind is nearly always from the east and at sunset from the west. Nights are stiller than days. The sun brings south winds when it goes south in winter, and north winds when it comes back in summer.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Mihi tamen propius intuenti ratio ventorum duplex esse videtur",
+    "translation": "But to me, looking closer, the account of the winds seems to be twofold"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The wind goes round with the sun through the day and the year."
+    },
+    {
+     "kind": "analogy",
+     "detail": "The moon rules the sea and the liver, the sun the air and the heart."
+    }
+   ],
+   "cites": [
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=186",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "165",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=187",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "181",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=203",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "vna quidem ordinaria, quæ à sole originem habet, altera singularis, quæ cuiusque regionis propria est",
+    "translation": "one ordinary, which has its origin from the sun, the other singular, which is proper to each region",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-water-023",
+     "kind": "premise",
+     "detail": "the moon moves the sea, and the sun the air in the same way",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-022",
+   "question": "winds-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spirits-drive",
+   "statement": "The violent winds, and the wind that is peculiar to each country, are driven by spirits. Natural things are not violent, and these winds throw down forests, sink ships and carry stones and beasts into the air. Good spirits temper the air of a country to keep animals and crops safe, and bad ones trouble it for punishment. He adds the flight from a void as another cause of a violent wind.",
+   "confidence": {
+    "level": "certain",
+    "printed": "hanc dæmonum impulsu cieri necesse est",
+    "translation": "this one must be stirred by the push of demons"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "Nothing natural can be violent."
+    },
+    {
+     "kind": "scripture",
+     "detail": "He makes his angels winds (Psalm 103); he brings the winds out of his stores (Psalm 135)."
+    }
+   ],
+   "cites": [
+    {
+     "page": "160",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=182",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=186",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=193",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "172",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=194",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-077",
+     "kind": "premise",
+     "detail": "demons raise violent winds and storms",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-meteors-020",
+     "kind": "premise",
+     "detail": "no exhalation could do it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-023",
+   "question": "wind-qualities",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "from-lands-crossed",
+   "statement": "Air is by its own nature very cold and dry. Winds are warm or wet only from what they cross. North winds bring rain to Africa because they cross wide seas, and the gentle south wind brings Europe rain from the Mediterranean and heat from Africa.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "167",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=189",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "170",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=192",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=193",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-013",
+     "kind": "premise",
+     "detail": "air is warmed and wetted only from outside",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-air-029",
+     "kind": "premise",
+     "detail": "a wind grows colder the harder it blows",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-024",
+   "question": "winds-number",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "as-many-as-directions",
+   "statement": "Homer counts four winds, the Athenians eight and later men twelve. We count sixteen, and sailors thirty-two. Anyone who wants the exact number will find as many as there are degrees in the horizon, 360.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Homer",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "168",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=190",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "169",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=191",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "totidem reperiet, quot sunt in Horizontis superficie gradus, id est, 360",
+    "translation": "he will find as many as there are degrees in the surface of the horizon, that is, 360",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-025",
+   "question": "winds-contrary",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Most people deny it, but the senses convict them. The greatest storms come when contrary causes stir contrary motions, one wind natural and the other violent. One can see it when Caecias blows below and the opposite wind above, and people think that Caecias draws clouds to itself.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Plerique negant, sed sensus eos conuincit",
+    "translation": "Most deny it, but sense convicts them"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Caecias blows below while the opposite wind carries the clouds above."
+    }
+   ],
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=193",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-022",
+     "kind": "premise",
+     "detail": "one of the two winds is violent, and driven by spirits",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-026",
+   "question": "trade-winds-cause",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He says that in Mexico, under Cancer, the wind hardly ever stops, and gives no cause. He does not speak of the steady winds of the open ocean.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for tropic* and subsolan*, and perpetu*, navig* and Occean* with vent* (pp. 165, 167)."
+  },
+  {
+   "id": "1600-meteors-027",
+   "question": "waterspout-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spirits-raise",
+   "statement": "Whirlwinds, typhoons and fiery whirlwinds are winds outside nature. They are raised by spirits and not by the sun, and trouble the elements against the natural motion of the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "171",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=193",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Qui non à sole, sed à geniis excitantur, vt ecnephiæ, typhones, præsteres, turbines ignei",
+    "translation": "Those that are raised not by the sun but by spirits, such as cloud-bursts, typhoons, fiery blasts and whirlwinds of fire",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-meteors-022",
+     "kind": "instance",
+     "detail": "the whirlwind is one of the violent winds",
+     "basis": "page"
+    }
+   ],
+   "note": "He names the whirlwind and the prester, and does not describe a pillar of water."
+  },
+  {
+   "id": "1600-meteors-028",
+   "question": "lightning",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning-exhalation",
+   "statement": "A thunderbolt is a kindled exhalation, tossed about by the help of spirits and thrown down by higher powers, with a huge crash and a foul smell of sulphur. The flash is a brightness that darts from the clouds. A fat and smoky exhalation is the food of this fire and the best tool for demons. Cold countries have hardly any thunderbolts because they lack it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "There are hardly any thunderbolts in cold countries."
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "The lightest of fires is thrown downward, against its nature."
+    }
+   ],
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=230",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "211",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=233",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Est inflammata exhalatio geniorum ope agitata, & à superioribus potestatibus deorsum disiecta",
+    "translation": "It is a kindled exhalation tossed by the help of spirits and hurled down by the higher powers",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-077",
+     "kind": "premise",
+     "detail": "spirits toss the fire and throw it down",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-029",
+   "question": "lightning",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "from-planets",
+   "statement": "Pliny thinks that the flames fall from the planet Jupiter. That is too slight to deserve refuting.",
+   "confidence": {
+    "level": "certain",
+    "printed": "leuius est quàm vt refutari mereatur",
+    "translation": "it is too slight to deserve refuting"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=231",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-030",
+   "question": "lightning-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "bores-scatters-burns",
+   "statement": "There are three kinds. The first is so thin that it bores through and breaks the hardest things. The second is broader and scatters. The third burns most fiercely. The ancients matched them with the white, red and black bolts of Jupiter, of which the first did no harm.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=230",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "209",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=231",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-031",
+   "question": "lightning-smell",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "demon-there",
+   "statement": "The stench of sulphur where a bolt falls is the surest sign that a demon is there. Wherever demons keep company with men they leave a foul smell of sulphur, as witches have often found, and confess.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Id certissimam dæmonis præsentiam significat",
+    "translation": "That signifies the most certain presence of a demon"
+   },
+   "cites": [
+    {
+     "page": "210",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=232",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Id certissimam dæmonis præsentiam significat",
+    "translation": "That signifies the most certain presence of a demon",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-077",
+     "kind": "same-agent",
+     "detail": "demons throw the bolt",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-032",
+   "question": "thunder-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "squeezed-exhalation",
+   "statement": "Aristotle says that thunder comes from the breaking of a cloud, with no likely reason. It would then always thunder when a flame breaks a cloud, and never without clouds. Both are false. Lightning often splits the clouds without a sound. It thunders from a clear sky, and in caves, old towers and the Egyptian labyrinth.",
+   "confidence": {
+    "level": "certain",
+    "printed": "sed nulla verisimili ratione",
+    "translation": "but with no likely reason"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Thunder is heard from a clear sky, and clouds are split by fire without thunder."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=231",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "210",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=232",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-033",
+   "question": "thunder-cause",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "exhalation-bursts-cloud",
+   "statement": "The pupil points to the air that bursts from cannon with a great crash. That would be likely if clouds were made of bronze or iron. Nothing is softer than vapour or lighter than an exhalation, and there is no narrow place there to shut the air in. Who could hear such reasons without laughing?",
+   "confidence": {
+    "level": "certain",
+    "printed": "quis tam hebes, tam cæcus qui rationes istas sine risu audire possit?",
+    "translation": "who is so dull, so blind, that he could hear those reasons without laughing?"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "A cloud cannot hold in the air as a gun barrel does."
+    }
+   ],
+   "cites": [
+    {
+     "page": "210",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=232",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-005",
+     "kind": "premise",
+     "detail": "a cloud is only soft vapour and light exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-034",
+   "question": "thunder-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spirits-power",
+   "statement": "Thunder is raised by a power divine or demonic, and not by the crash of clouds.",
+   "confidence": {
+    "level": "certain",
+    "printed": "nullum tamen argumentum maius est",
+    "translation": "yet there is no greater proof"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "209",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=231",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "210",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=232",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-032",
+     "kind": "premise",
+     "detail": "it thunders without clouds, and clouds break without thunder",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-god-providence-077",
+     "kind": "premise",
+     "detail": "demons raise storms",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-035",
+   "question": "lightning-protection",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He gives no means against lightning. The remedies that he names, calling on God aloud or lying face down, are against the wandering lights.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for laur*, aquil*, vitul* marin*, campan*, sonit*, tect* with fulm* (pp. 208-211)."
+  },
+  {
+   "id": "1600-meteors-036",
+   "question": "thunderstone",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The thunderstone is put together in a moment in the clouds themselves, by a wonderful force of nature or of demons, which drives atoms of dust together with the rain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "240",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=260",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "305",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=323",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "vnus est fulmineus qui mirabili seu naturæ, seu dæmonum vi ac potestate puluereas atomos cum imbribus cogente paulo momento in nubibus coagmentatur",
+    "translation": "one is the thunderstone, which is put together in a moment in the clouds by a wonderful force and power of nature or of demons, driving atoms of dust together with the rain",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-037",
+   "question": "fiery-meteors",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "inflammable-exhalations",
+   "statement": "In a hot, dry summer breaths rise into the lower air, and nearly the whole air takes fire again and again, here and there. The fire goes out as soon as its matter is used up. Such fires that shoot across the sky shine for a moment and are gone.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "218",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=238",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "note": "He says it in passing, to show that a comet is another thing. The wandering lights and St Elmo’s fire are coded apart."
+  },
+  {
+   "id": "1600-meteors-038",
+   "question": "fiery-meteors",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "demon-lights",
+   "statement": "The lights that people call foolish fires, and those about graves, marshes and gallows, are mockeries of demons. So are the fires that go with sailors in a storm, which the ancients called Castor and Pollux. He would sooner confess that he does not know than bring out a ridiculous cause.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Ludibria dæmonum esse vel hoc argumento conuinci potest",
+    "translation": "That they are mockeries of demons can be proved by this argument alone"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "They fly very fast to anyone who whistles, even from far off."
+    },
+    {
+     "kind": "scripture",
+     "detail": "He makes his ministers a flame of fire (Psalm 103)."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=201",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "211",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=233",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-102",
+     "kind": "same-agent",
+     "detail": "the lights are the demons’ mockery",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-039",
+   "question": "wisps-flee",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spirits-play",
+   "statement": "They follow those who flee, and lead those who follow into waters or over cliffs, because demons are at play in them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=201",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "211",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=233",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-038",
+     "kind": "premise",
+     "detail": "the lights are mockeries of demons",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-040",
+   "question": "prodigious-rains",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "prodigy",
+   "statement": "Showers of stones, blood, milk and wheat fill the histories, and must come by God’s act, outside nature. In a hot and dusty summer, if rain is held back long, great numbers of little frogs are bred in the air from vapour, exhalation and dust, and fall with the rain. They are found on trees, and come down already walking on four feet. He finds it no easier to believe that this is done without spirits than that the frogs of Egypt were.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The fallen frogs are found on trees, and have four feet when they fall, while frogs bred on earth begin with tails."
+    },
+    {
+     "kind": "scripture",
+     "detail": "The frogs called up before the king of Egypt."
+    }
+   ],
+   "cites": [
+    {
+     "page": "31",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=53",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "305",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=323",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "vt ea diuinitus præter naturam fieri sit necesse",
+    "translation": "so that these things must come about from God, outside nature",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-041",
+   "question": "rainbow",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cloud-figure",
+   "statement": "The rainbow is an arch of many colours printed on a dewy, hollow cloud. It needs a cloud heavy with rain, and a sun or moon shining from the opposite side. The round hollow of the cloud brings the rays together in one part only, so the whole cloud is not coloured. A basin does the same, and a marble column, which shines along a single line.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "Rainbows are also made by rock crystal, by a glass prism, and by water scattered in drops from oars and sails against the sun."
+    },
+    {
+     "kind": "analogy",
+     "detail": "A basin or a polished column gathers the light into one place."
+    }
+   ],
+   "cites": [
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=237",
+     "read_from": "image",
+     "section": "II",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 214-215, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    },
+    {
+     "page": "216",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=236",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Arcus versicolor in roscida cauaque nube expressus",
+    "translation": "An arch of many colours printed on a dewy and hollow cloud",
+    "from_image": true
+   },
+   "note": "He adds that the bows seen in crystal, in glass and in scattered drops refute much of what is taught about the rainbow, and does not say what."
+  },
+  {
+   "id": "1600-meteors-042",
+   "question": "rainbow-flood-sign",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural-sign",
+   "statement": "The greatest rains pour from the thickest clouds, wrapped in darkness, and the sun cannot print bright colours on a cloud so dark. A rainbow needs a clear part of the sky. So it is the surest proof that the rain will be lighter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis."
+    }
+   ],
+   "cites": [
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=237",
+     "read_from": "image",
+     "section": "II",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 214-215, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-041",
+     "kind": "premise",
+     "detail": "the bow needs a sun shining on the cloud",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-043",
+   "question": "rainbows-at-once",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "up-to-six",
+   "statement": "Those who say that there cannot be three are mistaken. Clouds on all sides throw the image to one another like mirrors. In mirrors the image fails at the seventh reflection, by the hidden power of the number seven, so there can be fewer than seven bows at once and no more. Even four can hardly happen, since clouds would have to gather in several places facing each other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "In facing mirrors the image ends at the seventh reflection."
+    }
+   ],
+   "cites": [
+    {
+     "page": "216",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=236",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-041",
+     "kind": "premise",
+     "detail": "a cloud takes and throws back the image like a mirror",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-044",
+   "question": "rainbow-colours-number",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "six",
+   "statement": "Some give it four colours and some a thousand, because the colours run together. There are six simple colours in nature and no more, white, black, red, green, yellow and blue, and the rainbow is coloured with these.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=237",
+     "read_from": "image",
+     "section": "II",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 214-215, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-light-063",
+     "kind": "premise",
+     "detail": "there are six simple colours",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-045",
+   "question": "halo-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cloud-under-star",
+   "statement": "The ring is a round figure in still, thick air, made when the light of the stars pierces the murk as the light of candles does. When the sun or moon stands high it marks the ring beneath itself. Wind comes from the side where the ring breaks up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "The ring seen round a candle in thick air."
+    }
+   ],
+   "cites": [
+    {
+     "page": "216",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=236",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-046",
+   "question": "parhelia-cause",
+   "text": "Bo",
+   "stance": "declines",
+   "part": "open",
+   "statement": "A double sun or a double moon. He says that he does not know the cause at all. Those who make the mock sun beside the sun the same thing as the ring beneath it have no reason on their side. Many disliked Aristotle’s account so much that they denied mock suns, and called them the fancies of drunkards and madmen. Then everyone’s eyes must have been dazzled and everyone’s mind mad.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "217",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=237",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "cuius causam penitus ignoro",
+    "translation": "the cause of which I do not know at all",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-047",
+   "question": "comets-matter",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "exhalations",
+   "statement": "It is Aristotle’s common opinion, and it has long had hold of the minds of the ignorant. Breaths rise no higher than two or three miles, and comets are seen in the highest and purest air, by all the peoples of half the earth. All the woods in the world could not have fed the comet of 1556 for the two months that it shone. Winds did not scatter the comet of 1577 in a whole month. Comets come more in winter, when breaths are few. And why should one matter make so many shapes and colours?",
+   "confidence": {
+    "level": "certain",
+    "printed": "mihi satis est certissimis argumentis, & ad assentiendum necessariis demonstrauisse, cometas non esse incendia ab exhalationibus cōcepta",
+    "translation": "it is enough for me to have shown, by the most certain arguments, which compel assent, that comets are not fires caught from exhalations"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The comet of 1577 was not scattered by any wind for a whole month."
+    },
+    {
+     "kind": "mathematics",
+     "detail": "A comet seen by everyone under the same hemisphere must be near the moon, whose least distance is 122,760 miles."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "reported"
+    },
+    {
+     "name": "Flavius Josephus",
+     "dates": "37–c. 100",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "217",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=237",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "218",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=238",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "219",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=239",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=240",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "222",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=242",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Vulgaris est Aristotelis opinio, quæ mentes imperitorum pridem inuasit",
+    "translation": "It is the common opinion of Aristotle, which long ago took hold of the minds of the ignorant",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-air-093",
+     "kind": "premise",
+     "detail": "breaths and weather rise no more than three miles",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-meteors-051",
+     "kind": "premise",
+     "detail": "comets stand in the highest air, where there are no breaths",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-048",
+   "question": "comets-matter",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "appearance-only",
+   "statement": "Some think that a comet is a mere appearance, a pyramid made by the sun’s rays in a denser air. The ways that their tails point show that this is false. Nor are comets of one nature with the fires that shoot across the air and go out at once.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=240",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-052",
+     "kind": "premise",
+     "detail": "the tail does not always point away from the sun",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-049",
+   "question": "comets-matter",
+   "text": "Bo",
+   "stance": "reports",
+   "part": "open",
+   "answer": "great-souls",
+   "statement": "The pupil recalls Democritus. He would think that comets are the minds of famous men, which have lived for countless ages on earth and at last, near their end, hold their last triumph or are called back into the starry heaven like bright stars. Famine, plague and civil war follow because the cities have lost the leaders who used to calm God’s anger. The master will not rashly affirm anything, or lightly agree with anyone, in matters so hard and so far from common sense.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "222",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=242",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "vt existimem cometas esse illustrium virorum mentes",
+    "translation": "so that I should think comets to be the minds of famous men",
+    "from_image": true
+   },
+   "note": "The pupil’s words. The master neither accepts nor refutes them, and the book’s other answers are the master’s."
+  },
+  {
+   "id": "1600-meteors-050",
+   "question": "comets-end",
+   "text": "Bo",
+   "stance": "undecided",
+   "part": "open",
+   "between": [
+    "become-stars",
+    "perish"
+   ],
+   "statement": "Democritus wrote that all comets go off at last into fixed stars. The master finds it probable but not necessary. The ancients found that comets always fade without setting, which could not be unless they were carried up little by little into the starry heaven. But the number of the fixed stars does not seem to grow, so they may perish altogether. Or they may become stars too small to be seen at that vast height.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Id quidem probabile, nec tamen necessarium est",
+    "translation": "That is probable, and yet not necessary"
+   },
+   "persons": [
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "Id quidem probabile, nec tamen necessarium est",
+    "translation": "That is probable, and yet not necessary",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-051",
+   "question": "comets-place",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "near-moon",
+   "statement": "Comets appear in the highest part of the ether, the purest region, free of smoke and sulphur, close to the moon. Some astrologers wrote that the great comet of November 1573, by Cassiopeia, had no parallax and was a fixed star. That was found to be false, since it vanished on the fiftieth day. The doctrine of parallaxes is deceptive, and above Venus no difference can be seen. It looked like a fixed star because it stood still almost overhead, and it was not far from the moon’s orb.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "They are seen by all peoples under the same hemisphere, which needs a height near the moon’s."
+    }
+   ],
+   "cites": [
+    {
+     "page": "217",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=237",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "218",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=238",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "ex eo tamen percipitur non procul ab orbe lunari apparuisse",
+    "translation": "from this, however, it is seen that it appeared not far from the moon’s orb",
+    "from_image": true
+   },
+   "note": "He does not say outright whether comets are above or below the moon. The star by Cassiopeia is the new star first seen in November 1572; he prints 1573 and calls it a comet."
+  },
+  {
+   "id": "1600-meteors-052",
+   "question": "comet-tail",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "sunlight",
+   "statement": "The pupil has been taught that the tail always points away from the sun, and so is made by the sun’s rays. That is often seen in eastern comets and in those that stand still. In the rest it is found to be false. The comet of August 1556 went north with its hair stretched out to the south.",
+   "confidence": {
+    "level": "certain",
+    "printed": "sed in reliquis falsum comperitur",
+    "translation": "but in the rest it is found false"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The comets of 1556 and 1577."
+    }
+   ],
+   "cites": [
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=240",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-053",
+   "question": "comet-tail",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "trails-behind",
+   "statement": "A comet spreads its hair or tail behind it as torches and lights throw their rays behind them. If it goes toward the west it spreads its hair to the east, as the comet of 1577 did.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "Torches and lights scatter their rays behind them."
+    }
+   ],
+   "cites": [
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=240",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-052",
+     "kind": "premise",
+     "detail": "the sun does not make the tail",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-054",
+   "question": "comets-portend",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "From the oldest times comets have been known to announce famine, plague, sickness and civil war. The star by Cassiopeia announced the disasters that followed it. Empty breaths could not bring disease, war and dearth, but rather plenty and health. But it is a fable that a comet in Aries harms the peoples of the east and one in Taurus those of the north and west.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Cicero, Pliny, Lucan and Virgil."
+    },
+    {
+     "kind": "observation",
+     "detail": "The comet that stood like a sword over Jerusalem for a year before the city fell."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Lucan",
+     "dates": "39–65",
+     "role": "reported"
+    },
+    {
+     "name": "Virgil",
+     "dates": "70–19 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "218",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=238",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=240",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=241",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "222",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=242",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "note": "The general statement on p. 221 is the pupil’s. The master takes it up on pp. 218 and 222."
+  },
+  {
+   "id": "1600-meteors-055",
+   "question": "galaxy-nature",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not speak of the Milky Way, in the section on the meteors or in the one on the fixed stars.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for galax*, lacte*, via lact*, candid* circul*, stell* minut*, stell* exigu*, stell* nebul*, nebulos* (V, pp. 585-588, on the fixed stars, read for the count and size of the stars)."
+  },
+  {
+   "id": "1600-meteors-056",
+   "question": "aurora-cause",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not speak of lights in the northern sky.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for boreal*, trab*, chasma* and hiat*, and septentrion* with ard*, flamm* or lum*. The gaping of the sky with a sudden brightness on p. 209 is lightning without thunder."
+  },
+  {
+   "id": "1600-meteors-057",
+   "question": "meteors-providence",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "god-also",
+   "statement": "Both are at work. Great storms, thunderbolts, plagues and the sinking of lands have no ordinary causes in nature, and spirits do nothing unbidden. The north winds blow by day in summer and the south winds by night in winter for a use that is plain, by God’s goodness, though no cause can be seen.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "The winds temper the heat of summer days and the cold of winter nights."
+    }
+   ],
+   "cites": [
+    {
+     "page": "178",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=200",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "179",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=201",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "180",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=202",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "205",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=227",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "208",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=230",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-077",
+     "kind": "premise",
+     "detail": "storms come from demons, whom God holds in",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-058",
+   "question": "weather-signs",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "A red cloud at sunset means fair weather, because the colder night easily scatters a cloud made of exhalation alone. A red cloud at sunrise means wind, because heat comes with the sun. A black cloud is heavy with vapour and means rain. Wind comes from the side where a ring round a star breaks up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "206",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=228",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "207",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=229",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "216",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=236",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-005",
+     "kind": "premise",
+     "detail": "a red cloud is exhalation, and a black one is thick with vapour",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-059",
+   "question": "barometer-weather",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "The book was printed before there was a barometer, and has nothing like one.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for barom*, and fistul* or tub* with tempest*."
+  }
+ ]
+}

@@ -1,0 +1,2809 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1600-body",
+  "snapshot": "1600",
+  "topic": "body",
+  "title": "The Human Body",
+  "site": {
+   "page": "c-1600",
+   "view": "#body"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2027-01-01",
+   "by": "Claude",
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 409-430, read in full on the images, with the passages on men that were left from the animals (pp. 382-388, 391-392, 396-399, 403-404). For single questions pp. 125, 139, 354, 380, 395, 439, 445, 452, 489-490, 498, 507 and 508 were read too. Pp. 439-508 belong to Book IV and were read ahead. Magirus, the Coimbra commentaries and Zabarella or Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: what breathing is for (1600-air); seed and the mother’s part (1600-generation); gelding, likeness to parents, the sexes and length of life in animals (1600-animals). Coded in 1600-senses: the six tastes, the six senses, and what makes a voice high or deep. Coded in 1600-soul: the seat of the soul (pp. 507-510). Pp. 503 (sleeping drugs) and 542-543 (contemplation) were read for single questions.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2027-01-01",
+   "by": "Claude (same session; not independent)",
+   "result": "Every quotation was read from the page image; none rests on machine-read text alone."
+  },
+  "rests_on": {
+   "date": "2027-01-01",
+   "by": "Claude"
+  }
+ },
+ "texts": {
+  "Bo": {
+   "text": "bodin-theatrum-1596",
+   "parts": "Book III, pp. 409-430, with pp. 382-388, 391-392, 396-399 and 403-404, the master’s answers on the human body, and single pages of Books I, II and IV (MDZ canvas = page + 22 to p. 213, + 20 for pp. 216-269, + 18 for pp. 272-371, + 98 from p. 372; pp. 372-451 were photographed twice, and the second set is cited)"
+  }
+ },
+ "placement": [
+  {
+   "text": "Bo",
+   "where": "At the end of the third book, after the animals and before the soul. Man is the last of the animals and the bond between beasts and angels. His body is treated before his soul, against Aristotle’s order. The questions run from the bones to the eyes, and then to birth and milk.",
+   "cites": [
+    {
+     "page": "409",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=507",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "410",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=508",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "430",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=528",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1600-body-001",
+   "question": "body-before-soul",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The body is to be treated before the soul. It came first, for Adam was shaped out of mud and then the mind was set in its house. It is much easier to know. And most of it is common to men and the beasts just treated. Aristotle puts the soul first because it is worthier. By that reasoning things divine should come before physics, and he himself did the contrary.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "the body was made first, and the soul breathed into it"
+    },
+    {
+     "kind": "other",
+     "detail": "one should begin with what is easier"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed",
+     "note": "Turned against himself: he says that one must begin with what is easier."
+    }
+   ],
+   "cites": [
+    {
+     "page": "410",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=508",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "priùs est de corpore quàm de anima disputandum",
+    "translation": "the body is to be treated before the soul",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-002",
+   "question": "man-microcosm",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-analogy",
+   "statement": "Man is a little world and the world a great man, for each shows the nature of the other. The bowels answer to the region of the elements, where alone there is birth and decay. The chest, which burns with living heat and is walled off by the midriff, answers to the ether, and the brain to the heavens. The bones are like the earth, the footing of all the rest. The one is the pattern of the other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "409",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=507",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "410",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=508",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=509",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "426",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=524",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "qui alterius vim & coagmentationem tenuerit, vtrumque teneat oportet",
+    "translation": "whoever has grasped the force and the build of the one must grasp both",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-003",
+   "question": "final-causes",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Nature hid the noblest parts deepest, to keep them safe. The brain has two skins, a helmet of bone, hide and hair, with seams to let the vapours out. Backbone, breastbone and ribs wall in the heart. The lungs have five lobes, so that they clasp the heart on every side and some are left if one wastes away. The midriff keeps soot and waste from the chest. Vessels and bones are round, since the round figure holds the most. Nature’s majesty is such that nothing lacks anything or has too much.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "each part is fitted to its use"
+    }
+   ],
+   "cites": [
+    {
+     "page": "414",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=512",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "415",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=513",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "417",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=515",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=521",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "naturæ maiestas in rebus omnibus adeò conspicua sit, vt nihil cuiquam desit aut supersit",
+    "translation": "the majesty of nature is so plain in all things that nothing has anything lacking or left over",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-030",
+     "kind": "premise",
+     "detail": "the maker provides for every part",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-004",
+   "question": "part-many-uses",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Why not? The tongue is not only for speech, which beasts do not need. It also tastes, takes in the food, turns it, puts it under the teeth, and swallows or throws out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "414",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=512",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-005",
+   "question": "four-humours",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The four humours are counted among the parts of the human body, with the threefold spirit. They are blood, yellow bile, black bile and phlegm.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=509",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=514",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-006",
+   "question": "humours-use",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "each-has-its-work",
+   "statement": "Each humour has its work. Yellow bile, sharp and bitter, keeps the passages open, drives out waste, worms and lice, and breaks up sticky humours. It makes men prudent, quick to act and angry at the wicked. Black bile, sour and harsh, stirs the appetite, holds the thin humours together like glue, serves begetting, and steadies the mind. Phlegm is sweet. It turns easily into blood, and softens the sharpness of both biles.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "each is there for some use"
+    }
+   ],
+   "cites": [
+    {
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=514",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-005",
+     "kind": "premise",
+     "detail": "the humours are parts of the body",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-007",
+   "question": "melancholic-wit",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Black bile checks the quick motions of the mind, and invites men to constancy and to the contemplation of high things.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=514",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-008",
+   "question": "blood-composition",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "with-humours-and-serum",
+   "statement": "Other humours are mixed in with the blood. Black bile holds its thin parts together as if with glue. Phlegm is easily turned into it, since we are fed by what is sweet. It has a salt serum, which the kidneys part from it. It has a fatter part, which sets into fat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=514",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "417",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=515",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-005",
+     "kind": "premise",
+     "detail": "the humours that are mixed with the blood",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-009",
+   "question": "blood-maker",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "liver",
+   "statement": "The liver is the workshop of the blood. It stands on the right, and so the right side has more blood than the left. When dropsy hurts it, watery matter spoils the purity of the blood.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "dropsy, a disease of the liver, makes the blood watery"
+    }
+   ],
+   "cites": [
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "425",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=523",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "dextræ, vbi iecur est ac sanguinis officina",
+    "translation": "the right, where the liver is, and the workshop of the blood",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-010",
+   "question": "spirit-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "three",
+   "statement": "There is a threefold spirit, natural, vital and animal. Every muscle is clothed with veins, arteries and nerves, so that it may be armed with all three. Later he says that the physicians bring the vital spirit from the heart, the animal from the brain, the natural from the liver, and a fourth, for begetting, from the testicles. But all these are most truly called powers of the soul. A spirit is a vapour that comes from the inborn heat and the radical moisture.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "reported",
+     "note": "He gives the four powers four instruments: brain, heart, liver and testicles."
+    }
+   ],
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=509",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "489",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=587",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "490",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=588",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "triplici spiritu, naturali, vitali, animali",
+    "translation": "of a threefold spirit, natural, vital and animal",
+    "from_image": true
+   },
+   "note": "Pp. 489-490 belong to Book IV and were read ahead for this question."
+  },
+  {
+   "id": "1600-body-011",
+   "question": "vessels-origin",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "heart-liver-brain",
+   "statement": "It is quite established that the arteries come from the heart, the veins from the liver and the nerves from the brain. When the brain is hurt, the senses and nerves are hurt with it. Every artery has a vein for its partner, so that the natural and the vital powers may protect each other.",
+   "confidence": {
+    "level": "certain",
+    "printed": "planè compertum est",
+    "translation": "it is quite established"
+   },
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "all the physicians agree"
+    },
+    {
+     "kind": "observation",
+     "detail": "hurt to the brain weakens the senses and the nerves"
+    }
+   ],
+   "cites": [
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "planè compertum est à corde quidem arterias, à iecore venas, à cerebro neruos prodire",
+    "translation": "it is quite established that the arteries come out from the heart, the veins from the liver and the nerves from the brain",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-012",
+   "question": "vessels-origin",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "heart-alone",
+   "statement": "Aristotle wrote that veins, arteries and nerves all come from the heart. That opinion lies rejected by the full agreement of all physicians. By a like error he thought that the power of all the senses flows from the heart.",
+   "confidence": {
+    "level": "certain",
+    "printed": "hæc opinio Medicorum omnium summa consensione repudiata iacet",
+    "translation": "this opinion lies rejected by the full agreement of all physicians"
+   },
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "all physicians are against it"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-011",
+     "kind": "premise",
+     "detail": "the veins come from the liver and the nerves from the brain",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-013",
+   "question": "vessels-narrow-above",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "drives-blood-up",
+   "statement": "The vessels that lead upward from the heart and liver are narrower, so that the blood is carried up with more force. In wider ones its own weight and mass would bring it down again. Makers of fountains do the same with their pipes. No example makes the anatomy of the human body easier to understand.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the pipes of a fountain"
+    },
+    {
+     "kind": "design",
+     "detail": "the chest, head and arms need more and better food"
+    }
+   ],
+   "cites": [
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=521",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "Hoc idem in salientibus artifices imitantur: faciunt enim tubulorum angustissima orificia, qua saliunt aquæ sursum: laxiora qua deorsum",
+    "translation": "Craftsmen copy this in fountains: they make the mouths of the pipes very narrow where the water leaps up, and wider where it goes down",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-014",
+   "question": "nosebleed-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "narrow-neck-vessels",
+   "statement": "It is not because his blood is thin, as some think, for that of birds is thinner. His neck is very narrow and short, and the vessels that rise from the chest are tighter than in other animals. So the blood breaks upward with more force to the ends of the veins, and runs out under the very thin skin of the nostrils. There is also plenty of blood in the broad muscle of the face, which the others lack.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the blood of birds is thinner, and that of goats and lions much hotter"
+    }
+   ],
+   "cites": [
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "425",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=523",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-013",
+     "kind": "premise",
+     "detail": "blood rises with more force in narrower vessels",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-015",
+   "question": "heart-motion-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "soul-not-will",
+   "statement": "The soul moves the body and is not itself moved. Some of the motions that it causes are natural and do not hang on the will. Such are the motions of the heart and arteries, sleep and waking, the cooking of food and growth. The nearer causes of motion are muscles, nerves and the inborn heat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "445",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=543",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "vna quidem naturalis, quæ non pendet à voluntate, vt cordis & arteriarum motus",
+    "translation": "one indeed natural, which does not hang on the will, as the motion of the heart and arteries",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-soul-014",
+     "kind": "premise",
+     "detail": "the soul moves the body, and is not itself moved",
+     "basis": "page"
+    }
+   ],
+   "note": "Read ahead in Book IV for this question. Machine-read text of the whole book searched for puls*, arteri*, cord* mot*, systol* and palpit*: he says no more about the beat."
+  },
+  {
+   "id": "1600-body-016",
+   "question": "animal-motion-cause",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Nerves from the brain or the spinal marrow go into the heads of the muscles, or at least not below the middle, and end in fibres. Without them the muscles would neither feel nor move at will. He counts muscles, nerves and inborn heat as the nearer causes of motion. He does not say how a nerve or a spirit makes a muscle pull.",
+   "cites": [
+    {
+     "page": "413",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=511",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "424",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=522",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "426",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=524",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "445",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=543",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. III, pp. 299-430, read in full on the images. Machine-read text of the whole book searched for muscul*, neru* and spirit* with animal*."
+  },
+  {
+   "id": "1600-body-017",
+   "question": "will-needs-muscle",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "The womb, the bowels, the bladder, the stomach and the skin are sinewy, but they do not move at will, because they have no muscles. Nor can man or the ape move the ears, as other animals do to show what they feel. Blushing, laughter and the motion of the eyes show enough in them. Aristotle should have excepted the apes when he wrote that man alone cannot.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed",
+     "note": "He should have excepted the apes."
+    }
+   ],
+   "cites": [
+    {
+     "page": "425",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=523",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "426",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=524",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-018",
+   "question": "digestion-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "concoction",
+   "statement": "Food is cooked. The stomach is smooth inside, so that nothing sticks in it. The gut is rough inside, because the food has to be kept there longer and rolled round for its cooking. The covering of fat helps the cooking. Birds have no teeth, but they have much heat, and they swallow stones, bones and metals whole and work them down.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "417",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=515",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "418",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=516",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "421",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=519",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-019",
+   "question": "servant-faculties",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Drawing in, growing, taking in, heaping up, digesting, sending off, giving out the food and making it like the parts are natural qualities of the soul, which do not hang on the will. The stomach, heart, gall bladder, bladder and womb have straight, round and crosswise fibres. With the straight ones they take in and cast out. With all of them together they hold what they have taken. He does not call these powers the servants of another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=161",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=521",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "490",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=588",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-015",
+     "kind": "same-agent",
+     "detail": "both are natural works of the soul that do not hang on the will",
+     "basis": "page"
+    }
+   ],
+   "note": "In the Lyon text of p. 139 the list is: attractio, vegetatio, ingestio, congestio, digestio, regestio, distributio alimenti, & in partes assimilatio. On p. 490 the pupil gives a like list."
+  },
+  {
+   "id": "1600-body-020",
+   "question": "secretion",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural-powers",
+   "statement": "The kidneys part the best of the blood from the serum. Giving out the food and making it like the parts are natural qualities of the soul, with drawing in and digesting.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=161",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "417",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=515",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-019",
+     "kind": "premise",
+     "detail": "giving out and likening the food are works of the soul",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-021",
+   "question": "kidneys-use",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "part-the-serum",
+   "statement": "Aristotle writes that they are of no use. That is absurd, since nature makes nothing lacking or to spare. Without them the best of the blood could not be parted from the serum, and pure blood would run out as urine. The seed could not well be prepared either. Birds have none because their serum goes into feathers, and fish because they have little serum and little blood. So neither has a bladder.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "pure blood would flow out for urine"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "417",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=515",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "neque enim aliter posset sanguinis pars optima à sero separari ac seduci",
+    "translation": "for in no other way could the best part of the blood be parted and drawn off from the serum",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-body-003",
+     "kind": "premise",
+     "detail": "nature leaves nothing lacking or to spare",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-022",
+   "question": "glands-use",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cushions-at-forks",
+   "statement": "Wherever nature divides a vessel in an animal she sets a small gland. It fills the empty corner with a softer prop, like a cushion, so that waste and humours do not gather there and rot.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "417",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=515",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-023",
+   "question": "bowels-long-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "slow-the-food",
+   "statement": "Man has the widest blind gut so that food should not run through too fast, as it does in fish of prey, whose gut is single, straight and short. Man is born for honest studies. A short gut would have given him an endless greed for food and drink, and a belly always loose.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "man is born for study"
+    }
+   ],
+   "cites": [
+    {
+     "page": "418",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=516",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-024",
+   "question": "fat-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "blood-set-by-fibres",
+   "statement": "Fat is the fatter part of the blood, set hard. What sets it is the plenty of fibres and the thickness of the humours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=521",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-008",
+     "kind": "premise",
+     "detail": "the blood has a fatter part",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-025",
+   "question": "fat-nature",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "blood-set-by-cold",
+   "statement": "It is not cold that sets it. If it were, the hottest bowels and the heart itself, always burning, would not be clothed in so much fat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "fat covers the hottest parts"
+    }
+   ],
+   "cites": [
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=521",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-026",
+   "question": "tongue-no-fat",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "keeps-taste-clear",
+   "statement": "The tongue has no fat in any animal, lest it block the pores of that spongy part. Then it could not tell tastes, or food from poison. In man fat would also have hindered speech very much.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-027",
+   "question": "life-heat-moisture",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The inborn heat needs oil or some other moisture to feed on, as fire does. It goes out when it has none, and is choked by too much. Yet heat does not give life of itself, for life comes from the soul. Nor is long life a matter of being hot and moist. If it were, lions, tigers and cocks would outlive the rest. But elephants, the coldest of all, live the longest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=147",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "395",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=493",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "490",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=588",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-generation-128",
+     "kind": "premise",
+     "detail": "the inborn heat is a fire that feeds on moisture",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-animals-071",
+     "kind": "premise",
+     "detail": "the coldest animals live the longest",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-028",
+   "question": "temperaments-number",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He gives no number. He says only that the blend of the humours, whether even by justice or even by weight, as Galen puts it, changes from moment to moment.",
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "439",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=537",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. III, pp. 299-430, read in full on the images. Machine-read text of the whole book searched for temperament*, temperie*, complexio*, melanchol*, bilios*, choleric*, sanguine*, pituitos* and phlegmatic*."
+  },
+  {
+   "id": "1600-body-029",
+   "question": "contagion",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "poison-effluvia",
+   "statement": "Sore eyes are caught by a breath that infects the air. The bite of a mad dog passes on its madness. Leprosy is common among the peoples of Africa, and has spread from there over the whole world. Carcasses would foul the air with a pestilent contagion, if the birds of prey did not clear them away.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed",
+     "note": "On sore eyes."
+    }
+   ],
+   "cites": [
+    {
+     "page": "354",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=372",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "380",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=478",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "383",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=481",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "452",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=550",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "Lippitudo verò contrahitur, non tam aspectu, quàm halitu aërem infestante",
+    "translation": "But soreness of the eyes is caught not so much by a look as by a breath that infects the air",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-light-142",
+     "kind": "instance",
+     "detail": "sore eyes are caught by a breath in the air",
+     "basis": "page"
+    }
+   ],
+   "note": "He has no general account of contagion. Plagues he lays to spirits, and he denies that air ever rots (1600-air-087)."
+  },
+  {
+   "id": "1600-body-030",
+   "question": "mad-dog-bite",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Men bitten by mad dogs go mad on the tenth day, unless they look for a remedy, and at last die. Other animals go mad and die sooner, because man has the best temper, and because the one animal that shares in the divine should be harmed last. The madness is escaped by plunging the bitten man in the sea, or by burning the wound with a hot iron. At a shrine of Saint Hubert the key is used for the burning. Theodorus Gaza made Aristotle say that men are spared, by reading one Greek word for another.",
+   "confidence": {
+    "level": "certain",
+    "printed": "cùm tamen omnibus perspicuum sit",
+    "translation": "though it is plain to everyone"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "it is plain to everyone that men too go mad"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theodorus Gaza",
+     "dates": "c. 1398–c. 1475",
+     "role": "opposed",
+     "note": "He read πλήν (except) for πρίν (before)."
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed",
+     "note": "Once the text is read rightly. He gives no cause."
+    }
+   ],
+   "cites": [
+    {
+     "page": "382",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=480",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "383",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=481",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-031",
+   "question": "gout-cause",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "venery-chills-the-joints",
+   "statement": "Perhaps too much venery weakens and chills the sinews and joints of men, and so gelded men are safe. Capons do suffer, perhaps because the seed that they keep, of which cocks have so much, makes their joints too moist.",
+   "confidence": {
+    "level": "possible",
+    "printed": "An quia venus nimia neruos hominum & articulos debilitat ac refrigerat",
+    "translation": "Is it because too much venery weakens and chills the sinews and joints of men"
+   },
+   "cites": [
+    {
+     "page": "384",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=482",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-032",
+   "question": "teeth-bones",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The teeth too go by the name of bones.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=509",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-033",
+   "question": "bones-feel",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "where-nerves-reach",
+   "statement": "Galen says that bones do not feel, Avenzoar that they do, and Aristotle that they feel a little. One distinction settles it: the bones that nerves reach feel, as the teeth do. Sharp pain is felt at their roots, and a harsh taste sets the teeth themselves on edge. Later he says flatly that bones neither feel nor give feeling, while the teeth and nails feel in one part and not in another.",
+   "confidence": {
+    "level": "probable",
+    "printed": "sed illud vna distinctione definiri posse opinor",
+    "translation": "but I think that it can be settled by one distinction"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "toothache, and teeth set on edge"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "reported"
+    },
+    {
+     "name": "Avenzoar",
+     "dates": "c. 1091–1161",
+     "role": "reported"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "412",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=510",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "413",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=511",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "498",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=596",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-016",
+     "kind": "premise",
+     "detail": "there is no feeling without nerves",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-034",
+   "question": "milk-teeth-fall",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "useless-for-solid-food",
+   "statement": "The milk teeth fall because they would be of no use for solid food. The grinders do not, because they come only to the grown. Now and then one comes earlier. That is a sign of a sharp and early wit but a shorter life, as plants that flower early wither early.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=509",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-035",
+   "question": "wisdom-teeth",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "understanding-comes",
+   "statement": "That is one of the countless secrets taken from the Hebrews. They give the name to the twin grinders that come to men at about 21 and to women at 18, for then the power to understand comes. Before it, the young can take in what lies open to the senses, such as geometry, arithmetic and music, and what rests on memory alone, such as tongues, laws and poems. They do not take in the reasons of laws and sciences.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the Hebrews"
+    }
+   ],
+   "cites": [
+    {
+     "page": "412",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=510",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "quoniam tunc vis intelligendi & ardua capescendi accedit",
+    "translation": "because then comes the power to understand and to grasp hard things",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-036",
+   "question": "men-more-teeth",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "It is true of men, horses, sheep, pigs and goats, and not of every kind of animal without distinction. The working cause is that males have more heat, spirit and strength. The end is that they need more food, grow up later and live longer. Women’s teeth are also weaker. When they are not looked after, women suffer as bitterly from toothache as men do from gout.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed",
+     "note": "In part: not in every kind of animal."
+    }
+   ],
+   "cites": [
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=494",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "412",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=510",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-animals-070",
+     "kind": "premise",
+     "detail": "males live longer, and so need more teeth",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-037",
+   "question": "marrow-use",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "feeds-and-knits-bone",
+   "statement": "It feeds the bones and makes them grow, and joins them when they break. So the legs of beasts of burden, which nature made more solid to carry loads, can never be healed once they are broken.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "broken legs of beasts of burden do not heal"
+    }
+   ],
+   "cites": [
+    {
+     "page": "414",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=512",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-038",
+   "question": "knit-bone-harder",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "knot-of-marrow",
+   "statement": "The marrow draws together into a knot there, as harder knots form in a wounded tree. Nature always tries to make good a loss with a richer supply of food.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "knots in wounded trees"
+    }
+   ],
+   "cites": [
+    {
+     "page": "413",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=511",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-037",
+     "kind": "premise",
+     "detail": "marrow joins broken bones",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-039",
+   "question": "hair-nails-alive",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Hair and nails are leavings of the body, but they have their uses. Hair is there for beauty and against heat and cold. The beard gives men dignity and marks the sex. Brows and lashes keep sweat and insects from the eyes. Nails strengthen the fingers, and serve to scratch, pick up small things and pluck strings. Even the wax of the ears catches insects like birdlime.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=509",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "414",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=512",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "vngues item, excrementi genus, ad digitos confirmandos",
+    "translation": "nails too, a kind of refuse, to strengthen the fingers",
+    "from_image": true
+   },
+   "note": "Said of the hair and nails. The teeth he counts as bones, and on p. 498 he says that teeth and nails feel in one part."
+  },
+  {
+   "id": "1600-body-040",
+   "question": "greying-cause",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "moisture",
+   "statement": "Gelded men go grey sooner from the plenty of moisture in them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=483",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "Said only of gelded men."
+  },
+  {
+   "id": "1600-body-041",
+   "question": "baldness-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "moisture-keeps-hair",
+   "statement": "The seed that is kept adds to all the parts, and hair falls for want of moisture. So gelded men and women never go bald.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "plants grow old sooner by casting their seed, and flourish again when they are kept from bearing"
+    }
+   ],
+   "cites": [
+    {
+     "page": "384",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=482",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=483",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-plants-016",
+     "kind": "premise",
+     "detail": "casting seed hastens old age",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-042",
+   "question": "man-naked-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "to-change-clothes",
+   "statement": "Fat and a very thick skin keep the cold from this naked animal, so that other beasts can die of cold before men do. Had nature clothed him in fleece, hair or feathers, he would have complained that he was robbed of the choice of countless garments, to change as place and season ask.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "free choice of dress"
+    }
+   ],
+   "cites": [
+    {
+     "page": "421",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=519",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-043",
+   "question": "brain-cold-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "holds-spirits-cools-heart",
+   "statement": "The brain is very cold and spongy so that it may hold a great force of spirits, and temper the heat of the heart with its cold moisture. Man has the most of it for his size, because the wisest animal needs the most spirits. The others have as much as motion and feeling need.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "the wisest animal needs the most spirits"
+    }
+   ],
+   "cites": [
+    {
+     "page": "415",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=513",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-044",
+   "question": "paired-parts-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "one-in-reserve",
+   "statement": "The force of two senses drawn into one is stronger, and so a man shuts one eye to aim. But the maker looked ahead to accidents. If one eye or ear is spoiled the animal can use the other. He made the brain double too, with a kind of wall between right and left. He also gave two kidneys and two testicles, and now and then three.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "a provision against accidents"
+    }
+   ],
+   "cites": [
+    {
+     "page": "426",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=524",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "vt alterutro oculo, vel aurium sensorio corrupto, alterius ope vteretur",
+    "translation": "so that when one eye or one ear was spoiled it could use the help of the other",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-030",
+     "kind": "premise",
+     "detail": "the maker looked ahead for the animals",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-045",
+   "question": "eye-parts",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "seven-coats",
+   "statement": "Seven round coats lie about the crystalline globe, and seven muscles move the eye. Perhaps they are there to make a rainbow by the variety of their colours, and to answer to the lights of the seven planets around the globe of the earth. One, two or three coats are quite enough for the sight of other animals, and would have been enough for men.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "seven planets about the earth"
+    }
+   ],
+   "cites": [
+    {
+     "page": "426",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=524",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "427",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=525",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-002",
+     "kind": "premise",
+     "detail": "the little world is the pattern of the great one",
+     "basis": "page"
+    }
+   ],
+   "note": "The number is in the pupil’s question. The master builds on it."
+  },
+  {
+   "id": "1600-body-046",
+   "question": "part-formed-first",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "eyes",
+   "statement": "The eyes are begun first and finished last, because no part is made of so many pieces, and nature has made nothing more wonderful. That is why the eye can have a hundred and twenty diseases.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=525",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "The fact is in the pupil’s question. The master gives its cause."
+  },
+  {
+   "id": "1600-body-047",
+   "question": "eye-colour-why",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "ruling-humour",
+   "statement": "Perhaps it is because there is more black bile in the south, more phlegm in the north and more yellow bile between. The maker’s wisdom shows in it too. Grey eyes suit dark countries and are hurt by light, as in cats and owls, and black eyes suit bright ones such as Africa. Aristotle is wrong that black eyes come from plenty of moisture. Nothing is drier than an Ethiopian or moister than a Goth.",
+   "confidence": {
+    "level": "possible",
+    "printed": "An quia bilis atra copiosior est ad Austrum",
+    "translation": "Is it because black bile is more plentiful toward the south"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=525",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-005",
+     "kind": "premise",
+     "detail": "the humour that is plentiful gives the eyes their colour",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-048",
+   "question": "peoples-differ",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "land-and-weather",
+   "statement": "West Indians this side of the equator are as yellow as a quince. At the Cape of Good Hope men are quite black, by the River Plate chestnut and at Seville white, though all are equally far from the equator. The temper of each land is different. Mountains, hills, plains, rains and winds change it. Men in the south are smooth, from dryness and the heat around them. Those in the north are hairy, from the moist heat within and a loose skin, and their thick hair keeps out the cold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "427",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=525",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "428",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=526",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "The colours and the hair are in the pupil’s questions. The master gives the causes."
+  },
+  {
+   "id": "1600-body-049",
+   "question": "blushing-why",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "nature-helps-the-hurt-part",
+   "statement": "Perhaps nature, the best of mothers, tries to help parts that are hurt with a gift of blood and spirits, as she does in all wounds. Ears and face are hurt by the insults that they hear and see. In fear she looks first to the heart and bowels, which hold life. She calls the blood in, and the outer parts go pale.",
+   "confidence": {
+    "level": "possible",
+    "printed": "An quia natura parens optima partibus afflictis succurrere conatur",
+    "translation": "Is it because nature, the best of mothers, tries to help the parts that are hurt"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "blood flows to every wound"
+    }
+   ],
+   "cites": [
+    {
+     "page": "425",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=523",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "508",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=606",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-050",
+   "question": "left-heals-sooner",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "less-blood",
+   "statement": "The parts on the left have less blood than those on the right, where the liver is and sends out more moisture. So wounds on the right join and dry with more trouble, as vines and resin trees do when they are cut. Aristotle’s reason, that the left ear is moister, is not the cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "cut vines and resin trees"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "425",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=523",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "426",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=524",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-009",
+     "kind": "premise",
+     "detail": "the liver, on the right, is the workshop of the blood",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-051",
+   "question": "right-side-stronger",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "All animals begin to walk from the right, because the right is the stronger, and lean on the left. The right of the world is toward the north. In crabs the right claw is more often the larger, since it is used more.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed",
+     "note": "On crabs: he wrote that the right claw is always the larger."
+    }
+   ],
+   "cites": [
+    {
+     "page": "404",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=502",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-052",
+   "question": "natural-speech",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Even if men had been brought up by dumb nurses, once they had grown up and seen others like themselves they would have had to make signs first, as foreigners do, and then break into voice and make up speech.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-053",
+   "question": "first-language",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "hebrew",
+   "statement": "God gave the first man the natural language, which is Hebrew. In it he named all things from the nature of each. Afterwards came the confusion of made-up languages, which have drawn very little from that natural and divine one.",
+   "confidence": {
+    "level": "certain",
+    "printed": "non dubito",
+    "translation": "I do not doubt"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Adam named all things"
+    }
+   ],
+   "cites": [
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=520",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "non dubito linguam naturalem, id est Hebraicam, homini primùm à Deo tributam fuisse",
+    "translation": "I do not doubt that the natural language, that is Hebrew, was first given to man by God",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-054",
+   "question": "women-colder",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Females are by nature colder than males and have thinner blood, and so they are weaker and more timid. They are made more of flesh and blood, while the male is put together almost wholly of spirits and sinews. Men have much more brain, from which the sinews spring, and stronger muscles at the loins.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "388",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=486",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "403",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=501",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "420",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=518",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "421",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=519",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-055",
+   "question": "women-wits",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "craft-not-prudence",
+   "statement": "Women have craft rather than prudence. Prudence always goes with virtue, and craft is its enemy. Men have twice as much brain, but craft does not hang on the brain. It hangs on each one’s inborn nature, for serpents and foxes have small heads and yield to no beast in craft. Fear and weakness make them look after themselves.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "403",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=501",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "404",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=502",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "Fœminarum magis propria est versutia quàm prudentia",
+    "translation": "Craft is more proper to women than prudence",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-body-054",
+     "kind": "premise",
+     "detail": "colder blood makes them timid, and fear makes them watchful",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-056",
+   "question": "eunuchs-wits",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "With the root of lust cut out, reason rules more strongly. They know that they have lost their strength, and fear makes them careful. Experience teaches that no men can be more gifted, or have a stronger memory. Their Greek name comes from a good mind and not, as most think, from keeping the bed. But they are greedy, harsh judges, and do not well know human weakness.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "experience shows their wit and memory"
+    }
+   ],
+   "cites": [
+    {
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=483",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "386",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=484",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "castratis hominibus nihil magis ingeniosum fieri posse, ac memoriæ vim incredibilem habere",
+    "translation": "that nothing can be more gifted than gelded men, and that they have an incredible power of memory",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-animals-068",
+     "kind": "premise",
+     "detail": "gelding cuts off spirits and heat",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-057",
+   "question": "coupling-with-child",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "keeps-fellowship",
+   "statement": "Man is the most given to it of all animals, apart from the hare, because he has the most melancholy and spirituous blood for his size. Women admit men even when they are with child. The ignorant call that a fault, but the maker’s wisdom shines in it. Keeping up fellowship is as useful as having young, or more so. A short pleasure would not have held women to it through the pains of bearing and rearing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "love and the fellowship of marriage"
+    }
+   ],
+   "cites": [
+    {
+     "page": "420",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=518",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "421",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=519",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-058",
+   "question": "birth-months",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "ninth-seldom-seventh",
+   "statement": "A child is finished in about nine lunar months, more rarely in seven. To be born sooner or later is against the order of nature, though some born in the tenth, twelfth or thirteenth month are said to have lived. The president of the court at Rouen had it put in the public records that a woman bore a living child in the eighteenth month.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Igneus",
+     "role": "reported",
+     "note": "President of the court at Rouen. Perhaps Jean Feu (Johannes Igneus)."
+    }
+   ],
+   "cites": [
+    {
+     "page": "391",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=489",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=490",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "418",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=516",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "He does not speak of the eighth month."
+  },
+  {
+   "id": "1600-body-059",
+   "question": "many-at-birth",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "seven-or-more-but-weak",
+   "statement": "Three and seven children at a birth have been recorded on the word of midwives and physicians, and even more, but these were not fit to live. Several women have borne all sorts of monsters, frogs and serpents.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "midwives and physicians"
+    }
+   ],
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=490",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-060",
+   "question": "males-formed-sooner",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The male moves on the fortieth day and the female not before the third month. Heat does this, which is stronger in males and quickens motion. It passes to the mother too, so that a woman who carries a boy has a redder and livelier look. She is also stronger after the birth, and so God’s law keeps her apart for forty days after a boy and three months after a girl.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "420",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=518",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "est enim calor ad motum aptissimus, frigus ad quietem",
+    "translation": "for heat is most fit for motion, and cold for rest",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-body-054",
+     "kind": "premise",
+     "detail": "there is more heat in the male",
+     "basis": "page"
+    }
+   ],
+   "note": "He speaks of when they first move. The days are in the pupil’s question."
+  },
+  {
+   "id": "1600-body-061",
+   "question": "mixed-twins",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "girl-seldom-lives",
+   "statement": "Of human twins of both sexes the girl can hardly ever live, though boys conceived alone die more often than girls. Perhaps the male, being hotter, draws more and better food. Or perhaps nature looks first to what is best.",
+   "confidence": {
+    "level": "possible",
+    "printed": "An quia masculi calidiores ac viuaciores vberiùs ac melius attrahunt alimentum",
+    "translation": "Is it because males, being hotter and livelier, draw food more richly and better"
+   },
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=526",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "429",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=527",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-054",
+     "kind": "premise",
+     "detail": "the male is hotter",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-062",
+   "question": "womb-posture",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "folded-head-on-knees",
+   "statement": "The child lies folded in three, with its head on its knees and its hands round them, as a chick lies in the egg. Men who are cold sit so. So did Elijah when he prayed for rain, mindful of the lowest state of men. That wonderful state in the womb should call the proud back from arrogance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Elijah on Mount Carmel"
+    }
+   ],
+   "cites": [
+    {
+     "page": "428",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=526",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-063",
+   "question": "milk-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "blood-changed",
+   "statement": "Milk is made of blood, for the mother’s monthly blood is changed into it. He stops in wonder at one thing. A nurse can give two or three pints a day without pain. Yet if anyone took a pint or more of blood from her vein she would faint or die. Aristotle is wrong that milk never lasts beyond the time of rearing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "followed",
+     "note": "Named in the margin, for milk as the purest blood."
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed",
+     "note": "On how long milk lasts."
+    }
+   ],
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=527",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "430",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=528",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "The measure is the sestarius, here given as a pint."
+  },
+  {
+   "id": "1600-body-064",
+   "question": "milk-flow",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "nature-makes-good",
+   "statement": "It is the same with springs and wells that are always drawn from, and with letting blood. Nature tries in every way to make good what is taken from her. At Ham in Vermandois a child whose mother had died sucked at his old, dried-up grandmother until milk came, and she fed him well.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "wells that are drawn from"
+    },
+    {
+     "kind": "observation",
+     "detail": "the grandmother at Ham"
+    }
+   ],
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=527",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-065",
+   "question": "men-give-milk",
+   "text": "Bo",
+   "stance": "undecided",
+   "part": "open",
+   "between": [
+    "yes",
+    "no"
+   ],
+   "statement": "Aristotle writes that even men have given plenty of milk when they were sucked without stopping. Whether it is true he would not dare to say.",
+   "confidence": {
+    "level": "none",
+    "printed": "quod verum sit nécne affirmare non ausim",
+    "translation": "whether it is true or not I would not dare to say"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "429",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=527",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-066",
+   "question": "nurse-feels-child",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "guardian-spirit",
+   "statement": "Long experience has proved that when nurses feel a pricking in the breast the child is crying, and they go back at once. Either the breast fills at the moment when the child has cooked its food, or the child’s good guardian spirit reminds the nurse of her duty by a light twinge. He thinks the second truer. The cries come now sooner and now later, and nurse and child are not always in the same state.",
+   "confidence": {
+    "level": "probable",
+    "printed": "quod verius mihi videtur",
+    "translation": "which seems to me truer"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "nurses prove it every day"
+    },
+    {
+     "kind": "refutation",
+     "detail": "the times do not agree"
+    }
+   ],
+   "cites": [
+    {
+     "page": "430",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=528",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "vel quia salutaris genius infantis, nutricem officij admonet leuissima vellicatione: quod verius mihi videtur",
+    "translation": "or because the child’s good guardian spirit reminds the nurse of her duty by a very light twinge, which seems to me truer",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-068",
+     "kind": "premise",
+     "detail": "each person has a guardian spirit",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-067",
+   "question": "numbers-rule-life",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sevens-and-sixes",
+   "statement": "It belongs to the secrets of nature, which has closed all the fairest things in sevens. A man’s gut is seven times as long as he is, and he is seven of his feet long. The child is finished in the womb by weeks. Birds hatch in three weeks or four. But sevens belong to males and sixes to females. Much else in nature is ended by six: the cells and the years of bees, the corners of the diamond, the metals, tastes and simple colours. Aristotle and Theophrastus, who took it from the Pythagoreans, closed everything in sevens, and Hippocrates looked for them only in men.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pythagoreans",
+     "role": "opposed",
+     "note": "For bringing everything under seven."
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460–c. 370 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "opposed",
+     "note": "He gave the sevens to both sexes."
+    }
+   ],
+   "cites": [
+    {
+     "page": "418",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=516",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "419",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=517",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "420",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=518",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "pertinet ad arcana naturæ, quæ pulcherrima quæque septenariis conclusit",
+    "translation": "it belongs to the secrets of nature, which has closed all the fairest things in sevens",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-minerals-018",
+     "kind": "instance",
+     "detail": "there are six metals",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-light-063",
+     "kind": "instance",
+     "detail": "there are six simple colours",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-068",
+   "question": "climacteric-year",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Seneca writes that every seventh year sets its mark on a man’s age. That is to be understood of males only. A boy ripens in his fourteenth year and a girl in her twelfth. If the seven times seventh year is dangerous to a man, the six times sixth is to a woman. Life mostly ends with the nine times seventh.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "followed",
+     "note": "For males only."
+    }
+   ],
+   "cites": [
+    {
+     "page": "418",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=516",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "419",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=517",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-067",
+     "kind": "instance",
+     "detail": "seven rules in males and six in females",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-069",
+   "question": "life-ages",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "six",
+   "statement": "Childhood, adolescence, youth, manhood, decline and old age. They are closed by seven times seven years, and mostly come to an end by nine times seven.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "418",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=516",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-067",
+     "kind": "instance",
+     "detail": "the ages too go by sevens",
+     "basis": "page"
+    }
+   ],
+   "note": "His six are not quite those of the code’s label: no infancy, and a decline between manhood and old age."
+  },
+  {
+   "id": "1600-body-070",
+   "question": "lives-before-flood",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "to-people-and-teach",
+   "statement": "Men once lived five, six and nine hundred years. Perhaps it was so that they might spread their race, or so that they might found states, find out the paths of the stars and the other arts and sciences, and hand them down. When men had filled the earth their lives had to be cut shorter. That was to punish those who gave themselves to lust and fraud, or to leave room and food for the rest.",
+   "confidence": {
+    "level": "possible",
+    "printed": "An vt genus humanum propagarent? an verò vt Respublicas conderent",
+    "translation": "Was it so that they might spread the human race? or so that they might found states"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "a long row of ancient historians, listed from Josephus"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Flavius Josephus",
+     "dates": "37–c. 100",
+     "role": "followed",
+     "note": "For the list of historians."
+    }
+   ],
+   "cites": [
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=494",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "397",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=495",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "398",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=496",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-071",
+   "question": "lives-before-flood",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "shorter-years",
+   "statement": "If their years had been months, Methuselah with his 969 would hardly have reached eighty, and men who are said to have had children at thirty would have had them in their second or third year. Genesis itself says plainly that the year had twelve months. What people would be so stupid as not to measure the year by the sun? Those who tell of the monthly year of the Arcadians are talking nonsense.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Nugantur ergo",
+    "translation": "So they talk nonsense"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "men would have been fathers at two or three"
+    },
+    {
+     "kind": "scripture",
+     "detail": "Genesis counts twelve months"
+    }
+   ],
+   "cites": [
+    {
+     "page": "397",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=495",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-072",
+   "question": "men-shrinking",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Homer and Virgil say that twice six men of their own day could hardly lift the stone that their heroes threw, and they are not speaking of giants. The corpse of Orestes is said to have been eight cubits long. Men of today can hardly climb old stairs, and none can climb the steps of the greatest pyramid. Pliny writes that all authors complain of the constant shrinking of men’s bodies, strength and life.",
+   "confidence": {
+    "level": "certain",
+    "printed": "quæ certè omnia sunt",
+    "translation": "all of which are certainly"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Homer, Virgil, Pliny and Vitruvius"
+    },
+    {
+     "kind": "observation",
+     "detail": "the steps of old stairs and of the pyramid"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Homer",
+     "role": "followed"
+    },
+    {
+     "name": "Virgil",
+     "dates": "70–19 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "AD 23/24–79",
+     "role": "followed"
+    },
+    {
+     "name": "Vitruvius",
+     "dates": "fl. late 1st century BC",
+     "role": "followed",
+     "note": "For the just height of a man, six feet."
+    }
+   ],
+   "cites": [
+    {
+     "page": "398",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=496",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "399",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=497",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "quæ certè omnia sunt mundi senescentis, atque interituri argumenta",
+    "translation": "all of which are certainly proofs that the world is growing old and will perish",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-073",
+   "question": "men-outnumber-beasts",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "long-lived-and-to-praise-god",
+   "statement": "Hardly any land animal lives longer than man. Those that do, such as elephants, seldom bear, and the fruitful ones serve others for food. If men did not kill themselves by war, poison and plagues, the whole earth could hardly hold them. The end is that the creature that shares in the divine should rule the rest and keep cities and states, and above all that many should behold God’s works and preach them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=490",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-animals-075",
+     "kind": "premise",
+     "detail": "the most fruitful animals live the shortest lives",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-body-074",
+   "question": "heart-primacy",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "heart",
+   "statement": "The chief tool of life is in the heart. It is so closely joined to the brain by the arteries of the neck that the face flushes or goes pale the moment that something pleases or offends the eyes or ears. Scripture names the heart for the whole man because it is the chief part. But the nerves of the senses go to the brain, and the soul’s seat is in neither.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "opposed",
+     "note": "He gives the rule to the brain."
+    }
+   ],
+   "cites": [
+    {
+     "page": "507",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=605",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "508",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=606",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-soul-033",
+     "kind": "premise",
+     "detail": "it is the first to live and the last to die",
+     "basis": "page"
+    }
+   ],
+   "note": "Galen (p. 489) gives four chief tools, brain, heart, liver and the parts of generation, and Bodin does not object."
+  },
+  {
+   "id": "1600-body-075",
+   "question": "drugs-kill-pain",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Sleep brought on by drugs takes away feeling, if not motion. He hears that a nobleman of Narbonne taken by Turkish pirates was gelded under such a sleep and felt no pain, because gelded slaves have always brought the highest price.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "a report he has heard"
+    }
+   ],
+   "cites": [
+    {
+     "page": "503",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=601",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "sopore narcoticorum conciliato, sine vllo sensu doloris castratum fuisse",
+    "translation": "that, a sleep having been brought on by narcotics, he was gelded without any feeling of pain",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-body-076",
+   "question": "contemplation-wastes",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "If the mind were always joined to the active intellect a man would not live long. His body would waste with hunger, thirst and neglect. The elements and living things grow weak in the same way while the moon is joined to the sun, and grow strong again as it moves off. If the soul gives the body its turn, as the moon does, both parts of man can keep their state in pleasure.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the moon joined to the sun and parted from it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "542",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=640",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "543",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=641",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-002",
+     "kind": "premise",
+     "detail": "man is a small world",
+     "basis": "page"
+    }
+   ]
+  }
+ ]
+}

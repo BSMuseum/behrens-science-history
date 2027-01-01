@@ -35,7 +35,7 @@
  "texts": {
   "Bo": {
    "text": "bodin-theatrum-1596",
-   "parts": "Book I, pp. 118-134, the master's answers, from how the elements mix to the order and the ways of coming to be, with the table of division on pp. 131-134 (MDZ canvas = page + 22)"
+   "parts": "Book I, pp. 65-66, 110-114 and 118-134, the master's answers, from how the elements mix to the order and the ways of coming to be, with the table of division on pp. 131-134 (MDZ canvas = page + 22)"
   },
   "Pe": {
    "text": "pererius-principiis-1588",
@@ -1948,9 +1948,34 @@
    "id": "1600-generation-044",
    "question": "substance-more-less",
    "text": "Bo",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not raised in the pages read."
+   "statement": "The Platonists, the Arabs and Averroes himself grant that forms are stretched and heightened in bodies that are alike throughout. In bodies of unlike parts, even if the form is not yet quite finished, it is not for that reason said to be stretched or heightened. It is perfected little by little, because it was not yet perfect.",
+   "answer": "same-stuff-only",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "112",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=134",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "note": "Until 2027-01-01 this was “not taken up”, from pp. 118-134 alone."
   },
   {
    "id": "1600-generation-045",
@@ -4000,9 +4025,19 @@
    "id": "1600-generation-099",
    "question": "putrefaction-cause",
    "text": "Bo",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "open",
-   "statement": "He only says, with Theophrastus, that everything compound stinks as it perishes, even what smelled and tasted sweetest.",
+   "answer": "warmed-air",
+   "statement": "Rot begins from the air, for nothing rots in water. Warmed air spoils everything, and a soft animal soonest. Plenty of refuse in the bowels makes it worse. When gentle south winds warm and wet the air, every corpse rots at once. Everything compound stinks as it perishes, he says with Theophrastus, even what smelled and tasted sweetest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "fish do not rot in water; corpses rot when the south wind blows"
+    }
+   ],
    "persons": [
     {
      "name": "Theophrastus",
@@ -4012,12 +4047,30 @@
    ],
    "cites": [
     {
+     "page": "401",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=499",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=179",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
      "page": "128",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=150",
      "read_from": "image",
      "section": "I"
     }
-   ]
+   ],
+   "quote": {
+    "orig": "origo verò putredinis est ab aëre, cùm in aqua nihil putrescat",
+    "translation": "but rot has its beginning from the air, since nothing rots in water",
+    "from_image": true
+   },
+   "note": "Corrected 2027-01-01 (gap batch 1600-france): was “not taken up”, from p. 128 alone. Salt and sour or dry things keep off rot (pp. 291, 416). The air itself never rots (1600-air-087)."
   },
   {
    "id": "1600-generation-100",
@@ -6138,6 +6191,264 @@
      "section": "I"
     }
    ]
+  },
+  {
+   "id": "1600-generation-158",
+   "question": "rot-stinks-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "far-from-its-end",
+   "statement": "Even the sweetest flowers stink while they rot, and it is a law of nature that whatever rots stinks. Theophrastus tells the fact and gives no cause. Bodin’s opinion is that a thing that is changing is the less perfect the further it is from its end, and what is wholly changed has its end and perfection. An egg is pleasant and the chick is more so, but nothing is fouler than an egg that rots before the chick is formed.",
+   "confidence": {
+    "level": "probable",
+    "printed": "ego non aliam esse opinor",
+    "translation": "I think that it is no other"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the egg, the chick and the rotten egg"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "followed",
+     "note": "For the fact only."
+    }
+   ],
+   "cites": [
+    {
+     "page": "462",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=560",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "463",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=561",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "Est illud naturæ decretum, quicquid corrumpitur fœtet",
+    "translation": "It is a decree of nature that whatever rots stinks",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-generation-159",
+   "question": "mixt-qualities",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "form-of-mixt",
+   "statement": "The soul of a plant, the senses of a horse, and the power of rhubarb to draw out rotten humours are nowhere found in the elements. They belong to the form, which comes from the efficient cause and not out of matter. All forms have something divine in them, as Aristotle and Galen grant.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "burnt rhubarb gives back fire, water, air and earth, but not its power"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "65",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=87",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=88",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "535",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=633",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-matter-form-107",
+     "kind": "premise",
+     "detail": "the form comes from no matter",
+     "basis": "page"
+    }
+   ],
+   "note": "He speaks here of powers and senses. The pupil names tastes, smells and colours (p. 535)."
+  },
+  {
+   "id": "1600-generation-160",
+   "question": "generation-takes-time",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "takes-time",
+   "statement": "He does not grant that anything comes to be or perishes without time. Even if the last perfection comes in a moment, as when the last tile is laid on a house, it does not follow that the making is done in a moment. Animals would not be carried so many months, nor gold be a thousand years in the making. A chick’s eyes are seen first, then its outline, and then the rest little by little. It is better to grant an unfinished form than a body with no form, or numberless forms put on and off.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the chick in the egg, and the growth of wheat"
+    },
+    {
+     "kind": "refutation",
+     "detail": "forms without number would come and go"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "opposed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "reported"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "followed",
+     "note": "Nature first draws the animal in outline."
+    }
+   ],
+   "cites": [
+    {
+     "page": "110",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=132",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "111",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=133",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "112",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=134",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "113",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=135",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "114",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=136",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "quote": {
+    "orig": "Ego gigni quicquam, aut interire sine tempore non admitto",
+    "translation": "I do not admit that anything is begotten, or perishes, without time",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-generation-161",
+   "question": "combination-cause",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "maker-and-heavens",
+   "statement": "When unlike and even contrary things are mixed they perish. From their blending and the power of the heavens a third thing arises, unlike them and over and above the stuff of the elements. Two forms do not run together into a third. They perish, and the wisest maker binds a third thing out of them and adds a power more divine than any found in the elements. Where is the bronze, and where the tin, in bell metal? Where is the water, and where the vinegar?",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "bell metal, and vinegar and water"
+    }
+   ],
+   "cites": [
+    {
+     "page": "119",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=141",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "120",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=142",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=148",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-generation-091",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-generation-162",
+   "question": "dissolving-cause",
+   "text": "Bo",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Aqua regia parts gold from silver altogether, whether nature or art mixed them. Fire parts water from oil, and both from earth. He tells the fact, to show that art mixes as truly as nature does, and gives no cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "123",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=145",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "note": "Told for another purpose; see 1600-generation-073."
   }
  ]
 }

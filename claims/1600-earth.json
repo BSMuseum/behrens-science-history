@@ -35,7 +35,7 @@
  "texts": {
   "Bo": {
    "text": "bodin-theatrum-1596",
-   "parts": "Book II, pp. 174-178, the master's answers on earthquakes, and p. 169 on the horizon (MDZ canvas = page + 22)"
+   "parts": "Book II, pp. 174-178, the master's answers on earthquakes, and p. 169 on the horizon (MDZ canvas = page + 22); added 2026-12-31 (gaps): Book I, p. 154; Book II, pp. 190, 223-224 and 236; Book V, pp. 587, 598-601 and 618"
   },
   "M": {
    "text": "magirus-physica-1600",
@@ -2747,7 +2747,9 @@
    "text": "Bo",
    "stance": "not_taken_up",
    "part": "open",
-   "statement": "Not raised in his pages on earthquakes."
+   "statement": "He does not say that earthquakes can be foretold.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. II, pp. 174-178, on earthquakes, read in full on the images. Machine-read text of the whole book searched for praesag*, praenunt*, and praedic* with terr* and mot*."
   },
   {
    "id": "1600-earth-087",
@@ -3617,6 +3619,231 @@
     "translation": "who would rather force the most foolish causes on things than refer them to spirits or confess their ignorance",
     "from_image": true
    }
+  },
+  {
+   "id": "1600-earth-118",
+   "question": "earth-size",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "miles-22500",
+   "statement": "It was found from one small part. Men walked straight over flat country until the height of the pole changed by one degree. Ptolemy gives a degree 62½ miles, so the earth is 22,500 miles round and 7,159 through. Thabit, who looked into it more carefully than the rest, makes it 20,400 round, Eratosthenes 31,500 and Hipparchus 34,625. Elsewhere Bodin reckons 7,440 miles through. By earth he means the globe of land and water together.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "The whole circle follows from the length of one degree."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Ptolemy",
+     "dates": "c. 100–c. 170",
+     "role": "followed"
+    },
+    {
+     "name": "Thabit ibn Qurra (Thebit)",
+     "dates": "826–901",
+     "role": "reported"
+    },
+    {
+     "name": "Eratosthenes",
+     "dates": "c. 276–c. 194 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Hipparchus",
+     "dates": "c. 190–c. 120 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Archimedes",
+     "dates": "c. 287–212 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "190",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=212",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "587",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=683",
+     "read_from": "image",
+     "section": "V"
+    },
+    {
+     "page": "598",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=694",
+     "read_from": "image",
+     "section": "V"
+    },
+    {
+     "page": "599",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=695",
+     "read_from": "image",
+     "section": "V"
+    },
+    {
+     "page": "601",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=697",
+     "read_from": "image",
+     "section": "V"
+    }
+   ],
+   "note": "He works with Ptolemy’s figure on p. 601 and lists the others without choosing."
+  },
+  {
+   "id": "1600-earth-119",
+   "question": "earth-age",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "scripture-chronology",
+   "statement": "The year 1585 of Christ is the 5,551st from the founding of the world.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "The seventh years are counted from the founding of the world, as the Hebrews hand down."
+    }
+   ],
+   "cites": [
+    {
+     "page": "618",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=714",
+     "read_from": "image",
+     "section": "V"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-011",
+     "kind": "premise",
+     "detail": "the world was created",
+     "basis": "page"
+    }
+   ],
+   "note": "1600-world-133, from p. 49, is the pupil’s round number."
+  },
+  {
+   "id": "1600-earth-120",
+   "question": "central-fire",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The inmost parts of the earth burn with perpetual fires, above all on this side and beyond the tropics. The stiff cold air outside shuts the gaps of the earth and drives the heats to the centre. When the burnt ground gapes, the fiery force breathes out. That is why places under the earth are cold in summer and hottest in winter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "154",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=176",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "note": "The pupil states the fact in his question and the master gives the reason. On p. 190 the master says that the inside of the globe, down to the centre, must be full of waters, and on p. 201 that fires under the earth do not heat the hot springs."
+  },
+  {
+   "id": "1600-earth-121",
+   "question": "earth-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "one",
+   "statement": "By earth he means the heaviest of the elements. Metallic, nitrous, sulphurous and bituminous earths, and healing earths such as the Lemnian, go by the name of mixed bodies and not of the element. Ash is a dreg of burnt bodies, lighter than water. Pure sand ought not to be called earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "223",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=243",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "224",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=244",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "quæ mistorum, non elementi veniunt appellatione",
+    "translation": "which come under the name of mixed bodies, not of the element",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-earth-122",
+   "question": "earths-nature",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "mixed-not-element",
+   "statement": "Lemnian earth, ochre, Samian and Cimolian earth and the other chalks are mixed bodies, dug from the ground. They differ from stones by being soft and crumbling, and from earth by their tastes, powers and weights.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "223",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=243",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "224",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=244",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "236",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=256",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-earth-121",
+     "kind": "premise",
+     "detail": "only the heaviest element is earth properly so called",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-earth-123",
+   "question": "mountains-origin",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not ask how the mountains were made.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. II, pp. 155-269, read in full on the images. Machine-read text of the whole book searched for mont* with orig*, creat*, ign*, ard* and marin*. He says on p. 175 that mountainous ground is spongy nearly everywhere."
+  },
+  {
+   "id": "1600-earth-124",
+   "question": "shells-on-mountains",
+   "text": "Bo",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He says nothing of shells or other sea creatures found inland.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596): all five books. II, pp. 155-269, read in full on the images. Machine-read text of the whole book searched for conch*, cochl*, and ostre* and marin* with mont*. The Flood stands fifteen cubits over the highest mountains on p. 213 (II) without a word of what it left."
   }
  ]
 }

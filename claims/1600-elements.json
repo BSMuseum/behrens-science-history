@@ -35,7 +35,7 @@
  "texts": {
   "Bo": {
    "text": "bodin-theatrum-1596",
-   "parts": "Book II, pp. 141-158, from the definition of an element to the cold of the air, with Book I, pp. 118-126, the master's answers (MDZ canvas = page + 22)"
+   "parts": "Book II, pp. 141-158, from the definition of an element to the cold of the air, with Book I, pp. 118-126 and, for single questions, pp. 13, 70, 102, 108 and 117, the master's answers (MDZ canvas = page + 22); with Book I, pp. 105-106"
   },
   "M": {
    "text": "magirus-physica-1600",
@@ -627,10 +627,22 @@
    "id": "1600-elements-013",
    "question": "first-qualities",
    "text": "Bo",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "common",
-   "statement": "He gives each element its heat, cold, moisture or dryness, and calls these accidents that come from the hidden form. He does not call them first qualities, nor say that the other qualities depend on them.",
+   "statement": "He calls heat, cold, moisture and dryness the first qualities, and gives each element one that is chiefly its own: fire the hottest, air the coldest, water the moistest, earth the driest. They are known by touch and the other senses. But an element is made of matter and form, and not of these qualities, which flow from its form.",
    "cites": [
+    {
+     "page": "13",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=35",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "117",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=139",
+     "read_from": "image",
+     "section": "I"
+    },
     {
      "page": "142",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=164",
@@ -638,12 +650,31 @@
      "section": "II"
     },
     {
-     "page": "145",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=167",
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=179",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "158",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=180",
      "read_from": "image",
      "section": "II"
     }
-   ]
+   ],
+   "answer": "four-tangible",
+   "confidence": {
+    "level": "asserted"
+   },
+   "rests_on": [
+    {
+     "claim": "1600-elements-058",
+     "kind": "premise",
+     "detail": "the qualities come from the form",
+     "basis": "page"
+    }
+   ],
+   "note": "Until 2027-01-01 this was “not taken up”, from pp. 142 and 145 alone."
   },
   {
    "id": "1600-elements-014",
@@ -3637,7 +3668,9 @@
    "text": "Bo",
    "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Not raised in the pages read."
+   "statement": "Not raised in the pages read.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596), entire: machine-read text searched for congreg*, disgreg*, segreg* and homogen*. Pereira’s answer is in 1600-matter-form."
   },
   {
    "id": "1600-elements-087",
@@ -5529,6 +5562,188 @@
      "section": "De qualitatibus elementaribus II ch. 3"
     }
    ]
+  },
+  {
+   "id": "1600-elements-145",
+   "question": "gravity-essential",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "not-essential",
+   "statement": "Matter in itself is neither hot nor cold, heavy nor light. Only the body made of matter, form and accidents is so. Heaviness drives a stone down and lightness drives fire up, and not the form of the stone or the fire, for otherwise all heavy things would have one form and all light things another. When Cleombrotus leapt to his death the motion began from his mind, but it was weight that carried him down.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "all heavy things would share one form"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed",
+     "note": "He put natural motion down to the form."
+    }
+   ],
+   "cites": [
+    {
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=92",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "102",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=124",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "quote": {
+    "orig": "grauitas lapidem deorsum, leuitas ignem agit sursum, non item forma lapidis aut ignis",
+    "translation": "heaviness drives the stone down and lightness drives the fire up, and not the form of the stone or the fire",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-elements-146",
+   "question": "cohesion",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "form-or-qualities",
+   "statement": "Without the moisture of water the parts of the earth would be scattered into atoms and dust, and dry up barren. By moisture they are bound together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=164",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=165",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "quote": {
+    "orig": "ab humore verò colligantur, & fœcunditas ingeneratur",
+    "translation": "but by moisture they are bound together, and fruitfulness is bred in them",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-elements-082",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ],
+   "note": "Said of earth. He has no account of cohesion in general."
+  },
+  {
+   "id": "1600-elements-147",
+   "question": "pores",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Some bodies are only held by others and hold nothing within. These are the solid ones, that have no hollow inside, such as gold, than which nothing in all nature is heavier or more solid. Others are held and also hold, as all hollow and spongy bodies do.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "108",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=130",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "quote": {
+    "orig": "quædam corpora continentur à corporibus, cuiusmodi sunt solida, quæ nullam intus concauitatem habent, vt aurum",
+    "translation": "some bodies are contained by bodies, such as solid ones, which have no hollow within, as gold",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-elements-148",
+   "question": "pores-filled",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "nothing",
+   "statement": "Nature can bear nothing empty of bodies, and the safety of the whole lies in all things being quite full of bodies. So nothing that seems empty is so. He does not say with what the hollows of spongy bodies are filled.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=169",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "148",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=170",
+     "read_from": "image",
+     "section": "II"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-water-190",
+     "kind": "same-agent",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-elements-149",
+   "question": "action-reaction",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "Two contrary elements can act on each other at once, but the action is then double. In so far as one acts it is not acted on, and in so far as it is acted on it does not act, even if two rams kill each other by running together. The part of the fire that acts on the water is not acted on by it. He does not ask whether the two are equal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "105",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=127",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "106",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=128",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "quote": {
+    "orig": "quatenus alterum agit non patitur, & quatenus patitur non agit, etiam si duo arietes mutuo concursu occidant",
+    "translation": "in so far as the one acts it does not suffer, and in so far as it suffers it does not act, even if two rams should kill each other by running together",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-soul-015",
+     "kind": "same-agent",
+     "detail": "nothing acts on itself",
+     "basis": "page"
+    }
+   ],
+   "note": "Pereira, the French book on motion, puts the question off to another work. So Bodin’s answer stands here, where he fills the French place."
   }
  ]
 }
