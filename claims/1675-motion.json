@@ -1429,6 +1429,12 @@
      "kind": "same-agent",
      "detail": "the air, set moving by the body, drives the thrown stone and helps the falling one",
      "basis": "page"
+    },
+    {
+     "claim": "1675-motion-125",
+     "kind": "premise",
+     "detail": "the still air resists the stone at first because every nature strives to keep its union",
+     "basis": "page"
     }
    ]
   },
@@ -1531,17 +1537,34 @@
    "id": "1675-motion-034",
    "question": "collision",
    "text": "S",
-   "stance": "not_taken_up",
+   "answer": "springs-back",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Sperling gives no rules of impact.",
+   "statement": "No rules of impact are given, and the matter comes up only in passing. A thing driven against a solid obstacle springs back: an echo returns by the path on which the sound came, as a playing ball leaps back from a wall. How fast it returns, or what the obstacle undergoes, is not said.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "sound returns from a wall as a ball does"
+    }
+   ],
    "cites": [
     {
-     "page": "370",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=388",
+     "page": "564",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=582",
      "read_from": "image",
-     "section": "II.7"
+     "section": "IV.2 q. VIII"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quemadmodum pila lusoria ex pariete rosilit",
+    "translation": "just as a playing ball springs back from a wall",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Protestant German lands): it had been not taken up (\"Sperling gives no rules of impact.\"). The remark stands in the book on the air, where sound is explained. 'Rosilit' is so printed, for 'resilit'."
   },
   {
    "id": "1675-motion-035",
@@ -2454,15 +2477,9 @@
    "text": "S",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Sperling does not reckon a quantity of motion.",
-   "cites": [
-    {
-     "page": "370",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=388",
-     "read_from": "image",
-     "section": "II.7"
-    }
-   ]
+   "statement": "Not reckoned. Motions are called swifter or slower, and blows heavier or lighter, but no quantity of motion is put together from weight and speed.",
+   "searched": "book",
+   "note": "2026-12-31, core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for quantitas motus, velocitas, celeritas, tarditas, impetus, pondus, moles."
   },
   {
    "id": "1675-motion-062",
@@ -4355,6 +4372,273 @@
      "basis": "page"
     }
    ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-motion-120",
+   "question": "action-reaction",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not asked. Of qualities he says that what acts is acted on in turn: between a hand and ice cold passes one way and warmth the other (pp. 920-921, 931). Whether the action and its return are equal is not said, and nothing is said of bodies that push each other.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for reactio, repati, reagere, reniti, resistere, repercutere, aequalis."
+  },
+  {
+   "id": "1675-motion-121",
+   "question": "balance",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Balances and levers are not treated; the lever is named only as a tool used for carrying (p. 374).",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for aequilibrium, aequiponderare, libra, lanx, trutina, statera, vectis, pondus, mechanica."
+  },
+  {
+   "id": "1675-motion-122",
+   "question": "first-law-grounds",
+   "text": "S",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He holds no such law. A thrown body is kept going by the pushes of the air, which grow weaker until it rests (pp. 395-396), and nothing violent lasts long (p. 458).",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for perseverare, continuare motum, in eodem statu, quies, impetus, inertia, motus violentus."
+  },
+  {
+   "id": "1675-motion-123",
+   "question": "force-composition",
+   "text": "S",
+   "answer": "stronger-prevails",
+   "stance": "holds",
+   "part": "open",
+   "statement": "They are not put together into one. The stronger sets the other aside: there is more force in the thrower than in the thing thrown, and so a ball drops its natural motion and takes up the violent one. He copies out Tycho on a cannon ball fired on a turning earth, which would have three motions at once, down by its weight, round with the earth, and forward by the powder. The forward one, as the most violent, so hinders the fall that the ball scarcely touches ground before that violence slackens, and it would hinder the circling too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "cannon balls go equally far to the east and to the west"
+    },
+    {
+     "kind": "authority",
+     "detail": "Tycho Brahe, in his letters to Rothmann"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Tycho Brahe",
+     "dates": "1546-1601",
+     "role": "followed"
+    },
+    {
+     "name": "Christoph Rothmann",
+     "dates": "c. 1560-c. 1600",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "614",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=632",
+     "read_from": "image",
+     "section": "IV.4 q. III"
+    },
+    {
+     "page": "615",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=633",
+     "read_from": "image",
+     "section": "IV.4 q. III"
+    },
+    {
+     "page": "618",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=636",
+     "read_from": "image",
+     "section": "IV.4 q. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Vis major in projiciente, quàm in projecto. Unde naturalem motum seponit, & violentum capessit",
+    "translation": "There is more force in the thrower than in the thing thrown. Hence it lays aside its natural motion and takes up the violent one",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-016",
+     "kind": "premise",
+     "detail": "motion is natural or violent, and the violent comes from outside",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-motion-124",
+   "question": "friction",
+   "text": "S",
+   "answer": "draws-out-fire",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Rubbing heats bodies and kindles them by drawing out fire that is already in them. Mixed bodies hold a great deal of fire, which motion stirs, carries to the outer parts and brings forth; in flint and steel it is bound in sulphur, and rubbing or a blow sets its fiery atoms free. With Bodin: dry wood catches from rubbing alone sooner than green, and fatty woods soonest of all. That rubbing slows a motion, and what it depends on, he does not say.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "steel struck on steel, and stone on stone, give sparks"
+    },
+    {
+     "kind": "observation",
+     "detail": "dry and fatty woods take fire by rubbing"
+    },
+    {
+     "kind": "observation",
+     "detail": "the smell of sulphur when flint and steel are rubbed"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean Bodin",
+     "dates": "1530-1596",
+     "role": "followed"
+    },
+    {
+     "name": "Girolamo Cardano",
+     "dates": "1501-1576",
+     "role": "opposed",
+     "note": "who denied that steel struck on steel gives fire"
+    }
+   ],
+   "cites": [
+    {
+     "page": "630",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=648",
+     "read_from": "image",
+     "section": "IV.5 q. IV"
+    },
+    {
+     "page": "631",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=649",
+     "read_from": "image",
+     "section": "IV.5 q. IV"
+    },
+    {
+     "page": "711",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=729",
+     "read_from": "image",
+     "section": "V.1 q. I"
+    },
+    {
+     "page": "761",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=779",
+     "read_from": "image",
+     "section": "V.4 ad praec. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Ipsa quoque corpora mista in se plurimum ignis continent, qui motu agitatus ad partes exteriores rapitur, atque elicitur",
+    "translation": "Mixed bodies themselves also hold a great deal of fire in them, which, stirred by motion, is carried to the outer parts and drawn forth",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-fire-062",
+     "kind": "premise",
+     "detail": "fire is present in bodies, bound in their sulphur",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-motion-125",
+   "question": "inertia-force",
+   "text": "S",
+   "answer": "resists-parting",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Bodies resist being parted, by a love of union. Still air holds back a stone at the start of its fall, because every nature loves its union and strives against whatever tries to take it away; and air pushes a thing along only when the thing divides it. A resistance to being moved, or to being stopped, as such he does not name.",
+   "confidence": {
+    "level": "possible"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "every nature loves union"
+    },
+    {
+     "kind": "observation",
+     "detail": "a falling stone goes slower at the start, through air at rest"
+    }
+   ],
+   "cites": [
+    {
+     "page": "390",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=408",
+     "read_from": "image",
+     "section": "II.7 q. IV"
+    },
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=414",
+     "read_from": "image",
+     "section": "II.7 q. V"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Unionem amat natura quævis, quam qui tollere conantur, contradicentem & contranitentem ubique habent",
+    "translation": "Every nature loves union, and those who try to take it away find it everywhere speaking and striving against them",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-motion-126",
+   "question": "perpetual-motion",
+   "text": "S",
+   "stance": "reports",
+   "part": "open",
+   "statement": "He tells, as a device never heard of before and not yet believed, what Cornelis Drebbel wrote to the king of Britain: that he knows the cause of the first moving sphere and can build a globe that moves for ever, turning once in twenty-four hours and not failing once in a thousand years, which shows the years, months, days and hours and the courses of the sun, moon and planets. He takes it from Ruthardus and Besold, and does not say whether it can be done.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Cornelis Drebbel",
+     "dates": "1572-1633",
+     "role": "reported",
+     "note": "his letter to the king of Britain"
+    },
+    {
+     "name": "Ruthardus",
+     "role": "credited",
+     "note": "source of the letter"
+    }
+   ],
+   "cites": [
+    {
+     "page": "422",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=440",
+     "read_from": "image",
+     "section": "III.3"
+    },
+    {
+     "page": "423",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11273836?page=441",
+     "read_from": "image",
+     "section": "III.3"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "possum construere GLOBUM perpetuò mobilem",
+    "translation": "I can build a globe that moves for ever",
+    "from_image": true
+   },
    "note": "Added 2026-12-31: core questions, Protestant German lands."
   }
  ]
