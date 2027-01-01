@@ -13,14 +13,14 @@
   "encoded": {
    "date": "2026-12-31",
    "by": "Claude",
-   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading by book\"); no page written yet"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 270-299, read in full on the images, with p. 440. Pp. 270-271, one opening, were skipped in the Munich scan of 1596 and were read in the Frankfurt reprint of 1597, which keeps the same pages. Magirus and Piccolomini (one chapter) have still to be read; the Coimbra commentaries have no section. Every `part` is provisional until the page is written. Coded in other entries: what sets plants apart from stones (1600-minerals); stocks and kinds mixed by art (1600-generation); the soul of a plant (1600-soul, not yet begun). Coded in 1600-animals: the herbs that beasts seek out as remedies (pp. 293-294) and the mites and lice of p. 299.",
+  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): III, pp. 270-299, read in full on the images, with p. 440. Pp. 270-271, one opening, were skipped in the Munich scan of 1596 and were read in the Frankfurt reprint of 1597, which keeps the same pages. Piccolomini (one chapter) has still to be read; the Coimbra commentaries have no section. Every `part` is provisional until the page is written. Coded in other entries: what sets plants apart from stones (1600-minerals); stocks and kinds mixed by art (1600-generation); the soul of a plant (1600-soul, not yet begun). Coded in 1600-animals: the herbs that beasts seek out as remedies (pp. 293-294) and the mites and lice of p. 299. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book V chs. 4-6 and 16, pp. 185-203 and 256-257.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -36,6 +36,10 @@
   "Bo": {
    "text": "bodin-theatrum-1596",
    "parts": "Book III, pp. 270-299, the master’s answers on plants, fungi and zoophytes, with p. 226 from Book II and p. 440 from Book IV (MDZ canvas = page + 20 at p. 226, + 18 at pp. 272-299, + 98 at p. 440). Pp. 270-271 from the Frankfurt reprint of 1597 (bsb00033052, canvas = page + 22)"
+  },
+  "M": {
+   "text": "magirus-physica-1600",
+   "parts": "Book V chs. 4-6 and 16, pp. 185-203 and 256-257 (MDZ canvas = page + 16)"
   }
  },
  "placement": [
@@ -64,6 +68,30 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=315",
      "read_from": "image",
      "section": "III"
+    }
+   ]
+  },
+  {
+   "text": "M",
+   "where": "In the fifth book, after the minerals, as living bodies without sense. Their soul waits for the sixth book. The zoophytes close the fifth.",
+   "cites": [
+    {
+     "page": "185",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=201",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=219",
+     "read_from": "image",
+     "section": "V.7"
+    },
+    {
+     "page": "256",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=272",
+     "read_from": "image",
+     "section": "V.16"
     }
    ]
   }
@@ -1423,6 +1451,691 @@
      "basis": "page"
     }
    ]
+  },
+  {
+   "id": "1600-plants-039",
+   "question": "soul-needed",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Plants are fed, grow and bear flowers and fruit. These are the works of living bodies, and so plants cannot be without a soul. Those who would rather call the form that gives plants life a nature than a soul are to be rejected.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "185",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=201",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ],
+   "quote": {
+    "orig": "Cum enim stirpes alantur, augeantur, flores ac fructus ferant, quæ opera sunt corporum animatorum, eædem anima carere nequeunt.",
+    "translation": "For since plants are nourished, grow, and bear flowers and fruits, which are the works of animate bodies, they cannot lack a soul.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-040",
+   "question": "plants-feel",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Those who make plants animals with sense are to be blamed. Plants have no organs fitted for sense, and no work of sense is found in them. Who has ever seen them see, hear, smell, taste or touch? And sense would be of no use to them. It serves to follow what is good and flee what is bad, and they stay fixed in one place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "no organs or acts of sense are found in them"
+    },
+    {
+     "kind": "design",
+     "detail": "sense would be useless to what cannot move"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=202",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ],
+   "note": "He does not say that nature does nothing in vain on this page; the argument is that plants would have sense to no purpose.",
+   "rests_on": [
+    {
+     "claim": "1600-causes-015",
+     "kind": "premise",
+     "detail": "nature does nothing in vain",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-041",
+   "question": "plant-heat-source",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "innate-and-sky",
+   "statement": "The soul uses heat as its tool, partly inborn and partly from outside, which plants draw by their roots out of the earth. The heat of the sky helps the seed to sprout.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=202",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "188",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=204",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-042",
+   "question": "plant-food",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "earth-moisture",
+   "statement": "The moisture of the earth, cooked by heat and drawn in by the plant’s own nature. The root is like a mouth fixed in the earth, which draws the food that suits it and hands it to all the parts. In the stem, as in the hollow vein, it is more fully cooked.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=202",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=205",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "200",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=216",
+     "read_from": "image",
+     "section": "V.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-043",
+   "question": "life-heat-moisture",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Plants like all living things have two principles of life, heat and moisture. When these fail, drying up or decay follows in plants as death does in animals. Plants die by nature when the heat within uses up the moisture in time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "186",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=202",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "187",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=203",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ],
+   "quote": {
+    "orig": "sicut rerum omnium viuentium, ita & stirpium duo esse principia vitalia, Calorem & Humorem",
+    "translation": "that as of all living things, so of plants too there are two vital principles, heat and moisture",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-soul-065",
+     "kind": "instance",
+     "detail": "the same two principles keep all living things",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-044",
+   "question": "plant-lifespan",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "moisture-and-density",
+   "statement": "The form is the chief cause. Besides it come the stickiness and plenty of the inborn moisture that feeds the heat, and the firmness of the whole plant. Long-lived are those with much sticky moisture, a solid substance and long, deep roots, and those that are barren, grow in a drier place or are pruned in due time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "187",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=203",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-045",
+   "question": "seeding-shortens-life",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "He counts barren plants among those that live longer.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "187",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=203",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-046",
+   "question": "unsown-plants",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "hidden-seed-or-rot",
+   "statement": "Some that come up of themselves grow from seed that is hidden and unknown to us. Others, as Theophrastus tells, have no plain seed. Earth and water rot together, and the heat of the sun and the stars cooks the rotten matter, parts what is useful and brings in the form of a plant. This is likely enough. Air and earth also have a share by their own properties.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Hæc sententia satis est probabilis",
+    "translation": "This opinion is probable enough"
+   },
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "188",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=204",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=205",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "190",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=206",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-047",
+   "question": "plants-from-stone",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "shut-in-air",
+   "statement": "Air shut up in the stone strives to go up, finds no way out, is turned back and grows hot by its own tossing. It draws up the moisture left in the stone and leaves it as a vapour. From this vapour and moisture, with the help of the sun’s heat, a plant is born.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "190",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=206",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-048",
+   "question": "sprouting-time",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "form-heat-and-seed",
+   "statement": "Basil and turnips come up in three days, lettuce in four, leeks in about twenty, and peony and mandrake hardly within a year. The causes are the power of the form, the strength or weakness of the inborn heat, and the softness or hardness, rarity or density of the seeds. Heat does not so easily draw moisture from the earth into a hard and dense seed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "189",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=205",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-049",
+   "question": "cuttings-live",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "soul-in-every-part",
+   "statement": "Plants have the power of the soul planted in and spread through each and every part, with heat as its constant companion and a sticky moisture that does not easily scatter. Animals also need a power flowing in from the heart. A buried twig keeps heat, moisture and soul, sends the heaviest parts of the moisture down for roots and the lightest up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=207",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ],
+   "quote": {
+    "orig": "quoniam plantæ vim animæ habent insitam, & per omnes & singulas partes diffusam",
+    "translation": "because plants have the power of the soul implanted and spread through each and every part",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-body-104",
+     "kind": "premise",
+     "detail": "animals need a power that flows from the heart",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-050",
+   "question": "graft-fruit",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "shoot",
+   "statement": "In substance, taste, colour and smell the fruit mostly takes after the plant from which the shoot or bud was taken, though the juice that feeds it also matters very much. Wild plants grow tame by grafting, because the food they draw has already been cooked in the mother plant.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "191",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=207",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=208",
+     "read_from": "image",
+     "section": "V.5"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-051",
+   "question": "plant-places",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "suitable-food",
+   "statement": "It is not easy to find why plants like such different places. But place preserves all things below the moon, and so each plant likes the place where it can draw the food that suits it and keep its life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "193",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=209",
+     "read_from": "image",
+     "section": "V.5"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-052",
+   "question": "alternate-bearing",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spent-food",
+   "statement": "Apple and pear trees bear every other year. They are spendthrift and use up so much food on the fruit of one year that they are left poor and must be barren in the next.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "195",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=211",
+     "read_from": "image",
+     "section": "V.5"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-053",
+   "question": "plant-sympathy",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "shared-food",
+   "statement": "The olive shrinks from the oak, the cabbage hates the vine and rue, and rue and fig are friends. This is very dark, and some give hidden causes and some plain ones. It is likely that besides the hidden power of the form, which such enmities mostly follow, there is a plain reason, chiefly that one robs or spoils the other’s food. Where an oak stood an olive does not live. The roots of the vine drain the food, and its shade keeps the sun from the cabbage.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Illud autem verisimile est",
+    "translation": "But this is likely"
+   },
+   "cites": [
+    {
+     "page": "195",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=211",
+     "read_from": "image",
+     "section": "V.5"
+    },
+    {
+     "page": "196",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=212",
+     "read_from": "image",
+     "section": "V.5"
+    }
+   ],
+   "note": "In III.8 (p. 98) he gives the same pairs as cases of sympathy and antipathy."
+  },
+  {
+   "id": "1600-plants-054",
+   "question": "food-or-poison",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "form-with-matter",
+   "statement": "Plants feed us by an agreement of principles, since everything is fed by what is like it. Whether the agreement is of form or of matter is a tangled doubt. The fitness of the matter is very needful, but there must be agreement of form as well. Deadly plants destroy the body by a quarrel of the forms. The same plant may heal one man and kill another, because of what is peculiar to each.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "196",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=212",
+     "read_from": "image",
+     "section": "V.5"
+    },
+    {
+     "page": "197",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=213",
+     "read_from": "image",
+     "section": "V.5"
+    }
+   ],
+   "quote": {
+    "orig": "materiæ quidem habilitas admodum est necessaria: sed formæ quoque consensus accedat oportet",
+    "translation": "the fitness of the matter is indeed very necessary, but the agreement of the form must be added too",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-055",
+   "question": "plant-parts-like-animals",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The likenesses run through the whole chapter. The sap is like blood, the flesh answers to the muscles, and the fibres go through the plant as veins and nerves do through a beast. The root is a mouth, the stem the hollow vein and the pith the heart. Most parts of plants have no names of their own and borrow them from animals.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "199",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=215",
+     "read_from": "image",
+     "section": "V.6"
+    },
+    {
+     "page": "200",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=216",
+     "read_from": "image",
+     "section": "V.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-056",
+   "question": "leaf-use",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "waste",
+   "statement": "Leaves are like the waste of plants. They are made of moisture and fibres, and he counts them with the bark among the lesser parts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "201",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=217",
+     "read_from": "image",
+     "section": "V.6"
+    }
+   ],
+   "quote": {
+    "orig": "Folia quasi excrementa sunt plantarum, & constant humore & fibris.",
+    "translation": "Leaves are as it were the excrements of plants, and consist of moisture and fibres.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-057",
+   "question": "plant-kinds",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "four-by-stem",
+   "statement": "Perfect plants have both root and top, and imperfect ones lack one or the other. The perfect ones are told apart by the stem. The herb has none that lasts. The tree has a single lasting one, the undershrub several thin ones and the shrub several thick ones.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "201",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=217",
+     "read_from": "image",
+     "section": "V.6"
+    },
+    {
+     "page": "202",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=218",
+     "read_from": "image",
+     "section": "V.6"
+    },
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=219",
+     "read_from": "image",
+     "section": "V.7"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-058",
+   "question": "fungi-plants",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "imperfect",
+   "statement": "They are imperfect plants. The truffle is all root, and the mushroom only a top. Mistletoe and dodder too have no plain root.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=219",
+     "read_from": "image",
+     "section": "V.7"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-059",
+   "question": "zoophytes-kind",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "between",
+   "statement": "Zoophytes have only some of the senses and the motion of drawing together and spreading out. Ermolao Barbaro and Budé call them plant-animals for the middle and as it were third nature that they have between plants and animals. They share sense alone with animals, and the shape of their bodies comes near the nature of plants. All cling to rocks, sand or slime, as the sea star, the sea lung, the nettle and the sponges do. The shamefaced tree that draws in its branches when a man comes near can be counted with them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=219",
+     "read_from": "image",
+     "section": "V.7"
+    },
+    {
+     "page": "256",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=272",
+     "read_from": "image",
+     "section": "V.16"
+    },
+    {
+     "page": "257",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=273",
+     "read_from": "image",
+     "section": "VI.1"
+    }
+   ],
+   "quote": {
+    "orig": "ob mediam & tertiam quasi naturam, quam inter plantas & animalia habent",
+    "translation": "for the middle and as it were third nature that they have between plants and animals",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-060",
+   "question": "kind-change",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Shrubs are of a middle sort among plants and so pass easily into the nature of trees when their suckers are cut off. Wild plants grow tame by grafting. Of one corn turning into another he says nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "192",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=208",
+     "read_from": "image",
+     "section": "V.5"
+    },
+    {
+     "page": "202",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=218",
+     "read_from": "image",
+     "section": "V.6"
+    }
+   ],
+   "quote": {
+    "orig": "ideoque facile in arborum naturam, stolonum abscissione, transeunt, vt frutices",
+    "translation": "and so they easily pass, by the cutting away of suckers, into the nature of trees, as shrubs do",
+    "from_image": true
+   }
   }
  ]
 }

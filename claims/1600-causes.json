@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books VII-IX, pp. 402-545, in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.1, pp. 1-3, and I.3, pp. 8-12, whole, from the images. Coimbra, Physics II (Cologne 1600), cols. 257-438: every column cited here read from the image; the rest in the machine-read text or, where the c. 1625 entry had read the same columns, not again. Zabarella, De natura (Treviso 1604), pp. 117-127, whole: pp. 117, 118 and 120-127 from the images, p. 119 in the machine-read text of another copy (MDZ bsb10944274, which lacks pp. 126-127). Not read closely: Pereira on the heavens' nature and on what moves the elements (pp. 411-424 and 427-434), which belong to the entries on the heavens and on motion, on the whole and its parts (pp. 437-446), and his report of the arguments for and against alchemy (pp. 497-504); the Coimbra questions on the efficient and the first cause between cols. 327 and 372 except where cited. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same.",
+  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books VII-IX, pp. 402-545, in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.1, pp. 1-3, and I.3, pp. 8-12, whole, from the images. Coimbra, Physics II (Cologne 1600), cols. 257-438: every column cited here read from the image; the rest in the machine-read text or, where the c. 1625 entry had read the same columns, not again. Zabarella, De natura (Treviso 1604), pp. 117-127, whole: pp. 117, 118 and 120-127 from the images, p. 119 in the machine-read text of another copy (MDZ bsb10944274, which lacks pp. 126-127). Not read closely: Pereira on the heavens' nature and on what moves the elements (pp. 411-424 and 427-434), which belong to the entries on the heavens and on motion, on the whole and its parts (pp. 437-446), and his report of the arguments for and against alchemy (pp. 497-504); the Coimbra questions on the efficient and the first cause between cols. 327 and 372 except where cited. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\").",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-28",
@@ -39,7 +39,7 @@
   },
   "M": {
    "text": "magirus-physica-1600",
-   "parts": "Book I ch. 1, pp. 1-3, on nature, and ch. 3, pp. 8-12, on outer principles, with unsigned marginal notes (MDZ canvas = page + 16)"
+   "parts": "Book I ch. 1, pp. 1-3, on nature, and ch. 3, pp. 8-12, on outer principles, with unsigned marginal notes (MDZ canvas = page + 16); for single questions also pp. 4, 172"
   },
   "Co": {
    "text": "conimbricenses-physica-1600",
@@ -1473,7 +1473,9 @@
    "text": "M",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Not in the theorems on nature and on outer causes."
+   "statement": "Not in the theorems on nature and on outer causes.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for fatum, fatalis, necessitas, prouidentia."
   },
   {
    "id": "1600-causes-051",
@@ -2957,9 +2959,9 @@
    "id": "1600-causes-101",
    "question": "chance-exists",
    "text": "M",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "He defines chance and fortune and then says that Scripture has nothing happen by fortune. He does not put the question whether anything does.",
+   "statement": "He defines chance and fortune with Aristotle. But it is more right for Christians to call fortune a small part of divine providence. God foresees and permits, and Holy Scripture teaches that nothing happens by chance.",
    "cites": [
     {
      "page": "11",
@@ -2971,9 +2973,32 @@
      "page": "12",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=28",
      "read_from": "image",
-     "section": "I.3"
+     "section": "I.4"
     }
-   ]
+   ],
+   "answer": "none",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "nothing happens by chance, since God provides"
+    }
+   ],
+   "quote": {
+    "orig": "Deo enim prouidente & permittente, & nihil fortuito fieri, sacræ nos docent literæ.",
+    "translation": "For Holy Scripture teaches us that God provides and permits, and that nothing happens by chance.",
+    "from_image": true
+   },
+   "note": "Corrected 2027-01-01. Until then coded not_taken_up. The same sentence is coded ‘none’ in the 1624 printing."
   },
   {
    "id": "1600-causes-102",
@@ -4612,6 +4637,98 @@
     "translation": "because of experience itself, which in natural, moral and artificial things ought to have the force of the highest argument and the firmest reason",
     "from_image": true
    }
+  },
+  {
+   "id": "1600-causes-152",
+   "question": "cause-definition",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "concurs-to-effect",
+   "statement": "He defines the two kinds he calls causes, not cause in general. Causes of themselves are those from which the effect follows of itself and properly, and they are the efficient cause and the end. Principles in general are causes that do not come from others or from one another, but from which all natural things arise.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "4",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=20",
+     "read_from": "image",
+     "section": "I.2"
+    },
+    {
+     "page": "8",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=24",
+     "read_from": "image",
+     "section": "I.3"
+    },
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=25",
+     "read_from": "image",
+     "section": "I.3"
+    }
+   ],
+   "note": "Marginal notes, unsigned, mend the wording of the definition and would add matter and form to the causes."
+  },
+  {
+   "id": "1600-causes-153",
+   "question": "art-nature",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "by-natural-powers",
+   "statement": "Art imitates nature, and may be able to do so even in making true gold. In another place he says that the things of art have a cause, and so much more the things of nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=26",
+     "read_from": "image",
+     "section": "I.3"
+    },
+    {
+     "page": "172",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=188",
+     "read_from": "image",
+     "section": "V.1"
+    }
+   ],
+   "note": "Drawn from the one case of gold and from the saying that art imitates nature."
+  },
+  {
+   "id": "1600-causes-154",
+   "question": "fate-necessity",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He does not speak of fate. The will is free, and nothing happens by fortune, because God foresees and permits.",
+   "cites": [
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=28",
+     "read_from": "image",
+     "section": "I.4"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for fatum, necessitas, prouidentia, præscientia, voluntas, liber-."
   }
  ]
 }

@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts, every page cited here read from the image. Bodin, Theatrum (Lyon 1596): II, pp. 145-155. Magirus, Physica (Frankfurt 1600): III.2, pp. 77-80. Coimbra, De generatione (Mainz 1600): I c. 9 q. 1, pp. 315-324; De coelo (Cologne 1600): II c. 7 q. 5-6, cols. 327-340, with III c. 5 q. 1, cols. 461-466, and single columns 211-212 and 469-470; Meteorologica (in the same volume): tract. XII, cols. 133-138. Zabarella, De rebus naturalibus (Treviso 1604): De motu ignis in orbem, pp. 148-156, and De calore coelesti, pp. 285-297, both whole. The question on heat from motion ends at col. 340. Cols. 341-344, which the plan also lists, explain Aristotle on the motion of the stars and are not on this topic; they were seen in machine-read text only. Three pages outside the listed sections are used: Bodin p. 145, which defines fire, and p. 155, which ends his talk of it, and the Coimbra question on the element of fire (De coelo III c. 5 q. 1), which the plan lists under the elements. Magirus and Coimbra are also texts of c. 1625. The De generatione is the same printing, and the claims from it repeat that entry where the wording is the same. Magirus is read here in the precepts of 1600, without the commentary. Coded in other entries: how friction makes heat, for Magirus, Coimbra and Zabarella, and how Bodin has it in his fifth book; whether light heats; how the heavens heat; whether all heat is of one kind (astrology). That fire is one of the elements; the degrees of heat and cold; what cold is; what heat does; whether a quality grows stronger when hemmed in, for Bodin and Zabarella (the elements). What burning is (generation). Action at a distance, for Magirus, Coimbra and Zabarella (motion). Left to other topics: the regions of the air and the cold of the middle one (air); comets, lightning and earthquakes (meteors); the heat of living things (the soul).",
+  "coverage": "Four regional texts, every page cited here read from the image. Bodin, Theatrum (Lyon 1596): II, pp. 145-155. Magirus, Physica (Frankfurt 1600): III.2, pp. 77-80. Coimbra, De generatione (Mainz 1600): I c. 9 q. 1, pp. 315-324; De coelo (Cologne 1600): II c. 7 q. 5-6, cols. 327-340, with III c. 5 q. 1, cols. 461-466, and single columns 211-212 and 469-470; Meteorologica (in the same volume): tract. XII, cols. 133-138. Zabarella, De rebus naturalibus (Treviso 1604): De motu ignis in orbem, pp. 148-156, and De calore coelesti, pp. 285-297, both whole. The question on heat from motion ends at col. 340. Cols. 341-344, which the plan also lists, explain Aristotle on the motion of the stars and are not on this topic; they were seen in machine-read text only. Three pages outside the listed sections are used: Bodin p. 145, which defines fire, and p. 155, which ends his talk of it, and the Coimbra question on the element of fire (De coelo III c. 5 q. 1), which the plan lists under the elements. Magirus and Coimbra are also texts of c. 1625. The De generatione is the same printing, and the claims from it repeat that entry where the wording is the same. Magirus is read here in the precepts of 1600, without the commentary. Coded in other entries: how friction makes heat, for Magirus, Coimbra and Zabarella, and how Bodin has it in his fifth book; whether light heats; how the heavens heat; whether all heat is of one kind (astrology). That fire is one of the elements; the degrees of heat and cold; what cold is; what heat does; whether a quality grows stronger when hemmed in, for Bodin and Zabarella (the elements). What burning is (generation). Action at a distance, for Magirus, Coimbra and Zabarella (motion). Left to other topics: the regions of the air and the cold of the middle one (air); comets, lightning and earthquakes (meteors); the heat of living things (the soul). On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\").",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-30",
@@ -39,7 +39,7 @@
   },
   "M": {
    "text": "magirus-physica-1600",
-   "parts": "Book III ch. 2, pp. 77-80, on fire (MDZ canvas = page + 16)"
+   "parts": "Book III ch. 2, pp. 77-80, on fire (MDZ canvas = page + 16); for single questions also pp. 60, 62-63, 82, 91, 94, 129, 135, 164, 279-280, 283"
   },
   "Co": {
    "text": "conimbricenses-physica-1600",
@@ -2683,17 +2683,41 @@
    "id": "1600-fire-076",
    "question": "fire-food",
    "text": "M",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "He calls our fire greedy and does not say what it feeds on.",
+   "statement": "A flame feeds on oil, which is fat. Said only by the way, where he likens the heat of life to a flame that lives on a fat and airy moisture. A fire is not worn down by use but fails only for want of fit fuel.",
    "cites": [
     {
-     "page": "79",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=95",
+     "page": "279",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=295",
      "read_from": "image",
-     "section": "III.2"
+     "section": "VI.4"
+    },
+    {
+     "page": "280",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=296",
+     "read_from": "image",
+     "section": "VI.4"
+    },
+    {
+     "page": "283",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=299",
+     "read_from": "image",
+     "section": "VI.4"
     }
-   ]
+   ],
+   "answer": "fat",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "note": "Corrected 2027-01-01. Until then coded not_taken_up from III.2 alone (“He calls our fire greedy and does not say what it feeds on”)."
   },
   {
    "id": "1600-fire-077",
@@ -3018,9 +3042,52 @@
    "id": "1600-fire-088",
    "question": "antiperistasis",
    "text": "M",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not raised in the chapter on fire of 1600."
+   "statement": "Yes, and he often explains by it. The night cold kindles the will-o’-the-wisp by hemming it in, a cold cloud kindles the lightning in it, and the burning whirlwind takes fire in the same way. But the quality must be there first. A cold that is not there cannot be packed together, and so the middle air was not chilled by it.",
+   "answer": "yes",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "82",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=98",
+     "read_from": "image",
+     "section": "III.3"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=145",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=151",
+     "read_from": "image",
+     "section": "IV.4"
+    },
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=180",
+     "read_from": "image",
+     "section": "IV.10"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Jacopo Zabarella",
+     "dates": "1533–1589",
+     "role": "followed"
+    }
+   ],
+   "note": "Corrected 2027-01-01. Until then coded not_taken_up from the chapter on fire (III.2) alone."
   },
   {
    "id": "1600-fire-089",
@@ -3594,7 +3661,9 @@
    "text": "M",
    "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Not raised in the chapter on fire of 1600."
+   "statement": "Not raised in the chapter on fire of 1600.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for ignis, mons, sulphur, bitumen, Ætna, Vesuuius, incendium."
   },
   {
    "id": "1600-fire-110",
@@ -4700,6 +4769,204 @@
    ],
    "searched": "book",
    "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for flamm*, ignis and candel* with aer*, extingu*, suffoc*, spirac* and alim*."
+  },
+  {
+   "id": "1600-fire-140",
+   "question": "heat-expands",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "To make rare is one of the works of heat. Rarity mostly springs from heat, and motion heats bodies by pulling their parts asunder and thinning them. But heat does not do the same to every body. The sun’s heat melts wax and hardens mud, by the condition of the matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Jacopo Zabarella",
+     "dates": "1533–1589",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "62",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=78",
+     "read_from": "image",
+     "section": "II.4"
+    },
+    {
+     "page": "91",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=107",
+     "read_from": "image",
+     "section": "III.6"
+    },
+    {
+     "page": "94",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=110",
+     "read_from": "image",
+     "section": "III.7"
+    }
+   ]
+  },
+  {
+   "id": "1600-fire-141",
+   "question": "heat-sources",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "many-ways",
+   "statement": "Heat is raised here below by motion and by light. Motion thins the parts and brings in rarity, whose companion is heat. Solid bodies give heat more readily when rubbed, iron more than wood, the harder stones more than the softer, and steel most of the metals, because the air between them is worn and thinned the more. The light of the sun heats by its own nature, and so does the moon’s.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "harder bodies heat sooner when they are rubbed; nights of the full moon are milder"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Jacopo Zabarella",
+     "dates": "1533–1589",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "62",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=78",
+     "read_from": "image",
+     "section": "II.4"
+    },
+    {
+     "page": "63",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=79",
+     "read_from": "image",
+     "section": "II.5"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-astrology-014",
+     "kind": "instance",
+     "detail": "motion heats by thinning",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-astrology-038",
+     "kind": "instance",
+     "detail": "light heats by its own force",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-fire-142",
+   "question": "fire-light-same",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "Fire is an element, a body. Light is no body but a quality of a shining body. Grant that fire is bright, yet in the pure element its light cannot be seen. He does not put the question.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "60",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=76",
+     "read_from": "image",
+     "section": "II.4"
+    },
+    {
+     "page": "78",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=94",
+     "read_from": "image",
+     "section": "III.2"
+    },
+    {
+     "page": "79",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=95",
+     "read_from": "image",
+     "section": "III.2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-light-002",
+     "kind": "premise",
+     "detail": "light is a quality and no body",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-fire-002",
+     "kind": "premise",
+     "detail": "fire is an element",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-fire-143",
+   "question": "calx-weight",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for calx, pondus, plumbum, cinis, grauius."
+  },
+  {
+   "id": "1600-fire-144",
+   "question": "flame-air",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He says that the heat of the heart is stifled without cooling, and nothing of flames.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for flamma, ignis, aer, suffoc-, exstingu-."
+  },
+  {
+   "id": "1600-fire-145",
+   "question": "radiant-heat",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Light heats by its own nature. He does not ask whether the heat that a hot body sends out is of the same kind as light.",
+   "cites": [
+    {
+     "page": "63",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=79",
+     "read_from": "image",
+     "section": "II.5"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for calor, radius, radii, lumen, calefac-."
   }
  ]
 }

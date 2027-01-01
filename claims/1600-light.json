@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts, every page cited here read from the image. Bodin, Theatrum (Lyon 1596): IV, pp. 448-457, whole, with pp. 419, 460, 463-464 and 475. Magirus, Physica (Frankfurt 1600): VI.7, pp. 295-301, whole, with pp. 59, 138-140 and 220. Coimbra, De coelo (Cologne 1600): II c. 7 q. II, III and V, cols. 316-323 and 329-332; De anima (Cologne 1600): II c. 7, cols. 213-246, whole but for the last lines of q. VIII. Zabarella, De visu (Treviso 1604), pp. 440-474, whole. The rest of Bodin and Magirus was searched in machine text for light, colour, rays, mirrors, sight and the rainbow. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and their claims repeat that entry where the wording is the same. Much of what that entry takes from Magirus is in the commentary later added to him and not in the precepts of 1600: that light in the air is only the likeness of the light in the sun, that light moves only by a likeness, that the brain makes one sight of two eyes, that rotten wood shines without fire, and the answers on the basilisk and the evil eye. Coded in other entries: whether light heats, under astrology; whether the stars shine by their own light, under the heavens and the planets; whether the moon does, under the planets. Left to other topics: the rainbow and the halo (meteors); how many senses there are, which is the noblest, and what the common sense does (the senses); the coats and nerves of the eye as parts of the body.",
+  "coverage": "Four regional texts, every page cited here read from the image. Bodin, Theatrum (Lyon 1596): IV, pp. 448-457, whole, with pp. 419, 460, 463-464 and 475. Magirus, Physica (Frankfurt 1600): VI.7, pp. 295-301, whole, with pp. 59, 138-140 and 220. Coimbra, De coelo (Cologne 1600): II c. 7 q. II, III and V, cols. 316-323 and 329-332; De anima (Cologne 1600): II c. 7, cols. 213-246, whole but for the last lines of q. VIII. Zabarella, De visu (Treviso 1604), pp. 440-474, whole. The rest of Bodin and Magirus was searched in machine text for light, colour, rays, mirrors, sight and the rainbow. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and their claims repeat that entry where the wording is the same. Much of what that entry takes from Magirus is in the commentary later added to him and not in the precepts of 1600: that light in the air is only the likeness of the light in the sun, that light moves only by a likeness, that the brain makes one sight of two eyes, that rotten wood shines without fire, and the answers on the basilisk and the evil eye. Coded in other entries: whether light heats, under astrology; whether the stars shine by their own light, under the heavens and the planets; whether the moon does, under the planets. Left to other topics: the rainbow and the halo (meteors); how many senses there are, which is the noblest, and what the common sense does (the senses); the coats and nerves of the eye as parts of the body. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\").",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-29",
@@ -39,7 +39,7 @@
   },
   "M": {
    "text": "magirus-physica-1600",
-   "parts": "Book VI ch. 7, on sight, pp. 295-301, with p. 295 for the end of ch. 6, p. 59 (II.4, stars), pp. 138-140 (IV.5, appearances in the clouds) and p. 220 (the parts of the eye) (MDZ canvas = page + 16)"
+   "parts": "Book VI ch. 7, on sight, pp. 295-301, with p. 295 for the end of ch. 6, p. 59 (II.4, stars), pp. 138-140 (IV.5, appearances in the clouds) and p. 220 (the parts of the eye) (MDZ canvas = page + 16); for single questions also pp. 82, 136, 142, 290, 304"
   },
   "Co": {
    "text": "conimbricenses-physica-1600",
@@ -3752,27 +3752,40 @@
    "id": "1600-light-094",
    "question": "sense-active",
    "text": "M",
-   "stance": "leans",
+   "stance": "holds",
    "part": "dispute",
-   "answer": "undergoes",
-   "statement": "Every sensing is an undergoing. It is the first of the eight reasons he gives for the Peripatetics, whose view he finds the likelier.",
+   "answer": "both",
+   "statement": "Both. Sense is acted on and does not act of itself, or it would sense itself, as what can burn does not burn itself. But it is the same power that suffers and acts. The soul both informs the organ and uses it. In the first way it suffers, since it is for the organ to take in the likeness. In the second it perceives, knows and judges the object, and so acts.",
    "confidence": {
     "level": "asserted"
    },
    "cites": [
     {
+     "page": "290",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=306",
+     "read_from": "image",
+     "section": "VI.6"
+    },
+    {
      "page": "300",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=316",
      "read_from": "image",
      "section": "VI.7"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
     },
     {
-     "page": "301",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=317",
-     "read_from": "image",
-     "section": "VI.7"
+     "name": "Jacopo Zabarella",
+     "dates": "1533–1589",
+     "role": "followed"
     }
-   ]
+   ],
+   "note": "Corrected 2027-01-01. Until then coded leans undergoes from VI.7 alone (p. 300, one of the reasons he gives for the Peripatetics). He settles it in VI.6, p. 290, after Zabarella."
   },
   {
    "id": "1600-light-095",
@@ -3979,7 +3992,9 @@
    "text": "M",
    "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Not raised in the precepts of 1600."
+   "statement": "Not raised in the precepts of 1600.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for oculus, oculi, duo, geminus, nerui optici."
   },
   {
    "id": "1600-light-102",
@@ -5495,6 +5510,70 @@
    ],
    "searched": "book",
    "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for refract*, refrang*, fract* with radi*, obliqu*, perspicu* and remus."
+  },
+  {
+   "id": "1600-light-147",
+   "question": "light-sound",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He sets sight beside hearing, which has a resounding medium as sight has a clear one, and needs time as sight does not. He does not compare light with sound.",
+   "cites": [
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=152",
+     "read_from": "image",
+     "section": "IV.4"
+    },
+    {
+     "page": "304",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=320",
+     "read_from": "image",
+     "section": "VI.9"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for lux, lumen, sonus, visus with auditus."
+  },
+  {
+   "id": "1600-light-148",
+   "question": "reflection-angle",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Rays and sounds are thrown back. He says nothing of the angle.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for reflex-, refract-, angul-, speculum, repercuss-."
+  },
+  {
+   "id": "1600-light-149",
+   "question": "refraction-cause",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He uses ‘refraction’ of rays thrown back from the earth or a cloud, and has the glassy humour bend the images in the eye. He gives no cause.",
+   "cites": [
+    {
+     "page": "82",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=98",
+     "read_from": "image",
+     "section": "III.3"
+    },
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=158",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=236",
+     "read_from": "image",
+     "section": "V.10"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for refract-, refring-, infringi, inflexio, medium."
   }
  ]
 }

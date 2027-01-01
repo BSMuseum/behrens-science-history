@@ -13,14 +13,14 @@
   "encoded": {
    "date": "2026-12-31",
    "by": "Claude",
-   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading by book\"); no page written yet"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. Magirus, the Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens).",
+  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book IV chs. 1-6 and 9, pp. 121-151 and 160-164.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -36,6 +36,10 @@
   "Bo": {
    "text": "bodin-theatrum-1596",
    "parts": "Book II, pp. 155-181 (winds) and 202-222 (clouds to comets), the master’s answers, with pp. 31, 133, 240 and 305 (MDZ canvas = page + 22 to p. 213, + 20 at pp. 216-269, + 18 at pp. 288-371). Pp. 214-215 from the Frankfurt reprint of 1597 (bsb00033052, canvas = page + 22)"
+  },
+  "M": {
+   "text": "magirus-physica-1600",
+   "parts": "Book IV chs. 1-6 and 9, pp. 121-151 and 160-164 (MDZ canvas = page + 16)"
   }
  },
  "placement": [
@@ -66,6 +70,30 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=242",
      "read_from": "image",
      "section": "II"
+    }
+   ]
+  },
+  {
+   "text": "M",
+   "where": "The fourth book, on imperfectly mixed bodies. It stands between the elements and the metals, and takes in springs, the sea and the earthquake with the clouds, winds and fires.",
+   "cites": [
+    {
+     "page": "121",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=137",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=160",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "160",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=176",
+     "read_from": "image",
+     "section": "IV.9"
     }
    ]
   }
@@ -2236,6 +2264,2112 @@
    "statement": "The book was printed before there was a barometer, and has nothing like one.",
    "searched": "book",
    "note": "Bodin, Theatrum (Lyon 1596): all five books. Looked at: the list of contents, and the sections on air and meteors (II, pp. 155-181 and 202-222) in full on the images. Machine-read text of the whole book searched for barom*, and fistul* or tub* with tempest*."
+  },
+  {
+   "id": "1600-meteors-060",
+   "question": "meteors-mixed-bodies",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "imperfectly-mixed",
+   "statement": "A meteor is an imperfectly mixed body, made in the earth or the air out of exhalations by the sun’s heat and the power of the stars. It comes of an unsteady and weak joining of the elements, and so does not last.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "121",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=137",
+     "read_from": "image",
+     "section": "IV.1"
+    }
+   ],
+   "quote": {
+    "orig": "Meteorum itaque est corpus imperfecte mixtum, ex exhalationum materia, calore Solis, stellarumque virtute, in terra, vel aere effectum.",
+    "translation": "A meteor, then, is an imperfectly mixed body, made in the earth or the air from the matter of exhalations by the heat of the sun and the power of the stars.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-061",
+   "question": "meteor-matter",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "earth-exhalations",
+   "statement": "The remote matter is the four elements, above all earth and water. The near matter is exhalation, which is not of one kind but two. Smoke is the thinner, hot and dry, and comes chiefly from the earth. Vapour is the thicker, hot and moist, and comes from waters.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "122",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=138",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "123",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=139",
+     "read_from": "image",
+     "section": "IV.1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-060",
+     "kind": "premise",
+     "detail": "the two breaths are of a middle nature and so, as imperfectly mixed, are the matter of meteors",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-062",
+   "question": "exhalation-kind",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "only-by-accident",
+   "statement": "Peripatetics dispute this keenly. Vapour is of a middle nature between water and air, and smoke between earth and fire, because each easily turns into either. Since they are so easily resolved into the elements, they differ from water and earth not in kind or in substantial form but only by an accident.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "they could not go back so easily if they had taken on forms of their own"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Jacopo Zabarella",
+     "dates": "1533–1589",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "123",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=139",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=140",
+     "read_from": "image",
+     "section": "IV.1"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-063",
+   "question": "vapour-rise",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "heavens-draw",
+   "statement": "The moving and the influence of the heavenly bodies call the matter out of the elements and lift it. Their tool is heat. It goes through water and earth, thins them into breath and carries this up by means of its lightness, which goes with the heat and rarity. Vapour is not hot of itself but gets its heat from the sun and the stars.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "122",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=138",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "123",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=139",
+     "read_from": "image",
+     "section": "IV.1"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-astrology-002",
+     "kind": "premise",
+     "detail": "the world below is governed by the motions of the heavens",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-064",
+   "question": "meteors-providence",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "god-also",
+   "statement": "The first cause is above nature. God made the region of the elements to be the home of meteors, under the heavens. Nature is the second cause, by the heavens, heat and cold. Meteors also serve to show God’s wisdom.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "122",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=138",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=140",
+     "read_from": "image",
+     "section": "IV.1"
+    }
+   ],
+   "note": "An unsigned marginal note on p. 122 would leave out the cause above nature, since the natural philosopher looks only for natural causes."
+  },
+  {
+   "id": "1600-meteors-065",
+   "question": "meteors-portend",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "One of their ends is to signify and foretell things to come. Others are to show the wisdom of God and to keep living things healthy, by drawing off poisonous vapours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=140",
+     "read_from": "image",
+     "section": "IV.1"
+    }
+   ],
+   "quote": {
+    "orig": "ad demonstrationem sapientiæ Dei, vel ad significationem & præsagium futurorum euentuum, vel ad salutem animantium",
+    "translation": "for the showing of God’s wisdom, or for the signifying and foretelling of future events, or for the health of living things",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-066",
+   "question": "meteor-classes",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "fiery-airy-watery",
+   "statement": "They can be sorted by their place, in the highest, middle or lowest air or in the hollows of the earth, and by their matter, from one exhalation or from both. By their form they are fiery, airy or watery. Smoke makes the fiery ones, vapour the watery ones and the two together the airy ones, which are the winds and the earthquake. The fiery are either real or only appear.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=141",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=142",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=160",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "160",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=176",
+     "read_from": "image",
+     "section": "IV.9"
+    },
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=180",
+     "read_from": "image",
+     "section": "IV.10"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-067",
+   "question": "fiery-meteors",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "inflammable-exhalations",
+   "statement": "They are smokes that have caught fire. Their many shapes come from how rare or dense, fine or coarse, and how large the smoke is. In the top of the air, which is like a burning furnace, arise the torch, the beam, the dart, the leaping goats and the flying sparks. In the middle air arise the falling star and the burning lance, driven down from a cloud. In the lowest air arise the flying dragon, the wandering fire and the fire that licks men’s clothes and the hair of horses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "they move so fast that they must be below the moon; in the heavens they would seem much slower"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=141",
+     "read_from": "image",
+     "section": "IV.1"
+    },
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=142",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=143",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "128",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=144",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=145",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "130",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=146",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-061",
+     "kind": "premise",
+     "detail": "fiery meteors are made of smoke alone",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-air-018",
+     "kind": "premise",
+     "detail": "the highest air is hot and dry from the nearness of fire and heaven",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-068",
+   "question": "wisps-burning",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning",
+   "statement": "The wandering or foolish fire is a thick and tough smoke in the lowest air that the cold of the night has kindled by hemming it in. It shows most often round churchyards, gallows and battlefields, because sticky exhalations come from corpses. In great storms it sits on the masts of ships until its matter is used up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=145",
+     "read_from": "image",
+     "section": "IV.2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-067",
+     "kind": "instance",
+     "detail": "it is one of the kindled smokes",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-fire-088",
+     "kind": "premise",
+     "detail": "the cold of the night kindles it by hemming it in",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-069",
+   "question": "wisps-flee",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "wind-drives",
+   "statement": "He does not say that it flees or follows. Driven by the wind, it makes for lower places, and so usually leads travellers off the straight road into pits or water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "129",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=145",
+     "read_from": "image",
+     "section": "IV.2"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-070",
+   "question": "comets-matter",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "exhalations",
+   "statement": "A comet is a fiery meteor risen from a dry, sticky, plentiful and tightly packed exhalation that is carried to the top of the air and kindled there. It is under the rule of some star. Only such matter can take fire and keep it long.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=148",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "quote": {
+    "orig": "Cometa itaque est Meteorum igneum, ortum ex exhalatione sicca, viscosa, copiosa, ampla, arcte compacta, inque supremum aerem euecta, ibidemque inflammata",
+    "translation": "A comet, then, is a fiery meteor arising from a dry, sticky, plentiful, large and tightly packed exhalation, carried up into the highest air and kindled there",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-meteors-072",
+     "kind": "premise",
+     "detail": "it is no work of the lasting heavens, and so is made in the air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-071",
+   "question": "comets-matter",
+   "text": "M",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "planet-like",
+   "statement": "Some of the ancients and the moderns held that comets are of heavenly matter and belong to the planets. Democritus and Anaxagoras made them a meeting of several planets. But comets are seen when all the planets stand apart, and planets have met without one. Planets keep to the zodiac and many comets do not. The Pythagoreans and Hippocrates of Chios made the comet one planet that is rarely seen. But two comets have been seen at once, as Scaliger says he saw, and a planet could not be hidden in a clear heaven.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "comets outside the zodiac, and two comets at once"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500–c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Pythagoreans",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "130",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=146",
+     "read_from": "image",
+     "section": "IV.3"
+    },
+    {
+     "page": "131",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=147",
+     "read_from": "image",
+     "section": "IV.3"
+    },
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=148",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "note": "He names no modern author and no comet of his own time."
+  },
+  {
+   "id": "1600-meteors-072",
+   "question": "comets-place",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "below-moon",
+   "statement": "Their place is the highest region of the air, and now and then, but rarely, its lower part. They are turned with the air from east to west, which shows that they are not lower.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "their daily motion with the upper air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=148",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-018",
+     "kind": "premise",
+     "detail": "the highest air is carried round with the first sphere",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-073",
+   "question": "comets-motion",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "upper-air-and-star",
+   "statement": "A comet in the lower part of the top air stands still. One higher up goes round with the air from east to west. Besides this some wander crosswise to other parts of the sky. Either the star that rules the comet pushes it, or it creeps after the matter that feeds it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=148",
+     "read_from": "image",
+     "section": "IV.3"
+    },
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=149",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-018",
+     "kind": "premise",
+     "detail": "the highest air is carried round with the first sphere",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-074",
+   "question": "comet-tail",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "burning-matter",
+   "statement": "The comet throws rays or hairs from all or some of its parts. The long-haired comet is round and sends them out on every side, because its matter is even throughout. The bearded one is longer and has a hanging part like a beard.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "reported"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "132",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=148",
+     "read_from": "image",
+     "section": "IV.3"
+    },
+    {
+     "page": "133",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=149",
+     "read_from": "image",
+     "section": "IV.3"
+    },
+    {
+     "page": "134",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=150",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "note": "He does not ask what the tail is. The rays are part of the kindled meteor."
+  },
+  {
+   "id": "1600-meteors-075",
+   "question": "comets-portend",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "They not only signify but bring about unusual droughts, great heats and constant winds. In consequence come barrenness, dearth, plague, earthquakes, floods, shipwrecks, wars, slaughters, the deaths of princes and a thousand other evils.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "134",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=150",
+     "read_from": "image",
+     "section": "IV.3"
+    },
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=151",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ],
+   "quote": {
+    "orig": "quod non tantum designent, sed procreent etiam siccitates inusitatas, immensos ac ardentissimos æstus, ventorum assiduas agitationes",
+    "translation": "that they not only signify but also bring about unusual droughts, immense and burning heats, and constant stirrings of winds",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-076",
+   "question": "comets-end",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "perish",
+   "statement": "It lasts as long as the kindled flame burns. Seneca gives six months as the longest and Pliny seven days as the shortest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "134",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=150",
+     "read_from": "image",
+     "section": "IV.3"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-070",
+     "kind": "premise",
+     "detail": "a comet is a burning exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-077",
+   "question": "lightning",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning-exhalation",
+   "statement": "The thunderbolt is a hot and dry exhalation, coarser and stickier, caught in a dense cloud, kindled there, and shot out and down with great force. The flash is the glitter of flame from kindled exhalations that break out of the cloud. Anaxagoras thought it fire dripping from the ether, and Empedocles fire lit by the sun’s rays. But nothing can drip from the incorruptible heavens, and lightning flashes at night too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500–c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Empedocles",
+     "dates": "c. 494–c. 434 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=151",
+     "read_from": "image",
+     "section": "IV.4"
+    },
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=152",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ],
+   "quote": {
+    "orig": "Fulmen est exhalatio calida & sicca, crassior magisque viscosa, in nube densa intercepta & conclusa, & per antiperistasin inflammata, atque e nube magno impetu excussa, & deorsum decidens.",
+    "translation": "The thunderbolt is a hot and dry exhalation, thicker and more sticky, caught and shut up in a dense cloud, kindled by antiperistasis, struck out of the cloud with great force and falling down.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-068",
+     "kind": "premise",
+     "detail": "the heavens are free from decay, so no fire can flow down from them",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-078",
+   "question": "lightning-kindled",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "motion-or-hemming",
+   "statement": "The exhalation falls in with a cloud and is wrapped round by it as by a skin. It is kindled either by motion or by antiperistasis, the hemming in of its heat by the cold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=151",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-fire-088",
+     "kind": "premise",
+     "detail": "the cold cloud hems in the heat of the exhalation and kindles it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-079",
+   "question": "thunder-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "exhalation-bursts-cloud",
+   "statement": "Thunder is the sound made by a dry exhalation shut in a large, dense cloud when it breaks it with a violent blow. A cloud broken at one blow cracks like a bursting bladder. Several blows make a rolling noise. If the exhalation struggles inside and does not break out, the sound is duller.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=151",
+     "read_from": "image",
+     "section": "IV.4"
+    },
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=152",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ],
+   "quote": {
+    "orig": "Tonitru est sonus, quem sicca exhalatio intra nubem magnam ac densam conclusa, & ictu vehementi eam disrumpens, efficit.",
+    "translation": "Thunder is the sound that a dry exhalation makes when it is shut in a large and dense cloud and breaks it with a violent blow.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-080",
+   "question": "thunder-cause",
+   "text": "M",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "quenched-fire",
+   "statement": "Empedocles and Anaxagoras are wrong that thunder comes of the quenching of fire caught in the clouds. What we saw would then be smoky and dim, not fiery.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the flash is fiery, not smoky"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Empedocles",
+     "dates": "c. 494–c. 434 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500–c. 428 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=152",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-081",
+   "question": "lightning-before-thunder",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "winding-ears",
+   "statement": "The flash is seen before the thunder is heard because sight is ahead of hearing. Sight needs no time but takes in its object at once. Hearing needs time because of the windings of the ears.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=152",
+     "read_from": "image",
+     "section": "IV.4"
+    },
+    {
+     "page": "137",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=153",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ],
+   "quote": {
+    "orig": "auditus vero tempus requirit propter aurium anfractus",
+    "translation": "but hearing needs time because of the windings of the ears",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-082",
+   "question": "thunder-first",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The thunderbolt is not made unless thunder goes before, and that is one of the differences between it and the prester, a burning whirlwind.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=180",
+     "read_from": "image",
+     "section": "IV.10"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-083",
+   "question": "lightning-kinds",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "bores-scatters-burns",
+   "statement": "Three, as Seneca says. The one that bores is fine, flaming and pure. The one that scatters is balled together and has the force of packed breath in it. The one that burns is more fire than flame and too thick to go through, so that it only scorches and blackens.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "137",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=153",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-084",
+   "question": "lightning-spares",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "strikes-resistance",
+   "statement": "The boring bolt goes through the narrowest openings and breaks what most resists it. It melts silver and bronze in unhurt purses and a sword in its whole sheath. It is so fine and so quick that it goes through the pores of bodies before it can burn or consume them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC–AD 65",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "137",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=153",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-085",
+   "question": "thunderstone",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "With the scattering bolt a very hard stone is sometimes curdled out of many sooty and sticky exhalations. It is thrown out with it and lays waste even the hardest bodies. They call it the thunder weapon.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "137",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=153",
+     "read_from": "image",
+     "section": "IV.4"
+    }
+   ],
+   "quote": {
+    "orig": "Cum hoc fulmine, nonnunquam lapis solidissimus ex multis fuliginosis & conglutinosis exhalationibus coagulatur, qui vna eiectus, durissima etiam corpora deuastat: telum fulmineum vocant.",
+    "translation": "With this thunderbolt a very solid stone is sometimes curdled from many sooty and sticky exhalations, and when it is thrown out with it, it lays waste even the hardest bodies. They call it the thunder weapon.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-086",
+   "question": "chasms-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "edges-alight",
+   "statement": "A dense and sticky exhalation goes up to the edge of the air on a clear night and takes fire only at its thinner outer parts. The edges are white and bright and the middle is black or blue. So there seems to be a hollow or a pit, as if the sky were opening. A large one is called a chasm and a small one a pit.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "138",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=154",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=155",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-061",
+     "kind": "premise",
+     "detail": "it is a dense and sticky exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-087",
+   "question": "rainbow",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "watery-cloud",
+   "statement": "The rainbow is a bow of many colours that appears in a dewy, dark and hollow cloud by the throwing back of the rays of the sun opposite. Bright bodies make images in smooth ones. The cloud must be about to turn to water. It takes the light differently in its different parts, and in each droplet, as in a mirror, the bow and its colours come from the bending of the rays and the mixing of light and shade.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a mirror"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=156",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ],
+   "quote": {
+    "orig": "Iris est arcus multicolor, in nube rorida, opaca & concaua, ex radiorum Solis oppositi reflexione apparens.",
+    "translation": "The rainbow is a bow of many colours appearing in a dewy, dark and hollow cloud from the reflection of the rays of the sun opposite.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-088",
+   "question": "rainbow-colours-number",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "three-or-four",
+   "statement": "Three are chief, red, green and blue, from the strongest bending of the rays to the weakest. Sometimes a fourth is seen, which Aristotle calls yellow and makes out of red and green. Scaliger defends four.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "141",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=157",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-089",
+   "question": "rainbows-at-once",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "two-rarely-three",
+   "statement": "Two are often seen together in one place, and more rarely three. The later ones come from the brightness of the first, and so are smaller and dimmer, with the colours in the opposite order.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "141",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=157",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-090",
+   "question": "rainbow-flood-sign",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-gods-will",
+   "statement": "The rainbow has two meanings. By nature it is a sign of rain, since it shines only in a dewy cloud that is ready to turn to rain. By God’s ordinance, beyond nature, it means that there will never again be a flood over the whole earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "141",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=157",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=158",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ],
+   "quote": {
+    "orig": "Metaphysica est, quod ex instituto diuino significet, nunquam futuram totius terræ eluuionem.",
+    "translation": "The metaphysical one is that by divine ordinance it signifies that there will never be a flood of the whole earth.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-091",
+   "question": "halo-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cloud-under-star",
+   "statement": "A ring forms when a great exhalation or cloud of even density is spread in a circle under the sun, the moon or a large star. The ray cannot go straight on through the thick cloud but springs off and spreads to all its edges. The air must be still. It is seen more often under the moon, since the sun’s heat does not let the vapours gather.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "winds break up every such figure"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=158",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-092",
+   "question": "parhelia-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cloud-mirror",
+   "statement": "A mock sun is an image of the sun in a dense, smooth, still and watery cloud beside it, from which it is thrown back to our sight. If several clouds stand ready, one image prints another in the next, and many suns are seen. The mock moon is made in the same way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=158",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=159",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ],
+   "quote": {
+    "orig": "Parelius est imago Solis, a latere eius in nube densa, plana, quiescente & aquosa, per radiorum Solis refractionem expressa.",
+    "translation": "A mock sun is an image of the sun at its side, in a dense, flat, still and watery cloud, pressed out by the refraction of the sun’s rays.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-093",
+   "question": "galaxy-nature",
+   "text": "M",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "meteor",
+   "statement": "Aristotle has it in the air, a wide gathering of exhalations set alight by the crowded stars of that part of the sky. But in so many ages the Milky Way has never changed, nor been larger or smaller. So it will not be exhalations kindled in the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "it has never changed in size or place"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=160",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "note": "He still lists it among the appearances in the air and first defines it as Aristotle does. An unsigned marginal note puts the same argument as a syllogism."
+  },
+  {
+   "id": "1600-meteors-094",
+   "question": "galaxy-nature",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "many-stars",
+   "statement": "The truer opinion seems to be that of those who set this circle in the eighth sphere and make it the light of certain very small stars.",
+   "confidence": {
+    "level": "probable",
+    "printed": "verior videtur",
+    "translation": "seems truer"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=160",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "quote": {
+    "orig": "ideoque verior videtur sententia illorum, qui in octaua sphæra hunc circulum inhærere & lumen quarundam stellarum minutissimarum esse, statuunt",
+    "translation": "and so the opinion of those seems truer who hold that this circle is fixed in the eighth sphere and is the light of certain very small stars",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-meteors-093",
+     "kind": "premise",
+     "detail": "it never changes, and so is no kindled exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-095",
+   "question": "cloud-condensation",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cold-middle-region",
+   "statement": "The stars call the vapour out of moist places. It lays down its borrowed heat because of the cold round it, above all in the middle region. When its heat has gone it is drawn together again and turned from its airy nature to water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=160",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=161",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-035",
+     "kind": "premise",
+     "detail": "the middle region of the air is cold",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-096",
+   "question": "cloud-nature",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "raised-fog",
+   "statement": "A cloud is a moist, thick vapour that the sun has raised to the middle air, where the cold binds it and it hangs as if frozen. A fog is a dense vapour in the lowest air, slowly thickened by cold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=161",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "150",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=166",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "quote": {
+    "orig": "Nubes est vapor humidus & crassus, a Sole ad medium aerem eleuatus, qui frigore illius loci constrictus, & quasi congelatus pendet.",
+    "translation": "A cloud is a moist and thick vapour, raised by the sun to the middle air, where it hangs drawn together by the cold of that place and as it were frozen.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-097",
+   "question": "clouds-held-up",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "several-causes",
+   "statement": "It is well asked how so great a mass, with more weight than lightness, can hang in the air. It is a work of God’s power. But it is done partly by the sun’s heat, partly by the motion of the air and the resistance in it, and partly by the heat the clouds have shut up within them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=161",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "146",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=162",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "note": "For the resistance of the air he uses the Greek word antiperistasis."
+  },
+  {
+   "id": "1600-meteors-098",
+   "question": "rain-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sun-melts-cloud",
+   "statement": "Rain is the flowing of a fruitful cloud, loosened by the sun’s heat into dripping drops of water that fall by their own weight. Small, close drops make steady rain. Large ones that fall with force make a downpour.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "146",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=162",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "quote": {
+    "orig": "Pluuia est fluxus nubis fœcundæ, in destillantes aquæ guttas a calore Solis resolutæ, quæ suo pondere depressæ in terram decidunt.",
+    "translation": "Rain is the flowing of a fruitful cloud loosened by the heat of the sun into dripping drops of water, which fall to the earth pressed down by their own weight.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-099",
+   "question": "prodigious-rains",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "prodigy",
+   "statement": "Against the common order of nature it sometimes rains milk, blood, fish, frogs, stones, iron, wool or crosses. At times these are sent to frighten men or for some other such end, God so ordering the second causes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=163",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-100",
+   "question": "prodigious-rains",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural",
+   "statement": "At other times they fall without being portents at all. Their cause can be a varied mixture of exhalations with moist vapour by the power of qualities that suit it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=163",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-101",
+   "question": "snow-nature",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "frozen-vapour",
+   "statement": "Snow is a cloud frozen with a crumbly thickness. Before it is loosened into water it is lightly frozen by cold on its way down, like carded wool.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=163",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "quote": {
+    "orig": "Nix est nubes friabili densitate conglaciata, & antequam in aquam soluatur inter descendendum a frigore tenuiter congelata instar lanæ carminatæ.",
+    "translation": "Snow is a cloud frozen with a crumbly density, and before it is dissolved into water it is thinly frozen by the cold on its way down, like carded wool.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-102",
+   "question": "snow-white",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "air-frozen-in",
+   "statement": "Its whiteness comes chiefly from its airy parts, as foam is white, and water with oil in it. The cold that binds the moisture tightly may be a cause too. So people who live in cold countries are fairer.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "foam, and water mixed with oil"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=163",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-103",
+   "question": "hail-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "frozen-drops",
+   "statement": "Hail is a cloud that has turned to water and is frozen by cold as it comes down. This water freezes the faster because it keeps some heat, which helps freezing much, as experience shows. Hairs and bits of wood found in hailstones were carried up with the vapours by the heat of heaven or the force of a wind.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "water that has some heat in it freezes sooner"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=163",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "148",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=164",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "quote": {
+    "orig": "Grando, quæ est nubes in aquam conuersa, & in descensu, frigore conglaciata",
+    "translation": "Hail, which is a cloud turned to water and frozen by cold in its descent",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-104",
+   "question": "hail-where",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "lowest-region",
+   "statement": "In the upper part of the lowest region of the air.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "147",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=163",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-105",
+   "question": "hail-figures",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural-shapes",
+   "statement": "Its shape varies with the place. Hail made farther from the earth falls from higher and is smaller and round. Made near the earth it is larger and has corners.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "148",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=164",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-106",
+   "question": "dew-falls",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "falls",
+   "statement": "Dew is a fine and moist vapour lifted not far from the earth. The mild cold of the night thickens it, it is loosened into the smallest drops of water, and it falls scattered on the ground. It needs a still, clear night.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "148",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=164",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-107",
+   "question": "honey-manna",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "fall-from-air",
+   "statement": "Manna, honey and ladanum are three kinds of dew. Manna is born of the purest and richest vapour, cooked in the air and thickened by the cold of a temperate night. Honey is a sweet vapour that settles on flowers and fruits. The bees gather it and do not make it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24–79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "149",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=165",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "quote": {
+    "orig": "quem apes inde colligunt: non autem ipsæ mel faciunt",
+    "translation": "which the bees gather from there, but they do not themselves make the honey",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-108",
+   "question": "freezing-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cold-and-exhalations",
+   "statement": "Water is not frozen by the cold of winter alone. An earthy mixture helps, since earth is dense and seeks thickness. If cold alone were enough, water, which is very cold, would in its natural state be ice and not liquid. In snow and hail too some earthy matter and a little heat must go with the cold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "water is by nature very cold and yet liquid"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "150",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=166",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "151",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=167",
+     "read_from": "image",
+     "section": "IV.7"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-109",
+   "question": "winds-cause",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "dry-exhalation",
+   "statement": "A wind is a great and plentiful exhalation from the earth. The cold that it meets drives it back and presses it down, and it is slowly bent aside and rushes through the air. The breath goes up and the cold, dense middle air throws it back. Its own lightness still strives upward. Neither side wins, and so it blows slantwise.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "160",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=176",
+     "read_from": "image",
+     "section": "IV.9"
+    },
+    {
+     "page": "161",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=177",
+     "read_from": "image",
+     "section": "IV.9"
+    }
+   ],
+   "quote": {
+    "orig": "Ventus est exhalatio multa & copiosa, a terra progressa, quæ ab occurrente frigore repulsa, & repressa, paulatim in obliquum retorquetur, & cum impetu per aerem ruit.",
+    "translation": "Wind is a large and plentiful exhalation that has come from the earth, which is driven back and pressed down by the cold it meets, is slowly turned aside, and rushes through the air with force.",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-air-035",
+     "kind": "premise",
+     "detail": "the cold middle air drives the exhalation back",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-110",
+   "question": "winds-number",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "twelve",
+   "statement": "Twelve, three from each of the four quarters of the world. Sailors are not content with these and count thirty-two, but the twelve are the chief ones.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "161",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=177",
+     "read_from": "image",
+     "section": "IV.9"
+    },
+    {
+     "page": "162",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=178",
+     "read_from": "image",
+     "section": "IV.9"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-111",
+   "question": "wind-qualities",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "from-quarter",
+   "statement": "They take on the qualities of the quarter they blow from. The east wind is moderately hot and dry and the healthiest. The west wind is cold and moist, cloudy and stormy. The north wind is cold and dry and brings hail and snow. The south wind is hot and moist, and so rainy.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "161",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=177",
+     "read_from": "image",
+     "section": "IV.9"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-112",
+   "question": "winds-contrary",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Winds that are straight against each other cannot by nature blow long at the same time under one horizon. If they were equally strong, each would hinder the other, and if not the weaker would give way. Winds set slantwise to each other often blow together and raise storms.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "162",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=178",
+     "read_from": "image",
+     "section": "IV.9"
+    },
+    {
+     "page": "163",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=179",
+     "read_from": "image",
+     "section": "IV.9"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-113",
+   "question": "waterspout-cause",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "exhalation-whirl",
+   "statement": "He does not speak of water drawn up from the sea. The whirlwind is a sudden wind that breaks out of a burst cloud and is twisted round. It snatches up whatever it meets, lifts it and turns it like a wheel. If it takes fire it is called prester.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "164",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=180",
+     "read_from": "image",
+     "section": "IV.10"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-114",
+   "question": "weather-signs",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "White in the clouds foretells fair and dry weather, black storms and heavy rain, and green much rain. Red in the evening promises fair weather and in the morning storms. A ring round the moon foretells rain if it thickens, wind if it breaks up and fair weather if it thins away. Mock suns and the streaks beside the sun are signs of rain. A thin fog that is pressed to the ground promises a fine day, and a thick one that rises brings rain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "139",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=155",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "140",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=156",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "142",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=158",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=159",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=160",
+     "read_from": "image",
+     "section": "IV.6"
+    },
+    {
+     "page": "150",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=166",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-115",
+   "question": "aurora-cause",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He tells of beams, burning fires and chasms in the night sky and explains each as an exhalation. He does not speak of lights in the north.",
+   "cites": [
+    {
+     "page": "126",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=142",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=143",
+     "read_from": "image",
+     "section": "IV.2"
+    },
+    {
+     "page": "138",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=154",
+     "read_from": "image",
+     "section": "IV.5"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for chasma, hiatus, aurora, septentrio, ardens cœlum."
+  },
+  {
+   "id": "1600-meteors-116",
+   "question": "barometer-weather",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "No instrument for foretelling the weather is mentioned.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for argentum viuum, tubus, tempestas, serenitas."
+  },
+  {
+   "id": "1600-meteors-117",
+   "question": "cloud-particles",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "A cloud is a frozen vapour. He speaks of droplets only as it turns to rain.",
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=156",
+     "read_from": "image",
+     "section": "IV.5"
+    },
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=161",
+     "read_from": "image",
+     "section": "IV.6"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for nubes, gutta, guttul-, bulla, vesica, vapor."
+  },
+  {
+   "id": "1600-meteors-118",
+   "question": "lightning-protection",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not raised.",
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for fulmen, laurus, campana, aquila, tutus."
+  },
+  {
+   "id": "1600-meteors-119",
+   "question": "trade-winds-cause",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He describes the east wind among the twelve, and does not speak of steady winds in the hot zone.",
+   "cites": [
+    {
+     "page": "161",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=177",
+     "read_from": "image",
+     "section": "IV.9"
+    }
+   ],
+   "searched": "book",
+   "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for ventus, oriens, tropic-, zona, nauig-, subsolanus."
   }
  ]
 }

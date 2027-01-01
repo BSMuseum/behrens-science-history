@@ -13,14 +13,14 @@
   "encoded": {
    "date": "2026-12-31",
    "by": "Claude",
-   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading by book\"); no page written yet"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 293-294 and 299-409, read in full on the images, with pp. 436-437, 458 and 508-509 from Book IV. He does not turn to the human body until the foot of p. 409, where man is called a little world. Pp. 383-400 mix beasts and men on breeding, gelding and length of life; what they say of animals in general is here. Magirus, the Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in 1600-body: term of birth and many births (pp. 391-392), long lives before the Flood and the shrinking of men (pp. 396-399), eunuchs (pp. 384-387), mad dogs’ bites and men (pp. 382-383), and women’s wits and brains (pp. 403-404). Left to sound: strings and weights (p. 387). Left to sleep: the men who slept for sixty years (pp. 341-342). Left to method: reason and the senses (pp. 327, 404). Coded in other entries: frogs that fall with the rain (1600-meteors); zoophytes, mussels and barnacle geese (1600-plants); the torpedo (1600-magnet); the female’s seed and mixed kinds (1600-generation).",
+  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): III, pp. 293-294 and 299-409, read in full on the images, with pp. 436-437, 458 and 508-509 from Book IV. He does not turn to the human body until the foot of p. 409, where man is called a little world. Pp. 383-400 mix beasts and men on breeding, gelding and length of life; what they say of animals in general is here. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in 1600-body: term of birth and many births (pp. 391-392), long lives before the Flood and the shrinking of men (pp. 396-399), eunuchs (pp. 384-387), mad dogs’ bites and men (pp. 382-383), and women’s wits and brains (pp. 403-404). Left to sound: strings and weights (p. 387). Left to sleep: the men who slept for sixty years (pp. 341-342). Left to method: reason and the senses (pp. 327, 404). Coded in other entries: frogs that fall with the rain (1600-meteors); zoophytes, mussels and barnacle geese (1600-plants); the torpedo (1600-magnet); the female’s seed and mixed kinds (1600-generation). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book V ch. 14, pp. 239-248, with pp. 203 and 256; Book VI ch. 17, pp. 345-352.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -36,6 +36,10 @@
   "Bo": {
    "text": "bodin-theatrum-1596",
    "parts": "Book I, pp. 115-117, and Book III, pp. 293-294 and 299-409, the master’s answers on animals, with pp. 436-437, 458 and 508-509 from Book IV (MDZ canvas = page + 18 to p. 371, + 98 from p. 372; pp. 372-451 were photographed twice, and the second set is cited)"
+  },
+  "M": {
+   "text": "magirus-physica-1600",
+   "parts": "Book V ch. 14, pp. 239-248, with pp. 203 and 256; Book VI ch. 17, pp. 345-352 (MDZ canvas = page + 16); for single questions also pp. 18, 331-332"
   }
  },
  "placement": [
@@ -54,6 +58,24 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=507",
      "read_from": "image",
      "section": "III"
+    }
+   ]
+  },
+  {
+   "text": "M",
+   "where": "The kinds of beasts stand in the fifth book between the parts of the body and the making of man. What moves animals comes in the sixth, among the powers of the soul.",
+   "cites": [
+    {
+     "page": "239",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=255",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "345",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=361",
+     "read_from": "image",
+     "section": "VI.17"
     }
    ]
   }
@@ -3540,6 +3562,801 @@
      "claim": "1600-animals-005",
      "kind": "premise",
      "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-091",
+   "question": "animal-mark",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sense",
+   "statement": "An animal is a living body that feels and moves itself from place to place. Sense belongs to its very being, and by sense alone animals are set up and differ from plants.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=219",
+     "read_from": "image",
+     "section": "V.7"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-092",
+   "question": "brute-reason",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "A beast is an animal without reason that has sense only. Some of the ancients and some of our own people are amazed at the shrewdness and craft of beasts and grant them a small part of reason. But beasts do these works not by reason but partly by the leading and instinct of nature and the power of fancy, and partly by daily habit. How could they share reason with us, when reason is the power that goes from effects to their causes and back from causes to effects?",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "reason goes from effects to causes and from causes to effects, which beasts do not do"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "239",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=255",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "240",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=256",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ],
+   "quote": {
+    "orig": "Verum opera ista insignia, nullo modo a ratione, sed partim ductu & instinctu naturæ & φανταστικῇ δυνάμει, partim assuefactione quotidiana ab illis præstari, vero est germanum.",
+    "translation": "But it is the real truth that they perform these remarkable works in no way by reason, but partly by the leading and instinct of nature and by the power of fancy, and partly by daily habit.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-animals-093",
+   "question": "brute-knowledge",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-sense",
+   "statement": "Beasts have sense and fancy and can grow used to things. They have no reason.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "239",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=255",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "240",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=256",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-094",
+   "question": "brute-ends",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "instinct",
+   "statement": "By the leading and instinct of nature, the power of fancy, and habit.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "239",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=255",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "240",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=256",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-095",
+   "question": "animal-division",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-motion-and-place",
+   "statement": "Animals are beasts or man. Beasts are perfect, with a whole body and blood, or imperfect, with a body cut into sections and no blood, which are the insects. The perfect live on land or in water. Those on land walk, creep or fly, and those that walk bear eggs or living young.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "239",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=255",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "240",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=256",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "241",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=257",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "242",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=258",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=259",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=262",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-096",
+   "question": "animals-from-eggs",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Four-footed beasts either lay eggs, from which the animal then comes out, as frogs, crocodiles and lizards do, or bear a live and finished animal, which is conceived and fed in the womb almost as in women. Birds and most fish come from eggs, and whales, dolphins and seals are born alive.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "241",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=257",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "242",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=258",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=259",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-097",
+   "question": "perfect-from-rot",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Avicenna, Albert and Cardano himself are wrong that all animals born in the womb can also arise outside it from rotting. Such animals come only from the coupling of parents. No man and no dog has ever come of rot and not of seed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "c. 980–1037",
+     "role": "opposed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200–1280",
+     "role": "opposed"
+    },
+    {
+     "name": "Girolamo Cardano",
+     "dates": "1501–1576",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "241",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=257",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ],
+   "quote": {
+    "orig": "Et nullus vnquam homo, nullus canis e putredine & ex non semine exstitit.",
+    "translation": "And no man, no dog, ever came to be from rot and not from seed.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-animals-098",
+   "question": "spontaneous-generation",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Insects come of rotting matter. Caterpillars come from rotting herbs, gnats from rotten water, worms from mud, beetles from an ass, bees from a bull and wasps from a horse. What is born of rotting earth and slime has the heat of heaven in the air round it for its efficient cause, and what is born of a carcass has the carcass’s own heat. That heat, as an accident, could not make a living substance by its own force, but it works with the heat of heaven. Earthy matter gives shellfish, and finer matter flies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Arcangelo Mercenario",
+     "dates": "d. 1585",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=262",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "247",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=263",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-astrology-002",
+     "kind": "premise",
+     "detail": "the heavens bring about the coming to be of things below",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-099",
+   "question": "bees-from-ox",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Bees come from a rotting bull, as beetles do from an ass and wasps from a horse.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=34",
+     "read_from": "image",
+     "section": "I.5"
+    },
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=262",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-animals-098",
+     "kind": "instance",
+     "detail": "insects come of rotting bodies",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-100",
+   "question": "fish-breathe",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Fish have no lungs and no windpipe, and so neither give voice nor breathe. The water they take in by the mouth goes out through the gills, and so the heart is aired and cooled. Water and air would get in each other’s way. Fish do not move their belly as breathing animals do. No bubbles rise when they die in water. Other animals could then breathe in water too. And fish would not die out of the water, where there is plenty of air. Some ancients and moderns hold that all fish breathe, but this is no reason to leave the Peripatetic teaching.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "no bubbles rise from dying fish, and fish die in the open air"
+    },
+    {
+     "kind": "consensus",
+     "detail": "the common school of philosophers"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "244",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=260",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=261",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ],
+   "quote": {
+    "orig": "Pulmone carent & aspera arteria, ideoque nec edunt vocem, nec respirant.",
+    "translation": "They lack a lung and a windpipe, and so neither utter a voice nor breathe.",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-animals-101",
+   "question": "insects-breathe",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Insects have no blood and a body cut into sections, and so do not breathe. The hum of bees and flies does not come of breath but of the spirit within rubbing against a thin skin.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=262",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-102",
+   "question": "whales-fish",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "fish",
+   "statement": "Salmon, dolphin, whale and porpoise are the great fishes, commonly called cete. Great whales, dolphins and seals bear live young, and the amphibious ones have lungs, breathe, and sleep with mouth or blowhole out of the water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=259",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=261",
+     "read_from": "image",
+     "section": "V.14"
+    },
+    {
+     "page": "246",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=262",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-103",
+   "question": "fish-coition",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "couple",
+   "statement": "At mating time they swim in flocks, pair by pair, and couple with so light a meeting and so small a touch that they deceive the eye.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=259",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-104",
+   "question": "fish-coition",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "milt-on-eggs",
+   "statement": "The females conceive eggs in this coupling, but the eggs are not finished until they are sprinkled with the milt of the male. Those that it does not reach stay barren.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=259",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-105",
+   "question": "birds-urine",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no-bladder",
+   "statement": "Birds have no kidneys and no bladder, and so pass no urine. They are content with little drink, because they are hot and dry by nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "242",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=258",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-106",
+   "question": "cock-crow",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "own-temperament",
+   "statement": "Why do cocks wake and crow at a set time of night? Some have even given them every third hour, which Scaliger has found by trial to be false. Each kind of animal has an instinct of its own that comes of its own qualities and temper. The cock is very hot and digests its food easily. Its senses are commonly set free about midnight, and then its fancy bids it crow and clap its wings.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Scaliger tried the third-hour crowing and found it false"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "331",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=347",
+     "read_from": "image",
+     "section": "VI.13"
+    },
+    {
+     "page": "332",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=348",
+     "read_from": "image",
+     "section": "VI.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-107",
+   "question": "animal-mover",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "knowledge-and-appetite",
+   "statement": "Two things begin motion, knowledge and appetite. Knowledge is of sense in beasts and of understanding in man. Something is first known as good or bad, the appetite is then stirred, and it bids the moving power carry the motion out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "346",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=362",
+     "read_from": "image",
+     "section": "VI.17"
+    },
+    {
+     "page": "347",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=363",
+     "read_from": "image",
+     "section": "VI.17"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-108",
+   "question": "animal-motion-first",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "knowledge",
+   "statement": "Aristotle brings the two back to one chief cause, the appetite, since neither reason nor fancy moves without it. But I would rather give the first beginning to fancy or reason. Appetite does not move unless fancy has gone before. However useful or pleasant or good a thing really is, an animal does not want it or go after it unless it thinks it such.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "347",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=363",
+     "read_from": "image",
+     "section": "VI.17"
+    }
+   ],
+   "quote": {
+    "orig": "Malum tamen in phantasian vel rationem referre primum progressionis principium: appetitus namque non mouet, nisi præcesserit phantasia.",
+    "translation": "Yet I would rather refer the first beginning of progression to fancy or reason, for appetite does not move unless fancy has gone before.",
+    "from_image": true
+   },
+   "note": "The page prints “Malum”, read here as “Malim” (I would rather)."
+  },
+  {
+   "id": "1600-animals-109",
+   "question": "moving-power-seat",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "brain",
+   "statement": "Aristotle thinks that the first and chief organ of motion stands in the middle of the animal and is the heart. The physicians rely on what they have seen for themselves, that the nerves rise from the brain, and make the brain the first beginning of motion as of sense. From the brain the animal spirits flow into the nerves, and the soul uses them as its tool to move the body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "347",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=363",
+     "read_from": "image",
+     "section": "VI.17"
+    },
+    {
+     "page": "348",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=364",
+     "read_from": "image",
+     "section": "VI.17"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-senses-049",
+     "kind": "premise",
+     "detail": "the nerves rise from the brain",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-110",
+   "question": "motion-needs-rest",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Nothing can be moved unless it is steadied by something unmoved. Within, this is the bend of a limb. When the arm moves the elbow or the shoulder is at rest. Outside, it is the ground that bears the body. So men who walk on sand cannot go fast but keep sinking. Water holds up the fins of fishes and thickened air the wings of birds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "men sink when they walk on sand"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "348",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=364",
+     "read_from": "image",
+     "section": "VI.17"
+    },
+    {
+     "page": "349",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=365",
+     "read_from": "image",
+     "section": "VI.17"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-111",
+   "question": "all-animals-move",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "An animal is by definition a body that feels and moves itself from place to place, and he sets the zoophytes apart from animals. No perfect animal is unable to move from place to place. The moving power is always joined to sense and understanding, and is not a kind of soul of its own, as some would have it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Arcangelo Mercenario",
+     "dates": "d. 1585",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "203",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=219",
+     "read_from": "image",
+     "section": "V.7"
+    },
+    {
+     "page": "345",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=361",
+     "read_from": "image",
+     "section": "VI.17"
     }
    ]
   }
