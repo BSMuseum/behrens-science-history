@@ -417,17 +417,66 @@
    "id": "1675-fire-008",
    "question": "heat-sources",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "many-ways",
+   "stance": "holds",
    "part": "common",
-   "statement": "Goudin's passages on heat and fire do not list the ways of raising heat.",
+   "statement": "Several ways come up in passing. A fine, spirituous matter heats by its own motion: so trodden grapes grow hot and seethe as the finer parts struggle to break out of the must, and quicklime takes fire in water because its fine hot parts, pent in and provoked by the cold, burst out. Sunlight gathered by a glass or a hollow mirror burns wood, melts metals and turns baked brick to glass. Striking and rubbing flint, crystal or glass gives a little flame. A heat hemmed in by cold grows fiercer. Pepper heats only by stirring the vital spirits.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the great burning mirror in the king's library in Paris, which he had seen"
+    }
+   ],
    "cites": [
     {
-     "page": "226",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=250",
+     "vol": "2",
+     "page": "369",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n394/mode/1up",
      "read_from": "image",
-     "section": "III q. III a. I"
+     "section": "disp. III q. VI a. I"
+    },
+    {
+     "vol": "2",
+     "page": "370",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n395/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. VI a. I"
+    },
+    {
+     "page": "219",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=243",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=244",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "217",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=241",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=320",
+     "read_from": "image",
+     "section": "III q. III a. IV § un."
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Constat enim spirituosam substantiam suo motu causare calorem",
+    "translation": "For it is clear that a spirituous substance causes heat by its own motion",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"Goudin's passages on heat and fire do not list the ways of raising heat.\"). He makes no list; the ways are gathered from four places."
   },
   {
    "id": "1675-fire-009",
@@ -556,7 +605,9 @@
      "read_from": "ocr",
      "section": "III q. III a. I"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "Searched whole 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for calor, calidum, congregare, segregare, homogenea, heterogenea, disgregare, frigus."
   },
   {
    "id": "1675-fire-012",
@@ -1509,17 +1560,48 @@
    "id": "1675-fire-036",
    "question": "flame-nature",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "impure-fire",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "The passages read do not say what flame is; Goudin mentions flames only as hardly visible in very rare matter and as the lamp's flame burning oil.",
+   "statement": "Flame is fire in thin and airy matter, as a live coal is fire in earthy matter. Smoke rising inside a cloud takes fire and is then flame. In a lamp the flame feeds on an oily exhalation; smoke mixed in weakens it, so a flame that is fanned burns harder and looks brighter, being freed of its smoke. Coal acts more strongly than flame because it is dense and has less smoke.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "225",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=249",
+     "page": "252",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=276",
      "read_from": "image",
-     "section": "III q. III a. I"
+     "section": "III q. III a. III § I"
+    },
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=244",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "240",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=264",
+     "read_from": "image",
+     "section": "III q. III a. III"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "flamma enim est ignis in tenui aëreaque materia; carbo verò, ignis in terrestri materia",
+    "translation": "for flame is fire in thin and airy matter, and a coal is fire in earthy matter",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-fire-032",
+     "kind": "premise",
+     "detail": "fire is an element",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"The passages read do not say what flame is; Goudin mentions flames only as hardly visible in very rare matter and as the lamp's flame burning oil.\"). The definition stands in the article on fiery meteors, in the reading of a psalm. Coded as the Coimbra commentary and Philip of the Holy Trinity are for the same words (1600-fire-064, 1650-fire-041)."
   },
   {
    "id": "1675-fire-037",
@@ -1751,17 +1833,46 @@
    "id": "1675-fire-044",
    "question": "flame-air",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "air-carries-off",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not in the passages read.",
+   "statement": "Every heat needs air to cool it, and otherwise chokes of itself, as the flame of a candle does in a lantern shut too close; without a vent it is smothered by its own smoke. So the heart has its bellows in the lungs, which draw in cool air and breathe out soot. Air is not the flame's food: a lamp's flame burns the oil and not the air beside it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a candle dies in a shut lantern"
+    }
+   ],
    "cites": [
     {
      "page": "225",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=249",
      "read_from": "image",
-     "section": "III q. III a. I"
+     "section": "II q. II a. IV"
+    },
+    {
+     "page": "527",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=553",
+     "read_from": "image",
+     "section": "App. de anim. a. I"
+    },
+    {
+     "page": "561",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=587",
+     "read_from": "image",
+     "section": "App. de anim. a. IV"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "omnis calor refrigerio aëris eget, aliàs sponte suffocatur, ut flamma candelæ intra laternam exactiùs occlusæ",
+    "translation": "every heat needs the cooling of air, and otherwise is choked of itself, as the flame of a candle inside a lantern closed too tight",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"Not in the passages read.\"). The answer is in the appendix on animals, where breathing is explained. That air is not burned is on p. 225."
   },
   {
    "id": "1675-fire-045",
@@ -2026,15 +2137,49 @@
    "id": "1675-fire-053",
    "question": "potential-heat",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "bound-heat",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Not in the passages read.",
+   "statement": "Nothing heats itself by a heat it has only in virtue. In grapes there are finer, more spirituous parts, which, when the grapes are trodden, struggle to break out of the must and heat it by their motion. In quicklime there are fine, hot parts, which burst out when its mass is loosened and the cold of the water hems them in. Pepper and the like seem only to give the occasion: they bite and stir the vital spirits, or feed the natural heat as oil feeds fire.",
+   "confidence": {
+    "level": "probable"
+   },
    "cites": [
     {
-     "page": "229",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=253",
-     "read_from": "ocr",
-     "section": "III q. III a. I"
+     "vol": "2",
+     "page": "368",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n393/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. VI a. I"
+    },
+    {
+     "vol": "2",
+     "page": "369",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n394/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. VI a. I"
+    },
+    {
+     "vol": "2",
+     "page": "370",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n395/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. VI a. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "sunt enim in ea partes subtiles, & calidæ, quæ dissoluta massa, dum per frigiditatem aquæ irritantur, & obsidentur, cum impetu erumpunt, & calorem vehementem causant",
+    "translation": "for there are in it fine and hot parts, which, when the mass is loosened, burst out with force as they are provoked and hemmed in by the cold of the water, and cause a violent heat",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"Not in the passages read.\"). The hidden heat is lime's and the grapes'; pepper is explained otherwise, hence leans. The place is in tome 2, where he proves that whatever moves is moved by another.",
+   "rests_on": [
+    {
+     "claim": "1675-fire-008",
+     "kind": "instance",
+     "detail": "lime and trodden grapes among the ways of raising heat",
+     "basis": "page"
     }
    ]
   },
@@ -2648,6 +2793,26 @@
    "statement": "Heat is given degrees in the manner of the physicians. No instrument that shows them is named.",
    "searched": "book",
    "note": "Added 2026-12-31: core questions, Protestant German lands. Searched: Sperling, Institutiones physicae (1664), entire: table of contents, then the text, by machine text, for gradus caloris, thermometrum, vitrum, aer, dilatare, instrumentum."
+  },
+  {
+   "id": "1675-fire-072",
+   "question": "calx-weight",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Burning a metal to a calx is not described, and nothing is said of its weight.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for calx, calcinatio, cinis, pondus, plumbum, stannum, metalla, aqua fortis."
+  },
+  {
+   "id": "1675-fire-073",
+   "question": "heat-measure",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. He argues with degrees of heat, as of iron hot in the fourth degree that cannot make tow hot in the fifth (p. 218), but names no instrument that would measure them.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for thermometrum, thermoscopium, gradus caloris, calidum ut quatuor, vitrum, tubulus, mensura."
   }
  ]
 }

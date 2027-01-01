@@ -1453,7 +1453,9 @@
      "read_from": "image",
      "section": "disp. III q. VI a. I"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "Searched whole 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gravitas, gravia, levitas, pondus, ponderare, cadere, descendere, velocius, acceleratio, lapis, pila, centrum."
   },
   {
    "id": "1675-motion-032",
@@ -2973,7 +2975,7 @@
    "text": "G",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Goudin does not treat reflection in disputation III.",
+   "statement": "Not taken up. Polished bodies throw light back (p. 488); in the rainbow light comes back at angles that change from point to point across the bow, and more of it where the angle is larger (p. 266); burning mirrors gather the rays (p. 220). He gives no rule joining the angle of reflection to the angle at which the light falls.",
    "cites": [
     {
      "vol": "2",
@@ -2982,7 +2984,9 @@
      "read_from": "image",
      "section": "disp. III q. I"
     }
-   ]
+   ],
+   "searched": "book",
+   "note": "Searched whole 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for reflexio, angulus reflexionis, angulus incidentiae, speculum, resilire, pila, echo, iris."
   },
   {
    "id": "1675-motion-079",
@@ -3146,16 +3150,63 @@
    "id": "1675-motion-082",
    "question": "refraction-cause",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "nature-of-light",
+   "stance": "holds",
    "part": "common",
-   "statement": "Goudin does not treat refraction in disputation III.",
+   "statement": "Passing from one clear body into a denser, as from air into glass, light bends, more or less as it meets the surface more or less aslant; on this the whole art of telescopes and spectacles rests. If you ask why it can be thrown back and bent so, the only answer is that this is its nature. Descartes' answer, that it is a motion or pressure of little globes, which bounds like a ball from a wall or swerves like a ball going through a linen sheet, is a gratuitous dream; for one could ask in turn why a ball springs back from a wall, and so on until the question stops at nature itself, or rather at the maker who gave it that nature. Why he gave it is easy: without it light could not serve sight, which hangs wholly on reflections and refractions.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "every cause offered calls for another, and the ball needs explaining as much as the light"
+    },
+    {
+     "kind": "design",
+     "detail": "light was made so that eyes should see"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    },
+    {
+     "name": "Epicurus",
+     "dates": "341-270 BC",
+     "role": "opposed",
+     "note": "his followers"
+    }
+   ],
    "cites": [
     {
-     "vol": "2",
-     "page": "261",
-     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n278/mode/1up",
+     "page": "488",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=514",
      "read_from": "image",
-     "section": "disp. III q. I"
+     "section": "IV disp. un. q. III a. II § I"
+    },
+    {
+     "page": "489",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=515",
+     "read_from": "image",
+     "section": "IV disp. un. q. III a. II § I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "nobis Cartesianorum & Epicuræorum hac in parte insomnia minimè probantibus, nihil aliud respondendum videtur, quàm hanc esse lucis specierumque naturam",
+    "translation": "since we do not at all approve the dreams of the Cartesians and Epicureans on this matter, it seems that nothing else should be answered than that this is the nature of light and of the likenesses",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"Goudin does not treat refraction in disputation III.\"). The answer is in the article on sight. The code was first made for another region and fits him word for word.",
+   "rests_on": [
+    {
+     "claim": "1675-light-013",
+     "kind": "premise",
+     "detail": "light is a quality, not a stream or pressure of little bodies",
+     "basis": "page"
     }
    ]
   },
@@ -4640,6 +4691,206 @@
     "from_image": true
    },
    "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-motion-127",
+   "question": "attraction-observed",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not asked in general. The magnet draws iron, and the plants that turn with the sun may have some magnetic kinship with it (t. 3 p. 410); he calls it absurd to have the sun draw the planets, or the earth hold down its own dust, by such a force (pp. 143, 150). Heavy things go down by a property of their own and not by being drawn.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for attrahere, trahere, magneticus, sympathia, antipathia, similia, gravia, cognatio."
+  },
+  {
+   "id": "1675-motion-128",
+   "question": "fall-acceleration",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up; that a falling body goes faster as it falls is not mentioned.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gravitas, gravia, levitas, pondus, ponderare, cadere, descendere, velocius, acceleratio, lapis, pila, centrum."
+  },
+  {
+   "id": "1675-motion-129",
+   "question": "fall-speed-weight",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Two bodies are never compared in their fall.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gravitas, gravia, levitas, pondus, ponderare, cadere, descendere, velocius, acceleratio, lapis, pila, centrum."
+  },
+  {
+   "id": "1675-motion-130",
+   "question": "gravity-centre",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. The centre he speaks of is the centre of the world, to which earth and water tend, and not a point in the body itself.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for centrum gravitatis, centrum, aequilibrium, libra, pondus, suspendere."
+  },
+  {
+   "id": "1675-motion-131",
+   "question": "gravity-essential",
+   "text": "G",
+   "answer": "not-essential",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Heaviness belongs to two of the four elements and not to matter as such: earth and water are heavy, air and fire light. It is one of the more material qualities, and these spring from the first four, as cold gives weight and density and heat gives lightness and rarity. In a heavy thing it is a property that follows its nature, as heat follows fire, and comes to it from whatever made it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "heaviness is an appendage of the first qualities"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=151",
+     "read_from": "image",
+     "section": "II q. III a. I"
+    },
+    {
+     "page": "229",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=253",
+     "read_from": "image",
+     "section": "III q. III a. I"
+    },
+    {
+     "page": "230",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=254",
+     "read_from": "image",
+     "section": "III q. III a. I"
+    },
+    {
+     "vol": "2",
+     "page": "371",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n396/mode/1up",
+     "read_from": "image",
+     "section": "I disp. III q. VI a. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Aliæ verò qualitates sunt magis materiales, & communes omnibus mixtis, ut sapor, gravitas, levitas, &c. & illæ oriuntur à primis qualitatibus tanquam earum appendices",
+    "translation": "Other qualities are more material, and common to all mixed bodies, such as taste, heaviness and lightness; and these arise from the first qualities as their appendages",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-027",
+     "kind": "same-agent",
+     "detail": "what makes the heavy thing gives it heaviness with its nature",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-elements-089",
+     "kind": "premise",
+     "detail": "heaviness comes from the first qualities",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Catholic German lands."
+  },
+  {
+   "id": "1675-motion-132",
+   "question": "gravity-reach",
+   "text": "G",
+   "answer": "no",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Only earth and water are heavy, and their heaviness is the bent by which they seek the centre of the world and go away from the heavens, which are unlike them in everything. The heavens have no motion but motion in place, round the centre; he nowhere gives the moon or the planets any weight.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "124",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=148",
+     "read_from": "image",
+     "section": "II q. III a. I"
+    },
+    {
+     "page": "127",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=151",
+     "read_from": "image",
+     "section": "II q. III a. I"
+    },
+    {
+     "page": "149",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=173",
+     "read_from": "image",
+     "section": "II q. IV a. II § I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Duo infima elementa, nempe Terra & Aqua, naturaliter moventur à circunferentia ad centrum mundi",
+    "translation": "The two lowest elements, earth and water, move by nature from the circumference to the centre of the world",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-heavens-015",
+     "kind": "premise",
+     "detail": "the heavens are of another nature than the elements",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2026-12-31: core questions, Catholic German lands. He does not put the question; the leaning is drawn from where he puts heaviness."
+  },
+  {
+   "id": "1675-motion-133",
+   "question": "pendulum-period",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Clocks are named as driven by a weight or a steel spring (t. 2 p. 153), and swings only for the instant of rest between going and coming back.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for pendulum, suspensus, funis, vibratio, horologium, oscillatio, motus reflexus."
+  },
+  {
+   "id": "1675-motion-134",
+   "question": "weight-latitude",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gravitas, gravia, levitas, pondus, ponderare, cadere, descendere, velocius, acceleratio, lapis, pila, centrum, Aequator."
+  },
+  {
+   "id": "1675-motion-135",
+   "question": "weight-latitude-cause",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up; he knows of no such difference.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gravitas, gravia, levitas, pondus, ponderare, cadere, descendere, velocius, acceleratio, lapis, pila, centrum, Aequator."
+  },
+  {
+   "id": "1675-motion-136",
+   "question": "weight-matter",
+   "text": "G",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. The dense is what has much matter in narrow bounds (p. 213), and earth is the heaviest and densest element (p. 226), but he puts both down to cold and does not measure the one by the other.",
+   "searched": "book",
+   "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gravitas, gravia, levitas, pondus, ponderare, cadere, descendere, velocius, acceleratio, lapis, pila, centrum, densum, rarum, materia."
   }
  ]
 }
