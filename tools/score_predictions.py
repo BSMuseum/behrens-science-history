@@ -4,7 +4,9 @@
     python3 -I tools/score_predictions.py                 # every entry with a predictions file
     python3 -I tools/score_predictions.py 1675-air        # one entry, with each prediction listed
 
-Reads predictions/<entry>.json and claims/<entry>.json; writes nothing.
+Reads predictions/<entry>.json and claims/<entry>.json; writes nothing. A file with
+"against": "<snapshot>" is scored against all the claims files of that snapshot
+(CONTRIBUTING.md, "Reading 1600 by book").
 
 A prediction is about one text (entry siglum) on one question. It scores
 1 if the claims bear it out, 0 if they show something else, and is left
@@ -54,11 +56,13 @@ def outcome(pred, claims):
 
 def score(entry, verbose):
     preds = json.load(open(os.path.join(ROOT, "predictions", entry + ".json")))
-    path = os.path.join(ROOT, "claims", entry + ".json")
-    if not os.path.exists(path):
+    # predictions for a region's books are scored against every claims file of their snapshot
+    pattern = preds["against"] + "-*.json" if preds.get("against") else entry + ".json"
+    paths = sorted(glob.glob(os.path.join(ROOT, "claims", pattern)))
+    if not paths:
         print(f"{entry}: no claims file yet")
         return []
-    claims = json.load(open(path))["claims"]
+    claims = [c for p in paths for c in json.load(open(p))["claims"]]
     rows = []
     for p in preds["predictions"]:
         o = outcome(p, claims)
