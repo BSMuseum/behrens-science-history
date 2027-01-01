@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): IV, pp. 447-466, read in full on the images, with pp. 327, 387-388, 404, 416-417, 419 and 474-475. Sight, light and colours are in 1600-light; whether fish hear is in 1600-animals. The Coimbra commentaries and Zabarella have still to be read. Every `part` is provisional until the page is written. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book VI chs. 6-11, pp. 287-318.",
+  "coverage": "France, the Protestant German lands and the Catholic German lands so far. Bodin, Theatrum (Lyon 1596): IV, pp. 447-466, read in full on the images, with pp. 327, 387-388, 404, 416-417, 419 and 474-475. Sight, light and colours are in 1600-light; whether fish hear is in 1600-animals. Zabarella and Piccolomini have still to be read. Every `part` is provisional until the page is written. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book VI chs. 6-11, pp. 287-318. The Coimbra commentaries c. 1600, worked through by book for all topics: the Physica (Cologne 1600) in the prologue and the questions likely to bear on the open core questions, with II c. 9 q. 3-5 and VII c. 2 q. 1 in full.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2027-01-01",
@@ -40,6 +40,10 @@
   "M": {
    "text": "magirus-physica-1600",
    "parts": "Book VI chs. 6-11, pp. 287-318 (MDZ canvas = page + 16); for single questions also pp. 57, 94, 136-137, 244"
+  },
+  "Co": {
+   "text": "conimbricenses-physica-1600",
+   "parts": "Physics, prologue, and VII c. 1 and 3, single passages"
   }
  },
  "placement": [
@@ -82,6 +86,18 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=330",
      "read_from": "image",
      "section": "VI.11"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "In the Physics only in passing.",
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726223?page=25",
+     "read_from": "image",
+     "section": "Physics, prologue q. 2 a. 4"
     }
    ]
   }
@@ -3511,6 +3527,114 @@
    ],
    "searched": "book",
    "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for harmonia, concentus, consonan-, chorda, musica, sonus."
+  },
+  {
+   "id": "1600-senses-090",
+   "question": "senses-true",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sometimes",
+   "statement": "Our knowledge starts from the senses, and they sometimes lead us into error. In many things they are never deceived, for they cannot be wrong about what is proper to each, taken in general. Where they do err, the intellect often corrects them. The Academics, who denied the senses all trust, overturned the order of nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Tertullian",
+     "dates": "c. 155–c. 220",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726223?page=25",
+     "read_from": "image",
+     "section": "Physics, prologue q. 2 a. 4"
+    }
+   ]
+  },
+  {
+   "id": "1600-senses-091",
+   "question": "echo-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "reflection",
+   "statement": "An echo is the voice beaten back. Solid bodies resist its passing through them and send the same sound back, as a dark body turns back a ray of light.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "298",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=167",
+     "read_from": "image",
+     "section": "Physics VII c. 1 q. 1 a. 2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-fire-126",
+     "kind": "same-agent",
+     "detail": "light is turned back from a dark body in the same way",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-senses-092",
+   "question": "mixt-qualities",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "first-qualities",
+   "statement": "Colours arise from the mixing and tempering of the first qualities in different ways, and the same is to be said of tastes and smells. So snow becomes white though no contrary of whiteness was there before.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "338",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=187",
+     "read_from": "image",
+     "section": "Physics VII c. 3 q. 1 a. 2"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-light-048",
+     "kind": "same-agent",
+     "detail": "colour comes from the first qualities",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-senses-093",
+   "question": "consonance-cause",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "due-proportion",
+   "statement": "In singing and on strings, sounds that are set apart in due proportion, so that the first answer to the last and the middle to both, make a harmony. It is said only to show what health is: a harmony of the four first qualities.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "337",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=187",
+     "read_from": "image",
+     "section": "Physics VII c. 3 q. 1 a. 2"
+    }
+   ]
   }
  ]
 }

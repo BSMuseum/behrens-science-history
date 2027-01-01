@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): IV, pp. 431-447 and 481-510, read in full on the images, with p. 125 from Book I. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the temper, the spirits and what moves the heart (1600-body); whether beasts reason or remember (1600-animals); whether plants feel (1600-plants); the magnet’s soul (1600-magnet). Since coded in 1600-rational-soul: how man’s soul is joined to the body, whether it can leave it, what it perceives when parted, its body after death, whether the mind needs organs, one mind for all men, and the will. Since coded in 1600-senses: what sensing is. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book VI chs. 1-6, pp. 257-295, with V.15, p. 255.",
+  "coverage": "France, the Protestant German lands and the Catholic German lands so far. Bodin, Theatrum (Lyon 1596): IV, pp. 431-447 and 481-510, read in full on the images, with p. 125 from Book I. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the temper, the spirits and what moves the heart (1600-body); whether beasts reason or remember (1600-animals); whether plants feel (1600-plants); the magnet’s soul (1600-magnet). Since coded in 1600-rational-soul: how man’s soul is joined to the body, whether it can leave it, what it perceives when parted, its body after death, whether the mind needs organs, one mind for all men, and the will. Since coded in 1600-senses: what sensing is. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book VI chs. 1-6, pp. 257-295, with V.15, p. 255. The Coimbra commentaries c. 1600, worked through by book for all topics: the Physica (Cologne 1600) in the prologue and the questions likely to bear on the open core questions, with II c. 9 q. 3-5 and VII c. 2 q. 1 in full.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2027-01-01",
@@ -40,6 +40,10 @@
   "M": {
    "text": "magirus-physica-1600",
    "parts": "Book VI chs. 1-6, pp. 257-295, with V.15, p. 255 (MDZ canvas = page + 16); for single questions also pp. 20-21, 184, 197, 254, 343-344, 353-356, 359-360, 366"
+  },
+  "Co": {
+   "text": "conimbricenses-physica-1600",
+   "parts": "Physics I c. 4 q. 1, cols. 131-136, on the greatest and least size of living things"
   }
  },
  "placement": [
@@ -70,6 +74,18 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=605",
      "read_from": "image",
      "section": "IV"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "In the Physics only in passing.",
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726223?page=80",
+     "read_from": "image",
+     "section": "Physics I c. 4 q. 1 a. 2"
     }
    ]
   }
@@ -3575,6 +3591,72 @@
    "statement": "Living things beget their like in kind. He does not ask why a child looks like its father or mother, or does not.",
    "searched": "book",
    "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for parent-, pater, mater, filius, similis, simile, effigies."
+  },
+  {
+   "id": "1600-soul-086",
+   "question": "growth-ends",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "size-reached",
+   "statement": "Living things have a greatest and a least size in which they can live, set by their own nature, because the soul needs organs of a certain measure for its works. A man who grows to a giant’s bulk is out of the state that his kind calls for.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "135",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726223?page=80",
+     "read_from": "image",
+     "section": "Physics I c. 4 q. 1 a. 2"
+    },
+    {
+     "page": "136",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726223?page=80",
+     "read_from": "image",
+     "section": "Physics I c. 4 q. 1 a. 3"
+    }
+   ]
+  },
+  {
+   "id": "1600-soul-087",
+   "question": "heart-first",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The heart is the spring of life and the first thing to move in any animal. The works of the other parts hang on its motion. It stands in the middle of the body, where the store of inborn heat is best guarded.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "302",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=169",
+     "read_from": "image",
+     "section": "Physics VII c. 1 q. 1 a. 4"
+    }
+   ],
+   "note": "Only the first half of the question, that the heart is first to move. Nothing on its dying last."
   }
  ]
 }
