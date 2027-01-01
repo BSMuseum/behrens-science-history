@@ -2660,6 +2660,108 @@
    "drawn_from": [
     "1600-body:open"
    ]
+  },
+  {
+   "id": "aristotle-soul-definition",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "entelechy-meaning",
+   "wording": "Is Aristotle’s definition of the soul, the first act of a natural organic body that has life in power, a good one?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1600-soul:open"
+   ]
+  },
+  {
+   "id": "soul-moved",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "mover-other",
+   "wording": "Is the soul itself moved when it moves the body?",
+   "answers": [
+    {
+     "code": "moves-unmoved",
+     "label": "No: it moves and is not moved, except by accident, with the body"
+    },
+    {
+     "code": "moves-itself",
+     "label": "Yes: it moves itself"
+    }
+   ],
+   "drawn_from": [
+    "1600-soul:open"
+   ]
+  },
+  {
+   "id": "soul-parts",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "powers-from-essence",
+   "wording": "Has the soul parts, such as the one that feeds and the one that feels?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No: they are powers of one undivided soul"
+    }
+   ],
+   "drawn_from": [
+    "1600-soul:open"
+   ]
+  },
+  {
+   "id": "growth-powers-source",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "vegetative-offices",
+   "wording": "Do the powers of feeding and growth come from the soul, or from nature without it?",
+   "answers": [
+    {
+     "code": "from-the-soul",
+     "label": "From the soul"
+    },
+    {
+     "code": "from-nature-alone",
+     "label": "From nature alone (Galen)"
+    }
+   ],
+   "drawn_from": [
+    "1600-soul:open"
+   ]
+  },
+  {
+   "id": "neck-arteries-tied",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Does tying the arteries of the neck take away an animal’s sense and motion?",
+   "names": [
+    "la: arteriae carotides"
+   ],
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: only when the nerves beside them are tied too"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1600-soul:open"
+   ]
   }
  ],
  "answers": {
@@ -2920,6 +3022,42 @@
     "code": "warmed-air",
     "label": "The air around it, when it is warmed; nothing rots in water"
    }
+  ],
+  "life-definition": [
+   {
+    "code": "work-of-the-soul",
+    "label": "The act or work of the soul in the body, and not the soul itself"
+   }
+  ],
+  "soul-a-body": [
+   {
+    "code": "between",
+    "label": "Neither: as the form of a body it stands between the bodily and the bodiless"
+   }
+  ],
+  "vital-powers-number": [
+   {
+    "code": "as-many-as-members",
+    "label": "As many as the parts of the living body, each with a power of its own"
+   }
+  ],
+  "cuttings-live": [
+   {
+    "code": "seed-force-kept",
+    "label": "It keeps a seminal force, and the form of the whole is in it in power"
+   }
+  ],
+  "embryo-souls": [
+   {
+    "code": "powers-before-the-form",
+    "label": "The powers of growth and then of feeling come first, as a preparation for the one human form; they are not souls"
+   }
+  ],
+  "soul-seat": [
+   {
+    "code": "spread-as-form",
+    "label": "Spread through the whole body as its form, but not whole in each part"
+   }
   ]
  },
  "texts": [],
@@ -3144,7 +3282,32 @@
    "claim": "1625-body-102",
    "to": "women-colder: yes",
    "why": "It says that women are cooler and cannot use up all their blood."
+  },
+  {
+   "claim": "1650-body-083",
+   "to": "life-definition: work-of-the-soul",
+   "why": "Marandé says that life is not the soul itself but its working in the body."
+  },
+  {
+   "claim": "1725-soul-002",
+   "to": "aristotle-soul-definition: yes",
+   "why": "It says that Aristotle’s definition of the soul stands."
+  },
+  {
+   "claim": "1650-soul-038",
+   "to": "aristotle-soul-definition",
+   "why": "It says that Aristotle called the soul an act and put the effect for the cause."
+  },
+  {
+   "claim": "1625-soul-138",
+   "to": "soul-parts",
+   "why": "It calls the lower powers essential parts of one soul."
+  },
+  {
+   "claim": "1650-soul-066",
+   "to": "soul-seat: spread-as-form",
+   "why": "White too denies that the soul is in each part; his reason is different."
   }
  ],
- "notes": "First part of the batch gaps/1600-france, read by book (CONTRIBUTING.md, 'Reading 1600 by book'). The snapshot has no page yet for meteors, minerals, the magnet, plants, animals or the body. In data/snapshots.json Bodin's pages for the body (pp. 383-429) should read pp. 409-430, with passages on men in pp. 382-399 and 403-404; his pages for the animals (pp. 297-409) are right."
+ "notes": "First part of the batch gaps/1600-france, read by book (CONTRIBUTING.md, 'Reading 1600 by book'). The snapshot has no page yet for meteors, minerals, the magnet, plants, animals, the body or the soul. In data/snapshots.json Bodin's pages for the body (pp. 383-429) should read pp. 409-430, with passages on men in pp. 382-399 and 403-404; his pages for the animals (pp. 297-409) are right."
 }

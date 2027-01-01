@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 409-430, read in full on the images, with the passages on men that were left from the animals (pp. 382-388, 391-392, 396-399, 403-404). For single questions pp. 125, 139, 354, 380, 395, 439, 445, 452, 489-490, 498 and 508 were read too. Pp. 439-508 belong to Book IV and were read ahead. Magirus, the Coimbra commentaries and Zabarella or Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: what breathing is for (1600-air); seed and the mother’s part (1600-generation); gelding, likeness to parents, the sexes and length of life in animals (1600-animals). Left to the senses: the six tastes (pp. 416-417) and the six senses (p. 419). Left to the soul: the seat of the soul and the chief part of the body (pp. 424, 489, 507-508), and who in beasts and men remembers (p. 409, already in 1600-animals). Left to sound: strings and weights, and what makes a voice high or deep (pp. 387-388).",
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 409-430, read in full on the images, with the passages on men that were left from the animals (pp. 382-388, 391-392, 396-399, 403-404). For single questions pp. 125, 139, 354, 380, 395, 439, 445, 452, 489-490, 498, 507 and 508 were read too. Pp. 439-508 belong to Book IV and were read ahead. Magirus, the Coimbra commentaries and Zabarella or Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: what breathing is for (1600-air); seed and the mother’s part (1600-generation); gelding, likeness to parents, the sexes and length of life in animals (1600-animals). Left to the senses: the six tastes (pp. 416-417) and the six senses (p. 419). Coded in 1600-soul: the seat of the soul (pp. 507-510). Left to sound: strings and weights, and what makes a voice high or deep (pp. 387-388).",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2027-01-01",
@@ -622,6 +622,14 @@
     "translation": "one indeed natural, which does not hang on the will, as the motion of the heart and arteries",
     "from_image": true
    },
+   "rests_on": [
+    {
+     "claim": "1600-soul-014",
+     "kind": "premise",
+     "detail": "the soul moves the body, and is not itself moved",
+     "basis": "page"
+    }
+   ],
    "note": "Read ahead in Book IV for this question. Machine-read text of the whole book searched for puls*, arteri*, cord* mot*, systol* and palpit*: he says no more about the beat."
   },
   {
@@ -2682,6 +2690,49 @@
      "basis": "page"
     }
    ]
+  },
+  {
+   "id": "1600-body-074",
+   "question": "heart-primacy",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "heart",
+   "statement": "The chief tool of life is in the heart. It is so closely joined to the brain by the arteries of the neck that the face flushes or goes pale the moment that something pleases or offends the eyes or ears. Scripture names the heart for the whole man because it is the chief part. But the nerves of the senses go to the brain, and the soul’s seat is in neither.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "opposed",
+     "note": "He gives the rule to the brain."
+    }
+   ],
+   "cites": [
+    {
+     "page": "507",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=605",
+     "read_from": "image",
+     "section": "IV"
+    },
+    {
+     "page": "508",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=606",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-soul-033",
+     "kind": "premise",
+     "detail": "it is the first to live and the last to die",
+     "basis": "page"
+    }
+   ],
+   "note": "Galen (p. 489) gives four chief tools, brain, heart, liver and the parts of generation, and Bodin does not object."
   }
  ]
 }
