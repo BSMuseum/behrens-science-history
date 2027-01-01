@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): III, pp. 270-299, read in full on the images, with p. 440. Pp. 270-271, one opening, were skipped in the Munich scan of 1596 and were read in the Frankfurt reprint of 1597, which keeps the same pages. Piccolomini (one chapter) has still to be read; the Coimbra commentaries have no section. Every `part` is provisional until the page is written. Coded in other entries: what sets plants apart from stones (1600-minerals); stocks and kinds mixed by art (1600-generation); the soul of a plant (1600-soul, not yet begun). Coded in 1600-animals: the herbs that beasts seek out as remedies (pp. 293-294) and the mites and lice of p. 299. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book V chs. 4-6 and 16, pp. 185-203 and 256-257.",
+  "coverage": "France, the Protestant German lands and the Catholic German lands so far. Bodin, Theatrum (Lyon 1596): III, pp. 270-299, read in full on the images, with p. 440. Pp. 270-271, one opening, were skipped in the Munich scan of 1596 and were read in the Frankfurt reprint of 1597, which keeps the same pages. Piccolomini (one chapter) has still to be read; the Coimbra commentaries have no section. Every `part` is provisional until the page is written. Coded in other entries: what sets plants apart from stones (1600-minerals); stocks and kinds mixed by art (1600-generation); the soul of a plant (1600-soul, not yet begun). Coded in 1600-animals: the herbs that beasts seek out as remedies (pp. 293-294) and the mites and lice of p. 299. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book V chs. 4-6 and 16, pp. 185-203 and 256-257. The Coimbra commentaries c. 1600, worked through by book for all topics: the Physica (Cologne 1600) in the prologue and the questions likely to bear on the open core questions, with II c. 9 q. 3-5 and VII c. 2 q. 1 in full; De coelo (Cologne 1600) in the likely pages, with the Problems on the four elements, cols. 531-548, in full.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -40,6 +40,10 @@
   "M": {
    "text": "magirus-physica-1600",
    "parts": "Book V chs. 4-6 and 16, pp. 185-203 and 256-257 (MDZ canvas = page + 16)"
+  },
+  "Co": {
+   "text": "conimbricenses-physica-1600",
+   "parts": "No section. De coelo, Problems on earth 11-13, cols. 537-539 (conimbricenses-coelo-1600, canvas = (odd column + 21) / 2)"
   }
  },
  "placement": [
@@ -92,6 +96,19 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=272",
      "read_from": "image",
      "section": "V.16"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "No section. Plants come up among the problems on the earth at the end of De coelo.",
+   "cites": [
+    {
+     "page": "537",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=279",
+     "read_from": "image",
+     "section": "De coelo, Problems on earth, 11",
+     "work": "conimbricenses-coelo-1600"
     }
    ]
   }
@@ -2136,6 +2153,147 @@
     "translation": "and so they easily pass, by the cutting away of suckers, into the nature of trees, as shrubs do",
     "from_image": true
    }
+  },
+  {
+   "id": "1600-plants-061",
+   "question": "thorns-before-sin",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Basil, Ambrose and Bede think that roses came first without thorns, since God told Adam after his sin that the earth would bear thorns. The other opinion pleases more. Thorns belong to the nature of the rose, and its maker should not have made it without them. The earth would have borne harmful herbs too in the state of innocence, but they would not have hurt man.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Basil of Caesarea",
+     "dates": "c. 330-379",
+     "role": "opposed"
+    },
+    {
+     "name": "Ambrose of Milan",
+     "dates": "c. 339-397",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "538",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=279",
+     "read_from": "image",
+     "section": "De coelo, Problems on earth, 12",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-062",
+   "question": "plants-first-made",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "gods-word",
+   "statement": "To breed a living thing takes a certain temper and a power that shapes organs, and no element has that of itself. The earth had it from God on the third day, when he said, Let the earth bring forth grass. In the breeding of plants the earth is now like a mother and the heaven like a father. The earth does some of the work and is not merely worked on, and the heaven is not the chief agent except as a universal cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 1"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "537",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=279",
+     "read_from": "image",
+     "section": "De coelo, Problems on earth, 11",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "538",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=279",
+     "read_from": "image",
+     "section": "De coelo, Problems on earth, 11",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-astrology-117",
+     "kind": "same-agent",
+     "detail": "the heaven does not act as the chief cause of living things",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-063",
+   "question": "plants-by-region",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "soil-stars-providence",
+   "statement": "Not all parts of the earth were given the same power to breed, nor are all helped by the same aspect and influence of the stars, and plants ask for different soils. God also wished that one region should lack what another has in plenty, so that need might join men in friendship and trade.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Theodoret",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "538",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=279",
+     "read_from": "image",
+     "section": "De coelo, Problems on earth, 13",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "539",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=280",
+     "read_from": "image",
+     "section": "De coelo, Problems on earth, 13",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
   }
  ]
 }

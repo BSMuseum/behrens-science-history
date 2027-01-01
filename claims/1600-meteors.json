@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book IV chs. 1-6 and 9, pp. 121-151 and 160-164.",
+  "coverage": "France, the Protestant German lands and the Catholic German lands so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book IV chs. 1-6 and 9, pp. 121-151 and 160-164. The Coimbra commentaries c. 1600, worked through by book for all topics: the Physica (Cologne 1600) in the prologue and the questions likely to bear on the open core questions, with II c. 9 q. 3-5 and VII c. 2 q. 1 in full; De coelo (Cologne 1600) in the likely pages, with the Problems on the four elements, cols. 531-548, in full.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -40,6 +40,10 @@
   "M": {
    "text": "magirus-physica-1600",
    "parts": "Book IV chs. 1-6 and 9, pp. 121-151 and 160-164 (MDZ canvas = page + 16)"
+  },
+  "Co": {
+   "text": "conimbricenses-physica-1600",
+   "parts": "The companion volume of 1600 (conimbricenses-coelo-1600, bsb11726225): Meteorologica tract. I-VII, cols. 1-76 (canvas = (odd column + 621) / 2); De coelo I c. 3 q. 1 and III c. 5 q. 3 on the place of comets"
   }
  },
  "placement": [
@@ -94,6 +98,19 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=176",
      "read_from": "image",
      "section": "IV.9"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "In a book of its own on Aristotle’s Meteorologica, in thirteen short tracts. The two exhalations come first, then fiery meteors, comets, the Milky Way, winds, and the watery ones.",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=311",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
     }
    ]
   }
@@ -4370,6 +4387,57 @@
    ],
    "searched": "book",
    "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for ventus, oriens, tropic-, zona, nauig-, subsolanus."
+  },
+  {
+   "id": "1600-meteors-120",
+   "question": "comets-place",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "below-moon",
+   "statement": "Comets are seen in the region of the elements. Because they are near they do not show the same aspect from everywhere and are never noted in one place among the fixed stars, and they go round more slowly than the stars, as does the air in which they sit. It has been shown by geometry, by Pedro Nunes, Witelo and Alhazen, that they stand no higher than some 52 miles. The new star of 1572 showed none of this, and so was no comet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "their place among the stars differs for different observers"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pedro Nunes",
+     "dates": "1502–1578",
+     "role": "followed"
+    },
+    {
+     "name": "Witelo",
+     "dates": "c. 1230–after 1275",
+     "role": "followed"
+    },
+    {
+     "name": "Alhazen",
+     "dates": "c. 965–c. 1040",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=45",
+     "read_from": "image",
+     "section": "De coelo I c. 3 q. 1 a. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "474",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=247",
+     "read_from": "image",
+     "section": "De coelo III c. 5 q. 3 a. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
   }
  ]
 }
