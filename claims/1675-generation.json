@@ -632,17 +632,34 @@
    "id": "1675-generation-015",
    "question": "putrefaction-cause",
    "text": "G",
-   "stance": "not_taken_up",
+   "answer": "standing-still",
+   "stance": "leans",
    "part": "common",
-   "statement": "Goudin's questions on generation and on the motions that serve it do not treat putrefaction.",
+   "statement": "He says it only of blood: that in the liver and its great vein lies torpid, like a Caspian sea cut off from the ocean, and would rot from too much sluggishness, so it must join the hollow vein and the heart by some channel and share in the circulation, whose motion keeps blood from rotting.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the Caspian must join the other seas by hidden channels"
+    }
+   ],
    "cites": [
     {
-     "page": "185",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=209",
-     "read_from": "ocr",
-     "section": "III q. II"
+     "page": "532",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=558",
+     "read_from": "image",
+     "section": "IV app. de animalibus a. I § II"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "jecoris & venæ portæ sanguis ne nimio torpore putrescat, debet aliquo meatu cum vena cava & corde communicare",
+    "translation": "lest the blood of the liver and the portal vein rot from too much sluggishness, it must communicate by some passage with the vena cava and the heart",
+    "from_image": true
+   },
+   "note": "Corrected 2026-12-31 (core questions, Catholic German lands): it had been not taken up (\"Goudin's questions on generation and on the motions that serve it do not treat putrefaction.\"). New code proposed. What rotting is he does not say."
   },
   {
    "id": "1675-generation-016",
@@ -3304,6 +3321,67 @@
     }
    ],
    "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-generation-088",
+   "question": "generation-vs-alteration",
+   "text": "G",
+   "answer": "new-substantial-form",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A thing can change in something added to its first being, as when a man falls sick, and that is alteration, a change of quality; or in its first being itself, so that it loses it or gains it anew, as when a man dies or is begotten, and that is corruption or generation, a change of the substantial form. They differ as changes, yet they are one action: the same action of the fire first makes the heat and last the fire, as one pull draws first the shoot and then the root that holds it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Aristotle and Thomas Aquinas"
+    },
+    {
+     "kind": "analogy",
+     "detail": "one pull brings the shoot and then its root"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "156",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=180",
+     "read_from": "image",
+     "section": "III q. I a. I"
+    },
+    {
+     "page": "157",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=181",
+     "read_from": "image",
+     "section": "III q. I a. I"
+    },
+    {
+     "page": "158",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=182",
+     "read_from": "image",
+     "section": "III q. I a. I"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Generatio & Corruptio distinguuntur in ratione mutationis ab Alteratione",
+    "translation": "Generation and corruption differ from alteration in being a change of another kind",
+    "from_image": true
+   },
+   "note": "Added 2026-12-31: core questions, Catholic German lands. The page runs \"in ratione mutationis\"."
   }
  ]
 }
