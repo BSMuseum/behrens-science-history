@@ -13,14 +13,14 @@
   "encoded": {
    "date": "2026-12-31",
    "by": "Claude",
-   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading by book\"); no page written yet"
   },
   "verification": {
    "status": "unverified",
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 293-294 and 299-409, read in full on the images, with pp. 436-437, 458 and 508-509 from Book IV. He does not turn to the human body until the foot of p. 409, where man is called a little world. Pp. 383-400 mix beasts and men on breeding, gelding and length of life; what they say of animals in general is here. Magirus, the Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in 1600-body: term of birth and many births (pp. 391-392), long lives before the Flood and the shrinking of men (pp. 396-399), eunuchs (pp. 384-387), mad dogs’ bites and men (pp. 382-383), and women’s wits and brains (pp. 403-404). Left to sound: strings and weights (p. 387). Left to sleep: the men who slept for sixty years (pp. 341-342). Left to method: reason and the senses (pp. 327, 404). Coded in other entries: frogs that fall with the rain (1600-meteors); zoophytes, mussels and barnacle geese (1600-plants); the torpedo (1600-magnet); the female’s seed and mixed kinds (1600-generation).",
+  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): III, pp. 293-294 and 299-409, read in full on the images, with pp. 436-437, 458 and 508-509 from Book IV. He does not turn to the human body until the foot of p. 409, where man is called a little world. Pp. 383-400 mix beasts and men on breeding, gelding and length of life; what they say of animals in general is here. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in 1600-body: term of birth and many births (pp. 391-392), long lives before the Flood and the shrinking of men (pp. 396-399), eunuchs (pp. 384-387), mad dogs’ bites and men (pp. 382-383), and women’s wits and brains (pp. 403-404). Left to sound: strings and weights (p. 387). Left to sleep: the men who slept for sixty years (pp. 341-342). Left to method: reason and the senses (pp. 327, 404). Coded in other entries: frogs that fall with the rain (1600-meteors); zoophytes, mussels and barnacle geese (1600-plants); the torpedo (1600-magnet); the female’s seed and mixed kinds (1600-generation). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book V ch. 14, pp. 239-248, with pp. 203 and 256; Book VI ch. 17, pp. 345-352.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -39,7 +39,7 @@
   },
   "M": {
    "text": "magirus-physica-1600",
-   "parts": "Book V ch. 14, pp. 239-248, with pp. 203 and 256; Book VI ch. 17, pp. 345-352 (MDZ canvas = page + 16)"
+   "parts": "Book V ch. 14, pp. 239-248, with pp. 203 and 256; Book VI ch. 17, pp. 345-352 (MDZ canvas = page + 16); for single questions also pp. 18, 331-332"
   }
  },
  "placement": [
@@ -3675,7 +3675,7 @@
    "text": "M",
    "stance": "holds",
    "part": "open",
-   "answer": "estimative",
+   "answer": "instinct",
    "statement": "By the leading and instinct of nature, the power of fancy, and habit.",
    "confidence": {
     "level": "asserted"
@@ -3708,7 +3708,7 @@
    "text": "M",
    "stance": "holds",
    "part": "open",
-   "answer": "perfect-and-cut",
+   "answer": "by-motion-and-place",
    "statement": "Animals are beasts or man. Beasts are perfect, with a whole body and blood, or imperfect, with a body cut into sections and no blood, which are the insects. The perfect live on land or in water. Those on land walk, creep or fly, and those that walk bear eggs or living young.",
    "confidence": {
     "level": "asserted"
@@ -4067,8 +4067,8 @@
    "text": "M",
    "stance": "holds",
    "part": "open",
-   "answer": "couple-lightly",
-   "statement": "At mating time they swim in flocks, pair by pair, and couple with so light a meeting and so small a touch that they deceive the eye. The females conceive eggs, but these are not finished until they are sprinkled with the milt of the male. Those that it does not reach stay barren.",
+   "answer": "couple",
+   "statement": "At mating time they swim in flocks, pair by pair, and couple with so light a meeting and so small a touch that they deceive the eye.",
    "confidence": {
     "level": "asserted"
    },
@@ -4090,6 +4090,33 @@
   },
   {
    "id": "1600-animals-104",
+   "question": "fish-coition",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "milt-on-eggs",
+   "statement": "The females conceive eggs in this coupling, but the eggs are not finished until they are sprinkled with the milt of the male. Those that it does not reach stay barren.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "243",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=259",
+     "read_from": "image",
+     "section": "V.14"
+    }
+   ]
+  },
+  {
+   "id": "1600-animals-105",
    "question": "birds-urine",
    "text": "M",
    "stance": "holds",
@@ -4116,7 +4143,7 @@
    ]
   },
   {
-   "id": "1600-animals-105",
+   "id": "1600-animals-106",
    "question": "cock-crow",
    "text": "M",
    "stance": "holds",
@@ -4155,7 +4182,7 @@
    ]
   },
   {
-   "id": "1600-animals-106",
+   "id": "1600-animals-107",
    "question": "animal-mover",
    "text": "M",
    "stance": "holds",
@@ -4188,7 +4215,7 @@
    ]
   },
   {
-   "id": "1600-animals-107",
+   "id": "1600-animals-108",
    "question": "animal-motion-first",
    "text": "M",
    "stance": "holds",
@@ -4221,7 +4248,7 @@
    "note": "The page prints “Malum”, read here as “Malim” (I would rather)."
   },
   {
-   "id": "1600-animals-108",
+   "id": "1600-animals-109",
    "question": "moving-power-seat",
    "text": "M",
    "stance": "holds",
@@ -4262,7 +4289,7 @@
    ]
   },
   {
-   "id": "1600-animals-109",
+   "id": "1600-animals-110",
    "question": "motion-needs-rest",
    "text": "M",
    "stance": "holds",
@@ -4301,13 +4328,13 @@
    ]
   },
   {
-   "id": "1600-animals-110",
+   "id": "1600-animals-111",
    "question": "all-animals-move",
    "text": "M",
    "stance": "holds",
    "part": "open",
    "answer": "yes",
-   "statement": "No perfect animal is unable to move from place to place. The moving power is always joined to sense and understanding, and is not a kind of soul of its own, as some would have it.",
+   "statement": "An animal is by definition a body that feels and moves itself from place to place, and he sets the zoophytes apart from animals. No perfect animal is unable to move from place to place. The moving power is always joined to sense and understanding, and is not a kind of soul of its own, as some would have it.",
    "confidence": {
     "level": "asserted"
    },

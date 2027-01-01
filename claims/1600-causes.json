@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books VII-IX, pp. 402-545, in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.1, pp. 1-3, and I.3, pp. 8-12, whole, from the images. Coimbra, Physics II (Cologne 1600), cols. 257-438: every column cited here read from the image; the rest in the machine-read text or, where the c. 1625 entry had read the same columns, not again. Zabarella, De natura (Treviso 1604), pp. 117-127, whole: pp. 117, 118 and 120-127 from the images, p. 119 in the machine-read text of another copy (MDZ bsb10944274, which lacks pp. 126-127). Not read closely: Pereira on the heavens' nature and on what moves the elements (pp. 411-424 and 427-434), which belong to the entries on the heavens and on motion, on the whole and its parts (pp. 437-446), and his report of the arguments for and against alchemy (pp. 497-504); the Coimbra questions on the efficient and the first cause between cols. 327 and 372 except where cited. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same.",
+  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books VII-IX, pp. 402-545, in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.1, pp. 1-3, and I.3, pp. 8-12, whole, from the images. Coimbra, Physics II (Cologne 1600), cols. 257-438: every column cited here read from the image; the rest in the machine-read text or, where the c. 1625 entry had read the same columns, not again. Zabarella, De natura (Treviso 1604), pp. 117-127, whole: pp. 117, 118 and 120-127 from the images, p. 119 in the machine-read text of another copy (MDZ bsb10944274, which lacks pp. 126-127). Not read closely: Pereira on the heavens' nature and on what moves the elements (pp. 411-424 and 427-434), which belong to the entries on the heavens and on motion, on the whole and its parts (pp. 437-446), and his report of the arguments for and against alchemy (pp. 497-504); the Coimbra questions on the efficient and the first cause between cols. 327 and 372 except where cited. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. On 2027-01-01 Magirus was worked through to the last page for every open core question (CONTRIBUTING.md, \"Reading by book\").",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-28",
@@ -39,7 +39,7 @@
   },
   "M": {
    "text": "magirus-physica-1600",
-   "parts": "Book I ch. 1, pp. 1-3, on nature, and ch. 3, pp. 8-12, on outer principles, with unsigned marginal notes (MDZ canvas = page + 16)"
+   "parts": "Book I ch. 1, pp. 1-3, on nature, and ch. 3, pp. 8-12, on outer principles, with unsigned marginal notes (MDZ canvas = page + 16); for single questions also pp. 4, 172"
   },
   "Co": {
    "text": "conimbricenses-physica-1600",
@@ -2959,9 +2959,9 @@
    "id": "1600-causes-101",
    "question": "chance-exists",
    "text": "M",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "He defines chance and fortune and then says that Scripture has nothing happen by fortune. He does not put the question whether anything does.",
+   "statement": "He defines chance and fortune with Aristotle. But it is more right for Christians to call fortune a small part of divine providence. God foresees and permits, and Holy Scripture teaches that nothing happens by chance.",
    "cites": [
     {
      "page": "11",
@@ -2973,9 +2973,32 @@
      "page": "12",
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=28",
      "read_from": "image",
-     "section": "I.3"
+     "section": "I.4"
     }
-   ]
+   ],
+   "answer": "none",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "nothing happens by chance, since God provides"
+    }
+   ],
+   "quote": {
+    "orig": "Deo enim prouidente & permittente, & nihil fortuito fieri, sacræ nos docent literæ.",
+    "translation": "For Holy Scripture teaches us that God provides and permits, and that nothing happens by chance.",
+    "from_image": true
+   },
+   "note": "Corrected 2027-01-01. Until then coded not_taken_up. The same sentence is coded ‘none’ in the 1624 printing."
   },
   {
    "id": "1600-causes-102",
