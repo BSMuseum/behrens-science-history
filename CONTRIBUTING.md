@@ -4,14 +4,14 @@
 
 - **Report an error.** Open an issue, or write through the museum's [contact page](https://bsmuseum.org/contact/). Give the entry, the claim and what is wrong with it. No GitHub skills needed.
 - **Check an entry.** Take a published entry that has not been verified and check it against the page images, as one of the roles in the verification pass below.
-- **Write an entry.** Take a topic not yet written, in a snapshot already started, and write it on its own branch. The rest of this file explains how.
+- **Read a book.** Take the next region's books in a snapshot already started, and code what they say. The rest of this file explains how.
 - **Fund compute time.** See [Supporting the project](https://history.bsmuseum.org/#support) on the site.
 
 Volunteers work to the research plan as it stands. Proposals to change the plan are welcome as issues, but Bruce decides them (see "Who merges" below).
 
-## How entries are written
+## How the work goes
 
-Entries are written one per branch, so several sessions (Claude tabs now, volunteers later) can work at once without editing the same files. A separate merge pass folds their changes to the shared registries into `data/`, and a separate verification pass checks each entry against the page images.
+The work goes by book, not by topic. A session takes one region's books in one snapshot and works through each from front to back, on one branch. The topic pages are written after all the snapshot's books have been read. Several sessions (Claude tabs now, volunteers later) can work at once, in different snapshots, without editing the same files. A separate merge pass folds their changes to the shared registries into `data/`, and a separate verification pass checks each entry against the page images.
 
 ## Before writing anything
 
@@ -19,59 +19,96 @@ Read [`docs/charter.md`](docs/charter.md) (scope, method, entry sections and ent
 
 Start every session from a fresh clone of `main`. Nothing from an earlier session's workspace is needed.
 
-## Claiming a topic
+## Reading by book
 
-A session told to work on the project takes the next topic as follows, so that two sessions, Bruce's tabs or volunteers', never write the same one. The claim is an open pull request, because a pull request shows on this repository whether its branch is here or in a fork.
+(Bruce, 2026-12-31 for c. 1600, 2027-01-01 for every snapshot. It replaces "Claiming a topic", "Reading 1600 by book" and the limit of about 100 cells to a batch.) Reading by topic opens the same books once for every topic, and once more for the gaps.
 
-1. The topics of 1600 not yet written are no longer claimed one at a time: its books are read region by region (see "Reading 1600 by book"). A session told to take a topic goes on to 1700, and after it to 1750. (1575, 1625, 1650, 1675, 1725, 1775 and 1825 are written; 1875 is being finished by named sessions, not by claiming.) Within it, go down the `topics` list in `data/snapshots.json` in order.
-2. Take the first topic whose status is "planned", which has no file `entries/<snapshot>/<topic>.html` on `main`, and which has no open pull request from a branch named `entry/<snapshot>-<topic>` (`gh api 'repos/BSMuseum/behrens-science-history/pulls?state=open&per_page=100' --jq '.[].head.ref'`).
-3. Claim it before reading anything: create the branch from `main` (in this repository if you can push to it, otherwise in your fork), commit nothing but an empty commit (`git commit --allow-empty -m "Claim <snapshot>-<topic>"`), push it, and open a **draft** pull request to `main` titled `Claim <snapshot>-<topic>`.
-4. Then list the open pull requests again. If another open pull request with a lower number has a branch of the same name, that one holds the topic: close yours, delete its branch, and go back to step 2.
-5. The open pull request is the claim. Do the work on the same branch and mark the pull request ready for review when the entry is done. A session that abandons a topic closes its pull request and says so in it.
+**A topic is a file that claims are put in, and later a page. It is never a unit of reading.** No session claims a topic to read for, stops because a topic is finished, or asks whether to go on to the next one.
 
-A session asked for a particular topic still checks step 2 first and stops if the topic is taken.
+### Taking the next book
 
-A session told to fill gaps takes a gap batch instead (see "The core questions").
+A session told to work on the project, to fill gaps, or to go on, does this. The claim is an open pull request, because a pull request shows on this repository whether its branch is here or in a fork.
+
+1. The snapshots are taken in this order: 1600, 1675, 1700, 1750, 1775, 1575, 1625, 1650, 1725, 1825, 1875. Within a snapshot, the regions are taken in the order `python3 -I tools/core_gaps.py <snapshot> --books` lists them, with their books.
+2. List the open claims, drafts included: `gh api 'repos/BSMuseum/behrens-science-history/pulls?state=open&per_page=100' --jq '.[] | select(.head.ref | startswith("gaps/")) | [.number, .head.ref, .draft] | @tsv'`
+3. Go down the snapshots and take the first of these that applies:
+   - **A draft whose description says "Free to continue".** Carry on with it, on its own branch, from the page it gives. First change that line to "Being read" with the date and time.
+   - **No open claim in the snapshot, and a region with open cells.** Claim the first such region (step 4).
+   - **No open claim, all cells settled, and pages unwritten.** Write the next page (see "Writing the pages").
+   - **Otherwise** go on to the next snapshot. A claim that does not say "Free to continue" is taken, and it holds the whole snapshot until Bruce merges or closes it, because its regions share the claims files.
+4. Claim before reading anything: create the branch `gaps/<snapshot>-<region>` (`france`, `protestant-german`, `catholic-german`, `british-isles`, `iberia`, `italy`; add `-2` if the name has been used) from `main`, in this repository if you can push to it, otherwise in your fork. Commit nothing but an empty commit (`git commit --allow-empty -m "Claim <snapshot>-<region>"`), push it, and open a **draft** pull request to `main`. Then list the open claims again. If one with a lower number is in the same snapshot, close yours, delete its branch, and go back to step 2.
+5. If every snapshot is taken, stop, and tell Bruce which pull requests are waiting for him.
+
+A session asked for a particular book or region still checks step 2 first, and stops if it is taken. One that abandons a claim closes its pull request and says so in it.
+
+### Reading a region's books
+
+1. **One claim covers all the region's books in that snapshot,** including those that fill single topics, because a question is silent only when all of them are. They are read one after another, each to its end before the next is opened. There is no limit on the number of cells.
+2. **Front to back.** How much of a book is read in full depends on the snapshot:
+   - *Every page published* (1575, 1625, 1650, 1675, 1725, 1775, 1825, 1875). Put the likely pages for all the book's open questions into one list in page order, and go through that list once. Do not go through the book again for each theme.
+   - *Some topics unwritten* (1600). The same, and the sections that `data/snapshots.json` lists for the region under the unwritten topics are read in full, in the order they stand in the book.
+   - *No topic written* (1700, 1750). All that the book has on the snapshot's topics is read in full, from its first page on.
+3. **Code each page for everything on it**: every open core question it answers and, for the unwritten topics, every position it takes, core or not, as an entry would code it. Put each claim in the file of the topic it fits. If a page on one topic answers a question of another, code it then, not when that topic comes up.
+4. **Commit and push after each stretch of the book**, a chapter or about 50 pages, and go straight on.
+5. **The pull request's description keeps the place**, in its first lines: each book, the pages read, the next page, and "Being read" or "Free to continue".
+6. **Stopping.** Go on to the end of the book. If a session has to stop sooner, because it is running out of room or Bruce wants a fresh tab, any page will do. It pushes, brings the place up to date and writes "Free to continue", and the next session carries on in the same pull request. Nothing waits for a merge.
+7. **Reporting.** Report at the end of each book, or wherever Bruce has asked for shorter steps, and say which pages have been read and which come next. Do not report or plan by topic.
+8. **Silence is settled last,** when the region's last book is finished, for all the questions still open together.
+9. When the region's cells are settled, mark the pull request ready and add nothing more to it except corrections. A session told to go on then goes back to "Taking the next book", from a fresh clone of `main`. Never branch from unmerged work or copy its claims into another branch: if Bruce asks for changes, both would have to be redone.
+
+How a cell is settled is under "The core questions".
+
+### Topics without a page
+
+In a snapshot with topics unwritten, the claims go to `claims/<snapshot>-<topic>.json` all the same. The first region to need the file creates it, with its entry block and `"published": null`, and lists under `texts` only the books read so far. Each later region adds its books, their placement and their claims, with the next free numbers. Until the page is written, `part` is provisional: `open`, unless the claim plainly belongs elsewhere. The checker warns that such a file has no entry page; that warning is expected.
+
+### Writing the pages
+
+Only when all the snapshot's regions have been read and merged. This is the one step that goes by topic, and it opens no book to read through.
+
+1. Take the first topic in the snapshot's `topics` list in `data/snapshots.json` that has no file `entries/<snapshot>/<topic>.html` on `main` and no open pull request from `entry/<snapshot>-<topic>`. Claim that branch as in step 4 above, with a draft pull request `Claim <snapshot>-<topic>`; the lower number wins a tie. Pages can be written side by side.
+2. Write the page from the claims file. Set each claim's `part`, reread on the image every page that is quoted, put to the other books any question the comparison turns on that they were not asked, complete `rests_on`, and write the page and its proposals. Make no new predictions.
+3. The snapshot is finished when its cells are settled and its pages are published.
 
 ## Predictions before reading
 
-Right after the claim, and before opening any page, scan or OCR of the entry's texts, the session writes down what it expects the texts to say, commits `predictions/<snapshot>-<topic>.json` by itself as the branch's second commit, and pushes it. The point is to measure what the reading adds to what a well-read person (or model) already expects: where predictions come out right, the entry mostly adds citations and specifics; where they come out wrong, it adds knowledge. It should take a few minutes, not a reading of its own.
+These are made for a region's books in a snapshot that still has topics unwritten. Right after the claim, and before opening any page, scan or OCR of the books' parts on those topics, the session writes down what it expects the books to say, commits `predictions/<snapshot>-books-<region>.json` by itself as the branch's second commit, and pushes it. One file covers all the region's books, and a session that carries on with them makes no new one. The point is to measure what the reading adds to what a well-read person (or model) already expects: where predictions come out right, the reading mostly adds citations and specifics; where they come out wrong, it adds knowledge. It should take a few minutes, not a reading of its own.
 
-- Allowed before predicting: this file, the charter, `claims/README.md`, the files in `data/` (the questions, the texts and their sections in `snapshots.json`), and the claims files and entries of other topics. Record in `read_before` what was consulted. Not allowed: the entry's texts in any form, and secondary sources looked up for the purpose.
-- Predict, for each regional text (by its siglum), the position on each existing question the topic is likely to raise, including `not_taken_up` where the text is expected to be silent. Aim for 15 to 40 predictions. Give each a probability `p` (0.5 to 0.99) that it will be borne out, and a short reason.
-- Expectations that have no question id yet (the common ground, the main dispute, new questions the topic will need) go in `expected` as sentences, each with a `p`.
+- Allowed before predicting: this file, the charter, `claims/README.md`, the files in `data/` (the questions, the texts and their sections in `snapshots.json`), and the claims files and entries of topics already written. Record in `read_before` what was consulted. Not allowed: the unread books in any form, and secondary sources looked up for the purpose.
+- Predict, for each book (by its siglum), its position on the existing questions it is likely to raise, including `not_taken_up` where it is expected to be silent. Aim for about 100 predictions, spread over the unwritten topics. Give each a probability `p` (0.5 to 0.99) that it will be borne out, and a short reason.
+- Expectations that have no question id yet (the common ground, the main disputes, new questions that will be needed) go in `expected` as sentences, each with a `p`.
 - The file is never changed after that commit. If it was made wrongly (for example after reading), say so in the pull request description rather than editing it.
 
 ```json
 {
-  "entry": "1675-air",
-  "made": { "date": "2026-11-28", "by": "Claude Opus 5.5" },
-  "read_before": ["data/questions.json", "data/snapshots.json", "claims/1775-air.json"],
+  "entry": "1700-books-france",
+  "against": "1700",
+  "made": { "date": "2027-01-02", "by": "Claude Opus 5.6" },
+  "read_before": ["data/questions.json", "data/snapshots.json", "claims/1675-air.json"],
   "predictions": [
-    { "question": "air-weight", "text": "R", "stance": "holds", "answer": "yes", "p": 0.95, "why": "Cartesian, writes after Pascal and the Torricellian experiment" },
-    { "question": "air-spring", "text": "G", "stance": "not_taken_up", "p": 0.6, "why": "Thomist course; the spring is a post-1660 question" }
+    { "question": "air-weight", "text": "Po", "stance": "holds", "answer": "yes", "p": 0.95, "why": "writes after Pascal and the Torricellian experiment" },
+    { "question": "air-spring", "text": "Po", "stance": "not_taken_up", "p": 0.2, "why": "the spring had been in the textbooks for a generation" }
   ],
   "expected": [
-    { "text": "All four deny that nature abhors a void as the cause of the barometer", "p": 0.5 }
+    { "text": "He sets out Descartes's system beside Aristotle's and does not choose", "p": 0.5 }
   ]
 }
 ```
 
-`stance` is one of holds, rejects, reports, undecided, declines, not_taken_up; `answer` is an existing code, required for holds and rejects. When the claims file is done, run `python3 -I tools/score_predictions.py <snapshot>-<topic>` and put its summary in the pull request description, with the `expected` items marked right or wrong by hand.
+`stance` is one of holds, rejects, reports, undecided, declines, not_taken_up; `answer` is an existing code, required for holds and rejects. `"against"` makes the scorer read all the snapshot's claims files. When the region's books are finished, run `python3 -I tools/score_predictions.py <snapshot>-books-<region>` and put its summary in the pull request description, with the `expected` items marked right or wrong by hand.
 
-## An entry branch
+## The files a branch writes
 
-Name it `entry/<snapshot>-<topic>`, for example `entry/1675-air`. It writes only these files:
+A branch for books (`gaps/<snapshot>-<region>`) writes its claims files, its predictions file if it has one, `proposals/gaps-<snapshot>-<region>.json`, and the corrections to published entries that its claims call for. A branch for a page (`entry/<snapshot>-<topic>`, for example `entry/1700-air`) writes only these files:
 
 | File | What |
 |---|---|
-| `predictions/<snapshot>-<topic>.json` | the predictions, committed before reading (above) |
-| `claims/<snapshot>-<topic>.json` | the claims file |
+| `claims/<snapshot>-<topic>.json` | the claims file, begun when the books were read |
 | `entries/<snapshot>/<topic>.html` | the entry, one `<article class="view" id="v-<topic>">` block, in the year page's markup |
 | `proposals/<snapshot>-<topic>.json` | every change the entry needs in the shared files (below) |
-| `tools/cites-<name>.py` | only if the entry needs citation helpers for a text `cites.py` lacks |
+| `tools/cites-<name>.py` | only if the branch needs citation helpers for a text `cites.py` lacks |
 
-It does **not** edit `data/`, `site/pages.json`, `entries/<snapshot>/home.html`, `tools/cites.py`, the README or the charter. Those are shared, and every parallel branch would conflict on them.
+Neither edits `data/`, `site/pages.json`, `entries/<snapshot>/home.html`, `tools/cites.py`, the README or the charter. Those are shared, and every parallel branch would conflict on them.
 
 Before marking the pull request ready for review:
 
@@ -82,7 +119,7 @@ python3 -I tools/build_site.py            # 0 problems; open _site/c-<snapshot>/
 
 The builder shows an entry not yet listed in `site/pages.json` after the listed ones, titled from its `<h1>`, so the entry can be seen in the built page before it is merged. GitHub runs both checks on the pull request and will not show it green with errors.
 
-The pull request description says what was read, the predictions score and the `rests_on` counts (links, and links to other topics), then lists for Bruce's decision only these, or says there are none: any departure from the plan (a text that is not among the snapshot's chosen texts, a cell filled that the plan leaves blank, or a substitute text under R1 clause 11 or 13); any change the entry would need in the plan files (listed under "Who merges"); and anything the merge pass must do by hand. Reading and coding calls (whether a passage holds or leans, which answer code fits, which passage counts) go under the heading "Notes for the verification pass" and are not for approval. New questions and answer codes go in the proposals file, as above. The merge pass leaves `predictions/` in place.
+The pull request description says what was read, the predictions score if there is one, and the `rests_on` counts (links, and links to other topics), then lists for Bruce's decision only these, or says there are none: any departure from the plan (a text that is not among the snapshot's chosen texts, a cell filled that the plan leaves blank, or a substitute text under R1 clause 11 or 13); any change the entry would need in the plan files (listed under "Who merges"); and anything the merge pass must do by hand. Reading and coding calls (whether a passage holds or leans, which answer code fits, which passage counts) go under the heading "Notes for the verification pass" and are not for approval. New questions and answer codes go in the proposals file, as above. The merge pass leaves `predictions/` in place.
 
 ## Dependencies
 
@@ -104,48 +141,26 @@ The pull request description gives the counts: links coded, and how many go to o
 
 `data/core_questions.json` lists the questions put to every region's books in every snapshot (rules in `claims/README.md`, "Core questions").
 
-**In a new entry.** Run `python3 -I tools/core_gaps.py <snapshot>` before reading. The entry answers, for each of its regional texts, every core question on its subject, whether or not the text gives it a heading. It uses the wording already in `data/questions.json` and does not propose a near copy. Where a text is silent, either search the whole book and say so in the claim (`"searched": "book"`), or leave the field out for a gap batch. A core question that no topic of the snapshot covers also goes to a gap batch.
+The books are taken and read as "Reading by book" says. Every core question is put to them, whether or not a book gives it a heading and whether or not a topic of the snapshot covers it. Use the wording already in `data/questions.json` and do not propose a near copy.
 
-**Gap batches** settle the cells left open in snapshots already written.
+**Settling the cells.**
 
-1. A batch is one region's books in one snapshot (up to 2026-12-31 it was one theme across all four regions). It takes every volume the region uses in that snapshot, including the books that fill single topics, because a question is silent only when all of them are. `python3 -I tools/core_gaps.py <snapshot> --books` lists the regions with their books and open cells. Take 1675 first, then 1775, which has the most open cells, then the others in date order, and within a snapshot the first region in that list with open cells. 1700 and 1750 wait until all their topics are published; 1600 has a rule of its own ("Reading 1600 by book" below). Claim it as a topic is claimed, with an empty commit and a draft pull request, on a branch `gaps/<snapshot>-<region>` (`france`, `protestant-german`, `catholic-german`, `british-isles`, `iberia`, `italy`). Only one gap batch is open in a snapshot at a time, since batches add to the same claims files; different snapshots can run side by side. A batch counts as open until Bruce merges or closes its pull request, not only until it is marked ready (see "When a book or a batch is finished" below).
-2. List the batch's cells, unasked and unproved together, with `python3 -I tools/core_gaps.py <snapshot> --region <region> --asked`. Go through them theme by theme, and commit and push after each theme. Stop at the end of a theme once about 100 cells are done, and leave the rest to a second batch (`gaps/<snapshot>-<region>-2`): a long session costs more for each cell.
-3. Read the contents and index of each book once against the whole list, then search its text for what is left. Read every cited page on the image.
-   - Start from the page list of `tools/book_search.py`. `python3 -I tools/book_search.py FOLDER update --year <snapshot> --book <text id>` fetches the text of the region's books (`--book` once for each), and `python3 -I tools/book_search.py FOLDER pages <question ids> --book <text id>` lists the ten likeliest pages for each question. FOLDER is any folder outside the repository. The tool holds only books scanned at Munich or the Internet Archive; read the others from their own library's scans. The batch's question ids are `python3 -I tools/core_gaps.py <snapshot> --region <region> --asked | cut -s -d'|' -f2`.
+1. List the region's open cells, unasked and unproved together, with `python3 -I tools/core_gaps.py <snapshot> --region <region> --asked`. Keep the whole list beside you in every book. The tool groups it by theme, but that is not an order to work in.
+2. Read the contents and index of each book against the whole list. Read every cited page on the image.
+3. Find the likely pages with `tools/book_search.py`, and put them in page order before reading.
+   - `python3 -I tools/book_search.py FOLDER update --year <snapshot> --book <text id>` fetches the text of the region's books (`--book` once for each), and `python3 -I tools/book_search.py FOLDER pages <question ids> --book <text id>` lists the ten likeliest pages for each question. FOLDER is any folder outside the repository. The tool holds only books scanned at Munich or the Internet Archive; read the others from their own library's scans. The question ids are `python3 -I tools/core_gaps.py <snapshot> --region <region> --asked | cut -s -d'|' -f2`.
    - The search words are in `data/search_words.txt`. When tested on 2,785 answers already in the claims files, the list had a page the claim cites, or the one next to it, among its first ten for nine in ten. It is weaker where a book speaks only in passing. So a list with nothing useful is not silence: search on with other words (`find`), and put better words in `data/search_words.txt` (`pages ... --words data/search_words.txt` uses them at once).
-4. Add each answer as a claim to the claims file of the topic it fits, with the next free number. Code what the page says before looking at how other snapshots coded the same question. If no existing code fits, propose one (and check back). When a theme is coded, read the claims of the snapshot's other regions on the same questions, and settle on the page any place where the same teaching has been given different codes. The regions are now coded in different sessions, and this step keeps them alike.
+4. Add each answer as a claim to the claims file of the topic it fits, with the next free number. Code what the page says before looking at how other snapshots coded the same question. If no existing code fits, propose one (and check back). When a book is finished, read the claims of the snapshot's other regions on the questions it answered, and settle on the page any place where the same teaching has been given different codes. The regions are now coded in different sessions, and this step keeps them alike.
 5. For a silent region write one `not_taken_up` claim with `"searched": "book"` and the note. If an older `not_taken_up` claim on the question exists, add the field and the note to it instead.
 6. If the search shows an existing claim to be wrong, above all a false "not taken up", correct it with a dated `note`.
 7. Code `rests_on` for the new claims, both ways.
 8. In the entry's prose correct only what the new claims make false, and fill any cell of its tables that they answer. Do not rewrite it.
-9. The pull request description gives the batch's cells before and after (answered, silent, unproved, unasked), any themes left for a second batch, the older claims corrected, the codes changed by the comparison with the other regions, and any `from` date a book contradicts.
+9. The pull request description gives the region's cells before and after (answered, silent, unproved, unasked), the older claims corrected, the codes changed by the comparison with the other regions, and any `from` date a book contradicts.
 
-**Reading 1600 by book.** (Bruce, 2026-12-31.) When gap batches went over to one region's books at a time, ten of the 26 topics of 1600 were unwritten: meteors, minerals, magnet, soul, plants, animals, body, senses, inner-senses and rational-soul. Writing them topic by topic would open the same books ten times and then once more for the gaps. So the rest of 1600 is read by book, and the ten pages are written afterwards.
+**While other claims are open.** Two pull requests can each pass the checks and still break `main` together.
 
-1. *The batch.* One region's books, in the order France, Protestant German lands, Catholic German lands, Italy, claimed on `gaps/1600-<region>` like any gap batch. Everything under "Gap batches" holds, with the additions here. Batches in 1600 can run beside batches in other snapshots.
-2. *What it settles.* The region's open core cells, and the region's whole part in the ten topics: the sections `data/snapshots.json` lists for the region under each topic are read in full on the images, and every position they take on a question is coded, core or not, as an entry would code it. The limit of about 100 core cells for a batch stays; a topic is not split between two batches.
-3. *Predictions.* After the claim and before opening a page of the ten topics' sections, commit `predictions/1600-books-<region>.json`, in the usual form, with `"against": "1600"` (the scorer then reads all the claims files of 1600). If a region takes two batches, the one file covers both.
-4. *Where the claims go.* To `claims/1600-<topic>.json`. For one of the ten topics the first batch creates the file, with its entry block and `"published": null`, and lists under `texts` only the books read so far; each later batch adds its own book, its placement and its claims with the next free numbers. Until the page is written, `part` is provisional: `open`, unless the claim plainly belongs elsewhere. The checker warns that such a file has no entry page; that warning is expected.
-5. *The pages.* When all four regions are read, each of the ten is claimed and written as a topic (`entry/1600-<topic>`) from its claims file. That session makes no new predictions. It sets each claim's `part`, rereads on the image every page it quotes, puts to the other books any question the comparison turns on that they were not asked, completes `rests_on`, and writes the page and its proposals.
-6. 1600 counts as finished when its cells are settled and its 26 pages are published.
-
-**When a book or a batch is finished.** Do not wait for a merge, and do not build on work that is not merged yet.
-
-1. *The next book belongs to the same region.* It is part of the same batch. Go straight on with it, on the same branch, unless the batch has reached its limit of about 100 cells (step 2 of the gap batches).
-2. *The batch is finished.* Mark its pull request ready and add nothing more to it, except corrections. If the session has been told to go on, it then takes the first of these that applies, from a fresh clone of `main`:
-   - **The pull request has been merged or closed.** Take the next batch in the order given in step 1 of the gap batches. If the merged batch left themes over, that is the same region's second batch.
-   - **It is still open.** Leave that snapshot alone, its other regions too. Take the first snapshot in this order that has open cells and no open gap batch: 1675, 1775, 1575, 1625, 1650, 1725, 1825, 1875. Within it, take the first region with open cells. This lists the open gap batches, drafts included: `gh api 'repos/BSMuseum/behrens-science-history/pulls?state=open&per_page=100' --jq '.[] | select(.head.ref | startswith("gaps/")) | [.number, .head.ref, .draft] | @tsv'`
-   - **Every one of those snapshots has an open gap batch.** Stop, and tell Bruce which pull requests are waiting for him.
-3. When the merge comes, the batch in hand is finished first. The next one after it goes back to the earliest snapshot in the order that is free.
-
-For example, when `gaps/1675-france` is ready but not merged, the next batch is `gaps/1775-france`, not `gaps/1675-protestant-german`.
-
-Never branch from an unmerged batch or copy its claims into another branch. If Bruce asks for changes, both would have to be redone.
-
-**While other batches are open.** Two pull requests can each pass the checks and still break `main` together.
-
-- *The same new code proposed twice.* The checker refuses it once both are merged. Before proposing a question or code, and again before marking the pull request ready, read the proposals file of every open pull request (`git fetch origin pull/<n>/head`, then `git show FETCH_HEAD:proposals/<file>`). If one of them already proposes what the claim needs, do not propose it again: leave that cell open, and put the question, the code, the page and the other pull request's number in the `notes` of your proposals file. The cell stays on the list of open cells for a later batch. If two have proposed the same thing already, the pull request with the higher number takes its copy out.
-- *An error found in another snapshot's claims.* If that snapshot has an open gap batch, do not edit its files. Put the claim, the page and what is wrong in the pull request description and in the `notes`.
+- *The same new code proposed twice.* The checker refuses it once both are merged. Before proposing a question or code, and again before marking the pull request ready, read the proposals file of every open pull request (`git fetch origin pull/<n>/head`, then `git show FETCH_HEAD:proposals/<file>`). If one of them already proposes what the claim needs, do not propose it again: leave that cell open, and put the question, the code, the page and the other pull request's number in the `notes` of your proposals file. The cell stays on the list of open cells. If two have proposed the same thing already, the pull request with the higher number takes its copy out.
+- *An error found in another snapshot's claims.* If that snapshot has an open claim, do not edit its files. Put the claim, the page and what is wrong in the pull request description and in the `notes`.
 
 **The same book in two snapshots.** Where a printing of one book serves in two snapshots, code the second without looking at the first, then compare the two and settle every difference on the page. It is the cheapest test there is of the coding. On 2026-12-30 it found the false "not taken up" claims in 1675 and 1725.
 
@@ -212,7 +227,7 @@ The session that wrote the entry takes none of these roles. The setup and reconc
 
 ### Setup
 
-1. Claim the run the way a topic is claimed: no open pull request from `verify/<entry>`, then create that branch from `main`.
+1. Claim the run with a draft pull request: check that there is no open pull request from `verify/<entry>`, then create that branch from `main`.
 2. Read the pages of about ten claims and write, for each, a statement that is wrong in sense but reads plausibly: a hedge dropped or added, a view the author reports given as his own, something put off given as refuted, a cause or a person exchanged. Put them in a file outside the repository, with a note of what the page has. Then run `python3 -I tools/verify_setup.py <entry> --by "<model, session>" --sense-file /tmp/sense.json --key-out /tmp/key.json`. Every claim that cites a page is checked visibly. A fifth of those without a quotation (at least 12) are coded blind first. The script plants 5 of the errors of sense, drawn at random, and mechanical errors (codes, pages, word order, roles) in 7% of the claims (at least 3); none goes into a blind claim. It writes `manifest.json`, `work.json` and `blind.json` in `verification/<entry>/<run>/`. (`--sampled` gives the older design, a sample of the claims.)
 3. Commit those three files only, push, and open a **draft** pull request `Verify <entry>`. That pull request is the claim.
 4. Put the key on its own branch, never on `verify/<entry>`: `git switch --orphan keys/<entry>-<run>`, copy the key in as `key.json`, commit, push. The manifest holds the key's SHA-256, so the key cannot be changed afterwards without the scorer noticing.

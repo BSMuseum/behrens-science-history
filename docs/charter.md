@@ -32,7 +32,7 @@ Last updated 2026-11-17 (project renamed from "History of Science" to "Behrens S
 
 ## Starting a new phase
 
-Phase 1 was written snapshot by snapshot, each entry asking what its own books raised, and the questions common to all were settled only after nine snapshots were begun. By then 4,605 of 10,256 cells were open (3,609 never asked, 996 called silent on a partial reading), and all nine had to be gone back to. These steps are meant to avoid that in the later phases (proposed 2026-12-31).
+Phase 1 was written snapshot by snapshot, each entry asking what its own books raised, and the questions common to all were settled only after nine snapshots were begun. By then 4,605 of 10,256 cells were open (3,609 never asked, 996 called silent on a partial reading), and all nine had to be gone back to. These steps are meant to avoid that in the later phases (proposed 2026-12-31). In every phase the reading goes by book, not by topic (Bruce, 2027-01-01; `CONTRIBUTING.md`, "Reading by book"): where a step says that a snapshot is written, its books are read region by region, and its pages are written afterwards.
 
 1. **Three snapshots first, far apart.** After the texts are chosen, write three snapshots spread across the phase's span (for a phase from 1500 to 1900, about 1550, 1700 and 1850), asking whatever the books raise. Nothing else in the phase is written until step 3 is done. Near neighbours would make the list too much like one period.
 2. **Reuse before adding.** Start from the questions already in the registry. A subject that moved between fields keeps its question: medicine's vital heat is Phase 1's `vital-heat`.
