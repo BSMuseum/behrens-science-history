@@ -1,0 +1,860 @@
+{
+  "entry": "1600-books-catholic-german",
+  "against": "1600",
+  "made": {
+    "date": "2027-01-01",
+    "by": "Claude Opus 5.6"
+  },
+  "read_before": [
+    "CONTRIBUTING.md",
+    "claims/README.md (parts)",
+    "data/questions.json (the open core questions)",
+    "data/snapshots.json",
+    "data/texts.json",
+    "the description of pull request 314 (Magirus c. 1600)",
+    "summaries of earlier sessions, one of which says that Magirus and the Coimbra course share a sentence on the breathing of fishes",
+    "not read: the c. 1625 claims on the later printings of the same commentaries"
+  ],
+  "predictions": [
+    {
+      "question": "meteor-matter",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "earth-exhalations",
+      "p": 0.95,
+      "why": "two exhalations; common ground"
+    },
+    {
+      "question": "meteor-classes",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "fiery-airy-watery",
+      "p": 0.6,
+      "why": "usual school division"
+    },
+    {
+      "question": "vapour-rise",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "heat-and-motion",
+      "p": 0.7,
+      "why": "the sun and stars heat earth and water; heavens-draw is the rival code"
+    },
+    {
+      "question": "fiery-meteors",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "inflammable-exhalations",
+      "p": 0.97,
+      "why": "common ground"
+    },
+    {
+      "question": "lightning",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "burning-exhalation",
+      "p": 0.97,
+      "why": "common ground"
+    },
+    {
+      "question": "thunder-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "exhalation-bursts-cloud",
+      "p": 0.65,
+      "why": "the other Aristotelian code, squeezed-exhalation, is close"
+    },
+    {
+      "question": "thunderstone",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.85,
+      "why": "Avicenna and Albert; common in the schools"
+    },
+    {
+      "question": "comets-matter",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "exhalations",
+      "p": 0.85,
+      "why": "Aristotle followed in the Meteorologica"
+    },
+    {
+      "question": "comets-place",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "below-moon",
+      "p": 0.7,
+      "why": "written 1593, after 1572 and 1577, but the heavens are incorruptible for the course"
+    },
+    {
+      "question": "comets-portend",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.75,
+      "why": "usual, with natural causes given"
+    },
+    {
+      "question": "comet-tail",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "burning-matter",
+      "p": 0.5,
+      "why": "if exhalation then flame; often left aside"
+    },
+    {
+      "question": "galaxy-nature",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "lit-heaven",
+      "p": 0.65,
+      "why": "Albert and Thomas against Aristotle; many-stars is the rival"
+    },
+    {
+      "question": "cloud-nature",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "raised-fog",
+      "p": 0.6,
+      "why": "vapour thickened in the middle region"
+    },
+    {
+      "question": "cloud-condensation",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "cold-middle-region",
+      "p": 0.95,
+      "why": "common ground"
+    },
+    {
+      "question": "rain-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "condensed-to-water",
+      "p": 0.7,
+      "why": "vapour turned back to water"
+    },
+    {
+      "question": "snow-nature",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "frozen-vapour",
+      "p": 0.9,
+      "why": "cloud frozen before it turns to drops"
+    },
+    {
+      "question": "hail-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "frozen-drops",
+      "p": 0.9,
+      "why": "frozen rain, with antiperistasis"
+    },
+    {
+      "question": "dew-falls",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "falls",
+      "p": 0.8,
+      "why": "thin vapour set by the night cold"
+    },
+    {
+      "question": "rainbow",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "watery-cloud",
+      "p": 0.75,
+      "why": "Aristotle with the perspectivists"
+    },
+    {
+      "question": "halo-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "refraction-in-drops",
+      "p": 0.5,
+      "why": "light in an even vapour; several codes fit"
+    },
+    {
+      "question": "parhelia-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "cloud-mirror",
+      "p": 0.85,
+      "why": "the sun imaged in an even cloud"
+    },
+    {
+      "question": "winds-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "dry-exhalation",
+      "p": 0.95,
+      "why": "Aristotle"
+    },
+    {
+      "question": "prodigious-rains",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "natural",
+      "p": 0.55,
+      "why": "Pliny and Livy reported with natural causes"
+    },
+    {
+      "question": "waterspout-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "exhalation-whirl",
+      "p": 0.5,
+      "why": "typhon and prester in Aristotle, perhaps brief"
+    },
+    {
+      "question": "aurora-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "fatty-vapours",
+      "p": 0.45,
+      "why": "chasms and burning heavens, if coded so"
+    },
+    {
+      "question": "trade-winds-cause",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.75,
+      "why": "Portuguese pilots might be cited, but the tract is short"
+    },
+    {
+      "question": "lightning-protection",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "laurel, seals, bells may be mentioned"
+    },
+    {
+      "question": "barometer-weather",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.99,
+      "why": "before the instrument"
+    },
+    {
+      "question": "cloud-particles",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.95,
+      "why": "later question"
+    },
+    {
+      "question": "metals-origin",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "exhalations",
+      "p": 0.85,
+      "why": "Aristotle Met. III end"
+    },
+    {
+      "question": "metal-composition",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "sulphur-mercury",
+      "p": 0.75,
+      "why": "Albert; given beside the exhalations"
+    },
+    {
+      "question": "metal-transmutation",
+      "text": "Co",
+      "stance": "undecided",
+      "p": 0.45,
+      "why": "Physics II c.1 q.6-7 on alchemy; the course may allow the possibility and doubt the practice"
+    },
+    {
+      "question": "stones-origin",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "coagulated-earth",
+      "p": 0.6,
+      "why": "Albert"
+    },
+    {
+      "question": "minerals-grow",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "no",
+      "p": 0.55,
+      "why": "no soul in stones"
+    },
+    {
+      "question": "mineral-classes",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "exhalations",
+      "p": 0.5,
+      "why": "fossils and metals in Aristotle"
+    },
+    {
+      "question": "metals-fire",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "thirteen short treatises"
+    },
+    {
+      "question": "quicksilver-metal",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "not expected"
+    },
+    {
+      "question": "figured-stones",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.75,
+      "why": "not expected"
+    },
+    {
+      "question": "shells-on-mountains",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.75,
+      "why": "not expected"
+    },
+    {
+      "question": "earth-age",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "scripture-chronology",
+      "p": 0.5,
+      "why": "in Physics VIII on the eternity of the world"
+    },
+    {
+      "question": "salt-nature",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "the saltness of the sea only"
+    },
+    {
+      "question": "central-fire",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "hell-fire might be mentioned"
+    },
+    {
+      "question": "magnet-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "sympathy",
+      "p": 0.8,
+      "why": "an occult quality diffused to the iron"
+    },
+    {
+      "question": "magnet-direction",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "heavens",
+      "p": 0.55,
+      "why": "the pole; magnetic rocks the rival"
+    },
+    {
+      "question": "magnet-variation",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "Portuguese navigation may bring it in"
+    },
+    {
+      "question": "magnet-iron-kin",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.55,
+      "why": "perhaps in passing"
+    },
+    {
+      "question": "magnet-through-bodies",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.5,
+      "why": "argument for action by a quality through a medium"
+    },
+    {
+      "question": "magnet-dip",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.9,
+      "why": "Norman 1581 not expected"
+    },
+    {
+      "question": "artificial-magnets",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "by-touch",
+      "p": 0.55,
+      "why": "rings and needles"
+    },
+    {
+      "question": "electric-cause",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "amber may be named beside the magnet"
+    },
+    {
+      "question": "electric-magnetic-kin",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "perhaps both occult"
+    },
+    {
+      "question": "magnet-loss",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "garlic and diamond possible"
+    },
+    {
+      "question": "soul-kinds",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "three",
+      "p": 0.97,
+      "why": "De anima II c.2-3"
+    },
+    {
+      "question": "soul-needed",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.97,
+      "why": "II c.1"
+    },
+    {
+      "question": "soul-number-man",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "one",
+      "p": 0.97,
+      "why": "Council and Thomas"
+    },
+    {
+      "question": "organic-body",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.95,
+      "why": "the definition of the soul"
+    },
+    {
+      "question": "life-definition",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "self-motion",
+      "p": 0.7,
+      "why": "Thomas"
+    },
+    {
+      "question": "life-heat-moisture",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.95,
+      "why": "Parva naturalia"
+    },
+    {
+      "question": "vital-heat",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "elemental",
+      "p": 0.5,
+      "why": "De generatione or Parva naturalia; distinct-substance the rival"
+    },
+    {
+      "question": "servant-faculties",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.85,
+      "why": "attractive, retentive, concoctive, expulsive"
+    },
+    {
+      "question": "digestion-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "concoction",
+      "p": 0.9,
+      "why": "heat of the stomach"
+    },
+    {
+      "question": "blood-maker",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "liver",
+      "p": 0.6,
+      "why": "Galen against Aristotle; in a commentary on Aristotle heart is possible"
+    },
+    {
+      "question": "spirit-kinds",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "three",
+      "p": 0.55,
+      "why": "physicians; two is possible"
+    },
+    {
+      "question": "four-humours",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.85,
+      "why": "common ground"
+    },
+    {
+      "question": "temperaments-number",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.4,
+      "why": "nine in De generatione perhaps"
+    },
+    {
+      "question": "heart-motion-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "heart-itself",
+      "p": 0.5,
+      "why": "from-begetter (Thomas) the rival"
+    },
+    {
+      "question": "parents-likeness",
+      "text": "Co",
+      "stance": "reports",
+      "p": 0.4,
+      "why": "imagination and seed (takes it up; no code fits yet)"
+    },
+    {
+      "question": "plants-feel",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "no",
+      "p": 0.9,
+      "why": "against Plato"
+    },
+    {
+      "question": "plant-food",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.45,
+      "why": "in II c.4 perhaps"
+    },
+    {
+      "question": "contagion",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "perhaps with fascination in Physics VII"
+    },
+    {
+      "question": "poison-action",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "perhaps occult qualities"
+    },
+    {
+      "question": "secretion",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.5,
+      "why": "phlebotomy of schoolmen thin"
+    },
+    {
+      "question": "senses-number",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "five",
+      "p": 0.98,
+      "why": "III c.1"
+    },
+    {
+      "question": "sound-nature",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "quality",
+      "p": 0.9,
+      "why": "II c.8"
+    },
+    {
+      "question": "sound-propagation",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "species",
+      "p": 0.5,
+      "why": "the Jesuits weigh real against intentional sound"
+    },
+    {
+      "question": "sound-time",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.9,
+      "why": "lightning before thunder, woodcutter"
+    },
+    {
+      "question": "echo-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "reflection",
+      "p": 0.97,
+      "why": "common ground"
+    },
+    {
+      "question": "pitch-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "vibration-speed",
+      "p": 0.6,
+      "why": "Aristotle: the swift moves the sense much in little time"
+    },
+    {
+      "question": "sound-in-water",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes-weaker",
+      "p": 0.5,
+      "why": "fishes hear"
+    },
+    {
+      "question": "fish-hear",
+      "text": "Co",
+      "stance": "reports",
+      "p": 0.7,
+      "why": "Aristotle: yes (takes it up; no code fits yet)"
+    },
+    {
+      "question": "touch-organ",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "nerve",
+      "p": 0.6,
+      "why": "the physicians; flesh the rival"
+    },
+    {
+      "question": "smell-organ",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "mammillary-processes",
+      "p": 0.7,
+      "why": "Galen"
+    },
+    {
+      "question": "sensation-seat",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "organs",
+      "p": 0.85,
+      "why": "against Galen and the Platonists"
+    },
+    {
+      "question": "qualities-resemble",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "like",
+      "p": 0.85,
+      "why": "species are likenesses"
+    },
+    {
+      "question": "consonance-cause",
+      "text": "Co",
+      "stance": "not_taken_up",
+      "p": 0.6,
+      "why": "mathematicians"
+    },
+    {
+      "question": "reflection-angle",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "equal",
+      "p": 0.7,
+      "why": "perspective in II c.7"
+    },
+    {
+      "question": "refraction-cause",
+      "text": "Co",
+      "stance": "reports",
+      "p": 0.4,
+      "why": "the density of the medium (takes it up; no code fits yet)"
+    },
+    {
+      "question": "inner-senses",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "two",
+      "p": 0.45,
+      "why": "known later as the Coimbra and Fonseca view: common sense and phantasy; four is the Thomist answer"
+    },
+    {
+      "question": "common-sense-seat",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "front-of-brain",
+      "p": 0.8,
+      "why": "against Aristotle for the heart"
+    },
+    {
+      "question": "memory-seat",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "back-of-brain",
+      "p": 0.8,
+      "why": "physicians"
+    },
+    {
+      "question": "sleep-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "food-vapours",
+      "p": 0.7,
+      "why": "De somno"
+    },
+    {
+      "question": "dream-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "images-moved",
+      "p": 0.95,
+      "why": "De insomniis"
+    },
+    {
+      "question": "brute-knowledge",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "by-sense",
+      "p": 0.95,
+      "why": "estimative, no reason"
+    },
+    {
+      "question": "animal-motion-cause",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "irradiation",
+      "p": 0.35,
+      "why": "the phantasy and appetite move the spirits; detail uncertain"
+    },
+    {
+      "question": "imagination-body",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "through-spirits",
+      "p": 0.8,
+      "why": "against Avicenna"
+    },
+    {
+      "question": "soul-immortal",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.99,
+      "why": "dogma and reason"
+    },
+    {
+      "question": "immortality-provable",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.92,
+      "why": "against Pomponazzi, Scotus and Cajetan"
+    },
+    {
+      "question": "soul-separable",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.98,
+      "why": "whole treatise on it"
+    },
+    {
+      "question": "soul-seat",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "everywhere-alike",
+      "p": 0.95,
+      "why": "Thomas"
+    },
+    {
+      "question": "soul-powers",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "intellect-and-will",
+      "p": 0.85,
+      "why": "intellectual memory not a distinct power"
+    },
+    {
+      "question": "mind-body-union",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "as-form",
+      "p": 0.97,
+      "why": "Vienne and Lateran V"
+    },
+    {
+      "question": "innate-ideas",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "none",
+      "p": 0.9,
+      "why": "tabula rasa"
+    },
+    {
+      "question": "will-indifference",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "yes",
+      "p": 0.85,
+      "why": "Molina’s order"
+    },
+    {
+      "question": "fate-necessity",
+      "text": "Co",
+      "stance": "holds",
+      "answer": "no",
+      "p": 0.9,
+      "why": "Physics II"
+    }
+  ],
+  "expected": [
+    {
+      "text": "Comets: the new star of 1572 or the comet of 1577 is mentioned",
+      "p": 0.6
+    },
+    {
+      "text": "Portuguese voyages are used as evidence at least once in the meteors, the habitable zone apart",
+      "p": 0.7
+    },
+    {
+      "text": "On the inner senses the course departs from Thomas's four",
+      "p": 0.55
+    },
+    {
+      "text": "Against Aristotle, the course puts the inner senses in the brain and not the heart",
+      "p": 0.85
+    },
+    {
+      "text": "Alchemy: it grants that gold by art is possible in principle and doubts that it has been done",
+      "p": 0.6
+    },
+    {
+      "text": "On the heart against the liver it sides with Aristotle on the soul's chief seat and with the physicians on the parts",
+      "p": 0.5
+    },
+    {
+      "text": "No section on plants or animals; what there is stands in De anima and the Parva naturalia",
+      "p": 0.9
+    },
+    {
+      "text": "Silences fall mostly on machines, fluids, chemistry and electricity",
+      "p": 0.9
+    }
+  ]
+}

@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book IV chs. 1-6 and 9, pp. 121-151 and 160-164.",
+  "coverage": "France, the Protestant German lands and the Catholic German lands so far. Bodin, Theatrum (Lyon 1596): II, pp. 155-181 and 202-222, read in full on the images; also pp. 31, 133, 240 and 305. Pp. 214-215, on the waters above the heavens and the rainbow, are one opening that was skipped in the Munich scan of 1596. They were read in the Frankfurt reprint of 1597, which keeps the same pages. The Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Coded in other entries: the nature, cold and regions of the air, how high weather reaches, and storms raised by a stone or a mummy (1600-air); demons as the cause of storms and of wandering lights (1600-god-providence); earthquakes, pp. 174-177 (1600-earth); the waters above the heavens (1600-heavens). Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book IV chs. 1-6 and 9, pp. 121-151 and 160-164. The Coimbra commentaries c. 1600, worked through by book for all topics: the Physica (Cologne 1600) in the prologue and the questions likely to bear on the open core questions, with II c. 9 q. 3-5 and VII c. 2 q. 1 in full; De coelo (Cologne 1600) in the likely pages, I c. 11 q. 1 among them, with the Problems on the four elements, cols. 531-548, in full; the Meteorologica tract. I-VII and XIII in full (tract. VIII-XII were read for the written topics); the Parva naturalia, cols. 1-102, in full; De generatione (Mainz 1600) in the likely pages, with I c. 4 q. 21-30, I c. 5 q. 1-18 and II c. 3 q. 6-8 and c. 8 q. 3-6 in full; De anima (Cologne 1600) II, cols. 57-342, in full, III in the questions of c. 1-3, 5, 8 and 13, cols. 349-560, and the treatise on the separated soul and the Problems on the senses, cols. 561-692, in full. The machine-read text of all four books was then searched by word for every core question still open, and each hit that bore on one was read on the page image.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -40,6 +40,10 @@
   "M": {
    "text": "magirus-physica-1600",
    "parts": "Book IV chs. 1-6 and 9, pp. 121-151 and 160-164 (MDZ canvas = page + 16)"
+  },
+  "Co": {
+   "text": "conimbricenses-physica-1600",
+   "parts": "The companion volume of 1600 (conimbricenses-coelo-1600, bsb11726225): Meteorologica tract. I-VII, cols. 1-76 (canvas = (odd column + 621) / 2); De coelo I c. 3 q. 1 and III c. 5 q. 3 on the place of comets"
   }
  },
  "placement": [
@@ -94,6 +98,19 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=176",
      "read_from": "image",
      "section": "IV.9"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "In a book of its own on Aristotle’s Meteorologica, in thirteen short tracts. The two exhalations come first, then fiery meteors, comets, the Milky Way, winds, and the watery ones.",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=311",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
     }
    ]
   }
@@ -3932,7 +3949,7 @@
    "text": "M",
    "stance": "holds",
    "part": "open",
-   "answer": "natural-shapes",
+   "answer": "place-of-birth",
    "statement": "Its shape varies with the place. Hail made farther from the earth falls from higher and is smaller and round. Made near the earth it is larger and has corners.",
    "confidence": {
     "level": "asserted"
@@ -3951,7 +3968,8 @@
      "read_from": "image",
      "section": "IV.6"
     }
-   ]
+   ],
+   "note": "2027-01-01: was holds, natural-shapes. Recoded after the Coimbra commentary of 1600 was coded under place-of-birth for the same teaching. Magirus gives the distance from the earth as the cause of the shape, and says nothing of uneven freezing."
   },
   {
    "id": "1600-meteors-106",
@@ -4370,6 +4388,3362 @@
    ],
    "searched": "book",
    "note": "Magirus, Physica (Frankfurt 1600), entire: all of pp. 96-99 and 121-367 (second) read on the images, the rest in the likely pages. His index of chapters and his index of subjects and words read. The machine-read text of the whole book searched for ventus, oriens, tropic-, zona, nauig-, subsolanus."
+  },
+  {
+   "id": "1600-meteors-120",
+   "question": "comets-place",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "below-moon",
+   "statement": "Comets have their place in the highest region of the air, now higher and now lower. They are carried from east to west with the air there, and that motion does not reach the middle region, whose cold would also put them out. Astronomers with their instruments have found them lower than the moon. In the books on the heaven it is added that they stand no higher than some 52 miles, and that they do not show the same aspect from everywhere, as the new star of 1572 did. If stars like that one are truly in the heaven they are another matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "their place among the stars differs for different observers"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pedro Nunes",
+     "dates": "1502–1578",
+     "role": "followed"
+    },
+    {
+     "name": "Witelo",
+     "dates": "c. 1230–after 1275",
+     "role": "followed"
+    },
+    {
+     "name": "Alhazen",
+     "dates": "c. 965–c. 1040",
+     "role": "followed"
+    },
+    {
+     "name": "Johannes Regiomontanus",
+     "dates": "1436-1476",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=324",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 3-4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=45",
+     "read_from": "image",
+     "section": "De coelo I c. 3 q. 1 a. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "474",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=247",
+     "read_from": "image",
+     "section": "De coelo III c. 5 q. 3 a. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-151",
+     "kind": "premise",
+     "detail": "they are of sublunary stuff",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-121",
+   "question": "meteor-matter",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "earth-exhalations",
+   "statement": "Their far matter is earth and water, and their near matter is the breath that comes from these. Vapour is hot and moist and rises from water. From it come mists, dew, clouds, rain, snow and hail. Exhalation is hot and dry and is breathed out by the earth. One sort of it is fat and takes fire easily, and makes comets and burning torches. The other comes from drier earth, falls back sooner and goes off in winds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=311",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "2",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=311",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "3",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=312",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "Plato is opposed for allowing vapour only, and Albert for making four kinds of breath."
+  },
+  {
+   "id": "1600-meteors-122",
+   "question": "exhalation-kind",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "only-by-accident",
+   "statement": "Vapour does not differ from water in kind, nor exhalation from earth. They easily go back into the elements. Vapour in the middle region of the air calls itself back to the cold and thickness of water, which shows that it has kept the form of water. They have their heat and lightness not of their own form but from the sun and the other stars.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "John Philoponus",
+     "dates": "c. 490-c. 570",
+     "role": "opposed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "3",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=312",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "4",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=312",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "5",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=313",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-generation-037",
+     "kind": "premise",
+     "detail": "no thing has several forms of elements in it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-123",
+   "question": "vapour-rise",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "heavens-draw",
+   "statement": "The heavenly bodies draw them out and lift them, and the heat they use as a tool works through water and earth, thins them and loosens them into breath. This goes up by the lightness that follows on heat and rarity. Some say that vapour has no lightness and is only pushed from below by the heat that the sun’s rays double near the ground. They are wrong, for heat is not a power that moves things from place to place.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=313",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=313",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-astrology-035",
+     "kind": "premise",
+     "detail": "the heavens warm the world below",
+     "basis": "page"
+    }
+   ],
+   "note": "2027-01-01: was holds, heat-and-motion. Recoded after the comparison with the Coimbra claims of c. 1625: the heavens draw the vapours up, and heat is their tool."
+  },
+  {
+   "id": "1600-meteors-124",
+   "question": "meteor-classes",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "fiery-or-not",
+   "statement": "By place, they are bred in the bosom of the earth, in the water and in the air, and only the last are properly called meteors. In the order of the tracts some are on fire and some are not, and those on fire come first.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=313",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "11",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=316",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-125",
+   "question": "portents-spirits",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Some strange sights in the air have natural causes, as comets do. Others, such as soldiers fighting in the sky, cannot be shaped by any influence of the heavens. They are made by God’s power, or by the work of angels or even demons.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "the chronicles"
+    }
+   ],
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=315",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-126",
+   "question": "meteors-portend",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "They foretell in two ways. Fires that are lit show that there is much hot dry breath about, which not only heats the air but sinks into men’s bodies and kindles the bile, and makes sickness, above all in the delicate, such as princes. And God takes them up as signs, though they come of natural causes, which his providence set in order so that they would work at that time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    },
+    {
+     "name": "Cicero",
+     "dates": "106-43 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=315",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "10",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=315",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-121",
+     "kind": "premise",
+     "detail": "God’s providence orders the natural causes",
+     "basis": "page"
+    }
+   ],
+   "note": "Tract. III c. 5, col. 31, takes back the reason given here about princes: infants and many common men are more delicate than kings, and comets do not kill them."
+  },
+  {
+   "id": "1600-meteors-127",
+   "question": "comets-portend",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Comets have natural causes and still foretell. By nature they announce winds, storms at sea, drought and barren years, earthquakes, foul air and sickness, since they show that much dry breath is about. That they foretell the deaths of kings is best taken as God’s ordinance, as John of Damascus holds. The natural reason, that kings are delicate, is trifling. What astrologers read from the sign in which a comet stands is full of lies and superstition.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    },
+    {
+     "name": "Ptolemy",
+     "dates": "c. 100-c. 170",
+     "role": "opposed",
+     "note": "on the sign in which a comet stands"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=315",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "10",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=315",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "30",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "31",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=326",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "existunt plerumque cometæ summorum principum extremum vitæ diem portendentes",
+    "translation": "comets arise for the most part foretelling the last day of the greatest princes",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-astrology-079",
+     "kind": "premise",
+     "detail": "judicial astrology is vain, as shown in the books on the heaven",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-128",
+   "question": "meteors-providence",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "god-also",
+   "statement": "God settled the natural causes in his providence so that they would meet at a certain time to bring these things about. Fiery meteors also serve to use up smoky breaths that would harm the living, and, by God’s ordinance, to give warning of some events.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=315",
+     "read_from": "image",
+     "section": "Meteorologica tract. I c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=316",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-121",
+     "kind": "same-agent",
+     "detail": "God’s providence works through second causes",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-129",
+   "question": "fiery-meteors",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "inflammable-exhalations",
+   "statement": "They are all breath from the earth set on fire. The stars are the chief cause, and heat, the cold around and motion are their tools. The shape depends on whether the breath is thin or thick, much or little: torches, leaping goats, lances, running and falling stars, upright fires, will-o’-the-wisp, licking fire, the flying dragon, Castor and Pollux. They are all below the moon. Seneca calls it stupid to think that real stars fall, for then there would by now be fewer.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "11",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=316",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=316",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "13",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=317",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "14",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=317",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-121",
+     "kind": "instance",
+     "detail": "the dry, fat exhalation takes fire",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-130",
+   "question": "wisps-burning",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning",
+   "statement": "The will-o’-the-wisp is a sticky, well-glued breath near the ground, set on fire by the cold of night hemming it in or by its parts striking together. The lights on a ship’s mast are a very sticky and fat breath kindled in the same way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "14",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=317",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-131",
+   "question": "wisps-flee",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "air-pushed",
+   "statement": "It is easily moved by the motion of the air. When we go toward it we push the air before us and it is driven on, and when it is behind us the air comes after us and draws it along. It often moves another way too, when the air is stirred from elsewhere.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "14",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=317",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-132",
+   "question": "wisps-graveyards",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "breath-of-corpses",
+   "statement": "They are often seen over burial grounds and about the heads of men who hang on the gallows, because sticky exhalations come out of corpses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-133",
+   "question": "ship-lights-omen",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "weather-only",
+   "statement": "The heathen, caught in endless superstitions, took two lights for Castor and Pollux and a lucky sign, and one for Helena and an evil one, as Pliny tells. The difference between one light and two seems empty, and no natural reason of any worth is given for it. But when the lights run here and there they show the force of the storm, and when they settle on the yards they are a sign that it is breaking.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-134",
+   "question": "thunder-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "exhalation-bursts-cloud",
+   "statement": "A dry hot breath is shut in a great cloud with thick sides. It flies about in the hollow, and by motion or by being hemmed in grows hot and thin and wants more room. As the cloud is drawn closer by cold, the breath seeks a way out, strikes against the cloud with great force and bursts it, and so the great noise comes. Logs with much breath in their pores crackle in the same way when they burn. The breath need not take fire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-121",
+     "kind": "instance",
+     "detail": "the dry exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-135",
+   "question": "thunder-cause",
+   "text": "Co",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "quenched-fire",
+   "statement": "Empedocles and Anaxagoras thought it was the quenching of fire caught in the clouds, like hot iron plunged in water. But then we should not see a bright flash but something smoky and dark, and experience denies that.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Empedocles",
+     "dates": "c. 494-c. 434 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500-c. 428 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=318",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-136",
+   "question": "thunder-cause",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "clouds-collide",
+   "statement": "Lucretius and Seneca think that clouds striking hard together can thunder with no breath bursting out, and this does not seem against reason. Clouds sound when they are broken by breath, so why not when they are dashed together and broken? Thunder can even be made without a cloud by bodies rushing together, as was heard when Etna threw up burnt sand.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Lucretius",
+     "dates": "c. 99-55 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-137",
+   "question": "thunder-kinds",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burst-or-rolling",
+   "statement": "If the breath breaks the cloud at one blow there is a crack like that of a burst bladder. If it breaks it by several blows there are many cracks. If it does not break it but struggles within, there is a troubled and duller sound, like lowing, and such thunder gives warning of rain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-138",
+   "question": "lightning",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning-exhalation",
+   "statement": "A flash is nothing else than an exhalation set on fire in a cloud and dyed with a fiery colour. It is lit for the most part when the breath is dashed hard against the clouds. It does not always catch, because its matter is not always fit to burn. Anaxagoras was wrong that it is fire dripping from the ether, and Empedocles that it is fire lit by the rays of the sun.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500-c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Empedocles",
+     "dates": "c. 494-c. 434 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-heavens-049",
+     "kind": "premise",
+     "detail": "the heaven does not perish and is not of fiery nature, so no fire can flow from it",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-meteors-121",
+     "kind": "instance",
+     "detail": "the dry exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-139",
+   "question": "lightning-kindled",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "motion-or-hemming",
+   "statement": "It is lit by the breath’s being dashed against the clouds and by its motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-140",
+   "question": "thunder-first",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Since the breath takes fire and shows the flash by striking and moving, thunder, which is made by motion, comes before the flash in time. And yet the flash is seen before the thunder is heard.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-141",
+   "question": "lightning-before-thunder",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sound-slower",
+   "statement": "Sight outruns hearing. So with rowers, we see the second stroke of the oars before we hear the sound of the first.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=319",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-142",
+   "question": "lightning",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning-exhalation",
+   "statement": "A thunderbolt is a burning exhalation shaken out of a cloud with great force. It is lit by motion or by being hemmed in. As it is thinned it seeks a way out of the cold thick cloud, breaks it with a dreadful thunder and, if it breaks the under side, is carried to the ground. It holds together because its parts are well glued. A flash is a thinner fire that stays in the cloud.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-143",
+   "question": "thunderstone",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The bolt is fire and not a stone, as the crowd thinks. A stone could not be so fine and pass through bodies. But it is not to be denied that exhalations can set into a stone in the cloud, which is thrust out with the bolt like a ball from a cannon, just as they sometimes thicken into metals. Bolts that do not pass through but bore and split often carry a stone, which is called the wedge.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Georgius Agricola",
+     "dates": "1494-1555",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-144",
+   "question": "lightning-kinds",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "bores-scatters-burns",
+   "statement": "Seneca makes three kinds: one that bores, one that scatters and one that burns. The first is very fine and flaming, the second rolled together and mixed with forced breath, the third more fiery than flaming. Pliny’s division into blind bolts and fateful ones smells more of superstition than of philosophy, for every bolt has a natural cause and none is fateful.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "21",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-052",
+     "kind": "premise",
+     "detail": "there is no fate in the Stoics’ sense",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-145",
+   "question": "lightning-smell",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sulphur-in-it",
+   "statement": "The breath in which bolts burn has much sulphurous matter. Sulphur is bred in the air as it is in the bowels of the earth. Or the breath was drawn from sulphurous ground and smells of its native soil.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-146",
+   "question": "lightning-season",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "breath-and-cloud-fit",
+   "statement": "In winter the breath has less heat and catches fire less, and so Scythia and other very cold lands seldom feel them. In summer the breath is thin and gathers in weak clouds. So they fall in spring and oftener in autumn, and often in places where it is always something like spring or autumn, as in Italy.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-147",
+   "question": "lightning-high-places",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Bolts strike the tops of mountains and high towers more often because they move aslant, and the tallest things stand in their way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "21",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-148",
+   "question": "lightning-immunity",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Pliny says that the laurel, coral, the skin of the sea-calf and the eagle are not struck, and others say it of the hyacinth stone. This freedom seems made up. Vimercato tells of a laurel struck a few years ago, and Scaliger shows that the tale of the hyacinth is a fable. The sea-calf and eagle may feel the bolts coming by a silent instinct and hide.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "opposed"
+    },
+    {
+     "name": "Francesco Vimercato",
+     "dates": "c. 1512–1571",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "21",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "hæc immunitas ab ictu fulminum commentitia videtur",
+    "translation": "this freedom from the stroke of lightning seems made up",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-149",
+   "question": "lightning-spares",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "strikes-resistance",
+   "statement": "It melts a sword and leaves the sheath whole, and breaks bones with the flesh unhurt. In hard and dense things, which stand against the fire, it must linger while it overcomes them, and so it stamps its force on them. In thin and rare things it meets no resistance and runs through the pores so fast that it does no harm.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "followed"
+    },
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-150",
+   "question": "lightning-wine",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "crust-by-heat",
+   "statement": "Albert tells of it. Heat can thicken liquors that have a dry breath mixed in them, as saltpetre and sulphur are made. The bolt strikes the wine and does not go through it, but thickens and hardens its outer parts all round, and the whole is held as if in a hide. Such wine is said to kill or madden whoever drinks it, because the bolt has tainted it with sulphur.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Lucretius",
+     "dates": "c. 99-55 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=322",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-151",
+   "question": "comets-matter",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "exhalations",
+   "statement": "A comet is not of heavenly stuff but of stuff below the moon: much fat, thick breath with well-glued parts, which can take fire and keep it long. When comets appear there are storms of wind and great drought, because much earthy breath has filled the air. They grow, shrink and go out, and nothing of the kind can befall the heavens.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Ptolemy",
+     "dates": "c. 100-c. 170",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "27",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=324",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=324",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "Cometam non constare natura cœlesti, sed sublunari",
+    "translation": "that a comet is not of heavenly nature but of a nature below the moon",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-069",
+     "kind": "premise",
+     "detail": "the heavens are free of growth, decrease and going out",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-152",
+   "question": "comets-matter",
+   "text": "Co",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "planet-like",
+   "statement": "It was held that comets are wandering stars, either several planets come together, or one planet seldom seen, or many that go far up and down. They appear when all the planets are seen apart, and outside the zodiac, and last for months and do not come back at fixed times. Two have been seen at once. And since the heaven is clear, stars of that kind could never be hidden in it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Apollonius of Myndus",
+     "role": "opposed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "opposed"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460-c. 370 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500-c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Pythagoreans",
+     "role": "opposed"
+    },
+    {
+     "name": "Hippocrates of Chios",
+     "role": "opposed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=322",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "24",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=322",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=323",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "26",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=323",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-153",
+   "question": "comets-matter",
+   "text": "Co",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "sunlit-vapour",
+   "statement": "Some think that a comet is not on fire but is a breath or soot hung up by some star, which takes in the rays of the sun and throws them out. If it shone by the sun it could be eclipsed when it came into the earth’s shadow, and this has never been observed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-154",
+   "question": "comets-motion",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "upper-air-and-star",
+   "statement": "They go round from east to west with the heavens, the fire and the highest air. They seem to drift from west to east because they fall behind, fire and air being fluid and not taking the whole force of the heavens. They move north or south by the push of some star that rules them, or because they creep toward their fuel. They seem to rise or sink as fuel fails or gathers below.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "30",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-019",
+     "kind": "premise",
+     "detail": "the highest air is carried round by the heavens",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-155",
+   "question": "comets-end",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "perish",
+   "statement": "They all go out in the end. Seneca said that they are not put out but hidden, and this was refuted.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=324",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-156",
+   "question": "comet-tail",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "burning-matter",
+   "statement": "If the breath is thicker in the middle and thinner at the edges and so throws light all round like hair, the comet is called long-haired. If the breath stretches far to one side it is called tailed, and if only a little way, bearded. Some stars seem to have hair because a breath burns in the air beneath them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "32",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=326",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-151",
+     "kind": "same-agent",
+     "detail": "the burning exhalation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-157",
+   "question": "comets-season",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "autumn",
+   "statement": "Mostly in autumn. The warmth of spring is not enough to lift so thick and sticky a breath, the cold and wet of winter hinders it, and the heat of summer scatters and burns it up. But experience has taught that there is no time of year in which they are not sometimes born.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-158",
+   "question": "comets-duration",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no-fixed-time",
+   "statement": "Pliny gives from seven days to eighty, and Seneca six months at most. The true opinion is that no exact rule fixes it, though they are seldom seen beyond six months. Josephus tells of one that hung over Jerusalem for a whole year. They last because breath keeps feeding them, because the fire is slow and because the stars draw up more fuel.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "opposed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "reported"
+    },
+    {
+     "name": "Flavius Josephus",
+     "dates": "37–c. 100",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "30",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=325",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-159",
+   "question": "magi-star",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "new-meteor",
+   "statement": "It was not one of the stars of heaven. It did not rise and set, it shone by day, it hid itself when needful and it stood over the cave, near the earth. Nor was it a comet. It was a new and unusual meteor, brought together from matter below the heaven by the power of an angel or of God, and carried by an angel. Chrysostom, Fulgentius and Gregory of Nyssa think it was an angel in that shape.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Matthew 2"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Basil of Caesarea",
+     "dates": "c. 330-379",
+     "role": "followed"
+    },
+    {
+     "name": "John Chrysostom",
+     "dates": "c. 347–407",
+     "role": "reported"
+    },
+    {
+     "name": "Gregory of Nyssa",
+     "dates": "c. 335–c. 395",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "32",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=326",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "33",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=327",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "34",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=327",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-160",
+   "question": "galaxy-nature",
+   "text": "Co",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "meteor",
+   "statement": "Aristotle teaches that it is in the air, a wide spread of breath kept burning by the many great stars there. The common voice of philosophers and astronomers rejects it. It is past belief that so much breath should be raised in the same amount and shape for so many ages. And if it were in the air it would not be seen from everywhere among the same stars. Averroes thinks Aristotle never greatly erred; he was a man, and to slip and err is human.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "it is seen in one place among the fixed stars from every land"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "opposed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "36",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=328",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "37",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=329",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 1-2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "38",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=329",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "hominem tamen fuisse",
+    "translation": "that he was a man nevertheless",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-161",
+   "question": "galaxy-nature",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "lit-heaven",
+   "statement": "It is in the eighth sphere, since it moves as that does, one degree in a hundred years. It is nothing else than a very great crowd of the smallest stars, too small to reach us singly, which mingle their light. Or rather it is parts of that same heaven that are denser than the rest and less dense than the stars, and give out that whiteness by throwing back the light of the sun and the stars.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Ptolemy",
+     "dates": "c. 100-c. 170",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "38",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=329",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "Vel potiùs sunt partes eiusdem cœli densiores",
+    "translation": "Or rather they are denser parts of the same heaven",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-090",
+     "kind": "same-agent",
+     "detail": "stars too are denser parts of the heaven",
+     "basis": "page"
+    }
+   ],
+   "note": "Two answers are given and the second is preferred with “or rather”."
+  },
+  {
+   "id": "1600-meteors-162",
+   "question": "chasms-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "dark-middle-looks-deep",
+   "statement": "On a clear night much breath is packed on high, thicker in the middle and thinner elsewhere, between the stars and our sight. The middle is less lit and looks like a pit. Anything dark seems farther and deeper than something bright at the same distance, because bright things move the sight more. Painters use black or blue for a well or a cave and white for what stands out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "40",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=330",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-163",
+   "question": "comets-princes",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "divine-sign",
+   "statement": "The natural reason is far-fetched. They say that kings live more softly and have finer humours and so fall sick more easily. This is trifling, for most infants and many men of no name are more delicate than kings, and comets neither kill them nor foretell their deaths. Either the deaths of the mighty are only more noticed, as Albert says, or rather, as John of Damascus holds, comets foretell death to kings by God’s ordinance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "31",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=326",
+     "read_from": "image",
+     "section": "Meteorologica tract. III c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "In tract. I c. 3, col. 9, the delicacy of princes is given as the natural reason without doubt."
+  },
+  {
+   "id": "1600-meteors-164",
+   "question": "halo-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cloud-under-star",
+   "statement": "Much breath or cloud of even thickness lies spread in a round under the sun, the moon or a bright star. The ray cannot go straight on because of the thickness, springs back and is poured out at all the edges. Then a shining ring is seen under the star. It is commoner under the moon, because the heat of the sun scatters the breath.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "40",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=330",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "41",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=331",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-165",
+   "question": "weather-signs",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "God wished some things to be natural signs of winds, storms, rain and fair weather, for the use of farmers and sailors. They come from the sun, the moon, the stars, clouds and fire, and from beasts. A thickening ring round the moon means rain, a broken one wind and a fading one clear sky. Mock suns mean rain: three were seen in Portugal in our time, and after a long drought it rained for nearly a month.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "41",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=331",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "44",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=332",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "62",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "63",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=342",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "64",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=342",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "65",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=343",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-166",
+   "question": "parhelia-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cloud-mirror",
+   "statement": "A cloud to one side of the sun, close to turning to water, clear toward the sun and closed behind like a mirror backed with lead, takes the sun’s image and throws it to our eyes. If there are several such clouds, one passes the image to another and several suns are seen. We do not see images but the one sun itself in another place, as we see things and not their images in a mirror.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "41",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=331",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "42",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=331",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "43",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=332",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-light-134",
+     "kind": "instance",
+     "detail": "in a mirror we see the thing and not its image",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-167",
+   "question": "rainbow",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "watery-cloud",
+   "statement": "The sun and a cloud make it between them. The cloud must be dewy and about to turn to water, clear on the side toward us so that it drinks in the light, and dark behind so that it throws it back like a mirror. It is described as a many-coloured bow seen in a dewy, dark and hollow cloud by the throwing back of the rays of the sun opposite. We must stand between the cloud and the sun. Spray blown from the mouth toward the sun shows the same colours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Witelo",
+     "dates": "c. 1230–after 1275",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "45",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=333",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 1-2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "46",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=333",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-168",
+   "question": "rainbow-colours-number",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "three-or-four",
+   "statement": "Three are chief: red outermost, green in the middle and purple within. Light with a little darkness makes red, with a middling darkness green, and with more purple. The cloud is darker toward the inside. In weak sight the bow seems to have countless colours, as the poet says.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Witelo",
+     "dates": "c. 1230–after 1275",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-169",
+   "question": "rainbows-at-once",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "two-rarely-three",
+   "statement": "Several can be made at once. The sun may paint two clouds, one east and one west. Or the first bow may be thrown onto a cloud near by and make a second, weaker one, with the colours in the opposite order, as right and left change in a mirror. Sometimes a third comes of the second, with its colours nearly gone.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Witelo",
+     "dates": "c. 1230–after 1275",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "46",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=333",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-170",
+   "question": "moon-rainbow",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes-white",
+   "statement": "Yes, though without that variety and beauty of colours, but nearly of one colour and that white. The moon’s rays are thin and cannot go deep into the dewy cloud, and only brush its surface.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-171",
+   "question": "rainbow-before-flood",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "It is asked because God said after the Flood that he would set his bow in the clouds. The true opinion is that there were rainbows from the beginning of the world, since there was rain. The bow is a natural thing. Its causes are the light of the sun and a cloud in a certain state, and these could come together before the Flood no less than now.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-167",
+     "kind": "premise",
+     "detail": "the bow comes of natural causes that were always there",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-172",
+   "question": "rainbow-flood-sign",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-gods-will",
+   "statement": "By nature the bow is a sign of rain. It is not a natural sign that there will never be a flood, whether of the whole world or of a part, for no natural cause can bring a flood of the whole earth, and floods of single lands have come after many rainbows. It does show by nature that no great flood is close at hand. That there will never be another flood of the whole earth it means by God’s ordinance, as a stone set in a field means a boundary by the decree of men.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 9"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=334",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "49",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=335",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "50",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=335",
+     "read_from": "image",
+     "section": "Meteorologica tract. V c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-water-127",
+     "kind": "premise",
+     "detail": "natural causes cannot flood the whole earth",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-173",
+   "question": "winds-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "dry-exhalation",
+   "statement": "The matter of winds is hot, dry breath driven sideways. Winds are commoner in spring and autumn when there is much of it, and at dawn when the sun draws it out, and they dry things. Yet vapour is often mixed in it, as with the winds that blow for months from the sea and are wet. The stars draw the breath up in a mass to the middle region. The cold, thick air there throws it back. It is pushed down and by its lightness strives up, and since neither wins it flows aslant. This is given as the more probable account.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "opposed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "52",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=336",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "53",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=337",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 2-3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "54",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=337",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-041",
+     "kind": "same-agent",
+     "detail": "the middle region of the air is cold",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-174",
+   "question": "winds-cause",
+   "text": "Co",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "air-flow-alone",
+   "statement": "Hippocrates, the Stoics, Vitruvius and others say that wind is nothing but air set moving. Then any motion of the air would be a wind. But when bells and cannon roar and towers fall the air is moved with great force, and no one would call that a wind. Air moved by a fan blows and cools, but it is not wind in the proper sense.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460-c. 370 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Vitruvius",
+     "dates": "fl. late 1st century BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Seneca",
+     "dates": "c. 4 BC-AD 65",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "51",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=336",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "52",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=336",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 1-2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "53",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=337",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "Later, col. 54, it is allowed that those who count both the air and the breath moved together as wind are not far from the truth."
+  },
+  {
+   "id": "1600-meteors-175",
+   "question": "winds-known",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "mostly-hidden",
+   "statement": "To confess it frankly, this is one of the things in nature that for the most part lie hidden. So Scripture says that God brings the winds out of his treasures, that is, from the hidden causes of nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Psalm 134; Jeremiah 10"
+    }
+   ],
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=337",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "hoc vnum est ex ijs, quæ in naturæ contemplatione magna ex parte latent",
+    "translation": "this is one of the things that in the study of nature lie hidden for the most part",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-meteors-176",
+   "question": "winds-number",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "thirty-two",
+   "statement": "All agree on four chief winds, from the four quarters. Their number grew as philosophers and sailors watched them. Andronicus at Athens set up eight, and Aristotle eleven. The later philosophers and hydrographers, who have gone into it with more care and for the use of sailors, count thirty-two.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Vitruvius",
+     "dates": "fl. late 1st century BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "54",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=337",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "55",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=338",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "56",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=338",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-177",
+   "question": "wind-qualities",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "from-lands-crossed",
+   "statement": "By their own nature winds from the earth’s breath are dry and cold, and those from vapour wet and cold, but while the sun lifts them they are hot. They also take on different qualities from the lands they cross to reach us. North winds come over snowy places and are very cold and dry. South winds come over sea and the torrid zone and are hot and wet, and they corrupt the humours. The south wind brings rain in Portugal and clear sky in Africa.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Levinus Lemnius",
+     "dates": "1505-1568",
+     "role": "followed"
+    },
+    {
+     "name": "Vitruvius",
+     "dates": "fl. late 1st century BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "56",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=338",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "57",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=339",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-178",
+   "question": "yearly-winds",
+   "text": "Co",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Every year about midsummer, after the Dog Star rises, the winds called etesian blow for many days, almost by a set law of nature. They begin at the third hour and mostly stop at night. In Spain and Asia they come from the east, on the Black Sea from the north and elsewhere from the south. Coimbra has a summer east wind of its own, which blows for an uneven number of days. No cause is given.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Strabo",
+     "dates": "c. 64 BC–after AD 21",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "58",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=339",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-179",
+   "question": "trade-winds-cause",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Yearly winds and winds of single countries are described. The steady winds of the torrid zone are not, though Portuguese sailors under the equator are cited for sudden storms.",
+   "cites": [
+    {
+     "page": "58",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=339",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "59",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=340",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "searched": "book",
+   "note": "2027-01-01: The Coimbra commentaries of Cologne and Mainz 1600, all four books: the Physica in two parts, De coelo with the Meteorologica and the Parva naturalia, De generatione and De anima. The parts named in the coverage of this topic were read on the images, and the machine-read text of every page of all four books was searched for Etesiae, subsolanus, zona torrida, tropicus and ventus with perpetuus."
+  },
+  {
+   "id": "1600-meteors-180",
+   "question": "waterspout-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "exhalation-whirl",
+   "statement": "Much dense breath goes up into a hollow cloud, grows hot and thin and wants out. If it breaks straight down from the cloud it is a cloudburst wind, the ecnephias, which Portuguese sailors meet under the equator, and they strike their sails when they see the cloud. If breaths thrust from different clouds are pressed together and struggle, they twist into a whirl, like an eddy in a river. This is the typhon, which sailors call the siphon because it draws the sea water up like a pipe. If it also takes fire it is the prester.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "59",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=340",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "60",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=340",
+     "read_from": "image",
+     "section": "Meteorologica tract. VI c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-meteors-173",
+     "kind": "same-agent",
+     "detail": "dry breath driven out",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-181",
+   "question": "cloud-nature",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "raised-fog",
+   "statement": "A cloud is nothing else than thickened vapour in the middle region of the air. Some clouds are dry and empty and go back to air without rain, and others are full of moisture and breed rain. Mist is the part of a cloud that could not turn to water and is left over like a dreg after rain. Another mist is thick vapour that is too heavy to rise and lies near the ground.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "60",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=340",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "61",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "65",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=343",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=343",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-182",
+   "question": "cloud-condensation",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cold-middle-region",
+   "statement": "When vapours reach the middle region they lay aside the heat that came to them from outside. They have left the air near the ground, which the doubled rays of the sun make hotter, and go back of themselves to their native cold. The middle region itself, already cold, chills them too. As the cold presses, the vapour sets little by little and thickens into a cloud.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "60",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=340",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-065",
+     "kind": "premise",
+     "detail": "vapour goes back to its native cold of itself",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-air-041",
+     "kind": "premise",
+     "detail": "the middle region is cold",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-183",
+   "question": "rain-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "condensed-to-water",
+   "statement": "Rain is nothing else than clouds loosened into water. When the vapour is thin the drops are many and small and fall without a break. They are larger when the cold is strong, whether in winter or because summer heat around the cloud hems its cold in and thickens it, and many droplets are driven into one. The stars, above all the moon, and the winds help.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "61",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-elements-131",
+     "kind": "same-agent",
+     "detail": "cold grows stronger when heat surrounds it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-184",
+   "question": "prodigious-rains",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural",
+   "statement": "Frogs, small fish, blood, milk, stones and iron fall with the rain. Sometimes God so orders second causes to frighten men or for some such end, and sometimes they come with no meaning as portents. The cause is the mixing of breaths and vapour. As snakes, mice and worms arise in marshes from rotting matter, so some animals may arise all at once in the air or on the ground. Blood and milk are not true but only look so, coloured by moisture drawn from bloody or reddish places. Fish are caught up from the sea by a whirlwind and dropped elsewhere.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "61",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "62",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-134",
+     "kind": "instance",
+     "detail": "some animals arise from rotting matter",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-185",
+   "question": "snow-nature",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "frozen-vapour",
+   "statement": "When a cloud freezes in the middle region from strong cold, before it has loosened into water, it becomes snow. So snow is a cloud turned to loose, crumbling ice. It is softer than hoarfrost, which has more earthy matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=343",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-041",
+     "kind": "premise",
+     "detail": "the middle region is very cold",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-186",
+   "question": "snow-white",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "air-frozen-in",
+   "statement": "Mostly because of its airy parts. Foam and water mixed with oil are white for the same reason. Snow is whiter the looser its foam is. The whiteness is a true colour and not a seeming one, as Albert and the Louvain commentators thought, for it lasts even when the snow is pressed. Cold is given as another cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=343",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-187",
+   "question": "snow-warms",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "shuts-heat-in",
+   "statement": "Lying snow does the fields much good. It presses down the warm breath of the earth and drives the heat it keeps in back into the strength and roots of the crops. And, as Pliny and Theophrastus say, it gives a pure and light moisture little by little, so that the earth works like dough and bears more.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "67",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=344",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-188",
+   "question": "hail-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "frozen-drops",
+   "statement": "Hail is rain frozen in the air before it reaches the ground. It comes in great heat or in great cold. In heat the hot air around hems in the cold of the water, squeezes out all its warmth and freezes it, and such hail is the hardest. In cold the chill of the surrounding air does it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "68",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=344",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-elements-131",
+     "kind": "premise",
+     "detail": "a quality grows stronger hemmed in by its contrary",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-189",
+   "question": "hail-where",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "both-regions",
+   "statement": "Anaxagoras and some later men put it in the middle region only. We agree with Alexander, Averroes, Thomas and Albert that it forms in the lowest region as well as in the middle. That it sometimes freezes near the ground is shown by straws found shut up in the stones.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "straws inside hailstones"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500-c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "69",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-190",
+   "question": "hail-figures",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "place-of-birth",
+   "statement": "When it falls small and round it mostly comes from a higher place, since it is rubbed in rolling down so far. When it is large and rough with sharp corners it comes from near by. Isidore tells of stones no smaller than a man’s head.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Isidore of Seville",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-191",
+   "question": "freezing-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cold-and-exhalations",
+   "statement": "Ice is water frozen by very strong cold, and yet cold alone does not do it. Some earthy matter must be mixed in, which helps because earth is dense of itself. Water with us always has it. If cold alone were enough, water, which by nature asks for the highest cold, would be ice and not liquid in its natural state. Some heat is needed too. The same is said of snow and hail.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "70",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=345",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-elements-019",
+     "kind": "premise",
+     "detail": "water is by nature cold and moist",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-elements-076",
+     "kind": "premise",
+     "detail": "we have no pure water",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-192",
+   "question": "dew-falls",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "falls",
+   "statement": "Dew and hoarfrost are made of a little thin vapour. The heat that raises it is weak, so they form in the lowest part of the air, on a clear calm night. Moderate cold gathers the vapour into dew and strong cold freezes it into hoarfrost. They come in low places rather than on mountains, because the vapour rises from hollow, moist ground and winds scatter it on heights.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "71",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=346",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 8",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "72",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=346",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 8",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "It forms in the lowest air from vapour raised there. That it falls is not said in so many words."
+  },
+  {
+   "id": "1600-meteors-193",
+   "question": "frost-harm",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "squeezes-moisture",
+   "statement": "Frost scorches buds as fire does. First it uses up the heat, which is its direct enemy, and then it squeezes from all sides and draws out all the moisture, and when that is gone they must dry up. Sometimes it only discolours the surface, and sometimes it goes to the very roots and kills.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371-c. 287 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "72",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=346",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 8",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "73",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=347",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 8",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-194",
+   "question": "honey-manna",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "fall-from-air",
+   "statement": "Honey comes of the thin vapour that makes dew when fine parts of earth go up with it, mostly before dawn. They mix into a very sweet juice that settles on herbs, leaves and flowers. Common manna has a like origin, but more of its water is cooked away and it is white. It is gathered on Lebanon and now in Calabria.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "73",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=347",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 9",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "76",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=348",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 11",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-195",
+   "question": "meteors-mixed-bodies",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "imperfectly-mixed",
+   "statement": "Snow and the like are imperfect mixed bodies. True colours are seen in them too, since the four first qualities are there, if not blended then at least grown together in some way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "66",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=343",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-196",
+   "question": "thunderstone",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "In our own time in Spain, in the kingdom of Valencia, a mass of stone shot through with veins of metal fell from the clouds. In Persia bronze bodies like barbed arrows have come down in lightning, and once a lump of iron of fifty pounds.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "140",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=380",
+     "read_from": "image",
+     "section": "Meteorologica tract. XIII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-197",
+   "question": "manna-hebrews",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "one-kind",
+   "statement": "It was of the same kind by its own nature, though its making went beyond the usual way of nature, since angels brought the natural causes together. A change in who applies the cause does not change the kind of the effect. It was far better in its accidents, as was the wine that Christ made of water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Exodus 16"
+    }
+   ],
+   "cites": [
+    {
+     "page": "77",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=349",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 11",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "78",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=349",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 11",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-198",
+   "question": "seasons-temper",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "pairs",
+   "statement": "By common agreement spring is wet and hot, summer hot and dry, autumn dry and cold, and winter cold and wet. Each season has a beginning, middle and end, and its edges take something from its neighbour. Each shares one quality with the next and fights it by the other. Galen calls spring temperate only because its excess is so small. Spring is the healthiest season, and brings out the ill that lay hidden in the body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460-c. 370 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "478",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=498",
+     "read_from": "image",
+     "section": "De generatione II c. 8 q. 5 a. 1-2",
+     "work": "conimbricenses-generatione-1600"
+    },
+    {
+     "page": "479",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=499",
+     "read_from": "image",
+     "section": "De generatione II c. 8 q. 5 a. 1-2",
+     "work": "conimbricenses-generatione-1600"
+    },
+    {
+     "page": "480",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=500",
+     "read_from": "image",
+     "section": "De generatione II c. 8 q. 5 a. 1-2",
+     "work": "conimbricenses-generatione-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-meteors-199",
+   "question": "aurora-cause",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Beams, chasms and colours in the night sky are explained as breath or as light playing on it. Lights in the north are not named.",
+   "cites": [
+    {
+     "page": "39",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=330",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "40",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=330",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "searched": "book",
+   "note": "The Coimbra commentaries of Cologne and Mainz 1600, all four books: the Physica in two parts, De coelo with the Meteorologica and the Parva naturalia, De generatione and De anima. The parts named in the coverage of this topic were read on the images, and the machine-read text of every page of all four books was searched for borealis, septentrio with ignis, ruber and flamma, hiatus and chasma."
+  },
+  {
+   "id": "1600-meteors-200",
+   "question": "barometer-weather",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Many signs of weather are listed, from the sun, the stars, clouds and beasts. No instrument is among them.",
+   "cites": [
+    {
+     "page": "41",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=331",
+     "read_from": "image",
+     "section": "Meteorologica tract. IV c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "62",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "searched": "book",
+   "note": "The Coimbra commentaries of Cologne and Mainz 1600, all four books: the Physica in two parts, De coelo with the Meteorologica and the Parva naturalia, De generatione and De anima. The parts named in the coverage of this topic were read on the images, and the machine-read text of every page of all four books was searched for instrumentum with aer, tempestas and pluvia."
+  },
+  {
+   "id": "1600-meteors-201",
+   "question": "cloud-particles",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "A cloud is thickened vapour. Drops are spoken of only as it turns to rain.",
+   "cites": [
+    {
+     "page": "60",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=340",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "61",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=341",
+     "read_from": "image",
+     "section": "Meteorologica tract. VII c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "searched": "book",
+   "note": "The Coimbra commentaries of Cologne and Mainz 1600, all four books: the Physica in two parts, De coelo with the Meteorologica and the Parva naturalia, De generatione and De anima. The parts named in the coverage of this topic were read on the images, and the machine-read text of every page of all four books was searched for vesicula, bulla, and nubes and nebula with guttula, stilla, particula and atomus."
+  },
+  {
+   "id": "1600-meteors-202",
+   "question": "lightning-protection",
+   "text": "Co",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Pliny’s safeguards, the laurel, coral and tents of sea-calf skin, are judged made up, and deep caves are told of as safest. Nothing is said of keeping it from buildings, though high towers are struck more.",
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=320",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "21",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=321",
+     "read_from": "image",
+     "section": "Meteorologica tract. II c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "searched": "book",
+   "note": "The Coimbra commentaries of Cologne and Mainz 1600, all four books: the Physica in two parts, De coelo with the Meteorologica and the Parva naturalia, De generatione and De anima. The parts named in the coverage of this topic were read on the images, and the machine-read text of every page of all four books was searched for laurus, vitulus marinus, hyacinthus, campana, and fulmen with immunis and tutus."
   }
  ]
 }

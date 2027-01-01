@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France and the Protestant German lands so far. Bodin, Theatrum (Lyon 1596): IV, pp. 466-467, read in full on the images, with pp. 341-342 (sleep), 373 and 389 (the mother’s longing), 508-509 (the seat of memory) and 529, 542-544 (dreams sent from outside). What beasts remember and what winter sleep is are in 1600-animals. The Coimbra commentaries and Zabarella have still to be read. Every `part` is provisional until the page is written. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book VI chs. 12-15, pp. 318-340, with V.13, pp. 238-239.",
+  "coverage": "France, the Protestant German lands and the Catholic German lands so far. Bodin, Theatrum (Lyon 1596): IV, pp. 466-467, read in full on the images, with pp. 341-342 (sleep), 373 and 389 (the mother’s longing), 508-509 (the seat of memory) and 529, 542-544 (dreams sent from outside). What beasts remember and what winter sleep is are in 1600-animals. Zabarella and Piccolomini have still to be read. Every `part` is provisional until the page is written. Magirus, Physica (Frankfurt 1600), worked through by book for all topics: pp. 96-99 and 121-367 (second numbering) in full on the images, pp. 1-95 and 100-120 in the likely pages. This topic: Book VI chs. 12-15, pp. 318-340, with V.13, pp. 238-239. The Coimbra commentaries c. 1600, worked through by book for all topics: the Physica (Cologne 1600) in the prologue and the questions likely to bear on the open core questions, with II c. 9 q. 3-5 and VII c. 2 q. 1 in full; De coelo (Cologne 1600) in the likely pages, I c. 11 q. 1 among them, with the Problems on the four elements, cols. 531-548, in full; the Meteorologica tract. I-VII and XIII in full (tract. VIII-XII were read for the written topics); the Parva naturalia, cols. 1-102, in full; De generatione (Mainz 1600) in the likely pages, with I c. 4 q. 21-30, I c. 5 q. 1-18 and II c. 3 q. 6-8 and c. 8 q. 3-6 in full; De anima (Cologne 1600) II, cols. 57-342, in full, III in the questions of c. 1-3, 5, 8 and 13, cols. 349-560, and the treatise on the separated soul and the Problems on the senses, cols. 561-692, in full. The machine-read text of all four books was then searched by word for every core question still open, and each hit that bore on one was read on the page image.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2027-01-01",
@@ -40,6 +40,10 @@
   "M": {
    "text": "magirus-physica-1600",
    "parts": "Book VI chs. 12-15, pp. 318-340, with V.13, pp. 238-239 (MDZ canvas = page + 16)"
+  },
+  "Co": {
+   "text": "conimbricenses-physica-1600",
+   "parts": "The companion volume of 1600 (conimbricenses-coelo-1600, bsb11726225): Parva naturalia, on memory, sleep, dreams and divination by dreams, cols. 1-56 (canvas = (odd column + 785) / 2); Physics VII c. 2 q. 1 a. 7, cols. 320-322, on the fancy; the companion volume conimbricenses-anima-1600 (bsb11217079, canvas = (odd column + 21) / 2): De anima III c. 2-3, cols. 369-404, on the common sense and the number of the inner senses"
   }
  },
  "placement": [
@@ -82,6 +86,40 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=348",
      "read_from": "image",
      "section": "VI.14"
+    }
+   ]
+  },
+  {
+   "text": "Co",
+   "where": "In the commentary on the Parva naturalia, the little books that Aristotle wrote to go with the one on the soul. Memory, sleep, dreams and divination by dreams have a short book each, ending in a list of problems. The number of the inner senses and their seat are kept for the third book of De anima.",
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=393",
+     "read_from": "image",
+     "section": "De memoria c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "19",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=402",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "35",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=410",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "387",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=204",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1",
+     "work": "conimbricenses-anima-1600"
     }
    ]
   }
@@ -2190,6 +2228,3019 @@
      "claim": "1600-inner-senses-058",
      "kind": "instance",
      "detail": "natural dreams are signs of the body and never sure",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-060",
+   "question": "imagination-body",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "through-spirits",
+   "statement": "The likenesses of things in the imagination stir the appetite with the motion of the heart. The humours and spirits are set going, and so the body is changed. In fear it grows cold and pale, in shame it reddens, in anger the blood takes fire. The imagination does not change bodies outside its own, whatever Avicenna and some others say. In breeding, what it fastens on strongly is stamped on the spirits, through them on the seed, and so on the young.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "opposed"
+    },
+    {
+     "name": "Jean Fernel",
+     "dates": "1497–1558",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "320",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=178",
+     "read_from": "image",
+     "section": "Physics VII c. 2 q. 1 a. 7"
+    },
+    {
+     "page": "321",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=179",
+     "read_from": "image",
+     "section": "Physics VII c. 2 q. 1 a. 7"
+    },
+    {
+     "page": "322",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=179",
+     "read_from": "image",
+     "section": "Physics VII c. 2 q. 1 a. 7"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-061",
+   "question": "common-sense-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "brain-unplaced",
+   "statement": "The common sense sits in the head and not in the heart. Plato, Avicenna, Albert, Galen and nearly all the other physicians say so. Aristotle, Alexander, Averroes and Themistius put it in the heart. The proof is put off to the third book On the Soul.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "opposed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "opposed"
+    },
+    {
+     "name": "Themistius",
+     "dates": "c. 317-c. 388",
+     "role": "opposed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "320",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726224?page=178",
+     "read_from": "image",
+     "section": "Physics VII c. 2 q. 1 a. 7"
+    }
+   ],
+   "quote": {
+    "orig": "Non enim sensus communis in corde, sed in capite insidet",
+    "translation": "For the common sense sits not in the heart but in the head",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-inner-senses-062",
+   "question": "intellectual-memory",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "same-as-intellect",
+   "statement": "There are two memories. That of the senses sits in the head and that of the intellect in the substance of the soul, as we remember universal and immaterial things, and a soul parted from the body remembers its life. Avicenna is not to be heard when he denies it. It is one and the same power as the intellect, because the power that keeps its likenesses also uses them. Whether it is memory in the strict sense, knowing a thing as past, is probable either way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Luke 16, the rich man remembers"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "John Duns Scotus",
+     "dates": "c. 1266-1308",
+     "role": "reported"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "opposed"
+    },
+    {
+     "name": "Richard of Middleton",
+     "dates": "c. 1249–c. 1302",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=393",
+     "read_from": "image",
+     "section": "De memoria c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "2",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=393",
+     "read_from": "image",
+     "section": "De memoria c. 1-2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "3",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=394",
+     "read_from": "image",
+     "section": "De memoria c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "4",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=394",
+     "read_from": "image",
+     "section": "De memoria c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "5",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=395",
+     "read_from": "image",
+     "section": "De memoria c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-063",
+   "question": "memory-what",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "kept-forms",
+   "statement": "The power to remember is nothing else than a force of the soul that stores and keeps the images of things known, as if laid in trust with it, so as to bring them out when there is need.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=393",
+     "read_from": "image",
+     "section": "De memoria c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-064",
+   "question": "memory-seat",
+   "text": "Co",
+   "stance": "reports",
+   "part": "open",
+   "answer": "back-of-brain",
+   "statement": "In the hind part of the head, as is commonly held. When that part is hurt the memory is harmed, and men struck there have forgotten everything. It is solid, as if so made by nature that likenesses should stick fast in it. And when we try to remember we scratch the back of the head, as if nature taught us. This is said of the memory that keeps what the fancy gives it. The store of the common sense is in the front, unless one prefers to have a single memory, which is no less probable.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "blows on the back of the head destroy memory"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nemesius",
+     "dates": "fl. c. 400",
+     "role": "followed"
+    },
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "followed"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "1",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=393",
+     "read_from": "image",
+     "section": "De memoria c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=397",
+     "read_from": "image",
+     "section": "De memoria c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "10",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=397",
+     "read_from": "image",
+     "section": "De memoria c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "2027-01-01: was holds, back-of-brain. Recoded after the comparison with the Coimbra claims of c. 1625: the seat is given “as is commonly held”, and another view is called no less probable. In De anima III they decide against it (1600-inner-senses-117)."
+  },
+  {
+   "id": "1600-inner-senses-065",
+   "question": "inner-senses-distinct",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "What takes in easily keeps badly. So the common sense and its store must be in different parts of the brain, and so must the fancy and its store, and they then differ in place and in reality. This is said on condition that so many inner senses are to be set up, which is left for another place.",
+   "confidence": {
+    "level": "possible"
+   },
+   "cites": [
+    {
+     "page": "5",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=395",
+     "read_from": "image",
+     "section": "De memoria c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=395",
+     "read_from": "image",
+     "section": "De memoria c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-066",
+   "question": "beasts-remember",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Beasts have memory, though not all. They go back to their nests and lairs and know their young. Horses, dogs, oxen, sheep and goats dream, which they could not do if no images were kept in them. Beasts that have only taste and touch, such as shellfish fixed to rocks, have none, for they need none. Nor have worms and snails, which wander and do not come back. Flies have it, for they return to the place from which they were driven.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "opposed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=395",
+     "read_from": "image",
+     "section": "De memoria c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "7",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=396",
+     "read_from": "image",
+     "section": "De memoria c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "Albert is opposed on flies. Thomas is opposed for giving memory to all that move from place to place."
+  },
+  {
+   "id": "1600-inner-senses-067",
+   "question": "beasts-dream",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "It is known that horses, dogs, oxen, sheep, goats and all four-footed beasts that bear live young dream, as the barking of dogs in their sleep shows.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "6",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=395",
+     "read_from": "image",
+     "section": "De memoria c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-068",
+   "question": "memory-knows",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "knows-the-past",
+   "statement": "Memory is the knowing again of a thing known before, as known before. So only past things come under it, as present ones come under the outer sense and future ones under hope.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "10",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=397",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "11",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=398",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-069",
+   "question": "recollection-what",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "seeking-by-inference",
+   "statement": "To recollect is to go from something held in memory to the knowledge of something that did not come to mind and yet had not quite fallen out of it. A man who has mislaid a book goes over in his mind where he was yesterday and with whom, until the place comes back. It needs forgetting beforehand, and a running from one thing to another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Themistius",
+     "dates": "c. 317-c. 388",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "11",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=398",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=398",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-070",
+   "question": "memory-train",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "like-and-together",
+   "statement": "One thing falls in from another, as from milk we pass to white, from white to air, from that to moisture and so to autumn, which was forgotten. One movement of the mind draws another as one link draws another in a chain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Themistius",
+     "dates": "c. 317-c. 388",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "11",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=398",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-071",
+   "question": "reminiscence-beasts",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "men-only",
+   "statement": "Beasts have memory, but man alone recollects, as he alone reasons. Plutarch’s fox listens for water under the ice before it crosses, and the dog at the crossing of the roads leaps to the last. These do not show true reasoning but a picture and copy of it, for which natural instinct is enough.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Plutarch",
+     "dates": "c. 46-after 119",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "11",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=398",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=398",
+     "read_from": "image",
+     "section": "De memoria c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-142",
+     "kind": "premise",
+     "detail": "beasts have no reason",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-072",
+   "question": "memory-temperament",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "moist-and-dry-mixed",
+   "statement": "A good memory asks for softness and hardness in its organ, joined in due measure: softness to take the marks of things easily, and hardness to keep them. The old, whose native moisture is mostly spent, take in badly and forget each day. Small children, whose brain is too wet, keep little. Youths remember best. Cold hurts memory more than all.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "14",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=399",
+     "read_from": "image",
+     "section": "De memoria c. 9",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=400",
+     "read_from": "image",
+     "section": "De memoria c. 9",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=401",
+     "read_from": "image",
+     "section": "De memoria c. 10",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-073",
+   "question": "memory-how",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "likeness-kept",
+   "statement": "A likeness is pressed on the organ as by a seal ring, as Plato says. Likenesses are carried from the outer senses by the animal spirits, which wander and fly off, but these send others like them into the very substance of the brain and the organ of memory, which can be firm and lasting. They fade as heat uses up the moisture, unless acts of remembering renew them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=400",
+     "read_from": "image",
+     "section": "De memoria c. 10",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=401",
+     "read_from": "image",
+     "section": "De memoria c. 10",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-074",
+   "question": "memory-wonder",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "beyond-us",
+   "statement": "Who does not wonder how memory takes so many and such different things into its stores, and does not confuse them but gives them out in order, one or many together? Nature wished us to wonder at this and not to know it. It is better to be content with wonder, as Augustine was, than to bring in some cause that does not fit.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Girolamo Fracastoro",
+     "dates": "c. 1478–1553",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "13",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=399",
+     "read_from": "image",
+     "section": "De memoria c. 8",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "quote": {
+    "orig": "vnum sit ex ijs, quæ nos mirari natura voluit, scire autem noluit",
+    "translation": "it is one of the things that nature wished us to wonder at and did not wish us to know",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-inner-senses-075",
+   "question": "memory-art",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "practice-and-medicine",
+   "statement": "The common art of training memory is practice: to learn something by heart each day, first verse, then prose, then loose things like the sayings of lawyers. They say there is also an art of getting memory by medicines, and some in our time were greatly admired for it, who gave back countless words without a slip. Drunkenness, raw stomachs, unripe fruit, cheese and eels hurt it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Quintilian",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=400",
+     "read_from": "image",
+     "section": "De memoria c. 9",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-076",
+   "question": "wit-and-memory",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "hard-and-soft-brain",
+   "statement": "Wit lies in a quickness of mind, which hangs on the readiness of the inner senses, above all the thinking power. Hardness of the brain makes likenesses stick and holds back that quickness. If the organ of the thinking power leans to moist and that of memory to dry, which sometimes happens, the same man has both.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "17",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=401",
+     "read_from": "image",
+     "section": "De memoria c. 10",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-077",
+   "question": "lesion-shows-seat",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "In some people the fancy is hurt and the memory sound, and the other way about. If the two sit in different parts of the brain the cause is plain. But even if they are in one organ and one part of the brain, one may be hurt and the other whole, because a change of temper that is enough to trouble the one need not be enough to stop the other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "18",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=401",
+     "read_from": "image",
+     "section": "De memoria c. 10",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-078",
+   "question": "sleep-nature",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "ceasing-of-senses",
+   "statement": "Sleep is the binding of all the outer senses, set up for the rest and health of animals. If even one sense is awake it is waking and not sleep. The inner senses need not be bound. Fainting, falling sickness and the like are not sleep, since nature did not set them up for the animal’s good.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Tertullian",
+     "dates": "c. 155–c. 220",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "19",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=402",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=402",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-079",
+   "question": "sleep-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "brain",
+   "statement": "Aristotle is not to be heard here, though he calls sleep a bond of the first organ of sense and always puts that organ, the common sense, in the heart and not in the brain. If it were so, remedies for bringing sleep should be laid on the heart and not on the head, and the practice of physicians is against that.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "physicians apply sleep remedies to the head"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=402",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-080",
+   "question": "sleep-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "food-vapours",
+   "statement": "Vapours of the food go up from the stomach to the head. The brain, cooled a little by rest, thickens them, as steam turns to water on a pot-lid or in a still. They sink by their weight and stop the passages by which the spirits would flow out to the senses. So some foods, lettuce, poppy and wine among them, bring sleep. Small children sleep much and the old little, and men who fast lie awake.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Gregory of Nyssa",
+     "dates": "c. 335–c. 395",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "opposed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "20",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=402",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "21",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=403",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=403",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-078",
+     "kind": "premise",
+     "detail": "sleep is the binding of the outer senses",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-081",
+   "question": "sleep-cause",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "spirits-recalled",
+   "statement": "Averroes and Galen hold that the soul itself calls the animal spirits back into the brain to be made good. This works together with the stopping of the ways. If the stopping were all, sleep would come by force and not so sweetly, with the spirits struggling at the doors. The brain has a power to draw, by which it can call the spirits in and hold them. There is no need of a separate ruling power such as Averroes makes up.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "followed",
+     "note": "in part"
+    },
+    {
+     "name": "Girolamo Fracastoro",
+     "dates": "c. 1478–1553",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "21",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=403",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=403",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=404",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-082",
+   "question": "quiet-brings-sleep",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "spirits-held-or-stilled",
+   "statement": "Weariness, song, darkness and silence gather the soul and call it away from the senses. When the senses are less stretched and reach to little, they call out the spirits with less force, and these are more easily drawn in and held. In music the soul is bent on the song and stops sending spirits to the other senses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=404",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "36",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=410",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 9",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-083",
+   "question": "sleep-purpose",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "repair",
+   "statement": "For the good of animals. While the outer senses keep holiday, the inner powers make good the loss of animal spirits, the heart works out the vital spirits better, and nature cooks the food more fully. Too much waking dries and wastes the body and may bring madness and death. Too much sleep dulls the native heat and makes men stupid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Tertullian",
+     "dates": "c. 155–c. 220",
+     "role": "followed"
+    },
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460-c. 370 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "23",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=404",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "24",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=404",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-084",
+   "question": "animals-sleep",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "All animals sleep, since all need it. Fish are seen lying still and moving nothing but their tails, tunnies sleep along the shores, and whales and dolphins are heard to snore. Animals without heart and blood have something that answers to them, and so to the animal spirits.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    },
+    {
+     "name": "Plutarch",
+     "dates": "c. 46-after 119",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=405",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "36",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=410",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 9",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-085",
+   "question": "infants-sleep",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "torpor-not-sleep",
+   "statement": "Sleep in the proper sense is only what one can be woken from. Infants in the womb cannot be woken in the first days, because of the plenty of moisture, the unfinished organs and the dullness of their senses. So their life begins neither with waking nor with sleep but with a torpor, by which they pass as through a middle state to waking. After birth a child sleeps the greater part of the time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=405",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "26",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=405",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 4",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-086",
+   "question": "sleep-ages",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "vapours-moist-or-dry",
+   "statement": "Infants and the phlegmatic are full of smoky moisture and sleep much. The old and the melancholy are dry and wakeful. A newborn child has the upper part of its body large and its head full of vapours.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "22",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=403",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "26",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=405",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "32",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=408",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 9",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "33",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=409",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 9",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-087",
+   "question": "innocent-sleep",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Some deny it, because sleep was set up to rest the weary and there would have been no weariness. Thomas is right that they would have slept, not from tiredness or sickness but when they pleased, lulled by a small amount of a purer vapour. The deep sleep that God sent on Adam was a true sleep, and an ecstasy as well.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 2"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Tertullian",
+     "dates": "c. 155–c. 220",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "26",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=405",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "27",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=406",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-088",
+   "question": "waking-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "ways-open",
+   "statement": "An animal wakes of itself when its food is cooked through and the pure blood has been parted from the thick, for then the heat and spirits, grown stronger, pour out to the senses. The more general cause is that the vapours that shut the passages have been used up by the heat of the brain. A shout can wake a man because the senses are never wholly without spirits. He hears it dimly first, and the soul then pushes more spirits in and bursts the doors open.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Themistius",
+     "dates": "c. 317-c. 388",
+     "role": "followed"
+    },
+    {
+     "name": "Jean Buridan",
+     "role": "followed"
+    },
+    {
+     "name": "Girolamo Fracastoro",
+     "dates": "c. 1478–1553",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "27",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=406",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "28",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=406",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-089",
+   "question": "sleepwalkers-asleep",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "half-asleep",
+   "statement": "Sleep asks that all the senses be bound, and for waking the loosing of one is enough. So those who get up and wander are not simply asleep but in an unfinished, halved kind of sleep. They must use touch, though dimly, as they tread the ground, dress and open doors. Some also see, and those who talk in their sleep and answer questions hear.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=407",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 7",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "30",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=407",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-078",
+     "kind": "premise",
+     "detail": "sleep is the binding of all the outer senses",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-090",
+   "question": "sleepwalking-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "motion-way-open",
+   "statement": "The way by which the brain’s power flows to the chest and limbs is another and a wider one than the way to the senses. So sleep does not stop the moving power as much as the outer senses. And the fancy, which stirs the appetite to move, is often stronger in sleepers, because reason does not hold it back. Galen says that he once walked nearly a whole furlong asleep.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "29",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=407",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 7",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-091",
+   "question": "mind-in-sleep",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "hindered",
+   "statement": "Sleepers may grasp universals, run from one thing to another, argue and judge, as experience shows. Yet they are said to be without the use of reason. The intellect is not kept from working but from working freely, because it must look at images in the inner senses, and these do not work rightly while vapours wander in the brain and cloud them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "33",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=409",
+     "read_from": "image",
+     "section": "De somno et vigilia c. 9",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-092",
+   "question": "dream-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "phantasy-alone",
+   "statement": "Most say that dreams are made partly in the common sense, from images that come back to it from the fancy, and partly in the thinking power. Another opinion may perhaps please. The fancy knows everything that the common sense knows, and more, and holds all those images in itself, and it is no less loosed in sleep. So nothing needs to be sent back. Dreams of things sensed are made in the fancy itself, and dreams of things not sensed in the memory of the senses.",
+   "confidence": {
+    "level": "possible"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=411",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "38",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=411",
+     "read_from": "image",
+     "section": "De somniis c. 1-2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "39",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=412",
+     "read_from": "image",
+     "section": "De somniis c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "40",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=412",
+     "read_from": "image",
+     "section": "De somniis c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "note": "Against the common opinion and, as they say, Aristotle’s own. They grant him that dreams are sometimes made by images carried to and fro. Besides the fancy they name memory for things not sensed."
+  },
+  {
+   "id": "1600-inner-senses-093",
+   "question": "dream-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "images-moved",
+   "statement": "A dream is an appearance shown by an inner sense to one who sleeps. While the ways to the outer senses are still shut, the inner senses are often loosed, as the tossing of the vapours dies down. Images that lay hidden then show themselves, as a face is not seen in troubled water and is seen when the water is still. When the vapours are thick the dreams are wild and monstrous, as in the melancholy, the drunk and the feverish.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "35",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=410",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "36",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=410",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "37",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=411",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-078",
+     "kind": "premise",
+     "detail": "sleep binds the outer senses and not the inner",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-094",
+   "question": "dream-images-carried",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "not-carried",
+   "statement": "It is said that images are thrown back to the common sense like light from a mirror, or are carried back by the animal spirits. The second is commoner and far likelier, and has its difficulty too. Nothing is thrown back unless it strikes something, and no images come in while we sleep. The fancy and the memory are not mere stores but work themselves, and they use the images that are already in them.",
+   "confidence": {
+    "level": "possible"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "37",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=411",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "38",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=411",
+     "read_from": "image",
+     "section": "De somniis c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "39",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=412",
+     "read_from": "image",
+     "section": "De somniis c. 2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "40",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=412",
+     "read_from": "image",
+     "section": "De somniis c. 2",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-095",
+   "question": "dream-sources",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural-divine-demonic",
+   "statement": "Dreams are best divided into divine, demonic, natural and animal. Divine ones come from God, mostly through angels, as Joseph’s did. Angels give no new likenesses but set in order, by means of the spirits, those that are there, and they stir the humours. Demons can do the same, to stain men or to make them trust in dreams. Natural dreams come of the body’s temper, and animal ones of what we did by day.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 28, 37 and 41; Matthew 1 and 2"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Gregory the Great",
+     "dates": "c. 540-604",
+     "role": "reported"
+    },
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460-c. 370 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "41",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=413",
+     "read_from": "image",
+     "section": "De somniis c. 3-4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "42",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=413",
+     "read_from": "image",
+     "section": "De somniis c. 4",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "43",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=414",
+     "read_from": "image",
+     "section": "De somniis c. 4-5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "44",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=414",
+     "read_from": "image",
+     "section": "De somniis c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-096",
+   "question": "dream-humours",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The melancholy dream of funerals and darkness, those full of yellow bile of quarrels, those full of blood of red things and fires, and those full of phlegm of water, harbours and rain. So physicians rightly note the dreams of the sick to judge the disease. Galen’s reason, that the soul goes into the depth of the body and looks at what is there, is shallow. The humour is felt by touch or taste, which are not wholly bound, and sends its likeness to the fancy.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Hippocrates",
+     "dates": "c. 460-c. 370 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "opposed",
+     "note": "for his reason"
+    }
+   ],
+   "cites": [
+    {
+     "page": "43",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=414",
+     "read_from": "image",
+     "section": "De somniis c. 5",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "44",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=414",
+     "read_from": "image",
+     "section": "De somniis c. 5",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-097",
+   "question": "dreams-believed",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "reason-bound",
+   "statement": "The images work by their nature, which is to show the thing itself with its places and shapes, as in waking. The inner senses are bound in sleep and work as in a shadow, and the force of reason does not set them right. Vapours and spirits wander without order and mix the images, like clouds that change from shape to shape, so that nothing so monstrous can be thought that we cannot dream it. The mad are troubled in the same way while awake.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "44",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=414",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "45",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=415",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-098",
+   "question": "nightmare-cause",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "body-disorder",
+   "statement": "Sleepers sometimes struggle as if a demon or some weight lay on them and stopped their voice and breath. It comes mostly after a full meal. Much blood or spirit, ill cleansed for want of digestion, goes up dark into the brain, weighs on it and stirs up a dreadful image. In sleep small things seem great, so the man thinks that he is crushed. Bad humour also takes hold of the heart and the muscles of the chest. It is often the forerunner of grave illness.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Girolamo Fracastoro",
+     "dates": "c. 1478–1553",
+     "role": "followed"
+    },
+    {
+     "name": "Levinus Lemnius",
+     "dates": "1505-1568",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "45",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=415",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "46",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=415",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-099",
+   "question": "dream-morning",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "vapours-thin",
+   "statement": "Dreams are clearer and less twisted toward daybreak, because the plenty of vapours has grown less and the spirits are less tossed about. For the same reason no dreams come at the start of sleep, above all when we sleep straight after food.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "46",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=415",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=416",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-093",
+     "kind": "same-agent",
+     "detail": "thick vapours hide the images",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-100",
+   "question": "beasts-dream",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Men dream most, since they send finer vapours to the brain and have sharper inner senses. Yet beasts dream too, as Aristotle says of horses, dogs, oxen, sheep and goats, and it is uncertain for those that lay eggs. Whether all perfect animals do is not clear. None of the imperfect ones do, for they have no memory and so keep no images to dream with.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "46",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=415",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=416",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-066",
+     "kind": "premise",
+     "detail": "beasts without memory keep no images",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-101",
+   "question": "infants-dream",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Aristotle denies it in one place, and Galen, Pliny and Tertullian affirm it. Infants do dream, as their starts, nods and smiles in sleep show. But these dreams are very dark and hardly appear, from the plenty of moisture and the want of organs at that age, and so Aristotle would not call them dreams. Elsewhere he grants that they dream and cannot remember it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "infants start, nod and smile in their sleep"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Tertullian",
+     "dates": "c. 155–c. 220",
+     "role": "followed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed",
+     "note": "reconciled"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=416",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-102",
+   "question": "never-dreamers",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "some",
+   "statement": "Some do not dream in their whole life, because their spirits are so quick and throw so great a force of breath into the brain that images have no room to show themselves. Aristotle tells of some who had never dreamed and who, when a dream came to them late in life, fell sick or died.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=416",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=416",
+     "read_from": "image",
+     "section": "De somniis c. 6",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-103",
+   "question": "dream-meaning",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "divine-sure-natural-signs",
+   "statement": "It cannot be denied that God sends some dreams, and Aristotle’s argument, that they come to low men and not to the wise, has no weight. Only dreams from God or the angels foretell what is to come with sure truth, for only God knows things that may or may not happen. Dreams from the state of the body or the influence of the heavens allow a likely guess at some effects, such as a fever or coming rain. The Stoics thought that all dreams mean something, and Epicurus that none do.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "the dreams told in Holy Writ"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed",
+     "note": "for denying that God sends dreams"
+    },
+    {
+     "name": "Cicero",
+     "dates": "106-43 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Epicurus",
+     "dates": "341-270 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "the Stoics",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "48",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=416",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "50",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=417",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 1",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "51",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=418",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 1-2",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "52",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=418",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 2-3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "53",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=419",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-095",
+     "kind": "premise",
+     "detail": "some dreams come from God",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-104",
+   "question": "dream-art",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural-signs-only",
+   "statement": "To want to learn anything from dreams beyond what the cause of the dream reaches to is vain and superstitious. Whoever does so makes a silent pact with a demon, since he asks it neither of God nor of nature. Apart from that it is foolish, for not one in a thousand such dreams comes true. We do not believe a liar even when he speaks the truth, and here men believe a thousand false dreams for a single true one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Leviticus 19, Deuteronomy 18, Ecclesiastes 5"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas de Vio Cajetan",
+     "dates": "1469-1534",
+     "role": "followed"
+    },
+    {
+     "name": "Cicero",
+     "dates": "106-43 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Jerome",
+     "dates": "c. 347–420",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "53",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=419",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 3",
+     "work": "conimbricenses-coelo-1600"
+    },
+    {
+     "page": "54",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=419",
+     "read_from": "image",
+     "section": "De divinatione per somnum c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-105",
+   "question": "early-wit",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "dry-brain",
+   "statement": "Small children are kept from the use of reason by much moisture, whose mist clouds the inner senses. Those who are wise too soon show a brain dried out of season. As the dryness grows it either destroys the organ and brings death or spoils it for the work of the inner senses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "73",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=429",
+     "read_from": "image",
+     "section": "De iuventute et senectute c. 3",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-106",
+   "question": "lovers-mad",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "heated-brain",
+   "statement": "Among other causes, because strong and constant thought about the thing loved calls the spirits into the brain. The heat that they bring kindles the brain and the workshops of the inner senses beyond measure and undoes their temper, and then the powers cannot do their work rightly.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "98",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11726225?page=441",
+     "read_from": "image",
+     "section": "De vita et morte c. 8",
+     "work": "conimbricenses-coelo-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-107",
+   "question": "imagination-body",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "directly",
+   "statement": "Strong thought in the parents bends the shaping of the child. White parents have had a black son because the mother gazed on a picture of an Ethiopian. A hen frightened by a kite hatched a chick with a kite’s head. Thomas says that the fancy makes no quality of itself and only stirs spirits, blood and humours. But then it would not appear how a figure and a colour conceived beforehand are brought into the child, and experience bears witness that they are. So the view pleases more that an image printed on the spirits is carried to the place and colours the soft matter, as Augustine says of Jacob’s sheep.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 30, Jacob’s sheep"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354-430",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "opposed"
+    },
+    {
+     "name": "Pliny the Elder",
+     "dates": "23/24-79",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "194",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=214",
+     "read_from": "image",
+     "section": "De generatione I c. 4 q. 30 a. 2",
+     "work": "conimbricenses-generatione-1600"
+    },
+    {
+     "page": "195",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=215",
+     "read_from": "image",
+     "section": "De generatione I c. 4 q. 30 a. 2",
+     "work": "conimbricenses-generatione-1600"
+    }
+   ],
+   "note": "In the womb only. The Physica, VII c. 2 q. 1 a. 7, keeps it to stirring the spirits (1600-inner-senses-060)."
+  },
+  {
+   "id": "1600-inner-senses-108",
+   "question": "common-sense-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "brain-unplaced",
+   "statement": "The inner senses are in the brain. Aristotle puts the common sense in the heart and is wrong. From hurts of the brain come forgetting, frenzy and raving, and the remedies are laid on the brain and not on the heart.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "212",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=232",
+     "read_from": "image",
+     "section": "De generatione I c. 5 q. 1 a. 3",
+     "work": "conimbricenses-generatione-1600"
+    },
+    {
+     "page": "213",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11060650?page=233",
+     "read_from": "image",
+     "section": "De generatione I c. 5 q. 1 a. 3",
+     "work": "conimbricenses-generatione-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-109",
+   "question": "inner-sense-needs",
+   "text": "Co",
+   "stance": "leans",
+   "part": "open",
+   "answer": "temper-and-shape",
+   "statement": "The same man is now quicker and now duller in thinking. Grave illness has taken a fine wit from some, and purges and drugs have made others sharper, as Carneades is said to have cleaned himself with white hellebore to write against the Stoics. The fancy serves the mind more quickly when its organ is in a better state.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "96",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=58",
+     "read_from": "image",
+     "section": "De anima II c. 1 q. 5 a. 2",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "note": "Of its state or temper. Its shape is not named."
+  },
+  {
+   "id": "1600-inner-senses-110",
+   "question": "sense-own-act",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Alexander, Themistius and Giles think that it does, and Nemesius gives it to reason. Neither is right. To turn back on its own act belongs to the intellect alone, which is free of matter. A power bound to an organ goes only straight on, and no power strays beyond its object, which for the eye is colour and not seeing. That we see and hear we know by the common sense, without calling in the mind, since beasts do greater things. An eye is said to see darkness only because it sees nothing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "followed"
+    },
+    {
+     "name": "Giles of Rome",
+     "dates": "c. 1243-1316",
+     "role": "opposed"
+    },
+    {
+     "name": "Themistius",
+     "dates": "c. 317-c. 388",
+     "role": "opposed"
+    },
+    {
+     "name": "Nemesius",
+     "dates": "fl. c. 400",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "369",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=195",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 1 a. 1-2",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "370",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=195",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 1 a. 1-2",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "371",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=196",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 1 a. 1-2",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "372",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=196",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 1 a. 1-2",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "373",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=197",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 1 a. 1-2",
+     "work": "conimbricenses-anima-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-111",
+   "question": "common-sense-work",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "compares-and-perceives-sensing",
+   "statement": "Some have denied that there is one, since nothing sensible escapes the five. It must be set up. The outer senses must meet in one as lines in a centre. We know that we hear and touch, and none of the five can know it. And there must be a judge over them, for the eye tells black from white but not white from sweet. All animals need it to choose what does them good. It also sends the outer senses the animal spirits, and so when it fails, as in the dying, they fail too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "369",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=195",
+     "read_from": "image",
+     "section": "De anima III c. 2 explanation",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "373",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=197",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 2 a. 1",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "374",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=197",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 2 a. 1",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "375",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=198",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 2 a. 1",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-110",
+     "kind": "premise",
+     "detail": "an outer sense does not know its own act",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-112",
+   "question": "common-sense-one",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "one",
+   "statement": "Like a centre, it is one as the lines from the rim end in it and many as they start from it. It takes in black and white at the same time without becoming both, for contraries can be together by their likenesses, as in the eye.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "369",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=195",
+     "read_from": "image",
+     "section": "De anima III c. 2 explanation",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "374",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=197",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 2 a. 1",
+     "work": "conimbricenses-anima-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-113",
+   "question": "common-sense-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "front-of-brain",
+   "statement": "Aristotle puts it in the heart, to set one prince over the whole body. Physicians fight this hard, by reason and by what anatomy shows, and they are right. The heart is only the far-off source of sense, as the workshop of the vital spirits. When the head is badly hurt the inner senses fail, and the remedies are laid on the brain. The common sense is in the front part, which is moister and to which the ways from the senses lead. The fancy is in all the rest of the brain.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "hurts to the head trouble the inner senses"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    },
+    {
+     "name": "Jean Fernel",
+     "dates": "1497–1558",
+     "role": "followed",
+     "note": "in part"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "375",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=198",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 2 a. 2",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "376",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=198",
+     "read_from": "image",
+     "section": "De anima III c. 2 q. 2 a. 2",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=208",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "397",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=209",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 4",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-body-192",
+     "kind": "same-agent",
+     "detail": "the animal power is in the brain",
+     "basis": "page"
+    }
+   ],
+   "note": "More exact than 1600-inner-senses-061 and -108, which name no part."
+  },
+  {
+   "id": "1600-inner-senses-114",
+   "question": "inner-senses-in-ventricles",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "in-substance",
+   "statement": "Some count the inner senses by the three or four hollows that dissection shows. This has little force. Vesalius and Colombo think these made to finish the animal spirits, and others to drain the brain’s waste, of which they are full. The nerves from the senses do not run into them. Nor are the senses in the spirits, which are not alive, nor in the membranes, as Fernel has it because the marrow does not feel. Galen is likelier, that they are in the marrow, from which the nerves spring.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the nerves of the senses do not run into the hollows"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "followed"
+    },
+    {
+     "name": "Andreas Vesalius",
+     "dates": "1514–1564",
+     "role": "followed"
+    },
+    {
+     "name": "Realdo Colombo",
+     "role": "followed"
+    },
+    {
+     "name": "Jean Fernel",
+     "dates": "1497–1558",
+     "role": "opposed"
+    },
+    {
+     "name": "Nemesius",
+     "dates": "fl. c. 400",
+     "role": "opposed"
+    },
+    {
+     "name": "John of Damascus",
+     "dates": "c. 675–749",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "387",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=204",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "388",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=204",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=208",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "397",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=209",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-soul-112",
+     "kind": "premise",
+     "detail": "the spirits are not alive",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-115",
+   "question": "inner-senses",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "two",
+   "statement": "Avicenna, Albert and Jandun count five, Thomas, Averroes and Cajetan four, and Galen and many now three. First the common view of four is set out: common sense, fancy, the thinking or estimating power, and memory. Three is no less likely. But another opinion, less common, is judged likelier than the rest and closer to truth, that of Fonseca in our own age. There are only two, common sense and fancy. All that is given to the others the one fancy can do. Galen’s three kinds of madness prove three works and not three powers.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "no reason forces us to set up more"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pedro da Fonseca",
+     "dates": "1528–1599",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Avicenna",
+     "dates": "980-1037",
+     "role": "opposed"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200-1280",
+     "role": "opposed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "opposed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "opposed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "390",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=205",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "391",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=206",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=206",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "393",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=207",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "394",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=207",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "395",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=208",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "396",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=208",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "quote": {
+    "orig": "duas tantùm esse potentias sensitiuas internas; sensum cõmunẽ & phantasiã",
+    "translation": "there are only two inner powers of sense, the common sense and the fancy",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-111",
+     "kind": "premise",
+     "detail": "there is a common sense",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-116",
+   "question": "inner-senses-distinct",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The common sense and the fancy are two. The one is changed by the outer senses directly and only while the thing is there. The other is changed through the first and grasps what is absent, and even things never sensed, such as enmity. But memory and the thinking power are not apart from the fancy.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "394",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=207",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "395",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=208",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 3",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-115",
+     "kind": "same-agent",
+     "detail": "there are two inner senses",
+     "basis": "page"
+    }
+   ],
+   "note": "The condition in 1600-inner-senses-065, “if so many are to be set up”, is settled here."
+  },
+  {
+   "id": "1600-inner-senses-117",
+   "question": "memory-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "with-the-fancy",
+   "statement": "Memory is not apart from the fancy in place or nature. One organ of middling temper can take in images easily and keep them long. In a store apart we should have to fetch them each time we thought of the past, which is hardly likely. Blows on the back of the head hurt memory not because it alone sits there but because a hurt may spoil one work of a power and leave the others.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Jean Fernel",
+     "dates": "1497–1558",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "394",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=207",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 3-4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "395",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=208",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 3-4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "397",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=209",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 3-4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "398",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=209",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 3-4",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-115",
+     "kind": "premise",
+     "detail": "there are only two inner senses",
+     "basis": "page"
+    }
+   ],
+   "note": "The book on memory (1600-inner-senses-064) put it at the back of the head, by the common opinion, and sent the question here."
+  },
+  {
+   "id": "1600-inner-senses-118",
+   "question": "lesion-shows-seat",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Galen tells of a physician who heard pipers that were not there and judged well in all else, of a madman who threw vessels and a child from a window and named each rightly, and of some who forgot even their names after the plague. From this he sets the powers in different parts. It has little weight. The temper of one part may be hurt so as to stop one work and not another, as in the stomach the power to hold may fail and not the power to draw.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galen",
+     "dates": "129-c. 216",
+     "role": "opposed"
+    },
+    {
+     "name": "Jean Fernel",
+     "dates": "1497–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "389",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=205",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "390",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=205",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "398",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=209",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1,4",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "note": "Firmer than 1600-inner-senses-077."
+  },
+  {
+   "id": "1600-inner-senses-119",
+   "question": "fancy-composes",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "fancy",
+   "statement": "The fancy does more than keep what the common sense gives it. It joins gold and mountain into a golden mountain. It also draws out of things sensed what no sense perceives, such as love and hate, as a sheep grasps the wolf as its enemy. Those who count more powers give this to the thinking or estimating power, but the fancy is enough.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "390",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=205",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "391",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=206",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=206",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "393",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=207",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "394",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=207",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 1 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-115",
+     "kind": "premise",
+     "detail": "the one fancy does all these works",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-120",
+   "question": "fancy-a-motion",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The act of the fancy is a motion made in an animal by a sense that is at work, by way of the likenesses that the sense sends on to it. So it is sometimes true and sometimes false, and false more often when the thing is absent or far off.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "385",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=203",
+     "read_from": "image",
+     "section": "De anima III c. 3 explanation",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "386",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=203",
+     "read_from": "image",
+     "section": "De anima III c. 3 explanation",
+     "work": "conimbricenses-anima-1600"
+    }
+   ]
+  },
+  {
+   "id": "1600-inner-senses-121",
+   "question": "cogitative-reasons",
+   "text": "Co",
+   "stance": "holds",
+   "part": "open",
+   "answer": "compares",
+   "statement": "No beast’s sense does it. But in man the fancy, which is the same as the thinking power, can join single terms, part them and even make a syllogism about single things. It has this not of itself but by its nearness to reason, as the appetite of sense has some share in freedom from its bond with the will. So it is called particular reason. The common sense does not do so. It tells things apart without putting one to the other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225-1274",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas de Vio Cajetan",
+     "dates": "1469-1534",
+     "role": "followed"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126-1198",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "399",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=210",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 2 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "400",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=210",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 2 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "401",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=211",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 2 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "402",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=211",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 2 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "403",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=212",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 2 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    },
+    {
+     "page": "404",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11217079?page=212",
+     "read_from": "image",
+     "section": "De anima III c. 3 q. 2 a. 1-3",
+     "work": "conimbricenses-anima-1600"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-inner-senses-115",
+     "kind": "premise",
+     "detail": "the fancy and the thinking power are one",
      "basis": "page"
     }
    ]
