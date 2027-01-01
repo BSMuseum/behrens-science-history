@@ -1,0 +1,1382 @@
+{
+ "schema": "hos-claims/1",
+ "entry": {
+  "id": "1600-plants",
+  "snapshot": "1600",
+  "topic": "plants",
+  "title": "Plants",
+  "site": {
+   "page": "c-1600",
+   "view": "#plants"
+  },
+  "published": null,
+  "encoded": {
+   "date": "2026-12-31",
+   "by": "Claude",
+   "from": "new reading, by book (CONTRIBUTING.md, \"Reading 1600 by book\"); no page written yet"
+  },
+  "verification": {
+   "status": "unverified",
+   "by": null,
+   "date": null
+  },
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): III, pp. 270-299, read in full on the images, with p. 440. Pp. 270-271, one opening, were skipped in the Munich scan of 1596 and were read in the Frankfurt reprint of 1597, which keeps the same pages. Magirus and Piccolomini (one chapter) have still to be read; the Coimbra commentaries have no section. Every `part` is provisional until the page is written. Coded in other entries: what sets plants apart from stones (1600-minerals); stocks and kinds mixed by art (1600-generation); the soul of a plant (1600-soul, not yet begun). Left to animals: the herbs that beasts seek out as remedies (pp. 293-294) and the mites and lice of p. 299.",
+  "built_with": "Claude only",
+  "quote_check": {
+   "date": "2026-12-31",
+   "by": "Claude (same session; not independent)",
+   "result": "Every quotation was read from the page image; none rests on machine-read text alone."
+  },
+  "rests_on": {
+   "date": "2026-12-31",
+   "by": "Claude"
+  }
+ },
+ "texts": {
+  "Bo": {
+   "text": "bodin-theatrum-1596",
+   "parts": "Book III, pp. 270-299, the master’s answers on plants, fungi and zoophytes, with p. 226 from Book II and p. 440 from Book IV (MDZ canvas = page + 20 at p. 226, + 18 at pp. 272-299, + 98 at p. 440). Pp. 270-271 from the Frankfurt reprint of 1597 (bsb00033052, canvas = page + 22)"
+  }
+ },
+ "placement": [
+  {
+   "text": "Bo",
+   "where": "At the start of the third book, on plants and animals. He says that he will treat them as a natural philosopher and not as a physician. Coral leads into plants, and zoophytes lead out of them to the animals.",
+   "cites": [
+    {
+     "page": "270",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=292",
+     "read_from": "image",
+     "section": "III",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 270-271, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    },
+    {
+     "page": "271",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=293",
+     "read_from": "image",
+     "section": "III",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 270-271, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    },
+    {
+     "page": "297",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=315",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "1600-plants-001",
+   "question": "plant-kinds",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "two-by-stem",
+   "statement": "Two, tree and herb. The shrub goes under the name of tree, and can be brought up to be one. Otherwise undershrubs would have to be added as well. A tree rises on a trunk and a herb stays low. A shrub sends its branches up from the root, and an undershrub such as rue or ivy is something between.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "271",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=293",
+     "read_from": "image",
+     "section": "III",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 270-271, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-002",
+   "question": "first-plants",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "made-by-god",
+   "statement": "In the beginning the Creator ordered the earth to bring forth plants and creeping beasts. Man he made himself.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis."
+    }
+   ],
+   "cites": [
+    {
+     "page": "273",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=291",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-011",
+     "kind": "premise",
+     "detail": "the world was made by God",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-003",
+   "question": "unsown-plants",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "earth-bears-seeds",
+   "statement": "Most plants come up by themselves, from a power that God has given to the earth and to earthy bodies such as rocks. The earth is pregnant with seeds and pours them out, and is itself made fruitful by the heavens above.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "272",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=290",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "273",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=291",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "274",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=292",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "quippè quæ grauidata seminibus pariat, & fundat ex sese pleraque",
+    "translation": "since, being pregnant with seeds, it bears and pours out most things from itself",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-generation-026",
+     "kind": "same-agent",
+     "detail": "the earth still brings forth living things of itself",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-004",
+   "question": "unsown-plants",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "seeds-from-air",
+   "statement": "Anaxagoras and Theophrastus think that seeds fall to the earth from the air and sky with the rain. But why should grasses, clover and even wolfsbane rain down, and never the best crops? There they stick fast.",
+   "confidence": {
+    "level": "certain",
+    "printed": "hîc illis aqua hæret",
+    "translation": "here they are stuck"
+   },
+   "persons": [
+    {
+     "name": "Anaxagoras",
+     "dates": "c. 500–c. 428 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "273",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=291",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-005",
+   "question": "crops-need-tillage",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "keeps-men-from-vice",
+   "statement": "It is a new question, he says, and no writer on plants has asked it. When the Creator saw man turn from thinking of higher things to base desires, he took from the earth its free plenty of crops. The work would lessen men’s mad lusts, and they would feel that it was empty without God’s gift. Thorns and thistles grow everywhere to punish wickedness and to draw men against their will to farming, the most innocent of arts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "The curse on the ground."
+    }
+   ],
+   "cites": [
+    {
+     "page": "272",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=290",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "273",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=291",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "286",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=304",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "287",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=305",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "P. 287 is misprinted 285."
+  },
+  {
+   "id": "1600-plants-006",
+   "question": "native-remedies",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The Craftsman’s wonderful foresight has seen to it that each people easily does without what would be less use to it. Vines and all spices belong to hot countries, to warm the people of the south, whose nature is colder. He took spices from the Scythians and Germans, who burn with inborn heat.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "Spices warm the cold-natured peoples of the south."
+    }
+   ],
+   "cites": [
+    {
+     "page": "274",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=292",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "Said of useful plants and spices, not of medicines alone."
+  },
+  {
+   "id": "1600-plants-007",
+   "question": "plants-in-contrary-places",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "contraries-hold-together",
+   "statement": "So that each thing should have a place that fits it and the whole should hold together. That could be done only by setting contraries in contrary seats. So the hottest herbs grow in cold places and the driest reeds in the wettest. So too the hot yolk sits in the cold white of an egg, and the coldest air is wrapped in the hottest fire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "274",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=292",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-air-001",
+     "kind": "instance",
+     "detail": "the cold air lies next to the hot fire",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-008",
+   "question": "wild-live-longer",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "strength-in-wood",
+   "statement": "Tilled trees spend their force on plentiful fruit, and wild ones on leaves and branches. Added moisture makes trees soft and loose. Art itself seems to do violence to nature and make her womanish.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "274",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=292",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "275",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=293",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "denique ars ipsa naturam violare & effœminare videtur",
+    "translation": "in short, art itself seems to violate nature and make her effeminate",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-009",
+   "question": "fast-growth-short-life",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Theophrastus writes so, but one will often find it false. Willows, poplars, apples and cherries grow up fast and waste away fast. But the olive, the lime and the elm grow most easily of all, and keep the longest life.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The olive, the lime and the elm."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=293",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-010",
+   "question": "kind-change",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "In a barren year rye comes from corn and darnel from wheat. In a fruitful one it goes the other way, and wheat comes from darnel and a sweet pomegranate from a sour. Mint comes from water-mint, and cabbage from radish. It mostly comes of the good or bad temper of the year. Theophrastus is mistaken in putting it down to decay and too much moisture, for then better things would not come from worse.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "We see it happen."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "275",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=293",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "276",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=294",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "vt anno sterili ex Frumento Secalem, ex Tritico Lolium: fœcundo verò cōtrà fit",
+    "translation": "so that in a barren year rye comes from corn, and darnel from wheat; but in a fruitful one the contrary happens",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-011",
+   "question": "seedlings-degenerate",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "cutting-nearer-tree",
+   "statement": "From seed come not the fig, the pear, the vine or the olive but the wild fig, the wild pear, the wild vine and the wild olive. A cutting has more force than a seed and is nearer to the kind of the tree, so less change is needed.",
+   "confidence": {
+    "level": "probable",
+    "printed": "cuius ratio nō alia videtur",
+    "translation": "the reason for which seems no other"
+   },
+   "cites": [
+    {
+     "page": "276",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=294",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "277",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=295",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-012",
+   "question": "evergreen-why",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "heat-and-fat",
+   "statement": "Those stay green that are warmed by inborn heat, or that have some fat, moist juice in winter to hold their leaves. Such are the laurel, the yew, the olive and all the trees that bear cones. Between the tropics nearly everything is green all the year, even the vine, because no cold stops it. So Theophrastus’s definition of an evergreen fails.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "277",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=295",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-013",
+   "question": "wood-lasting",
+   "text": "Bo",
+   "stance": "undecided",
+   "part": "open",
+   "between": [
+    "fat-chokes-insects",
+    "fat-shuts-out-air"
+   ],
+   "statement": "Cedar, olive, yew, box and ebony hardly ever rot or are eaten by worms. Perhaps their fat chokes all insects. Or perhaps it glues up the hollows of the wood like pitch, so that the air cannot get in and spoil it. The cedar beams of a temple at Utica were found sound after twelve hundred years.",
+   "confidence": {
+    "level": "probable",
+    "printed": "An quia pinguedine omnia insecta suffocantur? an verò quia vligo ac resina concauitates lignorum, quasi bitumine, conglutinant",
+    "translation": "Is it because all insects are choked by the fat? or because the juice and resin glue up the hollows of the wood as if with pitch"
+   },
+   "cites": [
+    {
+     "page": "278",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=296",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "279",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=297",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-014",
+   "question": "frost-harm",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "freezing-breaks",
+   "statement": "Hard frost kills fat trees and does not even hurt dry ones, because in dry ones there is nothing that can freeze. In the fat ones the juice is seized and set by the frost, and sends decay down to the roots. In 1564 the walnuts, laurels and olives of all France froze. Those who cut them down to the ground saved them, and the rest all died.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "The winter of 1564 in France."
+    }
+   ],
+   "cites": [
+    {
+     "page": "279",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=297",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "Said of trees in a hard winter. On hoar-frost that burns buds he owns that he does not know the cause (1600-meteors)."
+  },
+  {
+   "id": "1600-plants-015",
+   "question": "fruit-ripening",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "food-cut-short",
+   "statement": "Fruit ripens when it gets less raw juice. An old tree sends it less, and cooks it more easily. Fruit bitten by a worm ripens fastest, because like a dead animal it draws no more food. So a grape ripens sooner if its stalk is hurt, and wild figs are planted by figs so that their gnats may prick the fruit. Theophrastus puts ripening down to heat and squeezing. He is partly right about heat, but fruit pulled off too soon is squeezed and wrinkles without ripening.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Wormy apples and wounded melons ripen first."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "279",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=297",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "280",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=298",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-016",
+   "question": "seeding-shortens-life",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Plants that are kept from seeding by constant cutting thrive longer. The force that is kept from the fruit spreads into the roots, stalk and leaves. The constant throwing out of seed all but puts out the force of plants and animals alike. Angelica lives only three years and seeds in the third, but cut back it lives longer. A vine that is not pruned bears heavily and dies in two or three years.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "280",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=298",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-017",
+   "question": "plant-sexes",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "It is often only men misusing words. They call plants female that are smaller, barren, softer or whiter, and male those that are harder, darker or more knotty. Theophrastus even calls the lime that bears fruit female and the barren one male. But if it is to be settled by the example of animals, those with more seed, strength or spirit should be called male. And it has been handed down from the oldest times, by a singular observation, that female palms grow barren unless males are planted near, or male flowers mixed with dust are thrown on them.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Id sæpe fit hominū verbis abutentiū more",
+    "translation": "That often happens in the manner of men who misuse words"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "281",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=299",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "note": "The palm stands against the rest of the answer, and he leaves it so."
+  },
+  {
+   "id": "1600-plants-018",
+   "question": "alternate-bearing",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "nature-rests",
+   "statement": "So that after a richer crop they may enjoy the rest that suits nature. The seventh year commonly brings the richest season, unless God’s power forbids it, as in Egypt.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "design",
+     "detail": "Rest in turn suits nature."
+    },
+    {
+     "kind": "scripture",
+     "detail": "The seven full and seven lean years; the seventh year’s rest for the land."
+    }
+   ],
+   "cites": [
+    {
+     "page": "283",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=301",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-099",
+     "kind": "premise",
+     "detail": "God is not bound by any necessity of nature",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-019",
+   "question": "graft-again",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "wound-overfed",
+   "statement": "Because nature always tries to mend a wound with richer food, in plants as in animals. A broken bone that is well set gets a callus stronger than the bone was. A tree hurt by iron draws together a very hard knot.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "A broken bone heals stronger."
+    }
+   ],
+   "cites": [
+    {
+     "page": "284",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=302",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-020",
+   "question": "harmful-in-itself",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Nature has brought forth nothing that should be called harmful or evil in itself. All things are very good. What is poison to some animals is medicine or food to others. Hemlock kills men and geese and is the pleasantest fodder for starlings and cattle. So things can be called harmful only in relation to something else. Poisons warn animals off by their taste or smell, and God has hidden wolfsbane in deep valleys and high mountains. Everywhere he has set a remedy against each.",
+   "confidence": {
+    "level": "certain",
+    "printed": "ex quibus perspicuum fit, nihil in natura per sese noxium dici posse, sed tantùm πρός τι",
+    "translation": "from which it is plain that nothing in nature can be called harmful in itself, but only in relation to something"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Everything that he had made was very good."
+    },
+    {
+     "kind": "observation",
+     "detail": "Yew and ash leaves kill horses and please cattle."
+    }
+   ],
+   "cites": [
+    {
+     "page": "287",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=305",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "292",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=310",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "293",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=311",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=312",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "nihil in natura per sese noxium dici posse, sed tantùm πρός τι",
+    "translation": "nothing in nature can be called harmful in itself, but only in relation to something",
+    "from_image": true
+   },
+   "note": "P. 287 is misprinted 285."
+  },
+  {
+   "id": "1600-plants-021",
+   "question": "poison-action",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "own-hidden-quality",
+   "statement": "There is rather some force set in the plant, which is poison to some animals and medicine or food to others. Poppy, nightshade, henbane, hemlock and mandrake do harm by their amount and not by their quality. Too much of them is deadly, and a little brings a healthy sleep or stops an inflammation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "292",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=310",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "293",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=311",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "potiùs vis quædam stirpibus insit, quæ vt quibusdam animantibus venenum, ita quibusdam salutare est medicamentum, aut alimentum",
+    "translation": "there is rather a certain force in plants which, as it is a poison to some animals, is to others a wholesome medicine or food",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-plants-020",
+     "kind": "premise",
+     "detail": "nothing is harmful in itself",
+     "basis": "page"
+    }
+   ],
+   "note": "Said of plants. The venom of animals is still to be read."
+  },
+  {
+   "id": "1600-plants-022",
+   "question": "poison-action",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "extreme-quality",
+   "statement": "Many people think that some plants are deadly from extreme heat or cold. They have no likely reason.",
+   "confidence": {
+    "level": "certain",
+    "printed": "sed nulla probabili ratione",
+    "translation": "but with no probable reason"
+   },
+   "cites": [
+    {
+     "page": "292",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=310",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-023",
+   "question": "poison-fed-girl",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Avicenna writes, from Galen’s opinion, that a girl was brought up on monkshood so that her breath alone killed those who lay with her. It is not true, nor even likely. She would have killed her servants and teachers with her breath too. It was done by an evil demon, like the one that killed Sarah’s seven husbands. Yet some bad poisons do become food by long use.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Nec verū, at ne verisimile quidem est",
+    "translation": "It is not true, nor is it even likely"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "The book of Tobit."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Avicenna",
+     "dates": "980–1037",
+     "role": "opposed"
+    },
+    {
+     "name": "Galen",
+     "dates": "129–c. 216",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "287",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=305",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "288",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=306",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-101",
+     "kind": "premise",
+     "detail": "demons have such power",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-024",
+   "question": "salt-helps-plants",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Theophrastus laid it down that salt is contrary to every plant, with no likely reason. What is richer in plants than the seaside? Reeds, rushes and seaweed root in the saltiest shallows. Nothing is salter than urine and dung, and nothing suits the fields better. Chickpeas love salt places. The sharp and sour tastes only hide the salt that is in all plants.",
+   "confidence": {
+    "level": "certain",
+    "printed": "sed nulla probabili ratione",
+    "translation": "but with no probable reason"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Crops and vines are richest where sheep have staled."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "289",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=307",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "290",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=308",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-water-058",
+     "kind": "premise",
+     "detail": "the Creator put salt into all plants",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-025",
+   "question": "plant-food",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "salt-of-earth",
+   "statement": "Plants draw their food by their roots and change it. Nothing makes them more fruitful than the saltiest dung and urine, and the liquor that saltpetre is made from. There is salt in all of them, which is left when their ashes are washed.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "page": "271",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb00033052?page=293",
+     "read_from": "image",
+     "section": "III",
+     "edition": "Frankfurt 1597",
+     "note": "Pp. 270-271, one opening, were skipped in the scan of Lyon 1596. Read in the Frankfurt reprint of 1597, which keeps the same pages."
+    },
+    {
+     "page": "290",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=308",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=514",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-plants-024",
+     "kind": "premise",
+     "detail": "salt is good for plants and is in them all",
+     "basis": "page"
+    }
+   ],
+   "note": "He does not say in so many words that the salt is what they feed on."
+  },
+  {
+   "id": "1600-plants-026",
+   "question": "mixed-sowing",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "god-feeds-poor",
+   "statement": "It is quite certain from experience that corn sown with rye, millet or radish is not taken by rust. He does not know the cause at all, unless it is God’s foresight. What was to be the poor man’s bread is kept from the rust, and saves the rich man’s corn with it, as the prayers of the poor often save the wicked.",
+   "confidence": {
+    "level": "none"
+   },
+   "cites": [
+    {
+     "page": "292",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=310",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "sed causam penitus ignoro, nisi diuinæ prudentiæ tribuamus illud",
+    "translation": "but I do not know the cause at all, unless we put it down to divine foresight",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-027",
+   "question": "plant-sympathy",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sympathy",
+   "statement": "The vine and the cabbage, fern and reed, walnut and oak waste away side by side because their force and nature are contrary. Wine makes men drunk and cabbage juice blunts drunkenness. The squill makes plants near it grow better by a hidden power, laid up in nature’s treasure-house.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=312",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "ab occulta quadam & naturæ thesauris abdita potestate",
+    "translation": "by a certain hidden power, laid up in nature’s treasuries",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-028",
+   "question": "herbs-against-demons",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Demons and witches are said to shun squill and rue. Perhaps it is because both plants are healthy for mankind, whose ruin demons seek. Rue has a great deal of salt. Evil spirits cannot bear salt, because it keeps better things from the rot that they want to bring about.",
+   "confidence": {
+    "level": "probable",
+    "printed": "An quia stirps vtraq; salutaris est hominū generi",
+    "translation": "Is it because both plants are wholesome to mankind"
+   },
+   "cites": [
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=312",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "295",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=313",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-water-058",
+     "kind": "premise",
+     "detail": "salt keeps things from rotting",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-029",
+   "question": "forest-succession",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "worse-follow-better",
+   "statement": "It is nearly always so in nature that worse plants spring up in the place of better. Where old oaks and beeches are cut, maple or birch comes up, then privet, and at last juniper, fern and broom. In the same way worms and beetles come from the dead bodies of better animals. No ancient writer has told of it, but long experience has proved it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "295",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=313",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-030",
+   "question": "world-ageing",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Worse plants everywhere follow better ones. This is the surest proof, besides what he has shown before, that nature is slowly passing into old age. Even the oldest writers complain that men are no longer what their forefathers were in strength, height or length of life.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Quæ certissima sunt, præter ea quæ demonstrauimus, naturæ paulatim in senectam abeuntis argumenta",
+    "translation": "These are the most certain proofs, besides those we have shown, of nature passing little by little into old age"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "The oldest writers."
+    }
+   ],
+   "cites": [
+    {
+     "page": "295",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=313",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-plants-029",
+     "kind": "premise",
+     "detail": "worse plants come up where better ones die",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-031",
+   "question": "plants-on-plants",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sores-of-sick-trees",
+   "statement": "Mistletoe, moss, dodder and fungi are as it were the rashes and cancers of sick and old plants, and eat away the strength of the trunk. A fungus does put out roots of its own, but there is nearly always rotten wood under it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "295",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=313",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "296",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=314",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "Illa sunt ægrotantium & vetustarum stirpium quasi exanthemata, & carcinomata",
+    "translation": "They are, as it were, the rashes and cancers of sick and aged plants",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-032",
+   "question": "mistletoe-birds",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "from-droppings",
+   "statement": "Theophrastus writes so, with no likely reason. Mistletoe often grows on the underside of branches, where neither birds nor their droppings can settle, and only on old trees of a few kinds.",
+   "confidence": {
+    "level": "certain",
+    "printed": "nulla tamen probabili ratione, quia fieri nullo modo potest",
+    "translation": "yet with no probable reason, because it can in no way happen"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "It grows under the branches."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Theophrastus",
+     "dates": "c. 371–c. 287 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "296",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=314",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-033",
+   "question": "fungi-plants",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "between-plant-and-earth",
+   "statement": "Truffles are hardly to be counted among plants, since they have none of a plant’s parts, and set mostly in sandy ground after much snow, or rain mixed with lightning. Yet they grow by taking food in and not by adding part to part. So one must either put them among plants or make them something between plants and the earth itself. The second seems likelier to him. Fungi, moss, resin and gum he calls wastes of plants rather than parts.",
+   "confidence": {
+    "level": "probable",
+    "printed": "quod mihi quidem probabiliùs videtur",
+    "translation": "which seems to me more probable"
+   },
+   "cites": [
+    {
+     "page": "272",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=290",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "296",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=314",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "297",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=315",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-034",
+   "question": "zoophytes-kind",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "between",
+   "statement": "A zoophyte is a plant-animal that shares in both natures. It sucks food by roots of its own, and yet it feels and moves. Some always cling to the rocks, as sponges and oysters. Others hang on to the fibres of plants or rocks until they are grown, as mussels do. They are one of the links by which the whole of nature is bound together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=246",
+     "read_from": "image",
+     "section": "II"
+    },
+    {
+     "page": "297",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=315",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "quote": {
+    "orig": "Est plantanimal vtriusque naturæ particeps",
+    "translation": "It is a plant-animal that shares in both natures",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-plants-035",
+   "question": "plants-feel",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "Knowing does not belong to plants. The Spanish histories tell of an Indian plant that draws its leaves together and withers when it is touched, and grows green again when it is let go. If that is true it cannot be called a plant, but rather a zoophyte.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "297",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=315",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "440",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=538",
+     "read_from": "image",
+     "section": "IV"
+    }
+   ],
+   "quote": {
+    "orig": "sed neque cognitio stirpibus congruit",
+    "translation": "but neither does knowledge belong to plants",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-plants-034",
+     "kind": "premise",
+     "detail": "what takes root and also feels is a zoophyte",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-036",
+   "question": "mussels-origin",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "sprout-from-seaweed",
+   "statement": "Mussels sprout from the stalks of seaweed and drop off when they are grown, like ripe apples. Aristotle saw the bigger ones lying free, and was led to think that they are born of sand. Bodin has seen countless mussels sprouting and clinging to the weed on the Flemish coast.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "He saw them himself in the Flemish tideways."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "297",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=315",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "298",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=316",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-037",
+   "question": "sponge-origin",
+   "text": "Bo",
+   "stance": "rejects",
+   "part": "open",
+   "answer": "sea-foam",
+   "statement": "It is absurd to say that the sponge is set sea foam. Cut from the rock with only a bit left behind, it grows again.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "A sponge that has been cut grows again from what is left."
+    }
+   ],
+   "cites": [
+    {
+     "page": "298",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=316",
+     "read_from": "image",
+     "section": "III"
+    }
+   ]
+  },
+  {
+   "id": "1600-plants-038",
+   "question": "barnacle-geese",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Most people thought that trees in Scotland bore apples, and that geese came out of them when they fell in the water. Long watching by the people there has shown that shells grow on the trees as they do on rocks, and open when they are full, and geese come out. Bodin doubted it when a French envoy back from Scotland told him. Abraham Ortelius confirmed it, and showed him the shells with the geese in them at Antwerp. Gulls too are born from the rotten timbers of ships.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "He was shown shells with the young geese in them."
+    }
+   ],
+   "persons": [
+    {
+     "name": "Abraham Ortelius",
+     "dates": "1527–1598",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "298",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=316",
+     "read_from": "image",
+     "section": "III"
+    },
+    {
+     "page": "299",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=317",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-generation-026",
+     "kind": "instance",
+     "detail": "living things still arise from what does not live",
+     "basis": "page"
+    }
+   ]
+  }
+ ]
+}

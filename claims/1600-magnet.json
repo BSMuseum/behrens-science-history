@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 243-249, read in full on the images. Magirus and the Coimbra commentaries have still to be read; neither Zabarella nor Piccolomini has a section. Every `part` is provisional until the page is written.",
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 243-249, read in full on the images, with pp. 294 and 440. Magirus and the Coimbra commentaries have still to be read; neither Zabarella nor Piccolomini has a section. Every `part` is provisional until the page is written.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -35,7 +35,7 @@
  "texts": {
   "Bo": {
    "text": "bodin-theatrum-1596",
-   "parts": "Book II, pp. 243-249, the master’s answers on the magnet, with pp. 233 and 266 on hidden powers (MDZ canvas = page + 20)"
+   "parts": "Book II, pp. 243-249, the master’s answers on the magnet, with pp. 233, 266 and 294 on hidden powers and p. 440 on the magnet’s soul (MDZ canvas = page + 20 to p. 269, + 18 at p. 294, + 98 at p. 440)"
   }
  },
  "placement": [
@@ -269,20 +269,18 @@
    "id": "1600-magnet-006",
    "question": "magnet-soul",
    "text": "Bo",
-   "stance": "leans",
+   "stance": "holds",
    "part": "open",
    "answer": "no",
-   "statement": "It wastes away with age, and dies under heavy blows as if by a violent death. So it might seem to be a living body with a span of life, as Thales said. But the reason would more truly be sought in a breath than in a soul.",
+   "statement": "Thales was wrong to say that the magnet has a soul because it draws iron. Roots that have been pulled up and are quite dry can draw and move things too. Its force wastes with age and dies under heavy blows, so that it may seem to be a living body with a span of life. But the reason would more truly be sought in a breath than in a soul.",
    "confidence": {
-    "level": "probable",
-    "printed": "vt videatur esse corpus animatum",
-    "translation": "so that it may seem to be a living body"
+    "level": "asserted"
    },
    "persons": [
     {
      "name": "Thales",
      "dates": "c. 624–c. 546 BC",
-     "role": "reported"
+     "role": "opposed"
     }
    ],
    "cites": [
@@ -297,8 +295,19 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=268",
      "read_from": "image",
      "section": "II"
+    },
+    {
+     "page": "440",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=538",
+     "read_from": "image",
+     "section": "IV"
     }
    ],
+   "quote": {
+    "orig": "Neque enim verum est quod Thales Milesius posuit, Magnetem animatum esse, quia trahit ferrum",
+    "translation": "For it is not true, as Thales of Miletus laid down, that the magnet has a soul because it draws iron",
+    "from_image": true
+   },
    "rests_on": [
     {
      "claim": "1600-magnet-007",
@@ -885,6 +894,34 @@
      "claim": "1600-magnet-001",
      "kind": "instance",
      "detail": "the cause of the magnet’s drawing is not known",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-magnet-025",
+   "question": "sympathy-real",
+   "text": "Bo",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "There are natural enmities between things. When a goat has bitten off a head of sea-holly it stands still as if struck, and the other goats stand stunned with it, until the goatherd takes the head out of its mouth. The vine and the cabbage waste away side by side.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=312",
+     "read_from": "image",
+     "section": "III"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-plants-027",
+     "kind": "instance",
+     "detail": "some plants harm each other by contrary natures",
      "basis": "page"
     }
    ]
