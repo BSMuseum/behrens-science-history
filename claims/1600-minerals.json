@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 223-242 and 249-269, read in full on the images. Pereira on alchemy (VIII ch. 19-21), Magirus, the Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Pp. 270-271, an opening that the camera skipped in the Munich scan of 1596, begin Book III, on plants. P. 271 was read in the Frankfurt reprint of 1597. Coded in other entries: the magnet and amber’s drawing (1600-magnet); how earth and water weigh (1600-water); the thunderstone (1600-meteors).",
+  "coverage": "France only so far. Bodin, Theatrum (Lyon 1596): II, pp. 223-242 and 249-269, read in full on the images. Pereira on alchemy (VIII ch. 19-21), Magirus, the Coimbra commentaries and Piccolomini have still to be read. Every `part` is provisional until the page is written. Pp. 270-271, an opening that the camera skipped in the Munich scan of 1596, begin Book III, on plants. P. 271 was read in the Frankfurt reprint of 1597. Coded in other entries: the magnet and amber’s drawing (1600-magnet); how earth and water weigh (1600-water); the thunderstone (1600-meteors). Pereira, De principiis (Lyon 1588): VIII ch. 19-21, pp. 497-506, read in full on the images; his verdict on gold-making is in 1600-causes (130).",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-31",
@@ -36,6 +36,10 @@
   "Bo": {
    "text": "bodin-theatrum-1596",
    "parts": "Book II, pp. 223-242 and 249-269, the master’s answers on earths, stones, gems, half-metals, metals and coral, with p. 416 on salt (MDZ canvas = page + 20 at pp. 216-269, + 98 at p. 416); p. 271, on how stones differ from plants, from the Frankfurt reprint of 1597"
+  },
+  "Pe": {
+   "text": "pererius-principiis-1588",
+   "parts": "Book VIII chs. 19-21, pp. 497-506, on whether art can make true gold (MDZ canvas = page + 18 from p. 491)"
   }
  },
  "placement": [
@@ -72,6 +76,24 @@
      "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=287",
      "read_from": "image",
      "section": "II"
+    }
+   ]
+  },
+  {
+   "text": "Pe",
+   "where": "At the end of his book on causes. Some had argued that gold made by art is as true as nature’s. He asks whether that is so, and whether whatever nature makes art can make too. He has nothing else on metals or stones.",
+   "cites": [
+    {
+     "page": "497",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=515",
+     "read_from": "image",
+     "section": "VIII ch. XVIII, XXI"
+    },
+    {
+     "page": "504",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=522",
+     "read_from": "image",
+     "section": "VIII ch. XVIII, XXI"
     }
    ]
   }
@@ -1788,6 +1810,212 @@
    ],
    "searched": "book",
    "note": "Bodin, Theatrum (Lyon 1596): all five books. His pages on stones, metals and the magnet (II, pp. 223-269) were read in full on the images. Machine-read text of the whole book searched for acid*, acet*, alcali* and kali."
+  },
+  {
+   "id": "1600-minerals-048",
+   "question": "alchemy-practice",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "The chemist’s art may be useful for distilling and for some other things. But in making gold, which is what it promises above all, it is empty, harmful and ruinous to the state. It has brought many to beggary. Somebody said well that alchemists do not make gold but use it up. They will spread false gold, false coin and false gems. True gold is used in medicine to cheer and strengthen the heart, and theirs could put lives in danger.",
+   "confidence": {
+    "level": "certain",
+    "printed": "pro vero certóque confirmari potest",
+    "translation": "it can be affirmed as true and certain"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "many have been ruined by it"
+    }
+   ],
+   "cites": [
+    {
+     "page": "505",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=523",
+     "read_from": "image",
+     "section": "VIII ch. XXI"
+    },
+    {
+     "page": "506",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=524",
+     "read_from": "image",
+     "section": "VIII ch. XXI"
+    }
+   ],
+   "quote": {
+    "orig": "in eo quod spectat ad effectionem veri auri, quam illa profitetur atque in primis pollicetur, vanam esse, noxiam ac perniciosam Reipublicæ",
+    "translation": "in what concerns the making of true gold, which it professes and promises above all, it is vain, harmful and ruinous to the state",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-causes-130",
+     "kind": "premise",
+     "detail": "nobody is clearly known to have made gold, so it never or hardly ever does what it promises",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-minerals-049",
+   "question": "metal-transmutation",
+   "text": "Pe",
+   "stance": "reports",
+   "part": "open",
+   "statement": "He sets out both sides at length. Against it stand Avicenna, Averroes, Thomas, Giles and Pietro d’Abano, and certain experts on metals. They say that art can change the colour and not the kind, and that gold needs its own place in the earth and the sun’s heat. For it stand Albert, who says that the chemist only helps nature as a doctor does, then Lacinius, and Bernardi, who thinks it true but so hard that it is better left alone. Cardano thinks it impossible or nearly so. Pereira himself judges only of gold.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Avicenna",
+     "dates": "c. 980–1037",
+     "role": "reported"
+    },
+    {
+     "name": "Averroes",
+     "dates": "1126–1198",
+     "role": "reported"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "reported"
+    },
+    {
+     "name": "Giles of Rome",
+     "dates": "c. 1243–1316",
+     "role": "reported"
+    },
+    {
+     "name": "Pietro d'Abano",
+     "dates": "c. 1257–c. 1316",
+     "role": "reported"
+    },
+    {
+     "name": "Girolamo Cardano",
+     "dates": "1501–1576",
+     "role": "reported"
+    },
+    {
+     "name": "Albert the Great",
+     "dates": "c. 1200–1280",
+     "role": "reported"
+    },
+    {
+     "name": "Janus Lacinius",
+     "role": "reported"
+    },
+    {
+     "name": "Antonio Bernardi della Mirandola",
+     "dates": "1502–1565",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "497",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=515",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "498",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=516",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "499",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=517",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "500",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=518",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "501",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=519",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "502",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=520",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "503",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=521",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "504",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=522",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    }
+   ]
+  },
+  {
+   "id": "1600-minerals-050",
+   "question": "metal-composition",
+   "text": "Pe",
+   "stance": "reports",
+   "part": "open",
+   "statement": "The alchemists think that all metals are made of sulphur and quicksilver. Experts on metals, who have spent nearly their whole lives looking at veins, say that no trace of either is ever found where gold and silver grow, nor any sign of gold where sulphur and quicksilver are. He does not name them or give a verdict.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "500",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=518",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    },
+    {
+     "page": "502",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=520",
+     "read_from": "image",
+     "section": "VIII ch. XIX, XX"
+    }
+   ],
+   "note": "He may mean Agricola, whose objection this is. The page does not say."
+  },
+  {
+   "id": "1600-minerals-051",
+   "question": "potable-gold",
+   "text": "Pe",
+   "stance": "leans",
+   "part": "open",
+   "answer": "yes",
+   "statement": "True gold is quite often used in medicines to cheer and strengthen the heart. That is one reason for fearing the false.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "506",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=524",
+     "read_from": "image",
+     "section": "VIII ch. XXI"
+    }
+   ],
+   "quote": {
+    "orig": "verum aurum non rarò adhibetur in medicinis ad exhilarandum & confortandum cor",
+    "translation": "true gold is not seldom used in medicines to cheer and strengthen the heart",
+    "from_image": true
+   },
+   "note": "He takes the virtue for granted and does not argue for it."
   }
  ]
 }

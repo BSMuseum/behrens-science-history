@@ -20,7 +20,7 @@
    "by": null,
    "date": null
   },
-  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books XIII-XIV, pp. 683-758, whole in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.4-6, pp. 12-24: the pages cited from the images, pp. 19-21 (growth) in machine text only. Coimbra, Physics (Cologne 1600), the columns named above, with De coelo I cols. 105-106 and II cols. 301-304: every column cited here read from the image. Zabarella, De rebus naturalibus (Treviso 1604), De motu gravium et levium I-II (pp. 157-189) and De reactione (pp. 217-230): whole, in machine text or from the images, with every page cited read from the image. Not read closely: Pereira's ten questions on the ends of motion apart from the pages cited (pp. 707-720) and his arguments on whether generation is a motion (pp. 730-732), in machine text only; Coimbra V c. 4 q. I-IV (cols. 165-190), VII c. 2 on the magnet beyond col. 312, and the expositions of Aristotle's chapters except where cited; Zabarella II chs. 5-7 on the form of the mixed body (pp. 180-184), which belong to the topic on generation. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same.",
+  "coverage": "Four regional texts. Pereira, De communibus principiis (Lyon 1588), Books XIII-XIV, pp. 683-758, whole in the MDZ machine-read text, with every page cited here read from the image. Magirus, Physica (Frankfurt 1600) I.4-6, pp. 12-24: the pages cited from the images, pp. 19-21 (growth) in machine text only. Coimbra, Physics (Cologne 1600), the columns named above, with De coelo I cols. 105-106 and II cols. 301-304: every column cited here read from the image. Zabarella, De rebus naturalibus (Treviso 1604), De motu gravium et levium I-II (pp. 157-189) and De reactione (pp. 217-230): whole, in machine text or from the images, with every page cited read from the image. Not read closely: Pereira's ten questions on the ends of motion apart from the pages cited (pp. 707-720) and his arguments on whether generation is a motion (pp. 730-732), in machine text only; Coimbra V c. 4 q. I-IV (cols. 165-190), VII c. 2 on the magnet beyond col. 312, and the expositions of Aristotle's chapters except where cited; Zabarella II chs. 5-7 on the form of the mixed body (pp. 180-184), which belong to the topic on generation. The Coimbra columns are the same work, with the same column numbers, as those read for c. 1625, and Magirus's theorems are an earlier printing of the text read there without its commentary. Their claims here repeat that entry where the wording is the same. Added 2027-01-01 in reading by book: Pereira, pp. 47, 74, 85, 114, 125, 180, 232-234, 405, 407, 411, 415-416, 605, 612-613, 630, 632-637, 718-720, 736-744 and 753-755 from the images, for the core questions, and the whole book searched for those on which he is silent.",
   "built_with": "Claude only",
   "quote_check": {
    "date": "2026-12-28",
@@ -35,7 +35,7 @@
  "texts": {
   "Pe": {
    "text": "pererius-principiis-1588",
-   "parts": "Books XIII-XIV, pp. 683-758: on the nature of motion (XIII) and on its kinds and divisions, with falling and thrown bodies in XIV chs. 3-5 (MDZ canvas = page + 18; p. 684 is misprinted 784, p. 704 is misprinted 794 and p. 706 is misprinted 206)"
+   "parts": "Books XIII-XIV, pp. 683-758: on the nature of motion (XIII) and on its kinds and divisions, with falling and thrown bodies in XIV chs. 3-5; with single pages of Books II-IV, VII and XI, pp. 85, 125, 232, 411, 415-416, 605, 612-613, 630 and 632-637 (MDZ canvas = page + 28 to p. 480 and page + 18 from p. 491; p. 612 is misprinted 512, p. 613 is misprinted 513, p. 684 is misprinted 784, p. 704 is misprinted 794 and p. 706 is misprinted 206)"
   },
   "M": {
    "text": "magirus-physica-1600",
@@ -3230,9 +3230,56 @@
    "id": "1600-motion-083",
    "question": "speed-ratio",
    "text": "Pe",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Gives no rule in these books."
+   "answer": "simple-ratio",
+   "statement": "As one medium differs from another, so do the motions through them and the times they take. If a medium is twice as thin and resists half as much, the motion through it is twice as fast and takes half the time. All difference of speed comes back to the medium, either because it is different or because the moving body cuts it differently, by a greater heaviness or a better shape. He counts this among five very firm foundations. He gives no rule for the power of the mover.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "John Philoponus",
+     "dates": "c. 490–c. 570",
+     "role": "opposed"
+    },
+    {
+     "name": "Avempace",
+     "dates": "c. 1085–1138",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "632",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=650",
+     "read_from": "image",
+     "section": "XI ch. X, XI"
+    },
+    {
+     "page": "633",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=651",
+     "read_from": "image",
+     "section": "XI ch. X, XI"
+    },
+    {
+     "page": "635",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=653",
+     "read_from": "image",
+     "section": "XI ch. X, XI"
+    }
+   ],
+   "quote": {
+    "orig": "vt si medium sit duplo subtilius & minus resistens, & ad diuidendum facilius: motus etiam qui fit per tale mediū, erit duplo celerior & tēpus in quo fit talis motus erit duplo minus",
+    "translation": "so that if the medium is twice as thin and less resisting and easier to divide, the motion through such a medium will also be twice as fast, and the time in which it is made will be half",
+    "from_image": true
+   },
+   "note": "Corrected. Until 2027-01-01 this claim was “not taken up”, from Books XIII-XIV alone. He answers it in Book XI, on the void."
   },
   {
    "id": "1600-motion-084",
@@ -3529,7 +3576,23 @@
    "text": "Pe",
    "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Gives the conditions for a reaction and does not compare its strength with the action’s."
+   "statement": "He gives six conditions for a reaction and does not compare its strength with the action’s. The matter is much disputed, he says, and belongs in his books on the elements.",
+   "cites": [
+    {
+     "page": "693",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=711",
+     "read_from": "image",
+     "section": "XIII ch. IV"
+    },
+    {
+     "page": "694",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=712",
+     "read_from": "image",
+     "section": "XIII ch. IV"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), entire: indexes of chapters, questions and subjects read; machine-read text searched for reactio, repati, vicissim and mutu* with ag* and pat*. Bodin’s answer is in 1600-elements, where he fills the French place."
   },
   {
    "id": "1600-motion-093",
@@ -4054,9 +4117,52 @@
    "id": "1600-motion-114",
    "question": "motion-line",
    "text": "Pe",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Does not raise it in these books."
+   "answer": "straight-or-circular",
+   "statement": "A natural body moves either in a straight line, up or down, or in a circle. The elements move from the middle or toward it, and the heaven moves round it. Circular motion is natural to no other body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "415",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=443",
+     "read_from": "image",
+     "section": "VII ch. VII; XI ch. III, IX"
+    },
+    {
+     "page": "612",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=630",
+     "read_from": "image",
+     "section": "VII ch. VII; XI ch. III, IX"
+    },
+    {
+     "page": "613",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=631",
+     "read_from": "image",
+     "section": "VII ch. VII; XI ch. III, IX"
+    },
+    {
+     "page": "630",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=648",
+     "read_from": "image",
+     "section": "VII ch. VII; XI ch. III, IX"
+    }
+   ],
+   "quote": {
+    "orig": "elementa mouentur vel à medio vel ad medium, cælum autem mouetur circa medium",
+    "translation": "the elements move either from the middle or toward the middle, but the heaven moves round the middle",
+    "from_image": true
+   },
+   "note": "Corrected. Until 2027-01-01 this claim was “not taken up”, from Books XIII-XIV alone. He answers it in Books VII and XI. Pp. 612 and 613 are misprinted 512 and 513."
   },
   {
    "id": "1600-motion-115",
@@ -4774,72 +4880,90 @@
   },
   {
    "id": "1600-motion-137",
-   "question": "action-reaction",
-   "text": "Bo",
-   "stance": "leans",
+   "question": "first-mover",
+   "text": "Pe",
+   "stance": "holds",
    "part": "open",
-   "answer": "no",
-   "statement": "Two contrary elements can act on each other at once, but the action is then double. In so far as one acts it is not acted on, and in so far as it is acted on it does not act, even if two rams kill each other by running together. The part of the fire that acts on the water is not acted on by it. He does not ask whether the two are equal.",
+   "answer": "god",
+   "statement": "God is the first mover, and all natural motions come from him and hang on him. That is why the physicist speaks of him at all. He shows by way of motion that there is a first mover, and hands the rest over to the metaphysician. All other motions depend on that of the heaven and on the working of the first cause.",
    "confidence": {
     "level": "asserted"
    },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
    "cites": [
     {
-     "page": "105",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=127",
+     "page": "114",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=142",
      "read_from": "image",
-     "section": "I"
+     "section": "III ch. II, V; XI ch. XII"
     },
     {
-     "page": "106",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=128",
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=153",
      "read_from": "image",
-     "section": "I"
+     "section": "III ch. II, V; XI ch. XII"
+    },
+    {
+     "page": "636",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=654",
+     "read_from": "image",
+     "section": "III ch. II, V; XI ch. XII"
     }
    ],
    "quote": {
-    "orig": "quatenus alterum agit non patitur, & quatenus patitur non agit, etiam si duo arietes mutuo concursu occidant",
-    "translation": "in so far as the one acts it does not suffer, and in so far as it suffers it does not act, even if two rams should kill each other by running together",
+    "orig": "Deus est primum mouens, à quo proficiscuntur & pendent omnes motus naturales",
+    "translation": "God is the first mover, from whom all natural motions come and on whom they depend",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-motion-138",
+   "question": "absolute-rest",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "The earth as a whole is always at rest. The heaven turns round it, and what something turns round must be firm. And it is the seat and home of living things. Only its parts are moved. For a simple body to rest is to stay in its own place, and that is more perfect than motion, since it is what the motion was for. The heaviness that brings earth to its place also keeps it there.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "74",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=102",
+     "read_from": "image",
+     "section": "II ch. III; VII ch. V"
+    },
+    {
+     "page": "411",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=439",
+     "read_from": "image",
+     "section": "II ch. III; VII ch. V"
+    }
+   ],
+   "quote": {
+    "orig": "Terra secundum se totam quiescit, tum quia est centrum, circa quod mouetur cœlum",
+    "translation": "The earth as a whole is at rest, both because it is the centre round which the heaven moves",
     "from_image": true
    },
    "rests_on": [
     {
-     "claim": "1600-soul-015",
+     "claim": "1600-motion-052",
      "kind": "same-agent",
-     "detail": "nothing acts on itself",
-     "basis": "page"
-    }
-   ]
-  },
-  {
-   "id": "1600-motion-138",
-   "question": "collision",
-   "text": "Bo",
-   "stance": "holds",
-   "part": "open",
-   "answer": "springs-back",
-   "statement": "A ball thrown on the ground is turned back at an angle equal to the one at which it came, and so is a ray from a mirror and a voice from a solid body. The reason is the same in all.",
-   "confidence": {
-    "level": "asserted"
-   },
-   "cites": [
-    {
-     "page": "456",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=554",
-     "read_from": "image",
-     "section": "IV"
-    },
-    {
-     "page": "457",
-     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=555",
-     "read_from": "image",
-     "section": "IV"
-    }
-   ],
-   "rests_on": [
-    {
-     "claim": "1600-light-136",
-     "kind": "same-agent",
+     "detail": "the heaviness that moves the earth down keeps it in place",
      "basis": "page"
     }
    ]
@@ -4917,6 +5041,403 @@
     "translation": "nor is the present instant the bound of past and future",
     "from_image": true
    }
+  },
+  {
+   "id": "1600-motion-140",
+   "question": "alteration-nature",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "new-quality",
+   "statement": "To be altered is to gain a quality that the senses can feel. Alteration in the strict sense is in the four first qualities alone, cold, heat, moisture and dryness, for only they truly act and fight. Colours, smells, tastes, health and sickness change because those have changed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "736",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=754",
+     "read_from": "image",
+     "section": "XIV ch. II"
+    },
+    {
+     "page": "737",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=755",
+     "read_from": "image",
+     "section": "XIV ch. II"
+    }
+   ],
+   "quote": {
+    "orig": "Itaque alteratio simpliciter sumpta, versatur in qualitate Physica, in qualitate sensibili, & quę per motum Physicum acquiritur",
+    "translation": "And so alteration taken simply is concerned with physical quality, with a quality that can be sensed and is acquired by physical motion",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-motion-141",
+   "question": "inertia-force",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "contrary-leaning",
+   "statement": "A body holds back only so far as it leans another way. Our body resists the soul that would move it up or across, since of itself it leans only down. First matter is indifferent to every motion. So a stone in its own fall has nothing within to resist it, and all that slows it is the medium outside. The heaven is a case apart. Its own perfection and size fix how fast it can be turned.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "635",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=653",
+     "read_from": "image",
+     "section": "XI ch. XI, XII"
+    },
+    {
+     "page": "636",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=654",
+     "read_from": "image",
+     "section": "XI ch. XI, XII"
+    },
+    {
+     "page": "637",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=655",
+     "read_from": "image",
+     "section": "XI ch. XI, XII"
+    }
+   ],
+   "quote": {
+    "orig": "non à materia, nam cum sit prima indifferens est ad quēlibet motum; non à forma, nam cum sit principium motus, non resistet ipsamet sibi in eo motu quem ipsa facit",
+    "translation": "not from matter, for since it is first matter it is indifferent to any motion; not from form, for since it is the principle of motion it will not resist itself in the motion that it makes",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-motion-052",
+     "kind": "premise",
+     "detail": "the form itself is what moves a falling stone",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-motion-142",
+   "question": "gravity-reach",
+   "text": "Pe",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "In the heaven there is neither heaviness nor lightness. Nor does the centre send out a power that draws things down. If a stone fell from the sphere of the moon, the centre would have to send its pull as far as that, and farther still if the stone came from farther. That is quite beyond belief. Place draws a body only as its end.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the centre’s pull would have to reach to the moon"
+    }
+   ],
+   "cites": [
+    {
+     "page": "415",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=443",
+     "read_from": "image",
+     "section": "VII ch. VII; XI ch. I"
+    },
+    {
+     "page": "605",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=623",
+     "read_from": "image",
+     "section": "VII ch. VII; XI ch. I"
+    }
+   ],
+   "quote": {
+    "orig": "vt centrum virtutem attrahēdi illucúsque transmitteret, & longiùs etiam, si à longiori loco posset moueri, quod est penitus incredibile",
+    "translation": "that the centre should send its power of attracting as far as that, and even farther if it could be moved from a farther place, which is utterly incredible",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-heavens-011",
+     "kind": "premise",
+     "detail": "the heaven is neither heavy nor light",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-motion-143",
+   "question": "weight-matter",
+   "text": "Pe",
+   "stance": "reports",
+   "part": "open",
+   "statement": "The followers of Democritus said that gold outweighs as much wool because it has less void in it. What has more void weighs less, and what is fuller weighs more. He gives it as one of their proofs that there is a void, and he rejects the void. His own word on heaviness is that it is as strong in a small stone as in a large one and only more spread out in the large.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "232",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=260",
+     "read_from": "image",
+     "section": "IV ch. IX; XI ch. XI"
+    },
+    {
+     "page": "635",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=653",
+     "read_from": "image",
+     "section": "IV ch. IX; XI ch. XI"
+    }
+   ],
+   "quote": {
+    "orig": "quæ res plus inanis habet, ea minoris est ponderis: quæ vero plus vacat inani, maiori eam pondere pręditā esse necesse est",
+    "translation": "what has more void is of less weight, and what is more free of void must have the greater weight",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-motion-144",
+   "question": "motion-quantity",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "extent-and-succession",
+   "statement": "A motion has two quantities. One is its extent, which it takes from the body that is moved. The motion of an arm is greater than that of one finger, and the motion of the whole body greater than that of the arm. The other is its running on and its lasting, which it takes from what is gained bit by bit, in motion from place to place the space. How much motion there is we measure by the time.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "754",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=772",
+     "read_from": "image",
+     "section": "XIV ch. VI, VII"
+    },
+    {
+     "page": "755",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=773",
+     "read_from": "image",
+     "section": "XIV ch. VI, VII"
+    }
+   ],
+   "quote": {
+    "orig": "sciendum est, duplicem esse quantitatem motus, vnam secundum extensionem, quam accipit à subiecto in quo est",
+    "translation": "it must be known that the quantity of motion is twofold, one by extension, which it takes from the subject in which it is",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-motion-145",
+   "question": "forced-lasts",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no-if-contrary",
+   "statement": "Nothing that is forced and against nature lasts for ever. He lists it among the common principles of physics, and proves by it that the turning of the heaven is natural.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=113",
+     "read_from": "image",
+     "section": "II ch. V; VII ch. VII"
+    },
+    {
+     "page": "415",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=443",
+     "read_from": "image",
+     "section": "II ch. V; VII ch. VII"
+    }
+   ],
+   "quote": {
+    "orig": "Nihil præter naturam existens, aut violentum, esse perpetuum",
+    "translation": "That nothing that is against nature or violent is everlasting",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-motion-146",
+   "question": "perpetual-motion",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "natural-only",
+   "statement": "The turning of the heaven can go on for ever. A circle has no beginning and no end, and only a mover that works by understanding, and is itself everlasting, can keep it up. It can be so because that motion is natural to the heaven. No forced motion lasts for ever.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "85",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=113",
+     "read_from": "image",
+     "section": "II ch. V; VII ch. VII"
+    },
+    {
+     "page": "415",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=443",
+     "read_from": "image",
+     "section": "II ch. V; VII ch. VII"
+    },
+    {
+     "page": "416",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=444",
+     "read_from": "image",
+     "section": "II ch. V; VII ch. VII"
+    }
+   ],
+   "quote": {
+    "orig": "non est autem violentus, tum quia est perpetuus, nullum autem perpetuum est violētum",
+    "translation": "it is not violent, both because it is perpetual, and nothing perpetual is violent",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-motion-145",
+     "kind": "premise",
+     "detail": "nothing forced lasts for ever",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-heavens-062",
+     "kind": "premise",
+     "detail": "a mind turns the heaven",
+     "basis": "page"
+    }
+   ],
+   "note": "He asks nothing about machines. That the world and its motion did in fact begin, he knows by faith (1600-world-051)."
+  },
+  {
+   "id": "1600-motion-147",
+   "question": "fall-acceleration",
+   "text": "Pe",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He holds that a falling body goes faster and faster, and would do so for ever if the air had no end. He gives no rule for how the speed grows.",
+   "cites": [
+    {
+     "page": "738",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=756",
+     "read_from": "image",
+     "section": "XIV ch. III"
+    },
+    {
+     "page": "744",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=762",
+     "read_from": "image",
+     "section": "XIV ch. III"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for velocit*, celer*, tard*, duplo and dupl* with tempus and spatium. Pereira XIV ch. 3 (pp. 738-744) reread on the images."
+  },
+  {
+   "id": "1600-motion-148",
+   "question": "gravity-centre",
+   "text": "Pe",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Both speak of the centre of the world, to which earth goes. Neither speaks of a centre of gravity in a body.",
+   "cites": [
+    {
+     "page": "47",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=75",
+     "read_from": "image",
+     "section": "I ch. XIV"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for centr* alone and with grav*, aequilibr* and libra*. Pereira p. 47, on why the earth is round, read on the image."
+  },
+  {
+   "id": "1600-motion-149",
+   "question": "pendulum-period",
+   "text": "Pe",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Neither speaks of a swinging weight.",
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for pendul*, funepend*, oscill*, funis and horolog*."
+  },
+  {
+   "id": "1600-motion-150",
+   "question": "balance",
+   "text": "Pe",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Neither says when weights balance. Pereira says only that a power is measured by the greatest weight it can lift, and Bodin that Candale weighed the metals in an even balance.",
+   "cites": [
+    {
+     "page": "180",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=208",
+     "read_from": "image",
+     "section": "III ch. XIX"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for libra*, statera, trutina, lanc*, aequilibr*, aequipond*, vect* and ponder* with aequal*."
+  },
+  {
+   "id": "1600-motion-151",
+   "question": "first-law-grounds",
+   "text": "Pe",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Neither has such a law. For Pereira a thrown stone goes on only because the air pushes it (1600-motion-038), and rest is where a motion is going.",
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for persever*, quies*, conserv* with motus, and impress*."
+  },
+  {
+   "id": "1600-motion-152",
+   "question": "force-composition",
+   "text": "Pe",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Neither asks it. Pereira has a mixed motion, partly natural and partly forced, such as an animal’s walking or a stone thrown hard at the ground. He does not ask what comes of two forces together.",
+   "cites": [
+    {
+     "page": "737",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=755",
+     "read_from": "image",
+     "section": "XIV ch. III"
+    },
+    {
+     "page": "738",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=756",
+     "read_from": "image",
+     "section": "XIV ch. III"
+    }
+   ],
+   "searched": "book",
+   "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for mixt* and composit* with motus, duplici motu, diagon* and obliqu*."
   }
  ]
 }

@@ -35,7 +35,7 @@
  "texts": {
   "Bo": {
    "text": "bodin-theatrum-1596",
-   "parts": "Book II, pp. 141-158, from the definition of an element to the cold of the air, with Book I, pp. 118-126 and, for single questions, pp. 13, 70, 102, 108 and 117, the master's answers (MDZ canvas = page + 22)"
+   "parts": "Book II, pp. 141-158, from the definition of an element to the cold of the air, with Book I, pp. 118-126 and, for single questions, pp. 13, 70, 102, 108 and 117, the master's answers (MDZ canvas = page + 22); with Book I, pp. 105-106"
   },
   "M": {
    "text": "magirus-physica-1600",
@@ -3668,7 +3668,9 @@
    "text": "Bo",
    "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Not raised in the pages read."
+   "statement": "Not raised in the pages read.",
+   "searched": "book",
+   "note": "Bodin, Theatrum (Lyon 1596), entire: machine-read text searched for congreg*, disgreg*, segreg* and homogen*. Pereira’s answer is in 1600-matter-form."
   },
   {
    "id": "1600-elements-087",
@@ -5702,6 +5704,46 @@
      "basis": "page"
     }
    ]
+  },
+  {
+   "id": "1600-elements-149",
+   "question": "action-reaction",
+   "text": "Bo",
+   "stance": "leans",
+   "part": "open",
+   "answer": "no",
+   "statement": "Two contrary elements can act on each other at once, but the action is then double. In so far as one acts it is not acted on, and in so far as it is acted on it does not act, even if two rams kill each other by running together. The part of the fire that acts on the water is not acted on by it. He does not ask whether the two are equal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "105",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=127",
+     "read_from": "image",
+     "section": "I"
+    },
+    {
+     "page": "106",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192624?page=128",
+     "read_from": "image",
+     "section": "I"
+    }
+   ],
+   "quote": {
+    "orig": "quatenus alterum agit non patitur, & quatenus patitur non agit, etiam si duo arietes mutuo concursu occidant",
+    "translation": "in so far as the one acts it does not suffer, and in so far as it suffers it does not act, even if two rams should kill each other by running together",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-soul-015",
+     "kind": "same-agent",
+     "detail": "nothing acts on itself",
+     "basis": "page"
+    }
+   ],
+   "note": "Pereira, the French book on motion, puts the question off to another work. So Bodin’s answer stands here, where he fills the French place."
   }
  ]
 }

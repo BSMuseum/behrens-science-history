@@ -3509,6 +3509,119 @@
    "drawn_from": [
     "1600-generation:open"
    ]
+  },
+  {
+   "id": "learning-recollection",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "innate-ideas",
+   "wording": "Is learning only remembering what the soul knew before it came into the body?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1600-rational-soul:open"
+   ]
+  },
+  {
+   "id": "soul-number-fixed",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "soul-origin",
+   "wording": "Was a set number of human souls made at the beginning of the world, to enter one body after another?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1600-rational-soul:open"
+   ]
+  },
+  {
+   "id": "plato-soul-immortal",
+   "theme": "life",
+   "status": "persistent",
+   "parent": "soul-immortal",
+   "wording": "Did Plato hold the rational soul immortal?",
+   "answers": [
+    {
+     "code": "yes",
+     "label": "Yes"
+    },
+    {
+     "code": "no",
+     "label": "No"
+    }
+   ],
+   "drawn_from": [
+    "1600-rational-soul:open"
+   ]
+  },
+  {
+   "id": "natural-desire-vain",
+   "theme": "life",
+   "status": "persistent",
+   "wording": "Can a longing that nature has put into all men be for nothing?",
+   "answers": [
+    {
+     "code": "no",
+     "label": "No: nature, or God who made it, gives nothing in vain"
+    },
+    {
+     "code": "yes",
+     "label": "Yes"
+    }
+   ],
+   "drawn_from": [
+    "1600-rational-soul:open"
+   ]
+  },
+  {
+   "id": "ice-volume",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Does water take up more room or less when it freezes?",
+   "answers": [
+    {
+     "code": "less",
+     "label": "Less"
+    },
+    {
+     "code": "more",
+     "label": "More"
+    }
+   ],
+   "drawn_from": [
+    "1600-water:open"
+   ]
+  },
+  {
+   "id": "ice-floats",
+   "theme": "air-and-water",
+   "status": "persistent",
+   "wording": "Why does ice float on water?",
+   "answers": [
+    {
+     "code": "lightest-freezes",
+     "label": "Only the topmost water freezes, and it is the lightest"
+    }
+   ],
+   "drawn_from": [
+    "1600-water:open"
+   ]
   }
  ],
  "answers": {
@@ -3934,6 +4047,10 @@
    {
     "code": "five-by-complexity",
     "label": "Five, rising from the simple to the compound: first principles; the elements, with meteors and minerals; plants and animals; the soul; the heavens"
+   },
+   {
+    "code": "seven-by-aristotle",
+    "label": "Seven, after Aristotle’s books: first causes and motion; the heavens; the elements, with coming to be and passing away; the things in the air; animals, with the soul; plants; lifeless mixed bodies, such as metals"
    }
   ],
   "time-present": [
@@ -4000,6 +4117,36 @@
    {
     "code": "faulty-observing",
     "label": "Hard and rare observations, short lives and lost records, and faulty instruments"
+   }
+  ],
+  "heat-congregates": [
+   {
+    "code": "by-accident",
+    "label": "Not of itself: what heat does of itself is to heat, and gathering, parting and thinning follow by accident"
+   }
+  ],
+  "division-reach": [
+   {
+    "code": "till-surroundings-destroy",
+    "label": "To no least size set by the thing’s own nature; but a piece that is too small is destroyed by the bodies round it"
+   }
+  ],
+  "inertia-force": [
+   {
+    "code": "contrary-leaning",
+    "label": "Only so far as they lean another way, as a heavy body resists being lifted; matter itself is indifferent to motion"
+   }
+  ],
+  "motion-quantity": [
+   {
+    "code": "extent-and-succession",
+    "label": "In two ways: by the size of the body that is moved, and by how long the motion runs on"
+   }
+  ],
+  "perpetual-motion": [
+   {
+    "code": "natural-only",
+    "label": "Yes, for a motion that is natural, such as the turning of the heavens; nothing forced lasts for ever"
    }
   ]
  },
@@ -4310,7 +4457,47 @@
    "claim": "1650-rational-soul-037",
    "to": "soul-as-pilot: no",
    "why": "Plato was wrong to put the soul in the body like a sailor in a ship; it may need a claim of its own."
+  },
+  {
+   "claim": "1575-intellect-035",
+   "to": "learning-recollection: no",
+   "why": "Plato’s view that the forms were made with the mind is rejected; it may speak of learning as remembering."
+  },
+  {
+   "claim": "1625-rational-soul-060",
+   "to": "learning-recollection: no",
+   "why": "Plato’s belief about souls full of knowledge is rejected."
+  },
+  {
+   "claim": "1625-rational-soul-062",
+   "to": "learning-recollection: no",
+   "why": "The mind is a bare tablet, and we learn by learning, not by remembering."
+  },
+  {
+   "claim": "1675-rational-soul-013",
+   "to": "natural-desire-vain: no",
+   "why": "The longing for immortality “cannot be in vain”."
+  },
+  {
+   "claim": "1725-rational-soul-013",
+   "to": "natural-desire-vain: no",
+   "why": "Argues from the inborn desire of happiness."
+  },
+  {
+   "claim": "1600-place-void-time-114",
+   "to": "ice-volume",
+   "why": "Ice was thought to take up less room than water."
+  },
+  {
+   "claim": "1725-fire-063",
+   "to": "ice-volume: more",
+   "why": "Ice is much lighter than water and bursts its vessels."
+  },
+  {
+   "claim": "1675-motion-122",
+   "to": "forced-lasts: no-if-contrary",
+   "why": "Its note says that nothing violent lasts long (p. 458)."
   }
  ],
- "notes": "First part of the batch gaps/1600-france, read by book (CONTRIBUTING.md, 'Reading 1600 by book'). The snapshot has no page yet for meteors, minerals, the magnet, plants, animals, the body or the soul. In data/snapshots.json Bodin's pages for the body (pp. 383-429) should read pp. 409-430, with passages on men in pp. 382-399 and 403-404; his pages for the animals (pp. 297-409) are right. Second part (2027-01-01): Bodin to his last page. New claims for Bodin on general topics (matter-form, motion) stand beside Pereira's as supplementary, as in 1600-world. Where Pereira is silent and Bodin speaks, the claim is in a file in which Bodin fills the French place, because tools/core_gaps.py leaves supplementary books out."
+ "notes": "First part of the batch gaps/1600-france, read by book (CONTRIBUTING.md, 'Reading 1600 by book'). The snapshot has no page yet for meteors, minerals, the magnet, plants, animals, the body or the soul. In data/snapshots.json Bodin's pages for the body (pp. 383-429) should read pp. 409-430, with passages on men in pp. 382-399 and 403-404; his pages for the animals (pp. 297-409) are right. Second part (2027-01-01): Bodin to his last page. New claims for Bodin on general topics (matter-form, motion) stand beside Pereira's as supplementary, as in 1600-world. Where Pereira is silent and Bodin speaks, the claim is in a file in which Bodin fills the French place, because tools/core_gaps.py leaves supplementary books out. Third part (2027-01-01): Pereira VI ch. 18-24 and VIII ch. 19-21 in full, the open core questions through both books, and the silences. Two of Bodin’s claims (action-reaction, collision) moved from 1600-motion to 1600-elements and 1600-light, where he fills the French place; their old numbers now hold claims of Pereira. None of this was ever on main. In Pereira, p. 612 is misprinted 512, p. 613 is misprinted 513, p. 583 is misprinted 683 and p. 646 is misprinted 662."
 }

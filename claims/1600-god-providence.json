@@ -58,6 +58,11 @@
    "text": "bright-animadversiones-1600",
    "role": "supplementary",
    "parts": "Notes on Scribonius I, propositions 1-21, pp. 3-10 (the same volume; MDZ canvas = page + 11; p. 6 is misprinted 8)"
+  },
+  "Pe": {
+   "text": "pererius-principiis-1588",
+   "role": "supplementary",
+   "parts": "Book VI ch. 20, p. 392, on providence, as a proof that the soul does not die (MDZ canvas = page + 28). Bodin fills the French place at this topic; Pereira is cited beside him"
   }
  },
  "placement": [
@@ -4841,6 +4846,74 @@
     {
      "claim": "1600-god-providence-099",
      "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-god-providence-134",
+   "question": "providence",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "That God cares for human affairs is a notion planted by nature in all men. From it comes some worship of God everywhere, and in danger each man turns to him as if by instinct. Things without reason are so well governed that they seldom miss their end. It would be madness to think that human affairs go by chance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "consensus",
+     "detail": "all men have the notion by nature"
+    },
+    {
+     "kind": "analogy",
+     "detail": "lower things are so well governed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=420",
+     "read_from": "image",
+     "section": "VI ch. XX"
+    }
+   ],
+   "quote": {
+    "orig": "Quod Deus habeat prouidētiam rerum humanarum, est notio quædā & opinio naturaliter innata & insita cunctis hominibus",
+    "translation": "That God has care of human affairs is a notion and opinion naturally inborn and planted in all men",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-god-providence-135",
+   "question": "providence-unequal",
+   "text": "Pe",
+   "stance": "holds",
+   "part": "open",
+   "answer": "afterlife",
+   "statement": "In this life the wicked mostly do better than the good, and rule over them like tyrants. If that were not put right after this life, wickedness would be a gain and virtue a loss. So the soul does not die.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "392",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10192287?page=420",
+     "read_from": "image",
+     "section": "VI ch. XX"
+    }
+   ],
+   "quote": {
+    "orig": "nisi autem huiusmodi inorditatio & inæqualitas post hanc vitā emendetur",
+    "translation": "unless disorder and inequality of this kind is mended after this life",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-134",
+     "kind": "premise",
+     "detail": "God cares for human affairs",
      "basis": "page"
     }
    ]
