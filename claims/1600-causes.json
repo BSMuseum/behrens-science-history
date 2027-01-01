@@ -51,8 +51,7 @@
   },
   "Pi": {
    "text": "piccolomini-scientia-1600",
-   "role": "supplementary",
-   "parts": "Part 5, De facultate qua moventur animalia ch. 5, one passage. Zabarella is the Italian text for this topic"
+   "parts": "Part 1, on Physics II, digression on nature and texts 27-82, ff. 108v, 117r-118v, 128v-130r, 147, 149r-150r, 153r, 162v-168r; Part 2, De mundo ch. 42-45, ff. 39r-41v, and De coelorum motoribus ch. 28-30, ff. 97-98"
   }
  },
  "placement": [
@@ -125,6 +124,30 @@
      "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n157/mode/1up",
      "read_from": "image",
      "section": "De natura"
+    }
+   ]
+  },
+  {
+   "text": "Pi",
+   "where": "In his commentary on the second book of the Physics, which follows Aristotle text by text and adds notes and doubts. Fate has a place in the digression on nature, and providence has four chapters at the end of the book on the world.",
+   "cites": [
+    {
+     "page": "118r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=271",
+     "read_from": "image",
+     "section": "Part 1, Physics II, digression on nature"
+    },
+    {
+     "page": "129r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=293",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 27"
+    },
+    {
+     "page": "39v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=102",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 43"
     }
    ]
   }
@@ -2953,9 +2976,28 @@
    "id": "1600-causes-099",
    "question": "fortune-chance",
    "text": "Z",
-   "stance": "not_taken_up",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "The treatise is on the definition of nature only."
+   "statement": "They are causes by accident and go back to the efficient cause. Men put many effects down to them, though they seem to have a place only in the things of nature, and so Aristotle had to teach what they are. But nature’s effects come always in the same way or mostly, and so none of them comes by chance or fortune.",
+   "cites": [
+    {
+     "page": "16",
+     "url": "https://archive.org/details/bub_gb_IjM6_4suGrAC/page/n56/mode/1up",
+     "read_from": "image",
+     "section": "De naturalis scientiae constitutione ch. 11"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "answer": "accidental-causes",
+   "confidence": {
+    "level": "asserted"
+   }
   },
   {
    "id": "1600-causes-100",
@@ -4887,6 +4929,911 @@
      "read_from": "image",
      "section": "Part 5, De facultate qua moventur animalia ch. 5"
     }
+   ]
+  },
+  {
+   "id": "1600-causes-157",
+   "question": "fate-exists",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "divine-ordering",
+   "statement": "Fate is the series of causes and laws of the whole, sent out from God. Providence is like the making of a law, fate like its proclaiming, and nature like its carrying out. It is rooted in the same thing as nature, and differs from it in reason. Our theologians are right, and Augustine says that whoever calls God’s power fate should keep the thought and mend his tongue. Still, it may be called fate without error.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a prince who makes, proclaims and carries out his laws"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Augustine of Hippo",
+     "dates": "354–430",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Alexander of Aphrodisias",
+     "dates": "fl. c. 200",
+     "role": "reported"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "118r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=271",
+     "read_from": "image",
+     "section": "Part 1, Physics II, digression on nature"
+    },
+    {
+     "page": "118v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=272",
+     "read_from": "image",
+     "section": "Part 1, Physics II, digression on nature"
+    }
+   ],
+   "quote": {
+    "orig": "Providentiam sequitur Fatum, tanquam promulgatio Legum",
+    "translation": "Fate follows providence, as the proclaiming of laws",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-causes-159",
+     "kind": "premise",
+     "detail": "fate is the proclaiming of the laws that providence sets",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-158",
+   "question": "fate-exists",
+   "text": "Pi",
+   "stance": "rejects",
+   "part": "common",
+   "answer": "stoic-necessity",
+   "statement": "The Stoics, who thought of nothing above bodies, judged far worse of fate. They put everything under its necessity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "118v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=272",
+     "read_from": "image",
+     "section": "Part 1, Physics II, digression on nature"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-159",
+   "question": "law-of-nature",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "god-set-rule",
+   "statement": "God, the prince of all, has wisdom, and his providence is the setting up of the laws of the universe. Nature carries them out. Among the best approved laws of nature are that she shuns the endless and seeks a limit, and that she does nothing by more means that she can do by fewer. God’s will is the law of laws.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a prince and his laws"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "70v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=176",
+     "read_from": "image",
+     "section": "Part 1, Physics I, text 50"
+    },
+    {
+     "page": "118r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=271",
+     "read_from": "image",
+     "section": "Part 1, Physics II, digression on nature"
+    },
+    {
+     "page": "213r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=461",
+     "read_from": "image",
+     "section": "Part 1, Physics VIII, on motion II ch. 5"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-160",
+   "question": "causes-number",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "four",
+   "statement": "The genera of causes are four: matter, form, the efficient cause and the end. Every question in natural philosophy is resolved into them. The pattern is no fifth kind, but goes under form.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "128v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=292",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 27-29"
+    },
+    {
+     "page": "129v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=294",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 27-29"
+    },
+    {
+     "page": "130r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=295",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 27-29"
+    },
+    {
+     "page": "162v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=360",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 75"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-161",
+   "question": "cause-definition",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "influx-of-being",
+   "statement": "Aristotle gives no definition of cause, as the notion is a thin one, common to several things by reference to one. Piccolomini thinks that it might be defined as a principle on which the thing brought about depends, in its being and in our knowledge of it.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Putarem ego ita posse definiri",
+    "translation": "I should think that it can be defined so"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "129r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=293",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 27"
+    }
+   ],
+   "quote": {
+    "orig": "Causa est Principium, ex quo res effecta pendet, pro suo esse, & cognitione",
+    "translation": "A cause is a principle on which the thing brought about depends, for its being and for being known",
+    "from_image": true
+   }
+  },
+  {
+   "id": "1600-causes-162",
+   "question": "cause-definable",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "imperfectly",
+   "statement": "Cause can be defined only in a maimed way. It is a thin notion, common by reference to one, and it shines out from the knowledge of the things it is said of.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "129r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=293",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 27"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-163",
+   "question": "fortune-chance",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "accidental-causes",
+   "statement": "Chance and fortune are efficient causes by accident, in things done for an end, that bring about what comes neither always nor mostly. Fortune is in those who act by choice, and so only in men who have the use of reason. Chance is wider and covers what acts by nature. Fortune is the human mind itself, when it brings about by accident what it might have aimed at.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a man goes to the market to buy a horse and meets his debtor"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Speusippus",
+     "role": "reported"
+    },
+    {
+     "name": "Proclus",
+     "dates": "412–485",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "149r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=333",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 50-57"
+    },
+    {
+     "page": "149v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=334",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 50-57"
+    },
+    {
+     "page": "150r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=335",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 50-57"
+    },
+    {
+     "page": "153r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=341",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 50-57"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-164",
+   "question": "fortune-god",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "none",
+   "statement": "With respect to God nothing comes by fortune, as the theologians truly hold. With respect to angels little does. A wise man who foresees what is to come has little to do with it, and a rash one much.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "the better a mind foresees, the less falls to it by chance"
+    }
+   ],
+   "cites": [
+    {
+     "page": "150r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=335",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 52"
+    }
+   ],
+   "quote": {
+    "orig": "cum relatione ad Deum ex vera sententia Theologorum nil fiat forte Fortuna",
+    "translation": "with regard to God, by the true opinion of the theologians, nothing comes by chance or fortune",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-138",
+     "kind": "premise",
+     "detail": "what God foresees does not befall him by chance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-165",
+   "question": "art-nature",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "by-natural-powers",
+   "statement": "Art can make works of the same kind as nature’s, such as fire and some metals. It does so as a tool of nature, by joining what acts to what is acted on, and not as the chief agent. Art of itself is an accident and can make only accidents. It may perfect nature’s work, as her servant and not her mistress.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "fire is made by art"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Porphyry",
+     "dates": "c. 234–c. 305",
+     "role": "followed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "reported"
+    },
+    {
+     "name": "Cicero",
+     "dates": "106–43 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=365",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 78"
+    },
+    {
+     "page": "165v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=366",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 79"
+    },
+    {
+     "page": "166r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=367",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 79"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-166",
+   "question": "art-or-nature-better",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "nature",
+   "statement": "Art alone must give way to nature, since it imitates her and can do nothing without her. Nature with art added is better than nature alone, and that is what Aristotle meant. Nature is led by God as art is by reason.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Plato",
+     "dates": "c. 428-348 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Cicero",
+     "dates": "106–43 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=366",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 79"
+    },
+    {
+     "page": "166r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=367",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 79"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-167",
+   "question": "nature-ends",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "yes",
+   "statement": "Nature works for an end and not by blind chance or the mere necessity of matter, as Empedocles and Democritus said. Rain, teeth and the limbs of animals come always or mostly, and nothing of that kind comes by chance. Even her mistakes show it, since no one can miss who does not aim.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "what comes always or mostly does not come by chance"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Empedocles",
+     "dates": "c. 494–c. 434 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Democritus",
+     "dates": "c. 460–c. 370 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Epicurus",
+     "dates": "341–270 BC",
+     "role": "opposed"
+    },
+    {
+     "name": "Lucretius",
+     "dates": "c. 99-c. 55 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "162v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=360",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 75-82"
+    },
+    {
+     "page": "163r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=361",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 75-82"
+    },
+    {
+     "page": "164r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=363",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 75-82"
+    },
+    {
+     "page": "165r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=365",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 75-82"
+    },
+    {
+     "page": "167r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=369",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 75-82"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-168",
+   "question": "monster-nature",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "natures-error",
+   "statement": "Monsters are faults of nature, which does work for an end and misses it. To err is only to fall away from a rule and an aim.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a writer who misspells is still trying to write rightly"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Empedocles",
+     "dates": "c. 494–c. 434 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=365",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 78 and 82"
+    },
+    {
+     "page": "167r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=369",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 78 and 82"
+    },
+    {
+     "page": "167v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=370",
+     "read_from": "image",
+     "section": "Part 1, Physics II, texts 78 and 82"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-167",
+     "kind": "premise",
+     "detail": "only what aims can miss",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-169",
+   "question": "monster-intended",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "dispute",
+   "answer": "no",
+   "statement": "Nature’s works turn out otherwise than she means when something stands in the way, and so monsters are made.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "165r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=365",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 78"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-causes-167",
+     "kind": "premise",
+     "detail": "nature aims at the whole animal",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-170",
+   "question": "fate-necessity",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "open",
+   "answer": "no",
+   "statement": "God’s foresight does not overturn the nature of things but keeps it. If all came about of necessity, man would have no free choice, and taking counsel, merit, praise and blame would be empty. Some heretics think otherwise, who put all down to God’s eternal foreknowledge and predestination. The Stoics were much like them, but laid it to fate and the chain of causes.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "counsel, praise and blame would be empty"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "39v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=102",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 43"
+    },
+    {
+     "page": "41r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=105",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 45"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-rational-soul-280",
+     "kind": "premise",
+     "detail": "free choice would be lost",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-god-providence-138",
+     "kind": "premise",
+     "detail": "foresight keeps the nature of things",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-171",
+   "question": "second-causes",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "creatures-act",
+   "statement": "Everything here below comes from God through the causes between, and the sun and man beget man. God is of boundless power and can do by himself whatever he does through them. Aristotle thought the chain of causes needful and allowed God only the daily motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "97r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=217",
+     "read_from": "image",
+     "section": "Part 2, De coelorum motoribus ch. 28"
+    },
+    {
+     "page": "98r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=219",
+     "read_from": "image",
+     "section": "Part 2, De coelorum motoribus ch. 30"
+    },
+    {
+     "page": "115r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=253",
+     "read_from": "image",
+     "section": "Part 2, De creatione II ch. 7"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-142",
+     "kind": "premise",
+     "detail": "God could do it all without them",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-172",
+   "question": "nature-definition",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "principle-of-motion",
+   "statement": "Aristotle’s definition stands, and fits nature alone. Machines seem to move of themselves, such as clocks, the walking puppets of showmen, the statues of Daedalus and the wooden dove of Archimedes. But they move by something in them that moves by nature, such as a weight or a magnet. Art gives the order and shape of the motion and not the motion.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "clocks and puppets move by weights set in them"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Plotinus",
+     "dates": "c. 204–270",
+     "role": "reported"
+    },
+    {
+     "name": "John Philoponus",
+     "dates": "c. 490-c. 570",
+     "role": "reported"
+    },
+    {
+     "name": "Archimedes",
+     "dates": "c. 287–212 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "108v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149821?page=252",
+     "read_from": "image",
+     "section": "Part 1, Physics II, text 3"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-173",
+   "question": "contingency",
+   "text": "Pi",
+   "stance": "holds",
+   "part": "common",
+   "answer": "yes",
+   "statement": "Foresight does not do away with what may turn out otherwise, nor with chance and fortune. By Aristotle’s view there is no difficulty, since God there does not know single events apart. How it is to be settled in truth has to be sought from Thomas and the other theologians.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "page": "39v",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=102",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 43"
+    },
+    {
+     "page": "41r",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb10149822?page=105",
+     "read_from": "image",
+     "section": "Part 2, De mundo ch. 45"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-god-providence-138",
+     "kind": "premise",
+     "detail": "foresight does not do away with what may turn out otherwise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-causes-174",
+   "question": "nature-active-passive",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "nature-active-passive"
+   ]
+  },
+  {
+   "id": "1600-causes-175",
+   "question": "end-true-cause",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "end-true-cause"
+   ]
+  },
+  {
+   "id": "1600-causes-176",
+   "question": "end-being",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "end-being"
+   ]
+  },
+  {
+   "id": "1600-causes-177",
+   "question": "divine-concurrence",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "divine-concurrence"
+   ]
+  },
+  {
+   "id": "1600-causes-178",
+   "question": "stars-sublunar",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "stars-sublunar"
+   ]
+  },
+  {
+   "id": "1600-causes-179",
+   "question": "will-free",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "will-free"
+   ]
+  },
+  {
+   "id": "1600-causes-180",
+   "question": "monster-cause",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "monster-cause"
+   ]
+  },
+  {
+   "id": "1600-causes-181",
+   "question": "explanation-standard",
+   "text": "Pi",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Zabarella is the main Italian text.",
+   "_else": [
+    "Pi",
+    "explanation-standard"
    ]
   }
  ]
