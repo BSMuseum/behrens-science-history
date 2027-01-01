@@ -3598,9 +3598,41 @@
    "id": "1600-motion-093",
    "question": "action-reaction",
    "text": "M",
-   "stance": "not_taken_up",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Does not compare them."
+   "statement": "Only some agents are acted on in return. A natural agent, which works by bodily touch and is made of matter and form, suffers something in its turn from what it moves. It acts so far as it is in act and suffers so far as it is in potency. A remote agent such as the heavens, and anything not joined to matter, acts and suffers nothing. He does not say whether the return is as great as the action.",
+   "answer": "no",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "13",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=29",
+     "read_from": "image",
+     "section": "I.4"
+    },
+    {
+     "page": "14",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=30",
+     "read_from": "image",
+     "section": "I.4"
+    },
+    {
+     "page": "101",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=117",
+     "read_from": "image",
+     "section": "III.9"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "note": "Corrected 2027-01-01. Until then coded not_taken_up (“Does not compare them”). The chapters on motion and on agents and patients (I.4, III.9) deny that every agent is acted on in return."
   },
   {
    "id": "1600-motion-094",
@@ -5438,6 +5470,176 @@
    ],
    "searched": "book",
    "note": "Pereira, De principiis (Lyon 1588), and Bodin, Theatrum (Lyon 1596), both entire. Pereira’s indexes of chapters, questions and subjects and Bodin’s list of contents read; machine-read text of both searched for mixt* and composit* with motus, duplici motu, diagon* and obliqu*."
+  },
+  {
+   "id": "1600-motion-153",
+   "question": "absolute-rest",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "yes",
+   "statement": "Rest is needed in nature as much as motion is, since a thing comes to be by motion but also by the end of motion. Rest is nobler than motion. A stone rests by nature in the earth, its own place. The earth as a whole stays fixed in the middle of the world.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Julius Caesar Scaliger",
+     "dates": "1484–1558",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "24",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=40",
+     "read_from": "image",
+     "section": "I.7"
+    },
+    {
+     "page": "86",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=102",
+     "read_from": "image",
+     "section": "III.5"
+    },
+    {
+     "page": "87",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=103",
+     "read_from": "image",
+     "section": "III.5"
+    }
+   ],
+   "quote": {
+    "orig": "quietem in rebus naturalibus admodum esse necessariam: siquidem vt res generentur, non solum motu indigent, sed etiam quiete & fine motionis",
+    "translation": "that rest is very necessary in natural things, since for things to be generated they need not only motion but also rest and an end of motion",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1600-system-002",
+     "kind": "instance",
+     "detail": "the earth is at rest in the middle by its weight",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-motion-154",
+   "question": "gravity-essential",
+   "text": "M",
+   "stance": "leans",
+   "part": "open",
+   "answer": "not-essential",
+   "statement": "Heaviness is a secondary quality. It springs from cold, by way of density and solidity, and tends down to the centre. Fire and air have none of it but are light and go up by an inborn power. So it does not belong to all matter.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "77",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=93",
+     "read_from": "image",
+     "section": "III.2"
+    },
+    {
+     "page": "86",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=102",
+     "read_from": "image",
+     "section": "III.5"
+    },
+    {
+     "page": "94",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=110",
+     "read_from": "image",
+     "section": "III.7"
+    },
+    {
+     "page": "95",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=111",
+     "read_from": "image",
+     "section": "III.7"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1600-earth-102",
+     "kind": "premise",
+     "detail": "the earth is heavy because it is dense and solid, and dense because it is cold",
+     "basis": "page"
+    },
+    {
+     "claim": "1600-elements-022",
+     "kind": "premise",
+     "detail": "fire and air are light",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1600-motion-155",
+   "question": "fall-acceleration",
+   "text": "M",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "He says that natural motion is slacker at the start and quicker and stronger at the end, as a stone that goes down moves at first with a lighter and at last with a faster rush. He gives no rule for how the speed grows.",
+   "cites": [
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=31",
+     "read_from": "image",
+     "section": "I.4"
+    },
+    {
+     "page": "16",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=32",
+     "read_from": "image",
+     "section": "I.4"
+    }
+   ]
+  },
+  {
+   "id": "1600-motion-156",
+   "question": "first-mover",
+   "text": "M",
+   "stance": "holds",
+   "part": "open",
+   "answer": "god",
+   "statement": "God is the universal efficient cause, also called first and infinite, by whose nod all things are ruled. He is what the Peripatetics call the first mover. Without him matter is idle and inert. Nature is his tool and fellow worker.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384–322 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "9",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11109167?page=25",
+     "read_from": "image",
+     "section": "I.3"
+    }
+   ],
+   "quote": {
+    "orig": "Vniuersalis quæ etiam prima ac infinita dicitur, est Deus, qui, vt Peripatetici loquuntur, primus est motor, cuius nutu omnia gubernantur.",
+    "translation": "The universal one, which is also called first and infinite, is God, who, as the Peripatetics say, is the first mover, by whose nod all things are governed.",
+    "from_image": true
+   }
   }
  ]
 }
