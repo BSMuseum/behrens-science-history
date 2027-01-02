@@ -43,7 +43,9 @@ Failing clause 12, first printed after 1750: Khell, Scherffer, Dalham, Redlhamer
 - **Munich (MDZ):** page image `https://api.digitale-sammlungen.de/iiif/image/v2/<bsb>_<5-digit canvas>/full/1200,/0/default.jpg`; machine-read text `https://api.digitale-sammlungen.de/ocr/<bsb>/<canvas>`. Nollet's plates push the canvas ahead of the page by up to 108.
 - **Rowning and Martin (Internet Archive):** `https://archive.org/download/<id>/page/n<N>_w900.jpg`. Microfilm, clear.
 - **Lemonnier (Austrian National Library).** The cloud workspace's shell cannot reach api.onb.ac.at. A session with a browser can: from a page on viewer.onb.ac.at, fetch the manifest `https://api.onb.ac.at/iiif/presentation/v3/manifest/<id>`; each canvas lists its image and an annotation page that holds the machine-read text. The PDFs are at `https://pdf-service.onb.ac.at/<id>`. Ids: 108A9AA9 (t. 3), 108A9AB2 (t. 4), 108A9ACB (t. 5), 108A9A91 (t. 2).
-- Page offsets are in `data/texts.json`. Read the number on every page cited.
+- Page offsets are in `data/texts.json`. They were checked on 2027-01-02 against the page numbers at regular intervals through every volume at Munich and the Internet Archive (not Lemonnier's), and where they change, on sample images. Krüger's part 1 was two canvases out before about p. 21. Read the number on every page cited.
+- On 2027-01-02 the Vienna manifest opened in a cloud browser, and the connection from the workspace's shell was still refused. In the manifest each canvas also gives its machine-read text as plain text, under `seeAlso` (`...?format=text`).
+- **Size.** The volumes come to about 9,400 scan images, against about 3,700 for c. 1700.
 
 ## Expected blanks
 

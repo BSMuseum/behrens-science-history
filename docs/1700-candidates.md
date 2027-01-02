@@ -39,7 +39,9 @@ An edition is a year and place of printing. Every count is a lower bound.
 - **Munich (MDZ):** page image `https://api.digitale-sammlungen.de/iiif/image/v2/<bsb>_<5-digit canvas>/full/1200,/0/default.jpg`; machine-read text `https://api.digitale-sammlungen.de/ocr/<bsb>/<canvas>`.
 - **Le Clerc (Internet Archive):** `https://archive.org/download/<id>/page/n<N>_w900.jpg`. Microfilm, clear. The machine-read text is usable.
 - **Suicer** has no table of contents. The subjects are printed in the margins, and the questions are numbered through the book (about 450 of them).
-- Page offsets are in `data/texts.json`. They were taken from the machine-read page numbers, or from sample images for Le Clerc, so read the number on every page cited.
+- Page offsets are in `data/texts.json`. They were checked on 2027-01-02 against the page numbers at regular intervals through every volume, and where they change, on sample images. Gervasius t. 3 was wrong before p. 67 and t. 1 had none. Read the number on every page cited all the same.
+- **Le Clerc p. 15** (/page/n44) is half hidden by a stain on the microfilm. Use the London 1696 or Cambridge 1708 copy there, and say so.
+- All four books open without a login, from a script or a browser.
 
 ## Expected blanks
 

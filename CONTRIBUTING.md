@@ -30,6 +30,7 @@ Start every session from a fresh clone of `main`. Nothing from an earlier sessio
 A session told to work on the project, to fill gaps, or to go on, does this. The claim is an open pull request, because a pull request shows on this repository whether its branch is here or in a fork.
 
 1. The snapshots are taken in this order: 1600, 1675, 1700, 1750, 1775, 1575, 1625, 1650, 1725, 1825, 1875. Within a snapshot, the regions are taken in the order `python3 -I tools/core_gaps.py <snapshot> --books` lists them, with their books.
+   **Two are reserved** (Bruce, 2027-01-02): **1700 for ChatGPT** and **1750 for Muse**, Meta's agent. Every other session, Claude tabs and Duet included, passes over them unless Bruce sends it there by name. ChatGPT and Muse take only their own snapshot, a region at a time, by the steps below (see also "Sessions that are not Claude").
 2. List the open claims, drafts included: `gh api 'repos/BSMuseum/behrens-science-history/pulls?state=open&per_page=100' --jq '.[] | select(.head.ref | startswith("gaps/")) | [.number, .head.ref, .draft] | @tsv'`
 3. Go down the snapshots and take the first of these that applies:
    - **A draft whose description says "Free to continue".** Carry on with it, on its own branch, from the page it gives. First change that line to "Being read" with the date and time.
@@ -57,6 +58,18 @@ A session asked for a particular book or region still checks step 2 first, and s
 9. When the region's cells are settled, mark the pull request ready and add nothing more to it except corrections. A session told to go on then goes back to "Taking the next book", from a fresh clone of `main`. Never branch from unmerged work or copy its claims into another branch: if Bruce asks for changes, both would have to be redone.
 
 How a cell is settled is under "The core questions".
+
+### Sessions that are not Claude
+
+The rules are the same for every model. These points cover what differs.
+
+- **Say who read.** `made.by` in the predictions, `encoded.by`, `built_with`, `quote_check.by` and `rests_on.by` name the model and the app as the app shows them (for example "GPT-6.1 Sol, ChatGPT Work"). The checker for an entry must come from another family, so this has to be right.
+- **GitHub.** Where `git push` or `gh` does not work, the app's GitHub connector or GitHub's REST API does the same: create the branch, commit files, open the draft pull request, change its description. Send several files as one commit where the tool allows it. Write to your own branch only, never to `main`.
+- **Claiming without an empty commit.** If the tool cannot make one, commit the predictions file first and open the draft with it. Nothing but the files "Predictions before reading" allows may be opened before that.
+- **The checks.** Run `tools/check_claims.py` and `tools/build_site.py` in your own workspace on a copy of the branch. If you cannot, GitHub runs both on the pull request; read the result there and mend what it reports.
+- **Ready for review.** If you cannot take the pull request out of draft, write "READY FOR REVIEW" as the first line of its description, and Bruce does it.
+- **The page has to be seen.** Each claim is coded from the page image, looked at as an image. If the images cannot be opened, stop and say so. Do not fill the gap from the machine-read text, from another edition, or from what you know of the author. `read_from` is `image` only for a page you looked at.
+- **First stretch on trial.** A model new to this work reads the first 50 pages or so of its first book, pushes, writes "WAITING FOR CHECK" and the next page in the first lines of the description, and stops. A Claude session checks those claims against the page images and writes the corrections in the pull request. Bruce then says whether to go on.
 
 ### Topics without a page
 
