@@ -646,16 +646,59 @@
    "id": "1675-causes-015",
    "question": "fortune-chance",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "hidden-providence",
+   "stance": "holds",
    "part": "common",
-   "statement": "Le Grand gives no account of fortune or chance; the words occur only in passing in his article on fate (p. 91).",
+   "statement": "Many things happen by chance or fortune if one looks at second causes, but none if one looks at the first cause, who orders everything and decreed from eternity how each thing should come about. Chance and fortune exist only for one who does not know what the guide of things intends, as in a state many things look accidental to the subjects that the prince has planned.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "a prince brings about by chosen ministers what seems accidental to his subjects"
+    },
+    {
+     "kind": "authority",
+     "detail": "Cicero: no one who sees the order of the stars can say it comes by chance"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Cicero",
+     "dates": "106-43 BC",
+     "role": "followed"
+    }
+   ],
    "cites": [
     {
-     "page": "91",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n146/mode/1up",
-     "read_from": "image"
+     "page": "119",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n174/mode/1up",
+     "read_from": "image",
+     "section": "II a. 15 §7"
+    },
+    {
+     "page": "120",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n175/mode/1up",
+     "read_from": "image",
+     "section": "II a. 15 §8"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Casus enim, & fortuna, non dantur nisi respectu ejus qui dirigentis intentionem ignorat",
+    "translation": "For chance and fortune do not exist except with respect to one who does not know the intention of him who directs",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-causes-021",
+     "kind": "premise",
+     "detail": "all things are ordered by God from eternity, so nothing is by chance to him",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand gives no account of fortune or chance; the words occur only in passing in his article on fate (p. 91).\"). He takes it up in Part II, on God, in the article on providence."
   },
   {
    "id": "1675-causes-016",
@@ -1640,9 +1683,34 @@
    "id": "1675-causes-040",
    "question": "nature-definition",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "internal-cause",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Le Grand gives no definition of nature in the articles read."
+   "statement": "Natural things are so called because they have a nature, that is, because they are made of matter and form as the inner principles of their acting, suffering and ceasing. By form he means no substantial form but size, figure, situation, motion and rest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "160",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n219/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 1 §1"
+    },
+    {
+     "page": "186",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n245/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 10"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quæ ex Materia & forma componuntur, tanquam internis agendi, patiendi, & cessandi earum principiis",
+    "translation": "which are composed of matter and form, as the inner principles of their acting, suffering and ceasing",
+    "from_image": true
+   },
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand gives no definition of nature in the articles read.\"). The definition stands in the first article of Part IV, on the essence of natural philosophy."
   },
   {
    "id": "1675-causes-041",
@@ -2313,9 +2381,70 @@
    "id": "1675-causes-056",
    "question": "art-nature",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "by-natural-powers",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Not in the articles read."
+   "statement": "Some of them. Iron thrown into vitriol water turns to copper, and springs do the same. Gold is another matter: the chemists' stories of making it are lies and fables, and if one ever made it, it was by chance; not because it is against nature, but because nobody knows what size and figure the parts of gold must have, so that no art can fit them together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "iron laid in the water of a spring near Smolnitz comes out as copper"
+    },
+    {
+     "kind": "analogy",
+     "detail": "sand spilled from a broken hourglass would as soon fall into letters"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Georgius Agricola",
+     "dates": "1494-1555",
+     "role": "followed"
+    },
+    {
+     "name": "Ramon Llull",
+     "dates": "c. 1232-1316",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "page": "346",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n406/mode/1up",
+     "read_from": "image",
+     "section": "VI a. VIII § 7"
+    },
+    {
+     "page": "347",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n407/mode/1up",
+     "read_from": "image",
+     "section": "VI a. VIII § 8"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "constet Ferrum in Æs facile transmutari",
+    "translation": "it is settled that iron is easily changed into copper",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-058",
+     "kind": "instance",
+     "detail": "metals can be changed into one another",
+     "basis": "page"
+    },
+    {
+     "claim": "1675-minerals-057",
+     "kind": "instance",
+     "detail": "gold making is morally impossible",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Not in the articles read.\"). He answers it for metals, in the article on metals, and not for natural things at large."
   },
   {
    "id": "1675-causes-057",
@@ -2957,6 +3086,39 @@
     "from_image": true
    },
    "note": "Added 2027-01-01: core questions, Catholic German lands."
+  },
+  {
+   "id": "1675-causes-072",
+   "question": "god-free",
+   "text": "L",
+   "answer": "free",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Freely. But his freedom is not to be thought of without his other perfections: it belongs to him to work freely in such a way that he constantly and unchangingly keeps what he has once made. His freedom shows in the many and varied things he makes, his constancy in his keeping the same measure of motion and rest.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "250",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n309/mode/1up",
+     "read_from": "image",
+     "section": "V a. 5 §7"
+    },
+    {
+     "page": "251",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n310/mode/1up",
+     "read_from": "image",
+     "section": "V a. 5 §7"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "uti ad Deum spectat, quod libere operetur, ita ut constanter, & immutabiliter suo concursu conservet, quod semel ab eo productum est",
+    "translation": "as it belongs to God to work freely, so it does that he constantly and unchangingly keep by his concurrence what he has once produced",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, British Isles. It is his answer to the objection that God, being free, could change the quantity of motion."
   }
  ]
 }

@@ -691,23 +691,52 @@
    "id": "1675-animals-016",
    "question": "sleep-cause",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "spirits-stopped",
+   "stance": "holds",
    "part": "common",
-   "statement": "Le Grand's articles on animals give no cause of sleep; in rejecting the bird of paradise that sleeps on the wing he says only that in sleep all the senses are bound and all motion of the members ceases.",
-   "cites": [
+   "statement": "A dearth of animal spirits. When they are few, the pores through which they run into the nerves slacken and close, the threads of the nerves sink together, and nothing that strikes the senses gets through to the brain. Vapours of the food are not the cause, though Aristotle's followers say so: they could find no way up through so many bowels and bones, and we often sleep on an empty stomach and wake on a full one.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
     {
-     "page": "449",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n509/mode/1up",
-     "read_from": "image",
-     "section": "VII a. XX §3"
+     "kind": "observation",
+     "detail": "sleep comes with an empty stomach, and is brought on in children by weariness, darkness, song and rocking"
     },
     {
-     "page": "450",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n510/mode/1up",
-     "read_from": "ocr",
-     "section": "VII a. XX §4"
+     "kind": "observation",
+     "detail": "tying the arteries or veins of the neck brings on sleep at once"
     }
-   ]
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed",
+     "note": "his followers"
+    }
+   ],
+   "cites": [
+    {
+     "page": "524",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n584/mode/1up",
+     "read_from": "image",
+     "section": "VIII a. XXI §4"
+    },
+    {
+     "page": "525",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n585/mode/1up",
+     "read_from": "image",
+     "section": "VIII a. XXI §§5-7"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Somni causa, non fumis, & vaporibus è ventriculo assurgentibus tribuenda est, sed potius spirituum animalium parsimoniæ, aut eorum motus diminutioni",
+    "translation": "the cause of sleep is not to be given to smoke and vapours rising from the stomach, but rather to the scantness of the animal spirits or to a lessening of their motion",
+    "from_image": true
+   },
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand's articles on animals give no cause of sleep; in rejecting the bird of paradise that sleeps on the wing he says only that in sleep all the senses are bound and all motion of the members ceases.\"). It stands in Part VIII, on man, in the article on waking and sleep."
   },
   {
    "id": "1675-animals-017",
@@ -2462,6 +2491,47 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Not in Le Grand's article on fishes, which has the whale, the hippopotamus and the seal among its monsters."
+  },
+  {
+   "id": "1675-animals-065",
+   "question": "animals-from-eggs",
+   "text": "L",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "No. Some animals bear live young and others lay eggs from which their like are hatched, and some are born without any seed at all. Cattle and dogs are of the first kind; crocodiles, lizards, frogs, tortoises and snakes of the second.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "389",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n449/mode/1up",
+     "read_from": "image",
+     "section": "VII prol."
+    },
+    {
+     "page": "448",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n508/mode/1up",
+     "read_from": "image",
+     "section": "VII a. XIX §3"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Quædam Vivipara sunt, quæ Animal vita præditum emittunt; quædam Ovipara, quæ Ova, è quibus alia ejusdem naturæ Animalia excluduntur, edunt",
+    "translation": "Some are viviparous, which send forth an animal endowed with life; some oviparous, which lay eggs from which other animals of the same nature are hatched",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-animals-034",
+     "kind": "same-agent",
+     "detail": "some animals arise without seed",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
   }
  ]
 }

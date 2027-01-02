@@ -490,17 +490,52 @@
    "id": "1675-elements-012",
    "question": "levity",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "not-of-themselves",
+   "stance": "holds",
    "part": "common",
-   "statement": "Article VII and the title of Part VI do not ask whether any body is light of itself; the next page puts the different heaviness of the earth's parts down to the celestial globules that strike them.",
+   "statement": "Neither. Bodies have no natural leaning to fall or to rise, but are indifferent to both, and would hang unmoved in mid air if no other bodies pushed them. Those are called heavy that are driven down by others, and light those that are carried up. Everything that turns with the earth strives away from the centre, and could all be called light; what has less of that force is pushed down by what has more.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a lead ball rises in a polished tube when one sucks at it, which it could not do if it had a downward quality"
+    },
+    {
+     "kind": "experiment",
+     "detail": "in a vessel of lead shot spun round, bits of wood are driven to the centre"
+    }
+   ],
    "cites": [
     {
-     "page": "318",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n378/mode/1up",
+     "page": "191",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n250/mode/1up",
      "read_from": "image",
-     "section": "VI a. I"
+     "section": "IV a. XII §2"
+    },
+    {
+     "page": "192",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n251/mode/1up",
+     "read_from": "image",
+     "section": "IV a. XII §§4-5"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Corpora nullam inclinationem naturalem habere ad descensum, aut ascensum; sed ad utrumque indifferentia esse",
+    "translation": "that bodies have no natural inclination to fall or to rise, but are indifferent to both",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-024",
+     "kind": "premise",
+     "detail": "a body stays as it is unless something outside it changes it",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Article VII and the title of Part VI do not ask whether any body is light of itself; the next page puts the different heaviness of the earth's parts down to the celestial globules that strike them.\"). The answer stands in Part IV a. XII, on heaviness and lightness."
   },
   {
    "id": "1675-elements-013",
@@ -3658,6 +3693,106 @@
    "statement": "Not taken up. Waters are said to take the taste of the salt, sulphur or iron they run through (p. 277), and a river to overcome small bits of earth by its quantity (p. 221). In the stomach an acid humour is said by some to soak the tougher foods so that they melt into chyle (p. 553). How a body goes into a liquid is not explained.",
    "searched": "book",
    "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for dissolvere, solvere, liquescere, sal, saccharum, aqua fortis, aqua regia, tinctura."
+  },
+  {
+   "id": "1675-elements-096",
+   "question": "cohesion",
+   "text": "L",
+   "answer": "rest-of-parts",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing but their rest beside one another. Hard bodies are those whose parts are joined by rest, and fluid ones those whose small parts are in motion. Some philosophers imagine a glue between the parts; but if the glue is a substance, one may ask why the parts cannot join of themselves as well as it can, and if it is a mode, it can be none but rest, since nothing is more contrary to the motion that parts them.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "opposite effects need opposite principles, and rest is the contrary of motion"
+    }
+   ],
+   "cites": [
+    {
+     "page": "224",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n283/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 23 §2"
+    },
+    {
+     "page": "225",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n284/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 23 §5"
+    },
+    {
+     "page": "226",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n285/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 23 §5"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Dura sive stabilia sint, quorum partes quiete junguntur",
+    "translation": "Hard or stable bodies are those whose parts are joined by rest",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-024",
+     "kind": "premise",
+     "detail": "what rests stays at rest until something moves it",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-elements-097",
+   "question": "dissolving-cause",
+   "text": "L",
+   "answer": "moving-parts-dislodge",
+   "stance": "holds",
+   "part": "open",
+   "statement": "By the motion of the liquid's small parts. They push into the passages of a body, widen them, move its parts out of their natural place and at last loosen them. If a liquid cannot dissolve a body, or dissolves one and not another, it is because its parts move more or less strongly, or because the passages of those bodies are not open in the same way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "flesh breaks up in the air, and wine and water mix at once"
+    }
+   ],
+   "cites": [
+    {
+     "page": "226",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n285/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 23 §§6, 8"
+    },
+    {
+     "page": "227",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n286/mode/1up",
+     "read_from": "image",
+     "section": "IV a. 23 §8"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "id potissimum oriri, quod ejus partes magis, aut minus agitentur; aut quod illorum corporum meatus, non eodem modo pateant",
+    "translation": "that this comes above all from its parts being more or less stirred, or from the passages of those bodies not being open in the same way",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-water-030",
+     "kind": "premise",
+     "detail": "the parts of a liquid are always in motion",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
   }
  ]
 }

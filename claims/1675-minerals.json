@@ -1011,17 +1011,42 @@
    "id": "1675-minerals-026",
    "question": "minerals-grow",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "no",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Le Grand's articles on metals and stones do not speak of seeds.",
+   "statement": "No. Living things beget their like and keep their kind by one single thing after another; but what is dug from the earth has no seed at all and no power of producing offspring. New stones are still made from sand and clay.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "345",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n405/mode/1up",
-     "read_from": "ocr",
-     "section": "VI a. VIII"
+     "page": "349",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n409/mode/1up",
+     "read_from": "image",
+     "section": "VI a. IX § 1"
+    },
+    {
+     "page": "393",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n453/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "non autem fossilia, quæ omni semine carent, nullamque vim habent sobolem producendi",
+    "translation": "but not the things dug from the earth, which are without any seed and have no power of producing offspring",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-008",
+     "kind": "same-agent",
+     "detail": "stones are still being formed",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand's articles on metals and stones do not speak of seeds.\"). The passage is in Part VII, where he sets living things apart from the rest."
   },
   {
    "id": "1675-minerals-027",
@@ -1543,9 +1568,13 @@
    "id": "1675-minerals-044",
    "question": "metals-fire",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "gold-alone",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Le Grand says that gold's parts are so firm that no fire changes them, but does not divide the metals by the fire.",
+   "statement": "Gold is the metal whose parts are so firm and hold so fast that no fire can change them and no strong water eat them away. The other metals are made of other parts, and he names none of them as unharmed by fire.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
      "page": "346",
@@ -1553,7 +1582,22 @@
      "read_from": "image",
      "section": "VI a. VIII § 6"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quæ ita firmæ sunt, & tantæ consistentiæ, ut nullis ignibus mutari, aut aquis fortibus absumi possint, Aurum consistunt",
+    "translation": "those which are so firm, and of such consistency, that they can be changed by no fires nor consumed by strong waters, make up gold",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-040",
+     "kind": "premise",
+     "detail": "metals differ by the size and figure of their parts",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand says that gold's parts are so firm that no fire changes them, but does not divide the metals by the fire.\"). He says it of gold where he tells how the metals differ; of silver he is silent."
   },
   {
    "id": "1675-minerals-045",
@@ -4178,6 +4222,94 @@
    "statement": "Not taken up. Gypsum, ochre and white lead stand in a list of fossils (p. 287) with nothing on what they are; lime is named only for its hidden fire (pp. 293, 295).",
    "searched": "book",
    "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gypsum, creta, argilla, marga, calx, ochra, cerussa, terra pinguis."
+  },
+  {
+   "id": "1675-minerals-129",
+   "question": "crystal-figures",
+   "text": "L",
+   "answer": "settling-parts",
+   "stance": "holds",
+   "part": "open",
+   "statement": "From the way their parts are pressed together as they set. He asks it of crystal: each of its parts has six others about it and is pressed by them, and so has to take a six-sided form.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "352",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n412/mode/1up",
+     "read_from": "image",
+     "section": "VI a. IX § 8"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quia cum quælibet Chrystalli particula, à sex aliis circumcingatur, & prematur, necessum est, ut exagonam formam adipiscatur",
+    "translation": "because, since each particle of crystal is ringed about and pressed by six others, it must take on a six-sided form",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-011",
+     "kind": "same-agent",
+     "detail": "crystal is pressed by six",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-minerals-130",
+   "question": "acid-alkali",
+   "text": "L",
+   "answer": "acid-pointed",
+   "stance": "leans",
+   "part": "open",
+   "statement": "An acid is what has many long and rather stiff parts, something like needles in shape; they go easily into the organ of taste and prick it like so many thorns. Citrons and sorrel taste so, and all fruits before they are ripe. Acid water cuts the nerves as its parts run in aslant. An alkali is not named.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "the prick of sour things on the tongue"
+    }
+   ],
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n493/mode/1up",
+     "read_from": "image",
+     "section": "VII a. XIV §7"
+    },
+    {
+     "page": "434",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n494/mode/1up",
+     "read_from": "image",
+     "section": "VII a. XIV §7"
+    },
+    {
+     "page": "499",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n559/mode/1up",
+     "read_from": "image",
+     "section": "VIII a. XIII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quamplurimis particulis constare oblongis, & parum flexilibus, & ad acuum figuram aliquo modo accedentibus",
+    "translation": "to be made up of very many parts that are long and little flexible, and come somewhat near the shape of needles",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-senses-092",
+     "kind": "premise",
+     "detail": "tastes come from the size and shape of the parts",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles. He speaks of the sour taste, not of acids as a class of bodies."
   }
  ]
 }

@@ -1483,17 +1483,36 @@
    "id": "1675-magnet-034",
    "question": "magnet-loss",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "matter-gone",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Le Grand says only that the magnet loses nothing by giving its virtue to iron, since the striated matter takes nothing from it in passing.",
+   "statement": "It loses strength when it is parted from iron. A magnet's force grows when iron comes near and each sends grooved particles into the other, and shrinks when the iron is drawn away from it, since then that sharing of the grooved matter is taken off. Nothing is said of fire or rust.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "358",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n418/mode/1up",
-     "read_from": "ocr",
-     "section": "VI a. X §13"
+     "page": "356",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n416/mode/1up",
+     "read_from": "image",
+     "section": "VI a. X §7"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "hoc pacto, striatæ materiæ communicatione ablata, oportet vires eorum minui, & debilitari",
+    "translation": "in this way, when the sharing of the grooved matter is taken away, their powers must be lessened and weakened",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-magnet-014",
+     "kind": "premise",
+     "detail": "the magnet works by grooved matter going round through it",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand says only that the magnet loses nothing by giving its virtue to iron, since the striated matter takes nothing from it in passing.\"). He speaks of a weakening and not of a loss for good."
   },
   {
    "id": "1675-magnet-035",
@@ -2467,6 +2486,47 @@
    "statement": "Not taken up; the drawing of rubbed bodies is not mentioned.",
    "searched": "book",
    "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for electrum, succinum, ambra, gagates, vitrum, fricare, attritus, palea, festuca, trahere, attrahere."
+  },
+  {
+   "id": "1675-magnet-075",
+   "question": "electric-classes",
+   "text": "L",
+   "answer": "named-bodies",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Some others besides the magnet draw bodies from outside: glass, amber, jet, diamond, agate and resin, which snatch chaff and straws to themselves. They do it because they have long and narrow chinks that only the finest matter can go through. Whether any other body could do it he does not ask.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "358",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n418/mode/1up",
+     "read_from": "image",
+     "section": "VI a. X §14"
+    },
+    {
+     "page": "359",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n419/mode/1up",
+     "read_from": "image",
+     "section": "VI a. X §14"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Cum præter Magnetem nonnulla sint alia, quæ corpora externa alliciunt, cujusmodi vitrum est, succinum, gagates, Adamas",
+    "translation": "Since besides the magnet there are some others that draw outer bodies, such as glass, amber, jet, diamond",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-magnet-054",
+     "kind": "same-agent",
+     "detail": "the cause of the electric drawing",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
   }
  ]
 }
