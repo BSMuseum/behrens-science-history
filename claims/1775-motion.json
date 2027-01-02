@@ -26,7 +26,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, on the principles of motion. Not yet read: pendulum, inclined plane, projectiles, central forces, the machines; Biwald pp. 95-162 in detail; Erxleben §§49-78; Nollet on collision and the machines; the rest of Ferguson's Lectures II and III.",
+  "coverage": "One text per region, on the principles of motion. Not yet read: pendulum, inclined plane, projectiles, central forces, the machines; Biwald pp. 95-162 in detail; Erxleben §§49-78; Nollet on collision and the machines; the rest of Ferguson's Lectures II and III. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-18",
    "by": "Claude Opus 5.5",
@@ -44,7 +44,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 1, Lesson III from p. 177; Lesson IV from p. 259"
+   "parts": "t. 1, Lesson III from p. 177; Lesson IV from p. 259. Added 2027-01-02 (core questions): t. 1 pp. 239, 256-257; t. 3 pp. 25"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -55,6 +55,10 @@
    "parts": "Mechanics, vol. 3 from p. 32; entry Inertia, vol. 2 p. 840",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its treatise Mechanics reprints Ferguson's Lectures I-III nearly word for word (see texts.json), so claims from Mechanics are Ferguson's words. The entry Inertia is the Britannica's own."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 1 pp. 84-85, 84, 87, 91-93, 91, 92, 101, 300-301, 300, 301, 307, 309, 340-341, 341-343, 341, 347, 349, 350, 360, 364, 374, 375, 399-402, 463, 488, 492, 546-547, 549; t. 4 pp. 471, 495-496, 500-501, 565-566"
   }
  },
  "placement": [
@@ -284,7 +288,6 @@
      "read_from": "image"
     }
    ],
-   "note": "Ferguson's wording, reprinted (F 2, 47-48)",
    "rests_on": [
     {
      "claim": "1775-motion-003",
@@ -292,7 +295,8 @@
      "detail": "on the principle of momentum depends the whole of mechanics (Mechanics, reprinting Ferguson)",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Ferguson's wording, reprinted (F 2, 47-48)"
   },
   {
    "id": "1775-motion-007",
@@ -306,9 +310,36 @@
    "id": "1775-motion-008",
    "question": "balance",
    "text": "N",
-   "stance": "not_found",
+   "answer": "equal-motions",
+   "stance": "holds",
    "part": "common",
-   "statement": "Nollet's lessons on the machines have not been read."
+   "statement": "The balance of a lever goes by mass multiplied by speed. One of mass with two of speed is worth one of speed with two of mass. So a very small force on a long enough lever can balance or overcome one vastly greater, and Archimedes was right to say that he could lift the earth if he had a fixed point.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Archimedes",
+     "dates": "c. 287-212 BC",
+     "role": "credited",
+     "note": "his saying that he could lift the earth"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "25",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n34/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "1 de masse multiplié par 2 de vîtesse, équivaut à 1 de vîtesse multiplié par 2 de masse",
+    "from_image": true,
+    "tr": "1 of mass multiplied by 2 of speed is equal to 1 of speed multiplied by 2 of mass"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-motion-009",
@@ -1712,6 +1743,963 @@
      "read_from": "image"
     }
    ]
+  },
+  {
+   "id": "1775-motion-057",
+   "question": "first-mover",
+   "text": "P",
+   "answer": "god",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The motion that renews the face of the earth and carries the planets has for its efficient cause the lasting action of the uncreated being. Only a cause infinite in mind and power could know and produce at every instant the exact degree of action that nature calls for.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Donc il est certain & évident",
+    "translation": "It is therefore certain and evident"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "91-93",
+     "url": "https://archive.org/details/b30539584_0001/page/n176/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "87",
+     "url": "https://archive.org/details/b30539584_0001/page/n172/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’action qui anime la nature sur la terre & dans les cieux, a nécessairement pour cause efficiente, l’action permanente de l’Être incréé & créateur.",
+    "from_image": true,
+    "tr": "The action that gives life to nature on the earth and in the heavens necessarily has for its efficient cause the lasting action of the uncreated and creating Being."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-095",
+     "kind": "premise",
+     "detail": "matter has of itself only an absolute inertia",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-058",
+   "question": "mover-other",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Matter never receives motion without a cause. It cannot take or give itself motion by any power of its own, so all the activity seen in nature must have a source other than the matter that shows it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "84",
+     "url": "https://archive.org/details/b30539584_0001/page/n169/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "91",
+     "url": "https://archive.org/details/b30539584_0001/page/n176/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-body-095",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-059",
+   "question": "second-causes",
+   "text": "P",
+   "answer": "god-alone",
+   "stance": "holds",
+   "part": "open",
+   "statement": "God is the sole efficient cause of all motion. Material things are never more than the occasional cause of what they seem to do to one another, and man and beast too are only occasional causes. Two globes draw together or strike only because God freely decreed at the beginning to move them on the occasion of their impact or their being there together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    },
+    {
+     "name": "Voltaire (François-Marie Arouet)",
+     "dates": "1694-1778",
+     "role": "followed",
+     "note": "quoted at length on the first principles of things"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "87",
+     "url": "https://archive.org/details/b30539584_0001/page/n172/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "301",
+     "url": "https://archive.org/details/b30539584_0001/page/n386/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "101",
+     "url": "https://archive.org/details/b30539584_0001/page/n186/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La cause efficiente du mouvement, c’est Dieu seul (76): l’homme, la brute, la matiere, n’en sont que les causes occasionnelles.",
+    "from_image": true,
+    "tr": "The efficient cause of motion is God alone: man, beast and matter are only its occasional causes."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-095",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "On p. 347 he leaves open whether the human soul is the efficient or only the occasional cause of the body's motion, and refers to his Metaphysics."
+  },
+  {
+   "id": "1775-motion-060",
+   "question": "law-of-nature",
+   "text": "P",
+   "answer": "god-set-rule",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A law of matter is the fixed and constant way in which it receives, keeps, exerts, passes on and loses the action that moves it. The first laws depend on no more general cause, only on the free will of the creator, who set them to keep up the order he chose. They are three: impulsion, attraction and affinity.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "84-85",
+     "url": "https://archive.org/details/b30539584_0001/page/n169/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la maniere fixe & constante dont elle reçoit, conserve, exerce, communique & perd l’action qui l’anime",
+    "from_image": true,
+    "tr": "the fixed and constant way in which it receives, keeps, exerts, communicates and loses the action that gives it life"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-world-078",
+     "kind": "premise",
+     "detail": "the laws depend only on his will",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-061",
+   "question": "motion-definition",
+   "text": "P",
+   "answer": "place-after-place",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Motion is the carrying or successive passing of a body from one place to another, whatever the cause, direction and speed of the passing. Place, like motion, is absolute or relative.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "300",
+     "url": "https://archive.org/details/b30539584_0001/page/n385/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le mouvement est le transport ou le passage successif d’un corps, d’un lieu en un autre lieu",
+    "from_image": true,
+    "tr": "Motion is the carrying or the successive passage of a body from one place to another place"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-091",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-062",
+   "question": "motion-kinds",
+   "text": "P",
+   "answer": "local-only",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Motion is defined as a change of place, and its differences are only those of direction, speed, quantity and composition.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "300-301",
+     "url": "https://archive.org/details/b30539584_0001/page/n385/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-motion-061",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "He does not argue against other kinds of motion; the definition and the list of differences leave none."
+  },
+  {
+   "id": "1775-motion-063",
+   "question": "motion-persistence",
+   "text": "P",
+   "answer": "persists-of-itself",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "A body that has begun to move keeps its direction and its speed until some new cause changes one or the other. If bodies seem to tend to rest, that comes not from their nature but from the resistance of the air, their weight and other foreign causes.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "340-341",
+     "url": "https://archive.org/details/b30539584_0001/page/n425/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "349",
+     "url": "https://archive.org/details/b30539584_0001/page/n434/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Un corps qui a commencé à se mouvoir, conserve & la même direction & la même vîtesse, jusqu’à ce que quelque nouvelle cause occasionne un changement",
+    "from_image": true,
+    "tr": "A body that has begun to move keeps both the same direction and the same speed, until some new cause brings about a change"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-095",
+     "kind": "premise",
+     "detail": "a body, being inert, cannot pass of itself from one state to another",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-064",
+   "question": "first-law-grounds",
+   "text": "P",
+   "answer": "sufficient-reason",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The first proof is from the nature of matter. Every body is indifferent to rest or motion and cannot leave one state for another by any power of its own, so no change comes to it without an outside cause.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "the passive indifference of matter"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "340-341",
+     "url": "https://archive.org/details/b30539584_0001/page/n425/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-body-095",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-065",
+   "question": "first-law-grounds",
+   "text": "P",
+   "answer": "experience",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The second proof is from experience. Whenever a moving body is seen to change its direction or its speed, the change is found to be due to some cause, so it is natural to conclude that without one the body would have gone on as it was.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "every change seen in a motion has its cause"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "341",
+     "url": "https://archive.org/details/b30539584_0001/page/n426/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Cette théorie métaphysique est parfaitement d’accord avec l’expérience.",
+    "from_image": true,
+    "tr": "This metaphysical theory agrees perfectly with experience."
+   }
+  },
+  {
+   "id": "1775-motion-066",
+   "question": "motion-line",
+   "text": "P",
+   "answer": "straight-only",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A moving body tends by nature, and so far as it can, to move in a straight line. It must begin by a straight line, however small, and changes only if something makes it. A stone let go from a sling flies off by the tangent, and so do drops of water from a turning wheel.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the sling, the wheel, the vessel of water swung round"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "341-343",
+     "url": "https://archive.org/details/b30539584_0001/page/n426/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Un corps en mouvement tend naturellement & autant qu’il est en lui, à se mouvoir par une ligne droite.",
+    "from_image": true,
+    "tr": "A body in motion tends naturally, and as far as in it lies, to move in a straight line."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-motion-063",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-067",
+   "question": "perpetual-motion",
+   "text": "P",
+   "answer": "impossible",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Perpetual motion is naturally impossible. Either a body would have to go on for ever without meeting any obstacle, or it would have to give a spring or a machine more motion than it has itself, to make good what it keeps losing. Neither seems possible in the natural state of things.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "350",
+     "url": "https://archive.org/details/b30539584_0001/page/n435/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "donc dans l’état naturel des choses, le mouvement perpétuel est chimérique",
+    "from_image": true,
+    "tr": "therefore in the natural state of things perpetual motion is a chimera"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-motion-063",
+     "kind": "premise",
+     "detail": "the law holds, but every motion in nature meets causes that change it",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-068",
+   "question": "reaction",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The reaction is always equal and opposite to the action. Two springy balls that meet with equal masses and speeds fly back with the speeds they had, and nothing can have given them that but the reaction of the parts pressed in the shock.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "two elastic balls meeting"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "374",
+     "url": "https://archive.org/details/b30539584_0001/page/n459/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "463",
+     "url": "https://archive.org/details/b30539584_0001/page/n548/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la réaction, toujours égale & opposée à l’action",
+    "from_image": true,
+    "tr": "reaction, always equal and opposed to action"
+   }
+  },
+  {
+   "id": "1775-motion-069",
+   "question": "force-composition",
+   "text": "P",
+   "answer": "parallelogram",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A body drawn by two steady powers whose directions make an angle goes along the diagonal of the parallelogram built on those directions and in the ratio of the powers. The diagonal gives both their joint action and its effect.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "the place of the body at each part of the time"
+    },
+    {
+     "kind": "experiment",
+     "detail": "a ball struck by two hammers at once"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "399-402",
+     "url": "https://archive.org/details/b30539584_0001/page/n484/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ce mobile, en vertu de sa double impulsion, parcourra la diagonale d’un parallélogramme",
+    "from_image": true,
+    "tr": "this body, by virtue of its double impulse, will travel along the diagonal of a parallelogram"
+   }
+  },
+  {
+   "id": "1775-motion-070",
+   "question": "friction",
+   "text": "P",
+   "answer": "as-the-weight",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Friction is the resistance made by the unevenness of two heavy bodies, one moving on the other, whose roughnesses catch like teeth. It takes up part of the force of every machine. It is as the weight that presses, not as the surface, and comes to about a third of that weight.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a body drawn on its larger and its smaller face; a cube begins to slide at 19 degrees 18 minutes"
+    }
+   ],
+   "persons": [
+    {
+     "name": "John Theophilus Desaguliers",
+     "dates": "1683-1744",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "546-547",
+     "url": "https://archive.org/details/b30539584_0001/page/n631/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "549",
+     "url": "https://archive.org/details/b30539584_0001/page/n634/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La résistance occasionnée par le frottement, est proportionnelle, non à la surface, mais au poids du corps qui presse.",
+    "from_image": true,
+    "tr": "The resistance brought about by friction is proportional, not to the surface, but to the weight of the body that presses."
+   }
+  },
+  {
+   "id": "1775-motion-071",
+   "question": "balance",
+   "text": "P",
+   "answer": "equal-motions",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Two bodies balance when their motions are opposed and the product of mass and speed is the same in each. On a lever the speeds are as the distances from the prop, so two powers balance when their masses or absolute forces are inversely as those distances.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "488",
+     "url": "https://archive.org/details/b30539584_0001/page/n573/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "492",
+     "url": "https://archive.org/details/b30539584_0001/page/n577/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "quand leurs mouvements étant opposés, le produit de la masse par la vîtesse dans l’un, est égal au produit de la masse par la vîtesse dans l’autre",
+    "from_image": true,
+    "tr": "when, their motions being opposed, the product of mass by speed in the one is equal to the product of mass by speed in the other"
+   }
+  },
+  {
+   "id": "1775-motion-072",
+   "question": "will-free",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "By an act of its will the human soul freely makes or occasions more or less motion in the animal spirits, or in the fibres and muscles of its body. The soul is free to stop, change or suspend the action of its moving forces, so far as the body's free motions go.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "347",
+     "url": "https://archive.org/details/b30539584_0001/page/n432/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’ame qui met librement en jeu ses forces motrices, est la maîtresse d’en empêcher, d’en modifier, d’en suspendre l’action, comme il lui plaît",
+    "from_image": true,
+    "tr": "the soul, which freely sets its moving forces at work, is mistress to hinder, change or suspend their action as it pleases"
+   }
+  },
+  {
+   "id": "1775-motion-073",
+   "question": "motion-in-void",
+   "text": "P",
+   "answer": "yes-in-time",
+   "stance": "holds",
+   "part": "open",
+   "statement": "In a tube emptied of air a bit of down falls as fast as a plate of gold or lead. The earth and planets move in a space almost void, keep for ever the push and the pull given them at the beginning, and lose nothing, because nothing there destroys it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "feather and lead in an emptied tube"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "471",
+     "url": "https://archive.org/details/b30539584_0003/page/n476/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "495-496",
+     "url": "https://archive.org/details/b30539584_0003/page/n500/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "rien ne détruit dans l’espace vuide & incréé",
+    "from_image": true,
+    "tr": "nothing destroys in empty and uncreated space"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-115",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-074",
+   "question": "cause-definition",
+   "text": "P",
+   "answer": "efficient-and-occasional",
+   "stance": "holds",
+   "part": "open",
+   "statement": "An efficient cause is one that acts, and the creator is the only one in all the motion of nature. An occasional cause is what God has chosen as the occasion on which he gives that motion. For Descartes this was the contact of a pushing matter, for Newton it is the mere presence of two bodies together. All their followers agree on the first cause and differ only on the second.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "92",
+     "url": "https://archive.org/details/b30539584_0001/page/n177/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "500-501",
+     "url": "https://archive.org/details/b30539584_0003/page/n505/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est certain que le mouvement de gravitation a pour cause efficiente, non l’action même de la matiere",
+    "from_image": true,
+    "tr": "it is certain that the motion of gravitation has for its efficient cause, not the action of matter itself"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-motion-059",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-075",
+   "question": "causes-number",
+   "text": "P",
+   "answer": "efficient-occasional-final",
+   "stance": "holds",
+   "part": "open",
+   "statement": "He works with three: the efficient cause, which is God alone; the occasional or physical cause, which is a law of nature; and the final cause, the reason that may have led the creator to order things so, where only guesses can be made.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "4",
+     "page": "500-501",
+     "url": "https://archive.org/details/b30539584_0003/page/n505/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "565-566",
+     "url": "https://archive.org/details/b30539584_0003/page/n570/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la raison ou la cause finale qui a pu engager le Créateur à mettre tant de diversité arbitraire dans les révolutions",
+    "from_image": true,
+    "tr": "the reason or the final cause that may have led the Creator to put so much arbitrary diversity into the revolutions"
+   },
+   "note": "He does not count them in one place; the three names are gathered from his use."
+  },
+  {
+   "id": "1775-motion-076",
+   "question": "friction",
+   "text": "N",
+   "answer": "as-the-weight-and-surface",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Two things he finds constant in rubbing of every kind. It grows with the surfaces, other things equal, and it grows with the pressure. The dragging of one surface over another resists far more than rolling.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "his trials with the instrument described there"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "239",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n376/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Que le frottement augmente par l’augmentation des surfaces, toutes choses égales d’ailleurs.",
+    "from_image": true,
+    "tr": "That friction increases by the increase of the surfaces, all other things being equal."
+   }
+  },
+  {
+   "id": "1775-motion-077",
+   "question": "perpetual-motion",
+   "text": "N",
+   "answer": "impossible",
+   "stance": "holds",
+   "part": "open",
+   "statement": "There can be no lasting mechanical motion in the natural state. A body can move only through some space, and no place is wholly empty of matter; and it must slide on a surface or hang from a fixed point, where there is rubbing. So its motion lessens, and to go on for ever it would have to take new force at every instant, against the first law of motion. A clock kept going by a weight or spring is no perpetual motion, for the weight adds motion without cease. Those who seek it lose their time, their pains and their money.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "the first law of motion: a body keeps its state unless a new cause changes it"
+    },
+    {
+     "kind": "observation",
+     "detail": "rubbing and the resistance of the medium are met everywhere"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "256-257",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n393/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il ne peut y avoir de mouvement perpétuel méchanique dans l’état naturel",
+    "from_image": true,
+    "tr": "there can be no mechanical perpetual motion in the natural state"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-038",
+     "kind": "premise",
+     "detail": "a body meets matter everywhere, since no place is wholly empty",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-motion-078",
+   "question": "motion-quantity",
+   "text": "P",
+   "answer": "mass-times-velocity",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The quantity of motion is always the product of the mass and the speed. Two bodies have equal quantities when the one passes the other in mass just as much as it is passed in speed. So the molecules of fire, of the electric matter and of the animal spirits make up by an immense speed for their want of mass.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "307",
+     "url": "https://archive.org/details/b30539584_0001/page/n392/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "309",
+     "url": "https://archive.org/details/b30539584_0001/page/n394/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "quantité toujours égale au produit de la vîtesse par la masse",
+    "from_image": true,
+    "tr": "a quantity always equal to the product of the speed by the mass"
+   }
+  },
+  {
+   "id": "1775-motion-079",
+   "question": "action-reaction",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The force with which a pressed body acts back is always equal to the force that presses it. But it need not equal the whole first motion of the body that strikes, for a body that flees or gives way too easily escapes part of the blow.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "375",
+     "url": "https://archive.org/details/b30539584_0001/page/n460/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Quoique la force de réaction soit toujours égale à la force de compression, il ne s’ensuit pas que la réaction soit toujours égale à tout le mouvement primitif du corps frappant.",
+    "from_image": true,
+    "tr": "Although the force of reaction is always equal to the force of compression, it does not follow that the reaction is always equal to all the primitive motion of the striking body."
+   }
+  },
+  {
+   "id": "1775-motion-080",
+   "question": "collision",
+   "text": "P",
+   "answer": "hard-together-elastic-apart",
+   "stance": "holds",
+   "part": "common",
+   "statement": "When a body without spring strikes another, the motion is shared and not destroyed if the other rests or goes the same way; if they meet, the motions destroy each other in whole or in part, and the bodies go on together with what is left. Springy bodies are pressed in and push back with equal force.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "two hanging globes"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "364",
+     "url": "https://archive.org/details/b30539584_0001/page/n449/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "375",
+     "url": "https://archive.org/details/b30539584_0001/page/n460/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "avec un mouvement commun, qui est l’excès du plus grand mouvement sur le plus petit",
+    "from_image": true,
+    "tr": "with a common motion, which is the excess of the greater motion over the smaller"
+   }
+  },
+  {
+   "id": "1775-motion-081",
+   "question": "hard-bodies",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "We know no solid body in nature that is perfectly hard and cannot be pressed in. Only the primitive elements of matter are so, whose shapes cannot be changed or destroyed. The bodies we see are soft, like wax and butter, or springy, like marble, ivory and tempered steel.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "360",
+     "url": "https://archive.org/details/b30539584_0001/page/n445/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Nous ne connoissons aucun corps solide dans la nature, qui soit parfaitement dur & incompressible.",
+    "from_image": true,
+    "tr": "We know no solid body in nature that is perfectly hard and incompressible."
+   },
+   "note": "He calls the primitive elements of matter perfectly hard (also 1:9); the answer is for bodies made of them."
+  },
+  {
+   "id": "1775-motion-082",
+   "question": "duration-kinds",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Kinds of duration are not distinguished.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for durée, éternité, éternel, perpétuel, temps, with succession, permanente. Para calls space eternal and uncreated (4:457ff), coded under beyond-world."
+  },
+  {
+   "id": "1775-motion-083",
+   "question": "time-nature",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Time is measured and not defined.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for temps, tems, durée, instant, with est, consiste, nature, succession. Para 1:309: time is measured in hours, minutes, seconds and thirds."
+  },
+  {
+   "id": "1775-motion-084",
+   "question": "time-present",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Whether the present is an instant is not asked.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for présent, instant, indivisible, moment. \"Un instant indivisible\" (Nollet 1:312, 5:8) is said of blows and of light."
   }
  ]
 }

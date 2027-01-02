@@ -25,7 +25,7 @@
    "date": "2026-12-15",
    "by": "Claude Opus 5.5 (dependency pass, reread of the cited pages)"
   },
-  "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: winds and sound; most of Erxleben's section and Nollet's two lessons on air; Ferguson's air-pump experiments beyond those cited (pp. 179-200 read in the machine-read text, pp. 197 and 199 from the images); Hales, Boyle and Cavendish themselves. The terms table is not encoded. read_from is 'image' for the Ferguson citations marked so and 'ocr' where only the machine-read text was used; for the other texts, 'image' only where the entry quotes the page, otherwise 'unknown'. The site links Nollet's 'N 182–183' to leaf 208, which is p. 183 (charter); the claims follow the site. The common-ground item 'bodies contain air' cites only Biwald, Erxleben and Ferguson in the entry; Nollet and the Britannica are encoded from the dispute paragraphs. Biwald's two answers on the air from bodies (natural air drawn out unchanged; the products of burning not air) are two claims.",
+  "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: winds and sound; most of Erxleben's section and Nollet's two lessons on air; Ferguson's air-pump experiments beyond those cited (pp. 179-200 read in the machine-read text, pp. 197 and 199 from the images); Hales, Boyle and Cavendish themselves. The terms table is not encoded. read_from is 'image' for the Ferguson citations marked so and 'ocr' where only the machine-read text was used; for the other texts, 'image' only where the entry quotes the page, otherwise 'unknown'. The site links Nollet's 'N 182–183' to leaf 208, which is p. 183 (charter); the claims follow the site. The common-ground item 'bodies contain air' cites only Biwald, Erxleben and Ferguson in the entry; Nollet and the Britannica are encoded from the dispute paragraphs. Biwald's two answers on the air from bodies (natural air drawn out unchanged; the products of burning not air) are two claims. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-21",
    "by": "Claude Opus 5.5",
@@ -43,7 +43,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 3 (1766), Lesson X, pp. 182-183, 298, 321"
+   "parts": "t. 3 (1766), Lesson X, pp. 182-183, 298, 321. Added 2027-01-02 (core questions): t. 2 pp. 297, 300-301; t. 3 pp. 177, 187, 208, 208-209, 247-248, 268, 281, 417-420, 424"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -54,6 +54,10 @@
    "parts": "Pneumatics, vol. 3 pp. 484-490; Mechanics, vol. 3 p. 34; Chemistry, vol. 2 pp. 66-67",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its Pneumatics reprints Ferguson's Lecture VI and his air-pump experiments up to no. 26 from an edition before the fifth (17 grains and 'three following particulars', as in 1760 and 1770, against 16 and 'four' in 1776), and leaves out his paragraph on fixed air (F 199-200); its pp. 486-489 and 'Of winds' are not Ferguson's. Its Chemistry is its own."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 2 pp. 382-383, 382, 383, 385-386, 386-389, 390-394, 405, 410, 417, 418, 427-428, 441-443, 441, 447, 448, 450-451, 468, 472-473, 485, 487-489, 495-496, 495, 500-502, 501, 506-507, 507-509, 514-516, 532, 544"
   }
  },
  "placement": [
@@ -177,9 +181,40 @@
    "id": "1775-air-004",
    "question": "air-nature",
    "text": "N",
-   "stance": "not_found",
+   "answer": "heavy-elastic-fluid",
+   "stance": "holds",
    "part": "common",
-   "statement": "Nollet's definition of air was not cited in the entry."
+   "statement": "The globe is wrapped on every side in air, which has so marked a part in the workings of nature that we cannot doubt it began with the earth and is to last as long. Air has weight, as countless facts force us to own, and it is an elastic fluid that gives back the force used to press it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "177",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n202/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "187",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n212/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "208",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n235/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le globe que nous habitons est entouré d’air de toutes parts",
+    "from_image": true,
+    "tr": "the globe that we inhabit is surrounded with air on every side"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-air-005",
@@ -250,9 +285,48 @@
    "id": "1775-air-008",
    "question": "air-weight",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson X read."
+   "statement": "Facts without number force us to recognize the weight of the air. He gave several in hydrostatics, and here proves it directly with the air pump, which Otto von Guericke first made known at Regensburg in 1654.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "with the air pump"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Otto von Guericke",
+     "dates": "1602-1686",
+     "role": "credited",
+     "note": "the first maker of the air pump"
+    },
+    {
+     "name": "Robert Boyle",
+     "dates": "1627-1691",
+     "role": "credited",
+     "note": "he had one built and much improved it"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "187",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n212/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "des faits sans nombre nous forcent à reconnoître son poids",
+    "from_image": true,
+    "tr": "facts without number force us to recognize its weight"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-air-009",
@@ -303,9 +377,34 @@
    "id": "1775-air-011",
    "question": "air-pressure-volume",
    "text": "N",
-   "stance": "not_found",
+   "answer": "inversely",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson X read."
+   "statement": "Mercury is poured into the long arm of a bent tube whose short arm, 12 inches long, is closed. Four inches of mercury in the short arm answer to fourteen in the long, six to twenty-eight and nine to eighty-four.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the bent tube"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "208-209",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n235/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "6 pouces d’élévation vers G, répondent à 28 pouces de l’autre part ; & 9 pouces à 84",
+    "from_image": true,
+    "tr": "6 inches of height toward G answer to 28 inches on the other side; and 9 inches to 84"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here. The pages seen give the heights, not the rule in words. With the atmosphere at 28 inches they make the space of the air inversely as the load: 8 inches under 42, 6 under 56 and 3 under 112."
   },
   {
    "id": "1775-air-012",
@@ -378,9 +477,28 @@
    "id": "1775-air-016",
    "question": "air-heat",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson X read."
+   "statement": "Heat may be thought of as the effect of a very subtle matter that holds the parts of a body apart. It swells a mass of air, and it strengthens its spring in proportion to the pressure on it: the same degree of heat gives a double or triple spring to air made two or three times as dense.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "247-248",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n278/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le second effet de la chaleur de l’air, est d’augmenter son ressort, à proportion de la pression dont il est chargé",
+    "from_image": true,
+    "tr": "the second effect of the heat of the air is to increase its spring, in proportion to the pressure with which it is loaded"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-air-017",
@@ -439,9 +557,28 @@
    "id": "1775-air-020",
    "question": "air-breathing",
    "text": "N",
-   "stance": "not_found",
+   "answer": "spring-lost",
+   "stance": "leans",
    "part": "common",
-   "statement": "Not in the part of the lesson read for this entry."
+   "statement": "Animal life lies chiefly in the motion of the heart and the blood, which breathing keeps up. Air that has been breathed and not renewed can no longer serve, because, as some think with reason, it has lost much of its spring.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "268",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n301/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "281",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n314/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here. The full position is 1775-air-036."
   },
   {
    "id": "1775-air-021",
@@ -597,7 +734,6 @@
      "entry": "Pneumatics"
     }
    ],
-   "note": "Chemistry: the Britannica's own. Pneumatics: Ferguson's wording, reprinted (F 195-196). Restated 2026-11-21: the earlier statement added that the Pneumatics says air cannot be fixed, a misreading (see 1775-air-033).",
    "rests_on": [
     {
      "claim": "1775-air-047",
@@ -605,7 +741,8 @@
      "detail": "air is one of the four principles of which bodies are made",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Chemistry: the Britannica's own. Pneumatics: Ferguson's wording, reprinted (F 195-196). Restated 2026-11-21: the earlier statement added that the Pneumatics says air cannot be fixed, a misreading (see 1775-air-033)."
   },
   {
    "id": "1775-air-025",
@@ -929,9 +1066,48 @@
    "id": "1775-air-036",
    "question": "air-breathing",
    "text": "N",
-   "stance": "not_found",
+   "answer": "spring-lost",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Not in the part of the lesson read for this entry."
+   "statement": "Animal life lies chiefly in the motion of the heart and of the blood, and breathing keeps both up. Air that has been breathed and not renewed can no longer serve. Most physicists say that it is laden with vapours from the lungs that stop the circulation. Others, who think with reason that air is fit for breathing only so far as it is springy, believe that it loses much of its spring in the lungs, and must be renewed or cleared of the foreign parts it has taken up.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "air not renewed will not keep an animal alive"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Stephen Hales",
+     "dates": "1677-1761",
+     "role": "credited",
+     "note": "his Vegetable Staticks, ch. 6, for very curious observations on it"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "268",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n301/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "281",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n314/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Les autres pensant avec raison que l’air n’est propre à la respiration qu’autant qu’il est élastique",
+    "from_image": true,
+    "tr": "The others, thinking with reason that air is fit for breathing only so far as it is elastic"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-air-037",
@@ -1693,6 +1869,1020 @@
      "read_from": "ocr"
     }
    ]
+  },
+  {
+   "id": "1775-air-060",
+   "question": "air-nature",
+   "text": "P",
+   "answer": "heavy-elastic-fluid",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Air is a body of its own, heavy of itself, compressible and dilatable without measure, with a perfect and lasting spring that is as its density. It enters into nearly all compounds, and is one of the most powerful agents in nature. It is a first body, not a chance mixture of exhalations, and chemistry has never decomposed it. That its particles are little spiral springs is only an ingenious guess.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "its weight, its spring, and every trial of the chemists"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "382-383",
+     "url": "https://archive.org/details/b30539584_0002/page/n391/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "385-386",
+     "url": "https://archive.org/details/b30539584_0002/page/n394/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’air est un corps à part dans la nature; un corps pesant par lui-même; un corps immensément compressible & dilatable; un corps élastique",
+    "from_image": true,
+    "tr": "air is a body apart in nature; a body heavy of itself; a body immensely compressible and dilatable; an elastic body"
+   }
+  },
+  {
+   "id": "1775-air-061",
+   "question": "air-place",
+   "text": "P",
+   "answer": "over-water-and-earth",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Air wraps the earth on every side and, with the vapours and exhalations mixed in it, makes the atmosphere. It is found too in the pores of bodies and combined in their substance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "382",
+     "url": "https://archive.org/details/b30539584_0002/page/n391/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "447",
+     "url": "https://archive.org/details/b30539584_0002/page/n456/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’air qui enveloppe le globe terrestre, se trouve aussi en plus ou moins grande quantité dans l’intérieur des corps",
+    "from_image": true,
+    "tr": "The air that envelops the terrestrial globe is found also, in greater or lesser quantity, in the interior of bodies"
+   }
+  },
+  {
+   "id": "1775-air-062",
+   "question": "air-qualities",
+   "text": "P",
+   "answer": "tasteless-unseen",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Air is invisible, without smell or taste. It shows itself to none of our senses but touch, when it is moved, and that is enough to prove it a body. No heat, cold or moisture of its own is given it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Lucretius (Titus Lucretius Carus)",
+     "dates": "c. 99-c. 55 BC",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "383",
+     "url": "https://archive.org/details/b30539584_0002/page/n392/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "corps invisible, inodore, insipide, nous ne pouvons l’appercevoir par aucun de nos sens, si ce n’est par le toucher",
+    "from_image": true,
+    "tr": "an invisible, odourless, tasteless body, we can perceive it by none of our senses except touch"
+   }
+  },
+  {
+   "id": "1775-air-063",
+   "question": "air-weight",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A glass globe emptied of air and balanced goes down when air is let in, so air is heavy of itself. That it is not merely the weight of vapours is shown by pumping the air out slowly. The foreign particles fall to the bottom of the globe and stay, and the globe still grows lighter. A cubic foot of air weighs about one ounce and two fifths.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "weighing a globe full and empty of air"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "386-389",
+     "url": "https://archive.org/details/b30539584_0002/page/n395/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’air est un corps pesant par lui-même.",
+    "from_image": true,
+    "tr": "Air is a body heavy of itself."
+   }
+  },
+  {
+   "id": "1775-air-064",
+   "question": "air-pressure-volume",
+   "text": "P",
+   "answer": "inversely",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Air shut in a bent tube shrinks to half its room under one added atmosphere of mercury and to a third under two. Its density grows, up to a certain point, as the force that presses it. It is likely that beyond some point it stops yielding, or no longer follows the exact proportion.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "air shut in a bent tube by thirty and by sixty inches of mercury"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "390-394",
+     "url": "https://archive.org/details/b30539584_0002/page/n399/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la densité de l’air comprimé est proportionnelle jusqu’à un certain point, à la force qui le comprime",
+    "from_image": true,
+    "tr": "the density of compressed air is proportional, up to a certain point, to the force that compresses it"
+   }
+  },
+  {
+   "id": "1775-air-065",
+   "question": "suction-cause",
+   "text": "P",
+   "answer": "air-weight",
+   "stance": "holds",
+   "part": "open",
+   "statement": "When the piston rises the air under it is thinned and presses less than the outer air, which drives the water up the pipe. Water never rises more than thirty-two feet, because the pressure of the outer air can hold up no more. The horror of a vacuum, in which men once believed, had limits that varied with the density of the liquid, and this astonished Galileo.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galileo Galilei",
+     "dates": "1564-1642",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "410",
+     "url": "https://archive.org/details/b30539584_0002/page/n419/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "427-428",
+     "url": "https://archive.org/details/b30539584_0002/page/n436/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la pression de l’air extérieur ne peut élever l’eau dans le vuide, à plus de trente-deux pieds de hauteur",
+    "from_image": true,
+    "tr": "the pressure of the outer air cannot raise water in the void to more than thirty-two feet of height"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-063",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-066",
+   "question": "suction-cause",
+   "text": "P",
+   "answer": "prevent-void",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "In the days when the rise of liquids was laid to nature's horror of a vacuum, Galileo was much surprised that the horror had bounds. In a tube of fifty or sixty feet it lifted water no higher than thirty-two, and the twenty or thirty empty feet above troubled nature no more.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Galileo Galilei",
+     "dates": "1564-1642",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "410",
+     "url": "https://archive.org/details/b30539584_0002/page/n419/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Galilée fut fort étonné de voir que cette horreur de la nature pour le vuide avoit des bornes",
+    "from_image": true,
+    "tr": "Galileo was greatly astonished to see that this horror of nature for the void had limits"
+   }
+  },
+  {
+   "id": "1775-air-067",
+   "question": "air-breathing",
+   "text": "P",
+   "answer": "spring-lost",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Animals die when the air is pumped away. Their life hangs on the beating of the heart and the passage of the blood, and both hang on the pressure and spring of the air. Air warmed in the lungs swells and presses the blood on from the right side of the heart to the left. In a closed place animals languish, because the air is fouled, or because it takes up vapours in passing through the lungs again and again and loses its spring.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "cats, rabbits, birds and fish under the air pump"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "441-443",
+     "url": "https://archive.org/details/b30539584_0002/page/n450/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "se charge de vapeurs qui lui font perdre sa vertu élastique",
+    "from_image": true,
+    "tr": "takes up vapours that make it lose its elastic virtue"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-earth-101",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-068",
+   "question": "air-height",
+   "text": "P",
+   "answer": "measured",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The atmosphere is certainly much more than six leagues high. Most physicists give it fifteen or sixteen. That agrees well enough with the twilight, which is sunlight bent by the air until the sun is some eighteen degrees below the horizon. The exact height is uncertain, because no trials can be made above our highest mountains.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the length of twilight"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Philippe de La Hire",
+     "dates": "1640-1718",
+     "role": "credited"
+    },
+    {
+     "name": "Edmond Halley",
+     "dates": "1656-1742",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "485",
+     "url": "https://archive.org/details/b30539584_0002/page/n494/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la plupart des physiciens lui donnent communément quinze ou seize lieues",
+    "from_image": true,
+    "tr": "most physicists commonly give it fifteen or sixteen leagues"
+   }
+  },
+  {
+   "id": "1775-air-069",
+   "question": "air-heat",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In a barometer sealed at its lower end the mercury climbs in warmer air, because the little air shut in swells and its spring is strengthened by the heat, and sinks in colder. Air drawn into the lungs warms there, and grows in bulk and in the force with which it spreads.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the sealed barometer"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "417",
+     "url": "https://archive.org/details/b30539584_0002/page/n426/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "441",
+     "url": "https://archive.org/details/b30539584_0002/page/n450/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le ressort de l’air s’augmente par la chaleur",
+    "from_image": true,
+    "tr": "the spring of the air is increased by heat"
+   }
+  },
+  {
+   "id": "1775-air-070",
+   "question": "mercury-height",
+   "text": "P",
+   "answer": "varies-with-air",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The mercury rises and falls as the outer air is more or less heavy and springy. It stands lower the higher the place above the sea, by a line for some eleven or twelve toises near the sea level; observers do not quite agree on the amount.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Jean Chappe d'Auteroche",
+     "dates": "1722-1769",
+     "role": "credited"
+    },
+    {
+     "name": "Jean-Antoine Nollet",
+     "dates": "1700-1770",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "418",
+     "url": "https://archive.org/details/b30539584_0002/page/n427/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "472-473",
+     "url": "https://archive.org/details/b30539584_0002/page/n481/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la colonne de mercure DA s’éleve plus ou moins, selon que l’air extérieur est plus ou moins pesant, plus ou moins élastique",
+    "from_image": true,
+    "tr": "the column of mercury rises more or less, as the outer air is more or less heavy, more or less elastic"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-063",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-071",
+   "question": "tube-top",
+   "text": "P",
+   "answer": "nothing",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The space above the mercury or water is called a void. Mairan puts there a subtler air that passes through the pores of glass, and explains by it why mercury will sometimes hang at sixty inches; but the explanation has great difficulties. Does that air exist at all, and can it be squared with the great voids that Newton proved in the mass of the air?",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Jean-Jacques Dortous de Mairan",
+     "dates": "1678-1771",
+     "role": "reported"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "405",
+     "url": "https://archive.org/details/b30539584_0002/page/n414/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "410",
+     "url": "https://archive.org/details/b30539584_0002/page/n419/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "468",
+     "url": "https://archive.org/details/b30539584_0002/page/n477/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’existence de cet air subtil peut-elle se concilier avec la grandeur des vuides que l’immortel Newton a démontrée dans la masse de l’air?",
+    "from_image": true,
+    "tr": "Can the existence of this subtle air be reconciled with the greatness of the voids that the immortal Newton has demonstrated in the mass of the air?"
+   }
+  },
+  {
+   "id": "1775-air-072",
+   "question": "sound-nature",
+   "text": "P",
+   "answer": "motion",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sound is a shivering of the air, caused by the striking of two bodies whose insensible parts are shaken. In the sounding body it is a more or less quick shivering of those parts, in the air that of certain particles, in the ear that of one fibre of the cochlea, and in the soul a spiritual sensation.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "487-489",
+     "url": "https://archive.org/details/b30539584_0002/page/n496/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le son en général est un frémissement de l’air, occasionné par la collision de deux corps dont les parties ébranlées font frémir comme elles le fluide aérien qui les environne.",
+    "from_image": true,
+    "tr": "Sound in general is a quivering of the air, occasioned by the collision of two bodies whose shaken parts make the aerial fluid that surrounds them quiver as they do."
+   }
+  },
+  {
+   "id": "1775-air-073",
+   "question": "sound-propagation",
+   "text": "P",
+   "answer": "carried",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sound spreads by the air, which shares the shivering of the sounding body. A push given to some of the air passes to the parts next to it, which spring back in turn, and so on to the ear.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "495-496",
+     "url": "https://archive.org/details/b30539584_0002/page/n504/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le son se répand & se communique par le moyen du fluide aérien, qui participe au frémissement des parties insensibles du corps sonore.",
+    "from_image": true,
+    "tr": "Sound spreads and is communicated by means of the aerial fluid, which shares in the quivering of the insensible parts of the sounding body."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-072",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-074",
+   "question": "sound-vacuum",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A small bell under the receiver of an air pump grows fainter as the air is thinned, which proves that the sound would stop altogether if all the air could be drawn out. When the air is pressed in, the sound grows stronger.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a bell under the air pump"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "495",
+     "url": "https://archive.org/details/b30539584_0002/page/n504/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ce qui prouve que le son cesseroit totalement, si l’on pouvoit soutirer l’air entierement",
+    "from_image": true,
+    "tr": "which proves that the sound would cease totally, if one could draw off the air entirely"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-073",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-075",
+   "question": "sound-time",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sound covers 173 toises in a second, near or far. So the distance of a cannon or a thundercloud can be found by counting the seconds between the flash and the report. A woodcutter's axe is seen to strike before it is heard.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "measures made in France, England and Italy"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "507-509",
+     "url": "https://archive.org/details/b30539584_0002/page/n516/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le son parcourt uniformément 173 toises par seconde",
+    "from_image": true,
+    "tr": "sound travels uniformly 173 toises in a second"
+   }
+  },
+  {
+   "id": "1775-air-076",
+   "question": "sound-speed-same",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Deep or high, loud or soft, sound spreads always at the same speed. All the notes of an orchestra reach a listener together at twenty toises or at two thousand. Mairan thought high sounds a little quicker, but later and very careful trials in France, England and Italy did not bear him out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "trials in France, England, Italy"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean-Jacques Dortous de Mairan",
+     "dates": "1678-1771",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "506-507",
+     "url": "https://archive.org/details/b30539584_0002/page/n515/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le son, grave ou aigu, fort ou foible, se répand persévéramment avec la même vîtesse.",
+    "from_image": true,
+    "tr": "Sound, deep or high, loud or weak, spreads always with the same speed."
+   }
+  },
+  {
+   "id": "1775-air-077",
+   "question": "pitch-cause",
+   "text": "P",
+   "answer": "vibration-speed",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A sound is higher the more often the sounding body vibrates. A string vibrates faster the shorter, the thinner or the tighter it is: its vibrations are inversely as its length and its thickness, and as the square root of the stretching weight.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "strings of different length, thickness and tension"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "500-502",
+     "url": "https://archive.org/details/b30539584_0002/page/n509/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la diversité des tons, plus ou moins graves, plus ou moins aigus, a pour cause le plus ou moins de fréquence dans les vibrations totales & particulieres du corps sonore",
+    "from_image": true,
+    "tr": "the diversity of tones, more or less deep, more or less high, has for its cause the greater or lesser frequency in the total and particular vibrations of the sounding body"
+   }
+  },
+  {
+   "id": "1775-air-078",
+   "question": "echo-cause",
+   "text": "P",
+   "answer": "reflection",
+   "stance": "holds",
+   "part": "open",
+   "statement": "An echo is only air thrown back, whose vibrations, set up by the sounding body, come again to the ear after a time. Near a cave shaped so that the lines of voice strike it squarely, they return along their own path. He has heard an echo repeat clearly the whole first line of the Aeneid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "544",
+     "url": "https://archive.org/details/b30539584_0002/page/n553/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’écho n’est autre chose qu’un air réfléchi, dont les vibrations excitées par le corps sonore, reviennent après un certain tems affecter l’organe de l’ouïe",
+    "from_image": true,
+    "tr": "the echo is nothing but air thrown back, whose vibrations, set up by the sounding body, come back after a certain time to affect the organ of hearing"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-073",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-079",
+   "question": "sound-in-water",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sound passes from air into water and from water into air. A man wholly under water hears distinctly the sounds made outside near him. Water carefully cleared of its air carries sound as before, so it is not the air in the water that does it. The water need not yield: its hard globules pass the push along from one to the next.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a diver; a bell under water; water purged of air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean-Antoine Nollet",
+     "dates": "1700-1770",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "514-516",
+     "url": "https://archive.org/details/b30539584_0002/page/n523/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le son se transmet de l’air dans l’eau, de l’eau dans l’air.",
+    "from_image": true,
+    "tr": "Sound is transmitted from air into water, from water into air."
+   }
+  },
+  {
+   "id": "1775-air-080",
+   "question": "consonance-cause",
+   "text": "P",
+   "answer": "simple-ratios",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Two strings whose vibrations are as one to one give the unison, two to one the octave, three to two the fifth, four to three the fourth, and so on. The kinds of air he calls harmonic are those whose vibrations begin again together with those of the string after a certain number. He does not ask why some of these please and others do not.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "501",
+     "url": "https://archive.org/details/b30539584_0002/page/n510/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "532",
+     "url": "https://archive.org/details/b30539584_0002/page/n541/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "1 à 1, l’unisson: 2 à 1, l’octave: 4 à 1, la double octave: 3 à 2, la quinte: 4 à 3, la quarte: 5 à 4, la tierce majeure: 6 à 5 la tierce mineure",
+    "from_image": true,
+    "tr": "1 to 1, the unison; 2 to 1, the octave; 4 to 1, the double octave; 3 to 2, the fifth; 4 to 3, the fourth; 5 to 4, the major third; 6 to 5 the minor third"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-077",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-081",
+   "question": "suction-cause",
+   "text": "N",
+   "answer": "air-weight",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Galileo took the horror of the void for payment, like the others, until he saw its limits: water would rise only thirty-two feet in the pumps. Torricelli showed in 1643 that a column of the atmosphere balances a column of another liquid. The heights of the liquids are less as their densities are greater, water at 32 feet and mercury at 27½ inches, and the two columns have just the same weight. So what holds them up is no abstract quality, but a balance.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Torricelli’s tube: water stands at 32 feet and mercury at 27½ inches, in the inverse ratio of their densities"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galileo Galilei",
+     "dates": "1564-1642",
+     "role": "reported"
+    },
+    {
+     "name": "Evangelista Torricelli",
+     "dates": "1608-1647",
+     "role": "followed"
+    },
+    {
+     "name": "Blaise Pascal",
+     "dates": "1623-1662",
+     "role": "credited",
+     "note": "no one did more to find out and make known the weight of the air"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "297",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n334/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "300-301",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n337/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la cause de leur suspension n’est point une qualité abstraite",
+    "from_image": true,
+    "tr": "the cause of their being held up is not an abstract quality"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-008",
+     "kind": "premise",
+     "detail": "the mercury is pressed by the weight of a column of air",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-air-082",
+   "question": "sound-in-water",
+   "text": "N",
+   "answer": "yes-medium",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sound passes through water and through solids. An alarm was heard ringing in water cleared of air, no more weakly than in common water. He dived to different depths in still water and heard every kind of sound plainly, even the human voice. It was much weakened, but almost all in passing from the air into the water, for at three feet he heard nearly as well as at three inches. Since water carries sound it is elastic, and so can be compressed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "his own dives, and an alarm in water purged of air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Accademia del Cimento",
+     "dates": "1657-1667",
+     "role": "opposed",
+     "note": "they held that liquids cannot be compressed, since they could not press them into less space"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "417-420",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n456/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "si l’eau transmet le son, elle est élastique ; & si elle est élastique, il faut qu’elle soit compressible",
+    "from_image": true,
+    "tr": "if water transmits sound, it is elastic; and if it is elastic, it must be compressible"
+   }
+  },
+  {
+   "id": "1775-air-083",
+   "question": "sound-time",
+   "text": "N",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "In 1738 the Academy had Cassini de Thury, Maraldi and the Abbé de La Caille measure it on a line of 14,636 toises between the tower of Montlhéry and the pyramid of Montmartre. Sound goes 173 toises in a second, by day or night, in clear or rainy weather. So neither the motion of light nor vapours in the air have any part in it. A side wind makes no difference.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the Academy’s trials of 1738 between Montlhéry and Montmartre"
+    }
+   ],
+   "persons": [
+    {
+     "name": "César-François Cassini de Thury",
+     "dates": "1714-1784",
+     "role": "credited"
+    },
+    {
+     "name": "Giovanni Domenico Maraldi",
+     "dates": "1709-1788",
+     "role": "credited"
+    },
+    {
+     "name": "Nicolas-Louis de Lacaille",
+     "dates": "1713-1762",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "424",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n463/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le son parcourt 173 toises mesure de Paris en une seconde de temps, de jour ou de nuit, par un temps serein ou par un temps pluvieux.",
+    "from_image": true,
+    "tr": "Sound runs 173 toises, Paris measure, in one second of time, by day or by night, in clear weather or in rainy weather."
+   }
+  },
+  {
+   "id": "1775-air-084",
+   "question": "air-regions",
+   "text": "P",
+   "stance": "declines",
+   "part": "open",
+   "statement": "We can make no trials on the air higher than our highest mountains, so the middle and the upper region of the atmosphere escape our observation. How the air spreads and thins out there can be known only by guess. Most physicists give it fifteen or sixteen leagues of height, which fits what La Hire and Halley drew from the twilight.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "Philippe de La Hire",
+     "dates": "1640-1718",
+     "role": "reported"
+    },
+    {
+     "name": "Edmond Halley",
+     "dates": "1656-1742",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "485",
+     "url": "https://archive.org/details/b30539584_0002/page/n494/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la moyenne & la haute région de l’athmosphere échappent nécessairement à nos observations",
+    "from_image": true,
+    "tr": "the middle and the upper region of the atmosphere necessarily escape our observations"
+   }
+  },
+  {
+   "id": "1775-air-085",
+   "question": "air-in-bodies",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Bodies hold air in two ways. A little of it lies free and springy in their pores, and comes out in bubbles under the air pump. Much more is combined with their substance, robbed of its flow and its spring, and cannot be had without undoing the body. This is one of their first principles. A cubic inch of pig's blood has given 33 cubic inches of air, of deer's horn 234 and of oak 256.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "wood and stone in water under the air pump; bodies burnt by a lens in a closed tube over water"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "448",
+     "url": "https://archive.org/details/b30539584_0002/page/n457/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "450-451",
+     "url": "https://archive.org/details/b30539584_0002/page/n459/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Cet air combiné avec les corps, doit être regardé comme un de leurs principes primitifs, comme une de leurs parties constituantes.",
+    "from_image": true,
+    "tr": "This air combined with bodies must be regarded as one of their primitive principles, as one of their constituent parts."
+   }
   }
  ]
 }

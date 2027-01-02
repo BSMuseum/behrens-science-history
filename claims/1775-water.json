@@ -25,7 +25,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: efflux, waves, ice and vapour; springs and the sea belong to the terraqueous globe. Not yet read: Biwald pp. 31-48 and his specific gravities; Erxleben §§158-219 apart from the capillary tubes; Nollet's hydrostatic lessons proper, most of his capillary appendix, and Lesson XII on vapour and ice; Ferguson's Lecture V beyond pp. 101-102, 111 and the table of specific gravities (p. 159), and his hydraulic machines; the Britannica's Hydrostatics beyond its opening. Ferguson was searched in the machine-read text of the whole book for elements, ice and freezing, the qualities and purity of water, its turning into earth, and the internal motion of fluids; none is treated. Siglum B covers both Biwald volumes: citations to Physica generalis carry work 'biwald-generalis-1769' and link bsb10130800; the rest are Physica particularis (bsb10130796). read_from is 'image' for every Ferguson citation; for the others, 'image' only where the entry quotes the page, otherwise 'unknown'. Short quotations whose originals the entry does not reproduce carry orig null with a note. The site's link for Nollet t. 2 pp. 411-412 opened p. 410 (leaf 455); the claims cite leaf 456, read from the page image, and the site link was corrected in version 1794882361-1000.",
+  "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: efflux, waves, ice and vapour; springs and the sea belong to the terraqueous globe. Not yet read: Biwald pp. 31-48 and his specific gravities; Erxleben §§158-219 apart from the capillary tubes; Nollet's hydrostatic lessons proper, most of his capillary appendix, and Lesson XII on vapour and ice; Ferguson's Lecture V beyond pp. 101-102, 111 and the table of specific gravities (p. 159), and his hydraulic machines; the Britannica's Hydrostatics beyond its opening. Ferguson was searched in the machine-read text of the whole book for elements, ice and freezing, the qualities and purity of water, its turning into earth, and the internal motion of fluids; none is treated. Siglum B covers both Biwald volumes: citations to Physica generalis carry work 'biwald-generalis-1769' and link bsb10130800; the rest are Physica particularis (bsb10130796). read_from is 'image' for every Ferguson citation; for the others, 'image' only where the entry quotes the page, otherwise 'unknown'. Short quotations whose originals the entry does not reproduce carry orig null with a note. The site's link for Nollet t. 2 pp. 411-412 opened p. 410 (leaf 455); the claims cite leaf 456, read from the page image, and the site link was corrected in version 1794882361-1000. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-20",
    "by": "Claude Opus 5.5",
@@ -47,7 +47,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 2 appendix to Lesson VIII on capillary tubes, pp. 401-435, and p. 471; t. 4 Lesson XII, pp. 3-40, and p. 383"
+   "parts": "t. 2 appendix to Lesson VIII on capillary tubes, pp. 401-435, and p. 471; t. 4 Lesson XII, pp. 3-40, and p. 383. Added 2027-01-02 (core questions): t. 2 pp. 246-247; t. 3 pp. 418-419"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -58,6 +58,10 @@
    "parts": "Chemistry 'Of Water' ii 66-67; Hydrostatics ii 804; Mechanics iii 33; entry Water iii 936",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its Hydrostatics (vol. 2 from p. 804) reprints Ferguson's Lecture V, with small differences from the 1776 edition ('so exceedingly small' for 'so small', 'since' for 'seeming', p. 804 read from the image), and its Mechanics p. 33 reprints his Lecture I p. 6 ('all around' for 'all round'). Its Chemistry 'Of Water' and its entry Water are its own (no five-word sequences shared with the Lectures)."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 1 pp. 123-127, 189, 208; t. 2 pp. 252, 252-253, 282-283, 292-294, 297-298, 306-308, 334-335"
   }
  },
  "placement": [
@@ -392,9 +396,28 @@
    "id": "1775-water-013",
    "question": "fluid-pressure",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Nollet's hydrostatic lessons proper were not read."
+   "statement": "Liquids press in every direction. They weigh downward like all bodies, press sideways on what holds them in, and tend to rise when they join with higher and so heavier quantities. Their small parts may be thought of as a heap of little globes not set squarely one on another, so that one column pushes between two others and drives them apart.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "246-247",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n275/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Les liqueurs exercent leur pesanteur en toutes sortes de sens.",
+    "from_image": true,
+    "tr": "Liquids exert their weight in every direction."
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-water-014",
@@ -1201,7 +1224,6 @@
     "orig": "the attraction of a ring of particles of the glass all around in the tube, immediately above those to which the water at any instant rises",
     "from_image": true
    },
-   "note": "Ferguson's wording, reprinted (F 6), where the 1776 edition reads 'all round' for 'all around'",
    "rests_on": [
     {
      "claim": "1775-body-052",
@@ -1209,7 +1231,8 @@
      "detail": "capillary rise the first instance of the attraction of cohesion (Mechanics)",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Ferguson's wording, reprinted (F 6), where the 1776 edition reads 'all round' for 'all around'"
   },
   {
    "id": "1775-water-040",
@@ -2106,7 +2129,6 @@
     "orig": "since they are so easily moved among one another",
     "from_image": true
    },
-   "note": "Ferguson's wording, reprinted (F 101), where the 1776 edition reads 'seeming' for 'since'",
    "rests_on": [
     {
      "claim": "1775-water-031",
@@ -2114,7 +2136,8 @@
      "detail": "the particles are hard, since no fluid but air or steam can be compressed",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Ferguson's wording, reprinted (F 101), where the 1776 edition reads 'seeming' for 'since'"
   },
   {
    "id": "1775-water-068",
@@ -2466,6 +2489,357 @@
    "stance": "not_taken_up",
    "part": "dispute",
    "statement": "Not raised (search of the machine-read text of the whole book)."
+  },
+  {
+   "id": "1775-water-084",
+   "question": "dissolving-cause",
+   "text": "P",
+   "answer": "affinity-pulls-apart",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Salt dissolves in water by the special attraction between the water and the salt. Water drawn into the pores of the salt parts its molecules and takes them up, and each layer hands them on to the next until all the water is full. No whirling matter, general attraction, heat or weight of the water can do it. The salt is divided, not decomposed.",
+   "confidence": {
+    "level": "probable",
+    "printed": "semble dépendre uniquement",
+    "translation": "seems to depend solely"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a thermometer does not rise when salt is put in the water; water full of one salt still dissolves another"
+    },
+    {
+     "kind": "refutation",
+     "detail": "the other causes are taken and set aside one by one"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the Cartesians",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "123-127",
+     "url": "https://archive.org/details/b30539584_0001/page/n208/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le phénomene de la dissolution des sels, semble dépendre uniquement de la loi d’affinité ou d’attraction spéciale entre l’eau & les sels.",
+    "from_image": true,
+    "tr": "The dissolving of salts seems to depend solely on the law of affinity or special attraction between water and salts."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-096",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-water-085",
+   "question": "water-composition",
+   "text": "P",
+   "answer": "simple",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Water seems a simple body that nothing can alter: no chemical analysis can decompose it, and the chemists count it among the first and indestructible principles. The little earth got from it by distilling is foreign to it. It is absurd to think that water breaks up and turns into earth and salts to form bodies.",
+   "confidence": {
+    "level": "probable",
+    "printed": "paroît être",
+    "translation": "appears to be"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "chemical analysis"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jan Baptist van Helmont",
+     "dates": "1580-1644",
+     "role": "opposed",
+     "note": "his willow proves only that water and air carry the principles of bodies"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "189",
+     "url": "https://archive.org/details/b30539584_0001/page/n274/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "208",
+     "url": "https://archive.org/details/b30539584_0001/page/n293/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’eau paroît être un corps simple & inaltérable: aucune analyse chymique ne peut la décomposer",
+    "from_image": true,
+    "tr": "Water appears to be a simple and unalterable body: no chemical analysis can decompose it"
+   }
+  },
+  {
+   "id": "1775-water-086",
+   "question": "fluid-pressure",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Liquids press every way, from above down, from below up, and from side to side, because their smooth particles, each with its own weight, slide on and push apart their neighbours. Water keeps its full weight within water. The pressure on the bottom or the side of a vessel is as the base and the height, and not as the amount of liquid.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a cylindrical and a conical vessel of equal base and height lift the same weight"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "282-283",
+     "url": "https://archive.org/details/b30539584_0002/page/n291/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "292-294",
+     "url": "https://archive.org/details/b30539584_0002/page/n301/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Les liquides, homogenes ou hétérogenes, gravitent en tous sens; de haut en bas, de bas en haut, de gauche à droite, de droite à gauche.",
+    "from_image": true,
+    "tr": "Liquids, homogeneous or heterogeneous, press in all directions: from above downward, from below upward, from left to right, from right to left."
+   }
+  },
+  {
+   "id": "1775-water-087",
+   "question": "efflux-speed",
+   "text": "P",
+   "answer": "fall-from-height",
+   "stance": "holds",
+   "part": "open",
+   "statement": "From equal openings in a vessel kept full the amounts that run out are as the square roots of the heights of the liquid above them: one foot down gives one, four feet two, nine feet three. The push is as the height, and is shared between the mass driven out and its speed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "three equal openings at one, four and nine feet"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "297-298",
+     "url": "https://archive.org/details/b30539584_0002/page/n306/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les quantités de liquide qui s’écouleront, seront comme les racines quarrées des hauteurs du liquide au-dessus de ces ouvertures",
+    "from_image": true,
+    "tr": "the quantities of liquid that flow out will be as the square roots of the heights of the liquid above these openings"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-water-086",
+     "kind": "premise",
+     "detail": "the pressures are as the heights",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-water-088",
+   "question": "buoyancy",
+   "text": "P",
+   "answer": "displaced-weight",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A body sunk in a liquid becomes part of its columns, which are in balance. It goes down if it is heavier than the liquid whose place it takes, and as it goes it lifts a bulk of liquid equal to its own. That liquid pushes back with its whole weight, so the body loses as much of its weight as the liquid it displaces weighs.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "306-308",
+     "url": "https://archive.org/details/b30539584_0002/page/n315/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "doit détruire une partie de la gravité du solide égale à sa gravité propre",
+    "from_image": true,
+    "tr": "must destroy a part of the gravity of the solid equal to its own gravity"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-water-086",
+     "kind": "premise",
+     "detail": "the columns of a liquid are everywhere in balance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-water-089",
+   "question": "water-compressible",
+   "text": "N",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "dispute",
+   "statement": "That liquids cannot be compressed rests only on the failure of the Florentine academicians and others to press them into less space. It would have been wiser to conclude that if they give way, it is by too little to be seen. No known fact proves water absolutely incompressible, and that it carries sound seems to finish the opinion.",
+   "confidence": {
+    "level": "probable"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "sound passes through water, so it must be elastic"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Accademia del Cimento",
+     "dates": "1657-1667",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "418-419",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n457/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Aucun fait connu ne prouve donc l’incompressibilité absolue de l’eau",
+    "from_image": true,
+    "tr": "No known fact, then, proves the absolute incompressibility of water"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-air-082",
+     "kind": "premise",
+     "detail": "what carries sound must be springy, and so give way to pressure",
+     "basis": "page"
+    }
+   ],
+   "note": "Compare 1775-water-033, from his lesson on water, where he reports that no trial has pressed it into less space."
+  },
+  {
+   "id": "1775-water-090",
+   "question": "water-qualities",
+   "text": "P",
+   "answer": "tasteless-clear",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Water is one of the four elements that enter into bodies. It is clear, without taste or smell, easily thinned out, commonly fluid, and can be felt. Pure water seems to be a gathering of like molecules, unbreakable, unbending, very small, smooth and slippery, with no power of their own to touch taste or smell.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "252",
+     "url": "https://archive.org/details/b30539584_0002/page/n261/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "un corps diaphane, insipide, inodore, très-rarescible, communément fluide, sensible & palpable",
+    "from_image": true,
+    "tr": "a transparent body, tasteless, odourless, easily rarefied, commonly fluid, sensible and palpable"
+   }
+  },
+  {
+   "id": "1775-water-091",
+   "question": "water-purity",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rain water, caught in clean vessels as it falls, is the simplest and purest. Yet it always holds some salt, earthy and sulphurous matter, which it takes up from the air by its attraction, as chemists have found in every land. Spring and river water are less pure, for they dissolve what they run over.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the analyses of the chemists"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "252-253",
+     "url": "https://archive.org/details/b30539584_0002/page/n261/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "elle contient cependant toujours quelques substances salines, terreuses, sulfureuses, étrangeres à sa nature",
+    "from_image": true,
+    "tr": "it nevertheless always contains some saline, earthy, sulphurous substances, foreign to its nature"
+   }
+  },
+  {
+   "id": "1775-water-092",
+   "question": "capillary-height",
+   "text": "P",
+   "answer": "inverse-to-bore",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In a narrow tube any liquid but mercury and melted metals stands above its level in the basin, and seems to stand higher inversely as the bore: twice as high in a tube half as wide. The height does not follow the lightness of the liquid, for spirit of wine, the lightest, rises least.",
+   "confidence": {
+    "level": "probable",
+    "printed": "paroît être",
+    "translation": "seems to be"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "tubes of different bores in one basin, and one tube in several liquids"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "334-335",
+     "url": "https://archive.org/details/b30539584_0002/page/n343/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "elle paroît être en raison inverse des diametres",
+    "from_image": true,
+    "tr": "it seems to be in the inverse ratio of the diameters"
+   }
   }
  ]
 }

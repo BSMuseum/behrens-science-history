@@ -25,7 +25,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, on the nature of fire and heat. Not covered: cold and ice, flame, thermometers and the measurement of heat; Biwald's replies to objections; the rest of Nollet's two lessons on fire; Boerhaave's treatise. The terms table is not encoded. read_from is 'image' only where the entry quotes the page; other citations are 'unknown'. The entry was written before the conventions review and has not been checked against it. The Britannica's Chemistry is cited by page; the scan leaf is given for pp. 66-67 only (from the charter); p. 68 and the entries Fire and Heat have none. The common-ground item 'The nature of fire is not settled' rests on Nollet alone in the entry; it is encoded under the local question fire-nature-known, with Erxleben's open question coded 'no' and Biwald's conclusion coded 'yes', from the entry's own summary that he teaches it as demonstrated. British text from 2026-11-21: Martin's Grammar, 'Of Heat, Cold, &c.' (pp. 114-116) with pp. 35, 111, 113 and the note on p. 197, all read from the page images except p. 36 and p. 57 (OCR); the OCR of the whole 1778 book was searched for phlogiston, pabulum, calx, weight, inflammable and food of fire. The passage already stands in the 1762 printing (OCR). The Britannica is supplementary; its claims are unchanged.",
+  "coverage": "One text per region, on the nature of fire and heat. Not covered: cold and ice, flame, thermometers and the measurement of heat; Biwald's replies to objections; the rest of Nollet's two lessons on fire; Boerhaave's treatise. The terms table is not encoded. read_from is 'image' only where the entry quotes the page; other citations are 'unknown'. The entry was written before the conventions review and has not been checked against it. The Britannica's Chemistry is cited by page; the scan leaf is given for pp. 66-67 only (from the charter); p. 68 and the entries Fire and Heat have none. The common-ground item 'The nature of fire is not settled' rests on Nollet alone in the entry; it is encoded under the local question fire-nature-known, with Erxleben's open question coded 'no' and Biwald's conclusion coded 'yes', from the entry's own summary that he teaches it as demonstrated. British text from 2026-11-21: Martin's Grammar, 'Of Heat, Cold, &c.' (pp. 114-116) with pp. 35, 111, 113 and the note on p. 197, all read from the page images except p. 36 and p. 57 (OCR); the OCR of the whole 1778 book was searched for phlogiston, pabulum, calx, weight, inflammable and food of fire. The passage already stands in the 1762 printing (OCR). The Britannica is supplementary; its claims are unchanged. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-21",
    "by": "Claude Opus 5.5",
@@ -49,7 +49,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 4 (1765), Lesson XIII, pp. 155-168"
+   "parts": "t. 4 (1765), Lesson XIII, pp. 155-168. Added 2027-01-02 (core questions): t. 3 pp. 247, 291, 293; t. 4 pp. 180, 209-211, 237, 373-374, 470-471, 476-479, 508"
   },
   "EB": {
    "text": "britannica-1771",
@@ -60,6 +60,10 @@
   "M": {
    "text": "martin-grammar-1778",
    "parts": "Part I, the chapter on consistence and fluidity, heat and cold: 'Of Heat, Cold, &c.' pp. 114-116, fluidity p. 113; rarefaction p. 111; the elements p. 35; the note on vapours p. 197 (Part III)"
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 1 pp. 234-235, 241-243; t. 2 pp. 240-241, 444-447, 445; t. 3 pp. 71, 371-376, 376-377, 380, 382, 401-402, 402, 404; t. 4 pp. 295"
   }
  },
  "placement": [
@@ -177,9 +181,48 @@
    "id": "1775-fire-003",
    "question": "heat-sources",
    "text": "N",
-   "stance": "not_found",
+   "answer": "many-ways",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson XIII read."
+   "statement": "Fire is present everywhere, and the means of making it felt are within everyone's reach. The ways of rousing it come down to two or three heads, apart from fire caught from a fire already burning. By rubbing, or by blows often repeated, great heat and even flame can be raised in every sort of body, mineral, vegetable or animal.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "four trials on bodies of the three kingdoms"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "209-211",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n224/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "237",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n252/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "On peut rapporter à deux ou trois chefs tous les moyens que nous employons pour exciter le feu",
+    "from_image": true,
+    "tr": "One can bring under two or three heads all the means that we use to excite fire"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-018",
+     "kind": "premise",
+     "detail": "the means only set at work a fire already in every body",
+     "basis": "page"
+    }
+   ],
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-fire-004",
@@ -231,9 +274,34 @@
    "id": "1775-fire-007",
    "question": "heat-expands",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson XIII read."
+   "statement": "All solids, marble, stone, baked earth, glass, metal, wood, bark, bone, leather and horn, swell by the action of fire and draw together in cooling. So nothing we see keeps the same size from one season or hour to the next. Stones that are calcined and woods that are dried seem to shrink, but only because some of their substance goes off.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "many trials by different persons at different times"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "373-374",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n396/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "tout ce que nous voyons, bijoux, instrumens, meubles, édifices, devient alternativement plus grand, & plus petit",
+    "from_image": true,
+    "tr": "all that we see, jewels, instruments, furniture, buildings, becomes by turns larger and smaller"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-fire-008",
@@ -280,9 +348,28 @@
    "id": "1775-fire-011",
    "question": "flame-nature",
    "text": "N",
-   "stance": "not_found",
+   "answer": "burning-gas",
+   "stance": "holds",
    "part": "common",
-   "statement": "Flame was not read in Nollet for this entry."
+   "statement": "The flame of a candle is a burning vapour, a fluid set alight and shining, that tends to spread and scatter. It would be round of itself if nothing outside drove it one way. It is plunged in air, a heavier fluid. Its reddish tip comes of watery and grosser parts that pass through without catching fire, and its blue foot perhaps of sulphur.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "4",
+     "page": "470-471",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n497/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La flamme d’une chandelle est donc un fluide embrasé & lumineux, qui tend à s’étendre & à se dissiper",
+    "from_image": true,
+    "tr": "The flame of a candle, then, is a fluid on fire and luminous, which tends to spread and to scatter"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-fire-012",
@@ -761,9 +848,44 @@
    "id": "1775-fire-030",
    "question": "fire-food",
    "text": "N",
-   "stance": "not_found",
+   "answer": "every-part",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not in the part of the lesson read for this entry."
+   "statement": "Boerhaave and several able physicists give this property to oil, a principle of almost all mixed bodies, and say that a body burns the better the more it has of it. That agrees well with what we see every day. But is light oil the only thing truly inflammable? Every least portion of matter holds some fire shut up in it, which breaks out once the fire outside gives it strength enough to burst its bonds. So everything is inflammable in this sense, and oil only yields to a lesser fire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Herman Boerhaave",
+     "dates": "1668-1738",
+     "role": "opposed",
+     "note": "oil as the one food of fire"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "476-479",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n505/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Ainsi tout est inflammable en ce sens",
+    "from_image": true,
+    "tr": "So everything is inflammable in this sense"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-018",
+     "kind": "premise",
+     "detail": "fire is a matter shut up in every least portion of bodies",
+     "basis": "page"
+    }
+   ],
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here. He says himself that the opinion will perhaps seem a little singular (p. 477)."
   },
   {
    "id": "1775-fire-031",
@@ -1521,7 +1643,6 @@
     "orig": "That Heat is Fire, and that the Particles of Fire are in a constant and violent Agitation and State of Motion among themselves",
     "from_image": true
    },
-   "note": "Bears on the meteors entry (vapour-rise) too.",
    "rests_on": [
     {
      "claim": "1775-fire-050",
@@ -1529,7 +1650,8 @@
      "detail": "heat is fire, its particles in violent agitation",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Bears on the meteors entry (vapour-rise) too."
   },
   {
    "id": "1775-fire-055",
@@ -1607,6 +1729,574 @@
     "orig": "there are no other Elements of natural Bodies than the primogenial Particles of Matter",
     "from_image": true
    }
+  },
+  {
+   "id": "1775-fire-059",
+   "question": "heat-expands",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "All bodies, solid, liquid and fluid, take up more room with heat and less with cold, except the first elements themselves, which seem unalterable. A bar of iron, bronze or steel shrinks when it passes from heat to cold; a bladder of air is tight in summer and slack in winter; the liquor in a thermometer rises and falls.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "metal bars, a bladder of air, the thermometer"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "234-235",
+     "url": "https://archive.org/details/b30539584_0001/page/n319/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "tous les corps, solides, liquides, fluides, se condensent & se dilatent",
+    "from_image": true,
+    "tr": "all bodies, solid, liquid and fluid, condense and dilate"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-112",
+     "kind": "premise",
+     "detail": "bodies have pores, so their parts can draw together",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-fire-060",
+   "question": "heat-measure",
+   "text": "P",
+   "answer": "thermometer",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The thermometer measures the exact quantity of heat and cold. Réaumur brought it to perfection by fixing the points of crushed ice and boiling water, eighty degrees apart, so that an observer's figures can be understood all over the world. A degree of heat that swells mercury by an eightieth in France does the same in China, Canada and Brazil.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René-Antoine Ferchault de Réaumur",
+     "dates": "1683-1757",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "241-243",
+     "url": "https://archive.org/details/b30539584_0001/page/n326/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le thermometre est un instrument propre à mesurer la quantité précise du chaud & du froid.",
+    "from_image": true,
+    "tr": "The thermometer is an instrument fit to measure the precise quantity of heat and cold."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-059",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-fire-061",
+   "question": "fire-food",
+   "text": "P",
+   "answer": "fixed-fire",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Burning is nothing but the freeing of the inflammable principle, phlogiston, that a body holds as one of its parts. Where it is plentiful and oily, as in wood, resins and fats, the body burns with a bright flame, smoke and soot; where it is scarce and tightly held, as in the imperfect metals, the body only reddens. What is left without it is ash or calx.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "240-241",
+     "url": "https://archive.org/details/b30539584_0002/page/n249/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La combustion d’un corps, n’est autre chose que le dégagement du principe inflammable qu’il contient & qui est un de ses constitutifs",
+    "from_image": true,
+    "tr": "The combustion of a body is nothing but the setting free of the inflammable principle which it contains and which is one of its constituents"
+   },
+   "note": "Phlogiston is fire combined with other substances (1:215-216)."
+  },
+  {
+   "id": "1775-fire-062",
+   "question": "flame-air",
+   "text": "P",
+   "answer": "springy-fluid",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A candle dies as the air is pumped away, and wood in a closed vessel stands the fiercest fire without burning. Flame seems to be a trembling of the particles of the burning body, and needs a fluid round it that by its spring gets in among them, drives their fire into those not yet lit, divides them and frees their phlogiston. In a closed place the vapours of the lamp destroy the spring of the air.",
+   "confidence": {
+    "level": "probable",
+    "printed": "il est vraisemblable",
+    "translation": "it is likely"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a candle, gunpowder and flint under the air pump; wood heated in closed vessels"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "444-447",
+     "url": "https://archive.org/details/b30539584_0002/page/n453/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’air est nécessaire à la production & à l’entretien de la flamme",
+    "from_image": true,
+    "tr": "air is necessary to the production and to the upkeep of flame"
+   }
+  },
+  {
+   "id": "1775-fire-063",
+   "question": "flame-nature",
+   "text": "P",
+   "answer": "burning-body-parts",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Whatever be the nature of fire, flame is likely to be a motion of vibration kept up in the particles of the inflammable body, which scatter as a very subtle fluid moving every way.",
+   "confidence": {
+    "level": "probable",
+    "printed": "il est vraisemblable",
+    "translation": "it is likely"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "445",
+     "url": "https://archive.org/details/b30539584_0002/page/n454/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est vraisemblable que la flamme consiste dans un mouvement de vibration persévéramment imprimé aux molécules du corps inflammable",
+    "from_image": true,
+    "tr": "it is likely that flame consists in a motion of vibration persistently impressed on the molecules of the inflammable body"
+   }
+  },
+  {
+   "id": "1775-fire-064",
+   "question": "cold-light",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A phosphorus is a substance able to give light in the dark by an inner fermentation that gives no sensible heat. Glow-worms, some rotten wood and cats' eyes shine so, and diamonds that have been in the sun, and the Bologna stone once calcined. The matter seems to have more to do with light than with fire.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "71",
+     "url": "https://archive.org/details/b30539584_0004/page/n76/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "par le moyen d’une fermentation intrinseque qui ne donne point une chaleur sensible",
+    "from_image": true,
+    "tr": "by means of an intrinsic fermentation that gives no sensible heat"
+   }
+  },
+  {
+   "id": "1775-fire-065",
+   "question": "heat-nature",
+   "text": "P",
+   "answer": "matter-of-fire",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Elementary fire is a material substance, a fluid of its own, unalterable and alike in all its parts, always moving or ready to move, and fine enough to pass freely through the hardest bodies. It spreads and divides their parts, and heat and burning are its work. Fire is not a chance heap of particles of other bodies set moving, for a spark grows into a great blaze, where other motion dies away as it is shared.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "a spark grows into a great fire"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "371-376",
+     "url": "https://archive.org/details/b30539584_0004/page/n376/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le feu élémentaire est une substance à part, un fluide dont la nature est inaltérable, sensiblement homogene, toujours en mouvement ou toujours disposée au mouvement.",
+    "from_image": true,
+    "tr": "Elementary fire is a substance apart, a fluid whose nature is unalterable, sensibly homogeneous, always in motion or always disposed to motion."
+   }
+  },
+  {
+   "id": "1775-fire-066",
+   "question": "radiant-heat",
+   "text": "P",
+   "answer": "same-kind",
+   "stance": "leans",
+   "part": "open",
+   "statement": "It is likely enough that fire and light are one and the same element with two effects. Light burns, as the burning glass shows even in the void, and fire gives light. Nature is lavish in effects and sparing in causes. Too thin, the rays light without heating, as from the stars, the moon and some phosphori.",
+   "confidence": {
+    "level": "probable",
+    "printed": "assez vraisemblable",
+    "translation": "likely enough"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a burning glass in the void"
+    },
+    {
+     "kind": "simplicity",
+     "detail": "one cause where one is enough"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "376-377",
+     "url": "https://archive.org/details/b30539584_0004/page/n381/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Il est assez vraisemblable que le feu & la lumiere ne sont qu’un seul & même élément.",
+    "from_image": true,
+    "tr": "It is likely enough that fire and light are only one and the same element."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-065",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-fire-067",
+   "question": "pores-filled",
+   "text": "P",
+   "answer": "subtler-matter",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The element of fire, spread in greater or less amount through all nature, is likely to lodge everywhere in the pores of bodies and come into balance with that in the air around, as water lodges in a sponge.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Il est vraisemblable",
+    "translation": "It is likely"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "380",
+     "url": "https://archive.org/details/b30539584_0004/page/n385/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "se loge par-tout dans les pores des corps, & s’y met en équilibre",
+    "from_image": true,
+    "tr": "lodges everywhere in the pores of bodies, and there comes into equilibrium"
+   },
+   "note": "He denies that the pores of all nature are full: Newton's voids are real (4, §1403)."
+  },
+  {
+   "id": "1775-fire-068",
+   "question": "cold-nature",
+   "text": "P",
+   "answer": "privation-of-heat",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Cold is only the want of free fire, fire in action, as darkness is only the want of light. The more elementary fire there is moving in a body the warmer its parts, and the less the colder. There is no infinite cold in nature, for the coldest bodies always keep some of this fire in their pores, and it keeps escaping until it is in balance with that of the air around.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "401-402",
+     "url": "https://archive.org/details/b30539584_0004/page/n406/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le froid n’est autre chose que l’absence ou la privation du feu libre ou du feu en action",
+    "from_image": true,
+    "tr": "Cold is nothing but the absence or privation of free fire or of fire in action"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-065",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-fire-069",
+   "question": "heat-sources",
+   "text": "P",
+   "answer": "two-ways",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Fire passes on in two quite different ways. Free fire is shared out, as when hot iron warms what it touches or boiling water is poured into cold: the one body loses exactly what the other gains. Fire combined in a body breeds more fire, being set loose from the principles that held it by affinity, as when a spark falls on tinder or a dungheap ferments.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "382",
+     "url": "https://archive.org/details/b30539584_0004/page/n387/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Le feu pur se communique par voie de division: le feu combiné se communique par voie de production.",
+    "from_image": true,
+    "tr": "Pure fire is communicated by way of division: combined fire is communicated by way of production."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-065",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-fire-070",
+   "question": "antiperistasis",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Bodies set in one temperature take little by little the same degree of heat or cold, and a pint of boiling oil and a pint of icy water in a cellar both come to the ten degrees of its air. Deep places keep one and the same temperature in summer and in winter, about ten degrees above freezing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the thermometer in cellars"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "402",
+     "url": "https://archive.org/details/b30539584_0004/page/n407/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "404",
+     "url": "https://archive.org/details/b30539584_0004/page/n409/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "conservent toujours sensiblement, à une plus ou moins grande profondeur, en été comme en hiver, une même température",
+    "from_image": true,
+    "tr": "keep always sensibly, at a greater or lesser depth, in summer as in winter, one and the same temperature"
+   },
+   "note": "The old doctrine is not named, but its stock example, cellars warm in winter, is denied."
+  },
+  {
+   "id": "1775-fire-071",
+   "question": "cold-nature",
+   "text": "N",
+   "answer": "privation-of-heat",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Cold is neither a real being nor a positive quality. It is the state of a body less hot now than it has been or may be. Nothing in nature is absolutely cold: ice is cold only beside the water it was made from, or some hotter body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "247",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n278/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "180",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n195/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le froid n’est, ni un être réel, ni une qualité positive",
+    "from_image": true,
+    "tr": "cold is neither a real being nor a positive quality"
+   }
+  },
+  {
+   "id": "1775-fire-072",
+   "question": "flame-air",
+   "text": "N",
+   "answer": "springy-fluid",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A flame can neither arise nor keep up but in a springy medium, which pushes back on the burning parts. Gunpowder on hot metal in the void gives only smoke, or a feeble flame that dies at once. A candle plunged in spirit of wine goes out, and yet sets fire to its vapour, which makes with the air a springy fluid. To put a fire out it is enough to cover it with something that does not burn and keeps the air from it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "gunpowder on hot metal under the emptied receiver"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pieter van Musschenbroek",
+     "dates": "1692-1761",
+     "role": "credited",
+     "note": "his many trials of burning in the void"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "291",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n326/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "293",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_03/page/n328/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "508",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_04/page/n541/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la flamme ne peut naître ni s’entretenir que dans un milieu à ressort",
+    "from_image": true,
+    "tr": "flame can neither arise nor keep itself up but in a springy medium"
+   }
+  },
+  {
+   "id": "1775-fire-073",
+   "question": "fire-sphere",
+   "text": "P",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "In Ptolemy's system the element of air wraps the earth, that of fire rules over the air and wraps it in turn, and a heaven of crystal encloses them all and bears the moon. It was a masterpiece for its time, and the observations of later ages have shown it false, ruinous and absurd in all its parts.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Ptolemy",
+     "dates": "c. 100-c. 170",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "295",
+     "url": "https://archive.org/details/b30539584_0003/page/n300/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "que les observations & les découvertes des siecles postérieurs ont démontré faux, ruineux, absurde, dans toutes ses parties",
+    "from_image": true,
+    "tr": "which the observations and discoveries of later centuries have shown to be false, ruinous, absurd, in all its parts"
+   },
+   "note": "The sphere of fire is the third part of the system he rejects whole. He gives it no argument of its own."
+  },
+  {
+   "id": "1775-fire-074",
+   "question": "fire-hottest",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Nothing is called the hottest of bodies; fires are compared by their degree.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for chaleur, chaud, brûlant, ardent, with le plus, plus grande, degré. Nollet 5:233 on burning mirrors, and both books on the thermometer, speak of greater and lesser heats only."
+  },
+  {
+   "id": "1775-fire-075",
+   "question": "heat-congregates",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Aristotle's definition of heat, as what gathers like things, is not mentioned.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for chaleur, feu, with rassembler, assembler, réunir, séparer, homogène, hétérogène."
+  },
+  {
+   "id": "1775-fire-076",
+   "question": "latent-heat",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Boiling liquids are known to grow no hotter, and what becomes of the heat is not asked.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for bouillir, ébullition, fondre, fusion, liquéfier, glace, with chaleur, degré, thermomètre, absorber, caché. Nollet 4:394 and 4:448 (after Amontons): heated past boiling, a liquid gains no more heat. He uses it as a fixed point for thermometers and does not ask where the added heat goes. Para 1:244 is to the same effect."
+  },
+  {
+   "id": "1775-fire-077",
+   "question": "coldest-element",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "The elements are not ranked by cold.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for froid, froide, with élément, terre, eau, le plus, plus. Cold is only a lesser heat in both books (Nollet 3:247; Para 3:401)."
   }
  ]
 }

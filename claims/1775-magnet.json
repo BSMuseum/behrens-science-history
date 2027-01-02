@@ -25,7 +25,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, with the Britannica as a supplementary text; written before the entry conventions and not yet checked against them. British text: Ferguson's passage 'Magnetism' (Lectures pp. 17-18), with the four kinds of attraction (p. 6), the pores of gold (p. 15), knives magnetized by lightning (p. 177) and the variation of the compass found with the globe (p. 285), all read from the page images; the OCR of the whole book was searched for magnet, loadstone, needle and compass. Martin's Philosophical Grammar (London 1778), 'Wonderful Properties of the Loadstone', pp. 255-257 (ten properties; the cause 'a Secret yet hid from Man'), with Halley's central magnet (p. 238) and iron the only body the loadstone attracts (p. 251), was read from the images the same day and is recorded in texts.json as the second British text for widening; not encoded. Nollet's Lesson XIX only partly read (not his artificial magnets, the law of the force, or what the magnet attracts). Not yet read: Musschenbroek, Euler, Boscovich and Mayer in their own words; Hell's dissertation; Helsham's Lectures. The 'five properties' item is encoded as magnet-poles and magnet-dip (attraction of iron is under magnet-attracts; communication to iron under artificial-magnets). The Britannica's rules for the variation at sea were located from the OCR at vol. 3 pp. 388-389 and are cited read_from 'ocr'. The terms table is not encoded. read_from is 'image' for every Ferguson citation; for the others, 'image' only where the entry quotes the page, otherwise 'unknown'. Biwald's references link to the Munich scans although the reading was done from a Google Books PDF. Erxleben leaf = page + 22 and Nollet t. 6 leaf = page + 29 throughout, as on the site.",
+  "coverage": "One text per region, with the Britannica as a supplementary text; written before the entry conventions and not yet checked against them. British text: Ferguson's passage 'Magnetism' (Lectures pp. 17-18), with the four kinds of attraction (p. 6), the pores of gold (p. 15), knives magnetized by lightning (p. 177) and the variation of the compass found with the globe (p. 285), all read from the page images; the OCR of the whole book was searched for magnet, loadstone, needle and compass. Martin's Philosophical Grammar (London 1778), 'Wonderful Properties of the Loadstone', pp. 255-257 (ten properties; the cause 'a Secret yet hid from Man'), with Halley's central magnet (p. 238) and iron the only body the loadstone attracts (p. 251), was read from the images the same day and is recorded in texts.json as the second British text for widening; not encoded. Nollet's Lesson XIX only partly read (not his artificial magnets, the law of the force, or what the magnet attracts). Not yet read: Musschenbroek, Euler, Boscovich and Mayer in their own words; Hell's dissertation; Helsham's Lectures. The 'five properties' item is encoded as magnet-poles and magnet-dip (attraction of iron is under magnet-attracts; communication to iron under artificial-magnets). The Britannica's rules for the variation at sea were located from the OCR at vol. 3 pp. 388-389 and are cited read_from 'ocr'. The terms table is not encoded. read_from is 'image' for every Ferguson citation; for the others, 'image' only where the entry quotes the page, otherwise 'unknown'. Biwald's references link to the Munich scans although the reading was done from a Google Books PDF. Erxleben leaf = page + 22 and Nollet t. 6 leaf = page + 29 throughout, as on the site. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-21",
    "by": "Claude Opus 5.5",
@@ -43,7 +43,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 6 (1765), Lesson XIX, pp. 212-222 read"
+   "parts": "t. 6 (1765), Lesson XIX, pp. 212-222 read. Added 2027-01-02 (core questions): t. 6 pp. 164, 171-172, 173-174, 174-176, 176, 198-199, 207"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -54,6 +54,10 @@
    "parts": "entry Magnet, vol. 3 p. 3; Mechanics, vol. 3 pp. 32-36; Navigation, vol. 3 pp. 388-389",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its Mechanics reprints Ferguson's Lectures: p. 33 his four kinds of attraction (Lectures p. 6), p. 35 the pores of gold (p. 15), p. 36 (leaf 47, 45% of five-word sequences shared, read from the image) his passage 'Magnetism' (pp. 17-18), word for word. Its entry Magnet (vol. 3 p. 3, leaf 14) is its own (0% against Ferguson and against Martin's Grammar). The Navigation passage was not compared."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 2 pp. 224-225, 224, 225, 225-226, 226, 227, 228; t. 3 pp. 451, 499-500"
   }
  },
  "placement": [
@@ -181,9 +185,40 @@
    "id": "1775-magnet-004",
    "question": "magnet-poles",
    "text": "N",
-   "stance": "not_found",
+   "answer": "like-repel-unlike-attract",
+   "stance": "holds",
    "part": "common",
-   "statement": "The entry cites no page of Nollet for the properties."
+   "statement": "The loadstone draws iron filings most strongly at two opposite places, its poles. Two stones come together when poles of different name face one another, and visibly repel when poles of the same name do. But if strong ones are brought too near, the weaker is often overcome by the stronger, and there is a pull where there should be a push.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a stone afloat in a copper boat and another held in the hand"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "6",
+     "page": "164",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n185/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "6",
+     "page": "174-176",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n195/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "elles se repoussent visiblement, lorsqu’on met les poles de même nom",
+    "from_image": true,
+    "tr": "they visibly repel each other, when one sets the poles of the same name"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-magnet-005",
@@ -227,9 +262,34 @@
    "id": "1775-magnet-007",
    "question": "magnet-dip",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Nollet's lesson read."
+   "statement": "The fifth property of the magnet is that the pole that turns to the north also leans toward the earth. A steel needle balanced on its axis before it is touched shows it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a needle balanced before it is touched"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "6",
+     "page": "207",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n234/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Celui des poles d’un aimant ou d’un fer aimanté, qui se dirige vers le Nord, s’incline aussi vers la Terre.",
+    "from_image": true,
+    "tr": "That one of the poles of a magnet or of a magnetized iron which turns toward the North leans also toward the Earth."
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-magnet-008",
@@ -301,9 +361,34 @@
    "id": "1775-magnet-011",
    "question": "magnet-through-bodies",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Nollet's lesson read."
+   "statement": "However nature brings about the pull and the push, no known obstacle hinders them, unless it is too great a distance. Board, wood, glass, water or flame set between the iron and the stone makes no difference.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "card, wood, glass, water and flame set between"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "6",
+     "page": "176",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n197/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "aucun obstacle que l’on connoisse, (si l’on en excepte une trop grande distance) n’y met empêchement",
+    "from_image": true,
+    "tr": "no obstacle that is known (if one excepts too great a distance) hinders it"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-magnet-012",
@@ -663,9 +748,36 @@
    "id": "1775-magnet-024",
    "question": "magnet-uses",
    "text": "N",
-   "stance": "not_found",
+   "answer": "navigation",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Nollet's lesson read."
+   "statement": "It is only since the compass was invented that long voyages have been undertaken and the sea trade of Europe has flourished. The historians do not agree where or when it began. In the twelfth century French pilots already used the needle, and the lily that marks the north on every nation's compass card speaks for France.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Noël-Antoine Pluche",
+     "dates": "1688-1761",
+     "role": "credited",
+     "note": "for the history of it"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "6",
+     "page": "198-199",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n225/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ce n’est, à proprement parler, que depuis l’invention de la boussole que l’on a entrepris des voyages de long cours",
+    "from_image": true,
+    "tr": "it is, properly speaking, only since the invention of the compass that long voyages have been undertaken"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-magnet-025",
@@ -830,7 +942,6 @@
      "entry": "Mechanics"
     }
    ],
-   "note": "Ferguson's wording, reprinted: the four kinds of attraction are Lectures p. 6 at the Britannica's Mechanics p. 33, and the loadstone passage Lectures pp. 17-18 at p. 36",
    "rests_on": [
     {
      "claim": "1775-gravity-049",
@@ -838,7 +949,8 @@
      "detail": "magnetism one of four kinds of attraction, which seems infused in matter (Mechanics, reprinting Ferguson)",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Ferguson's wording, reprinted: the four kinds of attraction are Lectures p. 6 at the Britannica's Mechanics p. 33, and the loadstone passage Lectures pp. 17-18 at p. 36"
   },
   {
    "id": "1775-magnet-031",
@@ -1044,9 +1156,11 @@
    "id": "1775-magnet-038",
    "question": "magnet-law",
    "text": "N",
-   "stance": "not_found",
+   "stance": "not_taken_up",
    "part": "dispute",
-   "statement": "Not in the part of Nollet's lesson read."
+   "statement": "Not in the part of Nollet's lesson read.",
+   "searched": "book",
+   "note": "2027-01-02: until now \"not found\". Searched: Nollet, Leçons, t. 1-6 entire: the table of each volume, then the text, by machine text, for aimant, magnétique, with distance, quarré, cube, raison, proportion."
   },
   {
    "id": "1775-magnet-039",
@@ -1135,9 +1249,34 @@
    "id": "1775-magnet-042",
    "question": "magnet-attracts",
    "text": "N",
-   "stance": "not_found",
+   "answer": "iron-only",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not in the part of Nollet's lesson read."
+   "statement": "Magnetic virtue takes hold only of iron, in which steel is counted as one and the same metal. So gold filings can be parted from iron ones, and founders should clean their copper filings the same way. The stone lifts a weight of stone only by the iron piece it hangs from.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "6",
+     "page": "164",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n185/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "6",
+     "page": "171-172",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n192/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la vertu magnétique n’a de prise que sur le fer",
+    "from_image": true,
+    "tr": "magnetic virtue has hold only on iron"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-magnet-043",
@@ -1868,6 +2007,416 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Sets magnetism and electricity side by side as kinds of attraction (p. 6, pp. 17-19), and reports that lightning magnetizes knives and reverses compasses (p. 177); since he does not make lightning electrical, he draws no connexion between electricity and the magnet."
+  },
+  {
+   "id": "1775-magnet-070",
+   "question": "magnet-iron-kin",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The loadstone is an iron-bearing stone found in iron mines in almost every part of the world. Iron that has touched it gains its power and may be counted a true magnet.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "224-225",
+     "url": "https://archive.org/details/b30539584_0002/page/n233/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’aimant est une pierre ferrugineuse, que l’on trouve dans les mines de fer dans presque toutes les parties du monde",
+    "from_image": true,
+    "tr": "The loadstone is a ferruginous stone, which is found in iron mines in almost all parts of the world"
+   }
+  },
+  {
+   "id": "1775-magnet-071",
+   "question": "magnet-attracts",
+   "text": "P",
+   "answer": "iron-only",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The magnet draws and fastens to itself another magnet or a piece of iron. Gold, copper, marble and wood show none of the effects seen in the magnet and in magnetized iron.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "224",
+     "url": "https://archive.org/details/b30539584_0002/page/n233/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "228",
+     "url": "https://archive.org/details/b30539584_0002/page/n237/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’aimant attire & s’attache un autre aimant, attire & s’attache un morceau de fer",
+    "from_image": true,
+    "tr": "The loadstone attracts and fastens to itself another loadstone, attracts and fastens to itself a piece of iron"
+   }
+  },
+  {
+   "id": "1775-magnet-072",
+   "question": "magnet-poles",
+   "text": "P",
+   "answer": "like-repel-unlike-attract",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In two magnets or two magnetized needles, opposite poles draw each other and like poles push apart. The north pole of one is in sympathy with the south pole of the other and repels its north pole.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "227",
+     "url": "https://archive.org/details/b30539584_0002/page/n236/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les poles opposés s’attirent; les poles analogues se repoussent",
+    "from_image": true,
+    "tr": "opposite poles attract each other; like poles repel each other"
+   }
+  },
+  {
+   "id": "1775-magnet-073",
+   "question": "magnet-dip",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "At the equator the needle lies level. As one goes toward either pole it sinks more and more below the pole approached and rises above the pole left behind. This is its dip, one of the five chief properties of the magnet, and the causes of all five are still hidden and perhaps always will be.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "226",
+     "url": "https://archive.org/details/b30539584_0002/page/n235/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’aiguille aimantée s’abaisse de plus en plus au-dessous du pole dont on s’approche",
+    "from_image": true,
+    "tr": "the magnetized needle sinks more and more below the pole to which one draws near"
+   }
+  },
+  {
+   "id": "1775-magnet-074",
+   "question": "magnet-cause",
+   "text": "P",
+   "answer": "unknown",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The magnet's pull is a mechanical power of its own kind, neither the general nor the special attraction. It seems to come from a stream of corpuscles that rushes between magnet and iron, but the cause and the workings are quite unknown. A torrent of magnetic matter going round the earth, supposing there is one, explains nothing: why should it run north and south, or leave gold and wood alone, and why do winds and storms not disturb it?",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "the magnetic torrent leaves every question where it was"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "224",
+     "url": "https://archive.org/details/b30539584_0002/page/n233/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "226",
+     "url": "https://archive.org/details/b30539584_0002/page/n235/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "228",
+     "url": "https://archive.org/details/b30539584_0002/page/n237/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "on ignore totalement la cause & le méchanisme de ce phénomene",
+    "from_image": true,
+    "tr": "the cause and the mechanism of this phenomenon are totally unknown"
+   }
+  },
+  {
+   "id": "1775-magnet-075",
+   "question": "magnet-loss",
+   "text": "P",
+   "answer": "lightning-and-shock",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A needle magnetized by the electric shock loses its force sensibly in some days or months, which does not happen to needles stroked on a loadstone. A stroke of electricity destroys the magnetism of a needle or changes its poles. Captain Waddell reports that when lightning struck his ship the compasses lost their power or had their poles reversed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "needles struck by the Leyden shock"
+    },
+    {
+     "kind": "observation",
+     "detail": "compasses on a ship struck by lightning"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Benjamin Franklin",
+     "dates": "1706-1790",
+     "role": "credited"
+    },
+    {
+     "name": "John Waddell",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "451",
+     "url": "https://archive.org/details/b30539584_0004/page/n456/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le coup d’électricité détruit le magnétisme, ou change les poles, des aiguilles qui ont été passées sur l’aimant",
+    "from_image": true,
+    "tr": "the stroke of electricity destroys the magnetism, or changes the poles, of needles that have been passed over the loadstone"
+   }
+  },
+  {
+   "id": "1775-magnet-076",
+   "question": "magnet-through-bodies",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The cause of magnetism is the push of a very subtle matter that passes and acts freely through the most compact bodies. A magnet turning behind a brass dial carries a little steel fly round the hours on its face.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a clock whose hand is a steel fly drawn through brass"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "499-500",
+     "url": "https://archive.org/details/b30539584_0004/page/n504/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "une matiere très-subtile, qui passe & agit librement à travers les corps les plus compactes",
+    "from_image": true,
+    "tr": "a very subtle matter, which passes and acts freely through the most compact bodies"
+   }
+  },
+  {
+   "id": "1775-magnet-077",
+   "question": "magnet-uses",
+   "text": "N",
+   "answer": "weapon-salve",
+   "stance": "rejects",
+   "part": "common",
+   "statement": "Powdered loadstone has no poles and can no longer draw iron. In a plaster it is only astringent or cleansing, and it would be childish to think that it heals a wound from an iron blow, or draws out a piece of iron sunk in the flesh. Nor does anything show that a magnet guards against apoplexy or the vapours. Nothing is more dangerous than such false ideas in the matter of remedies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "powder has no poles"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "6",
+     "page": "171-172",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n192/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’aimant réduit en poudre n’a plus de poles, & par conséquent n’est plus en état d’attirer le fer",
+    "from_image": true,
+    "tr": "The loadstone reduced to powder has no more poles, and consequently is no longer able to draw iron"
+   }
+  },
+  {
+   "id": "1775-magnet-078",
+   "question": "magnet-mountains-ships",
+   "text": "N",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "He would not dare to fight in earnest the romantic idea of mountains of loadstone that turn ships from their course and make them run ashore. These creatures of fancy have no place in natural history. He has seen the island of Elba, which perhaps gave rise to such tales, as it holds much loadstone, and went through more than six hundredweight of it without finding a piece worth cutting.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the loadstone of Elba, which he examined himself, is poor"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "6",
+     "page": "173-174",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n194/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’idée romanesque de ces montagnes d’aimant qui détournent les vaisseaux de leur route",
+    "from_image": true,
+    "tr": "the romantic idea of those mountains of loadstone that turn ships from their course"
+   }
+  },
+  {
+   "id": "1775-magnet-079",
+   "question": "magnet-variation",
+   "text": "P",
+   "answer": "varies",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The magnet's poles do not always point to the same spots of north and south. The line strays now east and now west, by more or less, from place to place and sometimes from day to day. At Paris it was easterly from 1550 to 1664, exactly north in 1666, and has been westerly since: 18½ degrees by Nollet in 1763, and 19 degrees 45 minutes in 1771, as Cassini has just told him.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the record at Paris"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean-Antoine Nollet",
+     "dates": "1700-1770",
+     "role": "credited"
+    },
+    {
+     "name": "César-François Cassini de Thury",
+     "dates": "1714-1784",
+     "role": "credited",
+     "note": "\"M. Cassini lui-même\"; the page does not say which Cassini"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "225-226",
+     "url": "https://archive.org/details/b30539584_0002/page/n234/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "elle est, cette année 1771, à Paris, de 19 degrés 45 minutes",
+    "from_image": true,
+    "tr": "it is, this year 1771, at Paris, 19 degrees 45 minutes"
+   }
+  },
+  {
+   "id": "1775-magnet-080",
+   "question": "artificial-magnets",
+   "text": "P",
+   "answer": "by-touch",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A magnet gives its pull to the iron it touches and loses none of its own, and the iron may then be used as a true magnet. Artificial magnets are bundles of well polished steel blades, magnetized by touching them one after another to a good armed stone, or simply by drawing one along another in a certain way. They are in nothing below natural ones.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "225",
+     "url": "https://archive.org/details/b30539584_0002/page/n234/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "227",
+     "url": "https://archive.org/details/b30539584_0002/page/n236/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "On fait aussi des aimants artificiels, qui ne cedent en rien aux aimants naturels.",
+    "from_image": true,
+    "tr": "One also makes artificial magnets, which yield in nothing to natural magnets."
+   }
+  },
+  {
+   "id": "1775-magnet-081",
+   "question": "magnet-uses",
+   "text": "P",
+   "answer": "navigation",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A steel needle touched by the loadstone and hung on a pivot points one end north and the other south. This is the compass, which has opened the vast bosom of the seas to navigators, to merchants and to conquerors. Europe has known this property only since the thirteenth or fourteenth century.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "225",
+     "url": "https://archive.org/details/b30539584_0002/page/n234/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "c’est la boussole, qui a ouvert le vaste sein des mers aux navigateurs, aux commerçants, aux conquérants",
+    "from_image": true,
+    "tr": "it is the compass, which has opened the vast bosom of the seas to navigators, to merchants, to conquerors"
+   }
+  },
+  {
+   "id": "1775-magnet-082",
+   "question": "magnet-law",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "dispute",
+   "statement": "The loadstone's pull is said to fail at too great a distance, but no rule is asked for.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for aimant, magnétique, with distance, quarré, cube, raison, proportion. Nollet 6:176 excepts \"une trop grande distance\". Both books give the law of gravity, and neither sets the magnet beside it."
   }
  ]
 }

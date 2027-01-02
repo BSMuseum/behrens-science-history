@@ -25,7 +25,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, with the Britannica as a supplementary text; written before the entry conventions and not yet checked against them. Paris is represented by Sigaud's Traité (a single-topic treatise); under R1 the Paris text is Nollet's Leçons t. 6, with Sigaud supplementary. British text: Ferguson's passage 'Electricity' (Lectures pp. 18-19), with the four kinds of attraction (p. 6) and thunder and lightning in the lecture on pneumatics (pp. 176-177), all read from the page images; the OCR of the whole book was searched for electric, Franklin, Nollet, Leyden, phial, positive, negative, conductor and medical, and none of these occurs in the Lectures' text on electricity (Nollet is named only in the preface, among lecturers on experimental philosophy, leaf 9). Ferguson's separate Introduction to Electricity (1770), whose six sections (the machine, the apparatus, the experiments and the protection of buildings from lightning, medical electricity) are advertised on leaf 1 of the Lectures (image), is a single-topic treatise (R1 clause 2) and was not read. Martin's Philosophical Grammar (London 1778), chapter IX, pp. 105-107 (effluvia excited by rubbing that fly out and return by the body's attraction; lightning from fermenting exhalations, p. 202), was read from the images the same day and is recorded in texts.json as the second British text for widening; not encoded. Not yet read: Nollet's and Franklin's own writings, Beccaria, Priestley 1775, Musschenbroek 1762. The common-ground item on the shock from coated glass is encoded under leyden-discovery (dispute), since its content is the split over attribution. The terms table is not encoded. read_from is 'image' for every Ferguson citation; for the others, 'image' only where the entry quotes the page; other citations are 'unknown', except one 'ocr' (the count of Franklin's name). Biwald's references link to the Munich scans although the reading was done from Google Books PDFs. Siglum B covers both Biwald volumes: one citation, to the preface of the general physics, carries work 'biwald-generalis-1769' (the site gives it no page; canvas 14 is the preface's first). Britannica pages 480 and 485 and their leaves were located from the IA OCR page index; the site cites those passages by section only. Erxleben leaf = page + 22 throughout, as on the site.",
+  "coverage": "One text per region, with the Britannica as a supplementary text; written before the entry conventions and not yet checked against them. Paris is represented by Sigaud's Traité (a single-topic treatise); under R1 the Paris text is Nollet's Leçons t. 6, with Sigaud supplementary. British text: Ferguson's passage 'Electricity' (Lectures pp. 18-19), with the four kinds of attraction (p. 6) and thunder and lightning in the lecture on pneumatics (pp. 176-177), all read from the page images; the OCR of the whole book was searched for electric, Franklin, Nollet, Leyden, phial, positive, negative, conductor and medical, and none of these occurs in the Lectures' text on electricity (Nollet is named only in the preface, among lecturers on experimental philosophy, leaf 9). Ferguson's separate Introduction to Electricity (1770), whose six sections (the machine, the apparatus, the experiments and the protection of buildings from lightning, medical electricity) are advertised on leaf 1 of the Lectures (image), is a single-topic treatise (R1 clause 2) and was not read. Martin's Philosophical Grammar (London 1778), chapter IX, pp. 105-107 (effluvia excited by rubbing that fly out and return by the body's attraction; lightning from fermenting exhalations, p. 202), was read from the images the same day and is recorded in texts.json as the second British text for widening; not encoded. Not yet read: Nollet's and Franklin's own writings, Beccaria, Priestley 1775, Musschenbroek 1762. The common-ground item on the shock from coated glass is encoded under leyden-discovery (dispute), since its content is the split over attribution. The terms table is not encoded. read_from is 'image' for every Ferguson citation; for the others, 'image' only where the entry quotes the page; other citations are 'unknown', except one 'ocr' (the count of Franklin's name). Biwald's references link to the Munich scans although the reading was done from Google Books PDFs. Siglum B covers both Biwald volumes: one citation, to the preface of the general physics, carries work 'biwald-generalis-1769' (the site gives it no page; canvas 14 is the preface's first). Britannica pages 480 and 485 and their leaves were located from the IA OCR page index; the site cites those passages by section only. Erxleben leaf = page + 22 throughout, as on the site. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside Sigaud, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-21",
    "by": "Claude Opus 5.5",
@@ -64,6 +64,10 @@
    "parts": "Electricity, vol. 2 pp. 471-485",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its treatise Electricity is its own: no five-word sequences shared with Ferguson's Lectures (1776), his Introduction to Electricity (1770) or Martin's Philosophical Grammar (1762, 1769, 1778); 0-1% per page, as for control pages (OCR, 2026-11-21). Its Mechanics (vol. 3 p. 36, leaf 47, read from the image) reprints the first sentence of Ferguson's passage 'Electricity' (Lectures p. 18) and then, in place of his seven observations, sends the reader to the treatise."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 3 pp. 420-422, 425, 436-438, 459, 472, 505, 514"
   }
  },
  "placement": [
@@ -2067,6 +2071,187 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Sets magnetism and electricity side by side as kinds of attraction (p. 6, pp. 17-19), and reports that knives and forks struck by lightning keep a very strong magnetic virtue and that lightning can reverse a compass (p. 177); since he does not make lightning electrical, he draws no connexion between electricity and the magnet."
+  },
+  {
+   "id": "1775-electricity-074",
+   "question": "electric-classes",
+   "text": "P",
+   "answer": "two-classes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "All bodies can be made electric, but not all in the same way. Glass, sealing wax, sulphur, gums, resin, silk and the hair of most animals become so by rubbing. Metals, flesh, stones, earth, water and plain wood do not, or hardly at all, but take electricity very well from a body already electrified. Those that do best one way do worst the other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "420-422",
+     "url": "https://archive.org/details/b30539584_0004/page/n425/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Tous les corps sont électrisables: mais tous les corps ne s’électrisent pas de la même maniere & par le même artifice.",
+    "from_image": true,
+    "tr": "All bodies can be electrified; but all bodies are not electrified in the same way and by the same artifice."
+   }
+  },
+  {
+   "id": "1775-electricity-075",
+   "question": "electricity-living",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A man set apart on resin and electrified has his hair stand on end, gives sparks and sets spirits of wine alight. Any number of people holding hands feel the shock together. Living bodies kept long electrified grow sensibly lighter, as Nollet found, because the fluid carries off their more volatile parts as it streams away. An electrified table of earth and plants could show what electricity does for their growth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "electrified men, chains of persons, weighed animals and plants"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean-Antoine Nollet",
+     "dates": "1700-1770",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "436-438",
+     "url": "https://archive.org/details/b30539584_0004/page/n441/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "toutes ces personnes reçoivent au même instant la commotion électrique avec la même force",
+    "from_image": true,
+    "tr": "all these persons receive at the same instant the electric shock with the same force"
+   }
+  },
+  {
+   "id": "1775-electricity-076",
+   "question": "electric-cause",
+   "text": "P",
+   "answer": "two-currents",
+   "stance": "leans",
+   "part": "common",
+   "statement": "Electricity is no effect of attraction, general or special, and so must come of impulsion, since we know only these two causes of motion in nature. It seems to have for cause two streams at once of a very subtle matter, one springing out of the electrified body while the other rushes into it. That fluids unseen lie round bodies and in their pores is proved a thousand times; that they fill the whole of nature is a worn-out chimera.",
+   "confidence": {
+    "level": "probable",
+    "printed": "paroissent avoir pour cause",
+    "translation": "seem to have for cause"
+   },
+   "reasons": [
+    {
+     "kind": "refutation",
+     "detail": "special attraction acts only at a very small distance and never repels"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "472",
+     "url": "https://archive.org/details/b30539584_0004/page/n477/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "paroissent avoir pour cause, deux courants simultanés d’une matiere très-subtile, dont l’un jaillit hors du corps électrisé, tandis que l’autre se précipite en même tems dans le même corps électrisé",
+    "from_image": true,
+    "tr": "seem to have for cause two simultaneous currents of a very subtle matter, of which one springs out of the electrified body, while the other rushes at the same time into the same electrified body"
+   },
+   "note": "Nollet's two currents, given here without his name."
+  },
+  {
+   "id": "1775-electricity-077",
+   "question": "electric-matter-known",
+   "text": "P",
+   "answer": "yes",
+   "stance": "leans",
+   "part": "common",
+   "statement": "The electric fluid seems at bottom to be nothing but fire, pure or combined. The igneous fluid is always its base and its ruling principle. But it is easier to multiply volumes than to widen what we know of electricity.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "505",
+     "url": "https://archive.org/details/b30539584_0004/page/n510/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "514",
+     "url": "https://archive.org/details/b30539584_0004/page/n519/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le fluide igné, qui est toujours la base fondamentale & le principe dominant du fluide électrique",
+    "from_image": true,
+    "tr": "the igneous fluid, which is always the fundamental base and the ruling principle of the electric fluid"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-fire-065",
+     "kind": "same-agent",
+     "detail": "the electric fluid is the matter of fire",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-electricity-078",
+   "question": "electric-machine",
+   "text": "P",
+   "answer": "globe-and-conductor",
+   "stance": "holds",
+   "part": "common",
+   "statement": "A hollow globe of glass is turned fast by a great wheel while hands rub it, and passes what it gathers to an iron bar by a chain. A glass plate two feet across, turned between two leather cushions stuffed with bran, gives more and is less dangerous, for the globe may burst and carry off the hands of the one who rubs it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "425",
+     "url": "https://archive.org/details/b30539584_0004/page/n430/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "459",
+     "url": "https://archive.org/details/b30539584_0004/page/n464/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La machine électrique, que nous avons supposé composée d’une grande roue de bois & d’un globe creux de verre",
+    "from_image": true,
+    "tr": "The electric machine, which we have supposed made up of a great wheel of wood and a hollow globe of glass"
+   }
+  },
+  {
+   "id": "1775-electricity-079",
+   "question": "medicated-tubes",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "common",
+   "statement": "Drugs sealed in electrified glass are not mentioned.",
+   "note": "Searched, by machine text, Para's t. 3 (electricity, pp. 405-514) for odeurs, baume, purgatif, remède, guérir, maladie."
   }
  ]
 }
