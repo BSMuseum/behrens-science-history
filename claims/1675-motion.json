@@ -43,7 +43,7 @@
   },
   "G": {
    "text": "goudin-philosophia-1681",
-   "parts": "t. 2, Bologna 1686 (in place of the Cologne 1681 t. 2, not found; R1 clause 6), physics part 1, disputation III: q. I 'De Motu, & Actione ac Passione', a. I-V, pp. 260-297; q. VI 'De Conditionibus Motus', a. I-II, pp. 366-378; with the definition of violence, disp. II q. I a. II, p. 141; with, for the core questions, the answer to Descartes's laws of motion, disp. I q. I a. III § II, pp. 27-29 and 36, and disp. II q. I a. I-II, pp. 137-142; the whole of both tomes searched by machine text (IA bub_gb_D2e2JGtx1rwC; /page/n = page + 17 in q. I, page + 25 in q. VI, read from the images at pp. 261, 367, 371 and 372; page numbers checked on the images at pp. 260, 268, 274 and 377)"
+   "parts": "t. 2, Bologna 1686 (in place of the Cologne 1681 t. 2, not found; R1 clause 6), physics part 1, disputation III: q. I 'De Motu, & Actione ac Passione', a. I-V, pp. 260-297; q. VI 'De Conditionibus Motus', a. I-II, pp. 366-378; with the definition of violence, disp. II q. I a. II, p. 141; with, for the core questions, the answer to Descartes's laws of motion, disp. I q. I a. III § II, pp. 27-29 and 36, and disp. II q. I a. I-II, pp. 137-142; the whole of both tomes searched by machine text (IA bub_gb_D2e2JGtx1rwC; /page/n = page + 17 in q. I, page + 25 in q. VI, read from the images at pp. 261, 367, 371 and 372; page numbers checked on the images at pp. 260, 268, 274 and 377); t. 3 (Cologne 1681), for the core questions, part 2 pp. 25, 125 and 143-145, part 3 pp. 215-217, 220-223, 294 and 295, part 4 pp. 403 and 404 (MDZ bsb11110404; canvas = page + 12 at p. 25, + 24 at pp. 125-223, + 26 from p. 257, read from the images)"
   },
   "L": {
    "text": "legrand-institutio-1675",
@@ -1115,18 +1115,63 @@
    "id": "1675-motion-023",
    "question": "motion-persistence",
    "text": "G",
-   "stance": "not_found",
+   "answer": "impressed-impetus",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "The thrown body is not treated in disputation III; Goudin's physics part 1 has no question on projectiles in the parts read.",
+   "statement": "By an impulse that the hand has pressed into it. A stone going up after it has left the hand is not thought to move itself, but to be moved by the hand, which gave it the impulse by which it goes up. That impression soon dies out, because it is violent. The heaviness and lightness that bodies have from what begot them last always, because they are natural.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "as heavy and light things are moved by what begot them and gave them their heaviness or lightness"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    }
+   ],
    "cites": [
     {
-     "vol": "2",
-     "page": "367",
-     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n392/mode/1up",
+     "page": "403",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=429",
      "read_from": "image",
-     "section": "disp. III q. VI"
+     "section": "IV, app. on plants, a. I"
+    },
+    {
+     "vol": "2",
+     "page": "27",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n26/mode/1up",
+     "read_from": "image",
+     "section": "disp. I q. I a. III §II"
+    },
+    {
+     "vol": "2",
+     "page": "28",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n27/mode/1up",
+     "read_from": "image",
+     "section": "disp. I q. I a. III §II"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quemadmodum nec lapis sursum tendens separatus à manu censetur à se moveri, sed à manu à qua impulsus quo sursum tendit, ei fuit impressus",
+    "translation": "just as a stone that is going up, parted from the hand, is not thought to be moved by itself, but by the hand, by which the impulse that carries it up was pressed into it",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-motion-142",
+     "kind": "premise",
+     "detail": "no motion goes on for ever of itself",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, Catholic German lands): it had been not found (\"The thrown body is not treated in disputation III; Goudin's physics part 1 has no question on projectiles in the parts read.\"). He explains it in t. 3, where he shows why heavy things do not live."
   },
   {
    "id": "1675-motion-024",
@@ -2557,7 +2602,7 @@
    "text": "G",
    "stance": "not_taken_up",
    "part": "common",
-   "statement": "Goudin does not reckon a quantity of motion.",
+   "statement": "He does not reckon one. He says only, against the turning of the earth, that what covers a longer way in the same time must move faster, and so, other things being equal, be moved by a greater force.",
    "cites": [
     {
      "vol": "2",
@@ -2565,6 +2610,12 @@
      "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n278/mode/1up",
      "read_from": "image",
      "section": "disp. III q. I"
+    },
+    {
+     "page": "145",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=169",
+     "read_from": "image",
+     "section": "II q. IV a. II §1"
     }
    ],
    "searched": "book",
@@ -4998,7 +5049,7 @@
    "answer": "yes",
    "stance": "holds",
    "part": "open",
-   "statement": "Yes. Some natural things are never moved, as the empyrean heaven, and others never stop, as the heavens that turn. In those that are always at rest their nature is the source of a lasting rest. Things here below are now at rest and now in motion.",
+   "statement": "Yes. Some natural things are never moved, as the empyrean heaven, and others never stop, as the heavens that turn. In those that are always at rest their nature is the source of a lasting rest. Things here below are now at rest and now in motion. The globe of the earth is fixed at its centre by its own weight, so firmly that no force can move it at all. It is false and absurd to say that it trembles at the jump of a flea.",
    "confidence": {
     "level": "asserted"
    },
@@ -5022,6 +5073,12 @@
      "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n154/mode/1up",
      "read_from": "image",
      "section": "disp. II q. I a. I"
+    },
+    {
+     "page": "125",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=149",
+     "read_from": "image",
+     "section": "II q. III a. I"
     }
    ],
    "quote": {
@@ -5285,7 +5342,7 @@
    "answer": "contrary-leaning",
    "stance": "holds",
    "part": "open",
-   "statement": "Only so far as they lean another way. In a forced motion the body holds back, actively, as a stone pushed up does by its heaviness, or at least passively, when the motion is against the order of its nature. Where a body does not hold back but yields of its own accord, the motion is not forced, though it comes from outside, as the heavens yield to the spirits that turn them. Matter taken by itself holds back from nothing, and no motion is forced on it.",
+   "statement": "Only so far as they lean another way. In a forced motion the body holds back, actively, as a stone pushed up does by its heaviness, or at least passively, when the motion is against the order of its nature. Where a body does not hold back but yields of its own accord, the motion is not forced, though it comes from outside, as the heavens yield to the spirits that turn them. Matter taken by itself holds back from nothing, and no motion is forced on it. Heavy and light things in their own place rest, and by the same force resist being moved as much as they can. The heavier a stone is, the more immovable it stands at the centre.",
    "confidence": {
     "level": "asserted"
    },
@@ -5323,6 +5380,12 @@
      "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n159/mode/1up",
      "read_from": "image",
      "section": "disp. II q. I a. II"
+    },
+    {
+     "page": "404",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=430",
+     "read_from": "image",
+     "section": "IV, app. on plants, a. I"
     }
    ],
    "quote": {
@@ -5340,7 +5403,7 @@
    "answer": "stronger-prevails",
    "stance": "leans",
    "part": "open",
-   "statement": "He does not put them together into one. Where two powers pull a body opposite ways, they struggle. The stronger wins, and the body rests only while neither does. A stick on its way up that is met by a falling millstone is carried down with it at once. A body can have two opposite motions at the same time, but one of them only by accident, as a sailor walks east in a ship that is going west, or as the sun creeps east while the first heaven sweeps it west. It cannot have two opposite motions of its own.",
+   "statement": "He does not put them together into one. Where two powers pull a body opposite ways, they struggle. The stronger wins, and the body rests only while neither does. A stick on its way up that is met by a falling millstone is carried down with it at once. A body can have two opposite motions at the same time, but one of them only by accident, as a sailor walks east in a ship that is going west, or as the sun creeps east while the first heaven sweeps it west. It cannot have two opposite motions of its own. The Copernicans give a stone thrown up two motions at once, one upward from the hand and one sideways from the earth, like a ball thrown up in a boat on a swift river. He answers only that this does not serve for clouds and birds.",
    "confidence": {
     "level": "asserted"
    },
@@ -5375,6 +5438,18 @@
      "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n312/mode/1up",
      "read_from": "image",
      "section": "disp. III q. I a. V"
+    },
+    {
+     "page": "143",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=167",
+     "read_from": "image",
+     "section": "II q. IV a. II §1"
+    },
+    {
+     "page": "144",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=168",
+     "read_from": "image",
+     "section": "II q. IV a. II §1"
     }
    ],
    "quote": {
@@ -5400,7 +5475,7 @@
    "answer": "natural-only",
    "stance": "leans",
    "part": "open",
-   "statement": "Only where it is natural. The heavens go round for ever, and their own nature is the source of that everlasting motion, as the nature of the empyrean is the source of its everlasting rest. Things here below are now at rest and now in motion, and heavy and light things stop of themselves when they have reached their place. He says nothing of engines meant to run for ever.",
+   "statement": "Only where it is natural. The heavens go round for ever, and their own nature is the source of that everlasting motion, as the nature of the empyrean is the source of its everlasting rest. Things here below are now at rest and now in motion, and heavy and light things stop of themselves when they have reached their place. He says nothing of engines meant to run for ever. The motion of the heavens can last for ever, since the intelligence that moves them does not tire and that incorruptible machine does not grow old. What the hand impresses on a stone soon dies out, because it is violent.",
    "confidence": {
     "level": "asserted"
    },
@@ -5431,6 +5506,18 @@
      "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n27/mode/1up",
      "read_from": "image",
      "section": "disp. I q. I a. III §II"
+    },
+    {
+     "page": "25",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=37",
+     "read_from": "image",
+     "section": "II q. I a. II"
+    },
+    {
+     "page": "403",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=429",
+     "read_from": "image",
+     "section": "IV, app. on plants, a. I"
     }
    ],
    "rests_on": [
@@ -5448,6 +5535,130 @@
     }
    ],
    "note": "Added 2027-01-01: core questions, Catholic German lands. Leans, because the question is never put."
+  },
+  {
+   "id": "1675-motion-146",
+   "question": "action-reaction",
+   "text": "G",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Not always, and not equally. In the fight of contrary qualities the agent must suffer something in return, as water poured on burning coals puts them out but is warmed and turned to vapour. But this needs two things: both must be near each other, and each must be able to take on the other's qualities. So the stars act on things here below and suffer nothing from them. Nor are the two sides equal. An action is a sort of victory, and the agent's activity must be greater than the passive resistance of what it acts on. Nature has so tempered things that what acts most resists least, as heat, and what acts least resists most, as cold and dryness. He speaks only of qualities, not of bodies that push each other.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "water on burning coals; tow thrown into the fire"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "a thing acts so far as it is in act and suffers so far as it is in potency"
+    }
+   ],
+   "cites": [
+    {
+     "page": "215",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=239",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "220",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=244",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "221",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=245",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "222",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=246",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    },
+    {
+     "page": "223",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=247",
+     "read_from": "image",
+     "section": "III q. II a. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "In mutuo conflictu agentis & patientis, necesse est ut agens repatiatur à passo, modò adsint duæ conditiones",
+    "translation": "In the struggle of agent and patient with each other, the agent must suffer in return from what it acts on, provided that two conditions are met",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-elements-092",
+     "kind": "premise",
+     "detail": "the four qualities act and resist unequally",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, Catholic German lands."
+  },
+  {
+   "id": "1675-motion-147",
+   "question": "friction",
+   "text": "G",
+   "answer": "draws-out-fire",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Flint and crystal give off a little flame when they are rubbed, more plainly than lumps of sugar do when broken in the dark. It is no wonder that glass does so when it breaks, he says, since it is full of a dry and hot matter that is all but fire. A drill driven into a glass drop makes a little flame too, or at least a fiercer heat, which kindles the matter shut up inside. What rubbing does to motion he does not say.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "sugar, flint and crystal"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Christopher Merrett",
+     "dates": "1614-1695",
+     "role": "followed",
+     "note": "on drilling the glass drops"
+    }
+   ],
+   "cites": [
+    {
+     "page": "294",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=320",
+     "read_from": "image",
+     "section": "III q. III a. IV"
+    },
+    {
+     "page": "295",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=321",
+     "read_from": "image",
+     "section": "III q. III a. IV"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "silex crystallúsque vitro affinia idem adhuc patentius præstent, dum atteruntur",
+    "translation": "flint and crystal, which are akin to glass, do the same still more plainly when they are rubbed",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-101",
+     "kind": "premise",
+     "detail": "the glass drop bursts by fiery spirits shut up in it",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, Catholic German lands. Leans, because he speaks of the flame as made by the breaking or rubbing, in matter nearly fire, and only in passing, to explain the glass drops."
   }
  ]
 }
