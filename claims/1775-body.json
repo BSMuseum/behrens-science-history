@@ -25,7 +25,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, on body in general, with the Britannica as a supplementary text. Not covered: figure, hardness, elasticity, compressibility. Not yet read: Biwald pp. 177-224 and his articles on hard, soft, elastic and fluid bodies; Erxleben's fifth section on cohesion; most of Nollet's Lessons I-II; the Britannica's Chemistry on the elements. Ferguson's Lecture I read whole from the page images. read_from is 'image' only where the page image was read (for every Ferguson claim) or the entry quotes the page; other citations are 'unknown'. Short quotations whose originals the entry does not reproduce carry orig null with a note.",
+  "coverage": "One text per region, on body in general, with the Britannica as a supplementary text. Not covered: figure, hardness, elasticity, compressibility. Not yet read: Biwald pp. 177-224 and his articles on hard, soft, elastic and fluid bodies; Erxleben's fifth section on cohesion; most of Nollet's Lessons I-II; the Britannica's Chemistry on the elements. Ferguson's Lecture I read whole from the page images. read_from is 'image' only where the page image was read (for every Ferguson claim) or the entry quotes the page; other citations are 'unknown'. Short quotations whose originals the entry does not reproduce carry orig null with a note. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-18",
    "by": "Claude Opus 5.5",
@@ -43,7 +43,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 1 Lessons I-II (pp. 12-15, 78, 81, 109); t. 2 p. 471"
+   "parts": "t. 1 Lessons I-II (pp. 12-15, 78, 81, 109); t. 2 p. 471. Added 2027-01-02 (core questions): t. 1 pp. lviii-lxiii, lxi, lxvii, lxxvii, lxxix, 13, 244; t. 2 pp. 297, 301, 340; t. 5 pp. 178; t. 6 pp. 109"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -54,6 +54,10 @@
    "parts": "Mechanics, 'Of Matter, and its Properties', vol. 3 pp. 32-35; entries Atom (i 502), Body (i 577), Vacuum and Plenum (iii)",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its treatise Mechanics reprints Ferguson's Lectures I-III nearly word for word (see texts.json), so claims from Mechanics are Ferguson's words; where it differs from Ferguson the claim's note says so. The entries Atom, Body, Vacuum and Plenum are its own. Mechanics leaves out Ferguson's examples of how far matter divides (F 3-5) and his sentence on the mountain (F 3), both in his editions from 1760 on."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 1 pp. i, ix, x, xiv-xv, xv, xvi, xxi, xxi-xxii, xxiv, 3-4, 4, 8-9, 9, 12-13, 13-15, 14-15, 15, 16-17, 34-35, 46, 66-67, 69, 78-79, 81, 84, 90-91, 105, 108-109, 111-113, 113, 160, 160-163, 163, 166, 177, 180, 181, 181-182, 182, 183-184, 184-185, 184, 196, 197, 208, 209-210, 212, 216, 217, 217-218, 218-219, 219-220, 219, 219-222, 222, 232-235, 309, 351-352; t. 2 pp. 239-240, 240; t. 3 pp. 378, 503; t. 4 pp. 326-327, 457, 459-460, 468, 471, 496"
   }
  },
  "placement": [
@@ -448,7 +452,6 @@
     "orig": "All bodies are full of pores, or spaces void of matter",
     "from_image": true
    },
-   "note": "Corrected 2026-11-18 from the page image (was not_taken_up: the passage is on p. 35, beyond the pages the entry first read); Ferguson's wording, reprinted (F 15)",
    "rests_on": [
     {
      "claim": "1775-magnet-012",
@@ -456,7 +459,8 @@
      "detail": "the particles of magnetism pass easily through gold (Mechanics, reprinting Ferguson)",
      "basis": "entry"
     }
-   ]
+   ],
+   "note": "Corrected 2026-11-18 from the page image (was not_taken_up: the passage is on p. 35, beyond the pages the entry first read); Ferguson's wording, reprinted (F 15)"
   },
   {
    "id": "1775-body-013",
@@ -627,9 +631,28 @@
    "id": "1775-body-019",
    "question": "density",
    "text": "N",
-   "stance": "not_found",
+   "answer": "more-matter-in-place",
+   "stance": "holds",
    "part": "common",
-   "statement": "Nollet was not read on this point."
+   "statement": "Fluids, like solids, differ among themselves by the quantity of their own matter that they hold in a given bulk, and the same liquid is not always equally dense.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "340",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n383/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les fluides, de même que les solides, différent entre eux, par la quantité de matiére propre qu’ils renferment sous un certain volume",
+    "from_image": true,
+    "tr": "fluids, just like solids, differ among themselves by the quantity of their own matter that they hold under a certain volume"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-body-020",
@@ -2655,6 +2678,2215 @@
     "from_image": true
    },
    "note": "Ferguson's wording, reprinted (F 15). The Britannica's own entries Vacuum and Plenum affirm neither (claim 042)."
+  },
+  {
+   "id": "1775-body-083",
+   "question": "physics-parts",
+   "text": "P",
+   "answer": "sciences-by-object",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Physics is the science of bodies, that is, of matter and motion, and differs from natural history, which reports what nature produces and how the kinds differ. The course divides it into seven treatises: matter, motion, the earth, water, air, light with fire and electricity, and the heavens.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "i",
+     "url": "https://archive.org/details/b30539584_0001/page/n10/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "xxiv",
+     "url": "https://archive.org/details/b30539584_0001/page/n33/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La Physique est la science des Corps, c’est-à-dire, de toutes les Substances sensibles qui composent l’Univers.",
+    "from_image": true,
+    "tr": "Physics is the science of bodies, that is, of all the sensible substances that make up the universe."
+   },
+   "note": "The list of treatises is from the preface's plan, pp. xxiv-xxxii."
+  },
+  {
+   "id": "1775-body-084",
+   "question": "reason-experience",
+   "text": "P",
+   "answer": "both-joined",
+   "stance": "holds",
+   "part": "open",
+   "statement": "All that is known in physics depends first on the witness of the senses, and the mind must work from that witness. Reasoning leads the observer and draws out what the eye cannot see. Where experience gives no light, as on the first elements of matter, physics may fall back on speculation and conjecture.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "ix",
+     "url": "https://archive.org/details/b30539584_0001/page/n18/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "160",
+     "url": "https://archive.org/details/b30539584_0001/page/n245/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Toutes les connoissances que nous avons sur la Physique, dépendent primitivement du témoignage des sens.",
+    "from_image": true,
+    "tr": "All the knowledge we have of physics depends first of all on the testimony of the senses."
+   }
+  },
+  {
+   "id": "1775-body-085",
+   "question": "hypothesis-use",
+   "text": "P",
+   "answer": "fits-appearances",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A hypothesis is a supposition made to explain a phenomenon or solve a problem. Those founded on certain facts, tested experiments and sound observations are to be kept, and those founded on imaginary principles thrown out. Descartes made his vortices first and then fitted nature to them, and so led us astray; Newton observed first, and tried his attraction against all the great phenomena before he adopted it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "Newton's attraction agrees with all the great phenomena; Descartes's vortices were assumed first"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Étienne Bonnot de Condillac",
+     "dates": "1714-1780",
+     "role": "reported"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "xiv-xv",
+     "url": "https://archive.org/details/b30539584_0001/page/n23/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "xvi",
+     "url": "https://archive.org/details/b30539584_0001/page/n25/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Parmi ces hypotheses, il y en a de solides, fondées sur des faits certains, sur des expériences bien vérifiées",
+    "from_image": true,
+    "tr": "Among these hypotheses there are solid ones, founded on certain facts, on well-tested experiments"
+   }
+  },
+  {
+   "id": "1775-body-086",
+   "question": "nature-demonstrable",
+   "text": "P",
+   "answer": "partly",
+   "stance": "holds",
+   "part": "open",
+   "statement": "In every part of nature there are a few things known for certain and beyond doubt, and many more that are uncertain or unknown. Mathematics can chain its truths together because the mind makes its objects; in physics things have a nature of their own, and one branch must borrow truths that are proved only in another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "xxi-xxii",
+     "url": "https://archive.org/details/b30539584_0001/page/n30/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "un petit nombre de choses certaines & indubitablement connues, & un plus grand nombre de choses incertaines & assez inconnues",
+    "from_image": true,
+    "tr": "a small number of things certain and known beyond doubt, and a greater number of things uncertain and little known"
+   }
+  },
+  {
+   "id": "1775-body-087",
+   "question": "new-observations",
+   "text": "P",
+   "answer": "observations",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Later observations decide. Those of the last centuries raised Copernicus's system from a likelihood to a certainty. Aristotle knew nature as well as it could be known in his time, but his reputation gave him a despotic rule over reason in the ages that followed.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the observations and discoveries of the last centuries"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Nicolaus Copernicus",
+     "dates": "1473-1543",
+     "role": "followed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "xxi",
+     "url": "https://archive.org/details/b30539584_0001/page/n30/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "181",
+     "url": "https://archive.org/details/b30539584_0001/page/n266/mode/1up",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-088",
+   "question": "error-sources",
+   "text": "P",
+   "answer": "several-faults",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Hypotheses resting on nothing but made-up principles teach the mind to take the phantoms of a disordered imagination for the course of nature. The crushing reputation of Aristotle, blindly commented by dull disciples, held reason under a despot. Philosophy slept in ignorance and barbarous pedantry until Descartes woke it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "xv",
+     "url": "https://archive.org/details/b30539584_0001/page/n24/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "181",
+     "url": "https://archive.org/details/b30539584_0001/page/n266/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "196",
+     "url": "https://archive.org/details/b30539584_0001/page/n281/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "note": "Imagination and authority are both blamed, on different pages."
+  },
+  {
+   "id": "1775-body-089",
+   "question": "nature-definition",
+   "text": "P",
+   "answer": "distinguishing-properties",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The nature of bodies is the qualities or properties that set their kinds apart, and make one kind differ from another in its principles and its effects. The nature of marble is the set of properties that make it other than wood, clay, air, fire or water.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "3-4",
+     "url": "https://archive.org/details/b30539584_0001/page/n88/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "J’appelle nature des corps, les différentes qualités ou propriétés, qui les distinguent dans leurs especes",
+    "from_image": true,
+    "tr": "I call the nature of bodies the different qualities or properties that distinguish them in their kinds"
+   }
+  },
+  {
+   "id": "1775-body-090",
+   "question": "element-definition",
+   "text": "P",
+   "answer": "simple-first-body",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Elements, molecules or atoms are the smallest parts to which a body can be brought by decomposition. The principles of bodies are the simpler substances, few in number and nearly the same everywhere, whose different assortments make up all the kinds, taken at the last division nature allows.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Gottfried Wilhelm Leibniz",
+     "dates": "1646-1716",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "4",
+     "url": "https://archive.org/details/b30539584_0001/page/n89/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "180",
+     "url": "https://archive.org/details/b30539584_0001/page/n265/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les plus petites parties où un corps peut être réduit par la décomposition",
+    "from_image": true,
+    "tr": "the smallest parts to which a body can be reduced by decomposition"
+   }
+  },
+  {
+   "id": "1775-body-091",
+   "question": "place-nature",
+   "text": "P",
+   "answer": "space",
+   "stance": "holds",
+   "part": "open",
+   "statement": "There are two kinds of extension. Space is penetrable extension, the capacity to receive bodies, and can exist with no matter in it; matter is impenetrable extension set in space. Every element of matter exists in some point of space and shuts every other out of it, so that a body takes up a space equal to the sum of its elements.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "God could destroy all the matter between six walls, and their distance would remain"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "12-13",
+     "url": "https://archive.org/details/b30539584_0001/page/n97/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "16-17",
+     "url": "https://archive.org/details/b30539584_0001/page/n101/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’étendue pénétrable est l’espace ou la capacité de recevoir des corps.",
+    "from_image": true,
+    "tr": "Penetrable extension is space, or the capacity to receive bodies."
+   }
+  },
+  {
+   "id": "1775-body-092",
+   "question": "matter-existence",
+   "text": "P",
+   "answer": "own",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Matter is a substance: once it has received existence from the creating act of the Almighty, it exists in itself and by itself, unlike modifications, which can exist only in the thing modified. It has no need of substantial forms to be one kind of body or another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "15",
+     "url": "https://archive.org/details/b30539584_0001/page/n100/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "184",
+     "url": "https://archive.org/details/b30539584_0001/page/n269/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "après avoir reçu l’existence par l’action créatrice du Tout-puissant, elle existe en soi & par soi",
+    "from_image": true,
+    "tr": "having received existence by the creating action of the Almighty, it exists in itself and by itself"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-world-079",
+     "kind": "premise",
+     "detail": "its existence is received from the creator",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-093",
+   "question": "actual-infinite",
+   "text": "P",
+   "answer": "in-number-of-parts",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing created can be infinite in nature, perfection or extent. But nothing forbids God to make a finite thing out of an infinite number of parts that shrink without end, since their infinite sum is a finite whole. Every portion of matter has an infinity of infinities of real and distinct parts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "1/2 + 1/4 + 1/8 … to infinity equals 1"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "69",
+     "url": "https://archive.org/details/b30539584_0001/page/n154/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "78-79",
+     "url": "https://archive.org/details/b30539584_0001/page/n163/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "81",
+     "url": "https://archive.org/details/b30539584_0001/page/n166/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Tout ce qui est créé est nécessairement fini & borné en nature, en perfection, en étendue, & non en nombre de parties.",
+    "from_image": true,
+    "tr": "All that is created is necessarily finite and bounded in nature, in perfection, in extent, and not in number of parts."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-094",
+     "kind": "premise",
+     "detail": "matter divisible without end has infinite parts",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-094",
+   "question": "continuum-indivisibles",
+   "text": "P",
+   "answer": "no",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Created agents can divide matter only down to first molecules. Yet it is likely that matter is in itself divisible to infinity, since an element with extension has at least two parts, and the creator at least could part them. The unextended points of the Zenonists and the monads of Leibniz cannot make up an extended body.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Il est vraisemblable que la matiere est divisible à l’infini.",
+    "translation": "It is likely that matter is divisible to infinity."
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "a diagonal turned for ever between two parallels never reaches the last point"
+    },
+    {
+     "kind": "metaphysics",
+     "detail": "every division leaves extension, and extension means parts"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Zeno of Elea",
+     "dates": "5th century BC",
+     "role": "opposed",
+     "note": "the Zenonists, who make up bodies of unextended points; he calls their founder a Stoic"
+    },
+    {
+     "name": "Gottfried Wilhelm Leibniz",
+     "dates": "1646-1716",
+     "role": "opposed"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "46",
+     "url": "https://archive.org/details/b30539584_0001/page/n131/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "66-67",
+     "url": "https://archive.org/details/b30539584_0001/page/n151/mode/1up",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-095",
+   "question": "matter-activity",
+   "text": "P",
+   "answer": "passive",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Matter is in every way a purely passive substance. It can receive action and motion, and cannot give them to itself. The opposite view is that of the Peripatetics, the common people and some German philosophers; Descartes and Newton, rivals in all else, agree on this.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "metaphysics",
+     "detail": "matter is always conceived as blind, passive and indifferent to motion or rest"
+    }
+   ],
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "followed"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "84",
+     "url": "https://archive.org/details/b30539584_0001/page/n169/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "90-91",
+     "url": "https://archive.org/details/b30539584_0001/page/n175/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la matiere est à tous égards une substance purement passive",
+    "from_image": true,
+    "tr": "matter is in every respect a purely passive substance"
+   }
+  },
+  {
+   "id": "1775-body-096",
+   "question": "combination-cause",
+   "text": "P",
+   "answer": "affinity",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Affinity is the tendency of the parts of bodies toward one another, and the force that holds them together once joined. It is a special attraction, acting only at contact or close to it, between elements that have some fitness for each other. God set it at the beginning, and its laws are still unknown.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Il conste par une foule de phénomenes",
+    "translation": "It is established by a crowd of phenomena"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "aqua fortis leaves silver for copper; drops of water and of mercury run together"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "105",
+     "url": "https://archive.org/details/b30539584_0001/page/n190/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "108-109",
+     "url": "https://archive.org/details/b30539584_0001/page/n193/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "111-113",
+     "url": "https://archive.org/details/b30539584_0001/page/n196/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "qu’il y a dans la nature, des affinités ou des attractions particulieres",
+    "from_image": true,
+    "tr": "that there are in nature affinities or particular attractions"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-motion-060",
+     "kind": "instance",
+     "detail": "affinity is the third of the first laws",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-097",
+   "question": "like-on-like",
+   "text": "P",
+   "answer": "like-draws-like",
+   "stance": "leans",
+   "part": "open",
+   "statement": "It is likely enough that elements perfectly alike have a great affinity for one another, whence two drops of water, or two of mercury, draw together. Some elements have as great an affinity for others of a different nature, as water has for salts.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Il est assez vraisemblable",
+    "translation": "It is likely enough"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "two drops of water, two small portions of mercury"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "113",
+     "url": "https://archive.org/details/b30539584_0001/page/n198/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-body-096",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-098",
+   "question": "contagion",
+   "text": "P",
+   "answer": "poison-effluvia",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A man sick of the plague gives off without stop a stream of venomous corpuscles, which stick to furniture, food, people, walls and the air around. Those who breathe that air take them in, and they mix with the blood and humours, breed the same disorder, and send out more of their kind. What the venom is, medicine and physics have not yet been able to find.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "34-35",
+     "url": "https://archive.org/details/b30539584_0001/page/n119/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Il y a dans le pestiféré une violente effervescence, qui occasionne en lui une permanente émanation de corpuscules venimeux",
+    "from_image": true,
+    "tr": "There is in one sick of the plague a violent effervescence, which brings about in him a lasting emanation of venomous corpuscles"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-108",
+     "kind": "same-agent",
+     "detail": "explained on the same principles as smells",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-099",
+   "question": "prime-matter",
+   "text": "P",
+   "answer": "abstraction-only",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The first matter of the Peripatetics is matter thought of without its particular qualities. In that state it does not exist and cannot, except as an image in the mind. We can think of a triangle in general, but any triangle that exists is of one sort or another; so too there is no matter that is not water, fire, air, earth or some such thing.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "the triangle in general"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the Peripatetics",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "184",
+     "url": "https://archive.org/details/b30539584_0001/page/n269/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "matiere qui, dans cet état d’abstraction & de précision, n’existe & ne peut exister qu’en image dans les idées précisives",
+    "from_image": true,
+    "tr": "matter which, in this state of abstraction and precision, exists and can exist only as an image in precisive ideas"
+   }
+  },
+  {
+   "id": "1775-body-100",
+   "question": "prime-matter",
+   "text": "P",
+   "answer": "pure-potency",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "The Peripatetics conceived first matter as a vague, undetermined subject with no form of its own, able to receive any. A generic matter that needs a form to become second matter is a dream and an absurdity. They mixed up matter taken in the abstract with matter as it exists.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "the Peripatetics",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "182",
+     "url": "https://archive.org/details/b30539584_0001/page/n267/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "184-185",
+     "url": "https://archive.org/details/b30539584_0001/page/n269/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Une matiere générique & indéterminée, une matiere premiere, qui ait besoin d’une forme quelconque pour être matiere seconde, est une rêverie & une absurdité.",
+    "from_image": true,
+    "tr": "A generic and undetermined matter, a first matter that needs some form to be second matter, is a dream and an absurdity."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-099",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-101",
+   "question": "substantial-forms",
+   "text": "P",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "Matter, everywhere essentially matter, needs no substantial forms to make the kinds of bodies; different modifications are enough. The great vice of the substantial forms and occult qualities is that they were a something that could be neither defined nor conceived, made to explain whatever one liked without explaining anything.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "principles are not to be multiplied without need"
+    }
+   ],
+   "persons": [
+    {
+     "name": "the Peripatetics",
+     "role": "opposed"
+    },
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "reported",
+     "note": "he blames the commentators, who disfigured his teaching"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "183-184",
+     "url": "https://archive.org/details/b30539584_0001/page/n268/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30539584_0001/page/n304/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "n’a aucun besoin de formes substantielles pour former différentes especes de corps; il ne lui faut pour cela que des modifications différentes",
+    "from_image": true,
+    "tr": "has no need of substantial forms to make different kinds of bodies; it needs for that only different modifications"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-103",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "On p. 227 he gives beasts a soul distinct from matter, referring to his Metaphysics §569, but does not call it a substantial form."
+  },
+  {
+   "id": "1775-body-102",
+   "question": "form-needed",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Since matter is the same in all bodies, something must make a body gold rather than earth. That is its form, and it is nothing but the set of accidents that marks its elements: their mass, figure, motion and affinity. The set is accidental to the matter but essential to the compound, which cannot lose it and still be that body.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "163",
+     "url": "https://archive.org/details/b30539584_0001/page/n248/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30539584_0001/page/n304/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "222",
+     "url": "https://archive.org/details/b30539584_0001/page/n307/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La forme des corps, ou ce par quoi une espece differe d’une autre espece, n’est autre chose que la diversité d’accidents qui caractérise leurs éléments",
+    "from_image": true,
+    "tr": "The form of bodies, or that by which one kind differs from another, is nothing but the diversity of accidents that marks their elements"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-103",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-103",
+   "question": "elements-distinguished",
+   "text": "P",
+   "answer": "size-figure-motion",
+   "stance": "holds",
+   "part": "open",
+   "statement": "It is simpler and more reasonable to admit one homogeneous matter. Elements alike in substance differ by the masses and figures the creator gave them, which no created agent can cut or divide. Globules are fit for speed, as perhaps in light; cubes pack closely, as perhaps in gold; smooth spheres make fluids, as perhaps water.",
+   "confidence": {
+    "level": "probable",
+    "printed": "Il est vraisemblable",
+    "translation": "It is likely"
+   },
+   "reasons": [
+    {
+     "kind": "simplicity",
+     "detail": "nature uses one cause where one is enough"
+    },
+    {
+     "kind": "explanatory-scope",
+     "detail": "one matter with different masses and figures gives all the variety of nature"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "160-163",
+     "url": "https://archive.org/details/b30539584_0001/page/n245/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "218-219",
+     "url": "https://archive.org/details/b30539584_0001/page/n303/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est donc plus simple & plus raisonnable de n’admettre dans la nature, qu’une matiere homogene",
+    "from_image": true,
+    "tr": "it is therefore simpler and more reasonable to admit in nature only one homogeneous matter"
+   }
+  },
+  {
+   "id": "1775-body-104",
+   "question": "four-elements",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "All bodies have for their principles the four elements of the modern chemists: earth, water, air and fire. However a body is analysed, nothing but these four can be drawn from it in the end. So after Boyle, Hales, Becher and Stahl we are brought back to the four that Empedocles and Aristotle named long before there was chemistry enough to prove it.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the last term of chemical analysis is always these four"
+    },
+    {
+     "kind": "simplicity",
+     "detail": "no more principles without need"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Empedocles",
+     "dates": "c. 494–c. 434 BC",
+     "role": "followed"
+    },
+    {
+     "name": "Robert Boyle",
+     "dates": "1627-1691",
+     "role": "credited"
+    },
+    {
+     "name": "Stephen Hales",
+     "dates": "1677-1761",
+     "role": "credited"
+    },
+    {
+     "name": "Johann Joachim Becher",
+     "dates": "1635-1682",
+     "role": "credited"
+    },
+    {
+     "name": "Georg Ernst Stahl",
+     "dates": "1659-1734",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "181",
+     "url": "https://archive.org/details/b30539584_0001/page/n266/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "208",
+     "url": "https://archive.org/details/b30539584_0001/page/n293/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "217-218",
+     "url": "https://archive.org/details/b30539584_0001/page/n302/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Les différents corps que nous présente la nature, ont pour principes les quatre éléments des chymistes modernes, la terre, l’eau, l’air, le feu",
+    "from_image": true,
+    "tr": "The different bodies that nature shows us have for principles the four elements of the modern chemists, earth, water, air and fire"
+   }
+  },
+  {
+   "id": "1775-body-105",
+   "question": "elements-in-mixt",
+   "text": "P",
+   "answer": "substance-kept",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Burning, rotting and dissolving part the integral parts of a mixed body and leave its constituent parts, the elements, as they were. But in joining by their affinities the elements are changed in their properties: air bound in oak loses its spring and a great part of its volume, and fire its fluidity and its activity, and each gets them back when the body is broken up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a cubic inch of oak gives 256 cubic inches of air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Robert Boyle",
+     "dates": "1627-1691",
+     "role": "credited"
+    },
+    {
+     "name": "Stephen Hales",
+     "dates": "1677-1761",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "166",
+     "url": "https://archive.org/details/b30539584_0001/page/n251/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "177",
+     "url": "https://archive.org/details/b30539584_0001/page/n262/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "209-210",
+     "url": "https://archive.org/details/b30539584_0001/page/n294/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "216",
+     "url": "https://archive.org/details/b30539584_0001/page/n301/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "sans en altérer les parties constituantes, qui restent toujours les mêmes après la décomposition",
+    "from_image": true,
+    "tr": "without altering their constituent parts, which always remain the same after the decomposition"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-096",
+     "kind": "premise",
+     "detail": "they combine by their affinities",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-106",
+   "question": "elements-pure",
+   "text": "P",
+   "answer": "no",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The four do not come out pure at first but have to be freed of one another by repeated analysis, and may not be simple even then, though art can take them no farther. Earth, air and light each seem to hold several kinds of molecules.",
+   "confidence": {
+    "level": "possible",
+    "printed": "sans être peut-être simples en elles-mêmes",
+    "translation": "without perhaps being simple in themselves"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "181-182",
+     "url": "https://archive.org/details/b30539584_0001/page/n266/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "212",
+     "url": "https://archive.org/details/b30539584_0001/page/n297/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-body-104",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-107",
+   "question": "chemistry-use",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Chemistry is a science whose object is to know the nature and properties of bodies by taking them apart and joining them. The chemists do this usefully, to know nature or to serve medicine and the arts; the alchemists, empty heads, feed on mad hopes. It is by chemical experiments that the four principles of bodies are known.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "the alchemists",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "197",
+     "url": "https://archive.org/details/b30539584_0001/page/n282/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "208",
+     "url": "https://archive.org/details/b30539584_0001/page/n293/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-body-104",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-108",
+   "question": "mixt-qualities",
+   "text": "P",
+   "answer": "particles",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Smell, colour, taste, bitterness, sweetness, heat and cold come from no occult quality in bodies, but from a single matter varied in the mass, figure, motion and cohesion of its elements. Round elements must give another sensation than angular ones, and moving ones another than those at rest.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "persons": [
+    {
+     "name": "the Peripatetics",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "219-220",
+     "url": "https://archive.org/details/b30539584_0001/page/n304/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ont pour cause, non des qualités occultes, inhérentes à la matiere",
+    "from_image": true,
+    "tr": "have for their cause, not occult qualities inherent in matter"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-103",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-109",
+   "question": "mixt-qualities",
+   "text": "P",
+   "answer": "chemical-principles",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Substances that by nature have no smell, colour or taste nearly always gain them when phlogiston is joined to them. On this ground physicists and chemists regard phlogiston as the principle of smells, colours and tastes.",
+   "confidence": {
+    "level": "none"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "phlogiston moved from one substance to another"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "217",
+     "url": "https://archive.org/details/b30539584_0001/page/n302/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "les physiciens & les chymistes regardent le phlogistique comme le principe des odeurs, des couleurs, des saveurs",
+    "from_image": true,
+    "tr": "physicists and chemists regard phlogiston as the principle of smells, colours and tastes"
+   }
+  },
+  {
+   "id": "1775-body-110",
+   "question": "alteration-nature",
+   "text": "P",
+   "answer": "parts-moved",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A body differs from what it was, or from another, only by the mass, figure, motion, rest, place and joining of its elements. An element does not cease to be matter when it changes figure, starts to move or joins another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "219-222",
+     "url": "https://archive.org/details/b30539584_0001/page/n304/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "rests_on": [
+    {
+     "claim": "1775-body-103",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-111",
+   "question": "generation-corruption",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "By burning or rotting, wood is broken up into earth, fire, water, air and salts. These, spread in the earth or the atmosphere, go to form new bodies, mineral, vegetable and animal. The compound is destroyed; its first parts are not. As soon as animals and plants cease to live nature finishes destroying her own work. She brings their materials to a state common to all, to work them up again and pass them quickly into new beings. Out of an endless destruction comes an endless existence.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "177",
+     "url": "https://archive.org/details/b30539584_0001/page/n262/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "240",
+     "url": "https://archive.org/details/b30539584_0002/page/n249/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "d’une perpétuité de destruction résulte une perpétuité d’existence",
+    "from_image": true,
+    "tr": "from a perpetuity of destruction there results a perpetuity of existence"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-105",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ],
+   "note": "The passage is first put as an objection; the answer accepts the cycle and denies only that the elements themselves are changed."
+  },
+  {
+   "id": "1775-body-112",
+   "question": "density",
+   "text": "P",
+   "answer": "more-matter-in-place",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Density is the ratio of a body's mass, its quantity of heavy matter, to its volume. All bodies have pores or empty spaces between their solid elements. When these draw closer the body is denser, whether a fluid that held them apart escapes or an outside force presses them together.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a pound of water has about nineteen and a half times the volume of a pound of gold"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "232-235",
+     "url": "https://archive.org/details/b30539584_0001/page/n317/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "plus la masse est grande & le volume petit, plus la densité est grande",
+    "from_image": true,
+    "tr": "the greater the mass and the smaller the volume, the greater the density"
+   }
+  },
+  {
+   "id": "1775-body-113",
+   "question": "putrefaction-cause",
+   "text": "P",
+   "answer": "last-fermentation",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Fermentation is an inner motion that starts of itself, with the right heat and fluidity, between the parts of certain very compound bodies, and makes new combinations of their principles. Putrefaction is its last degree. It turns the fluids into volatile alkali, stinking oil and inert earth, and undoes the whole fabric.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "239-240",
+     "url": "https://archive.org/details/b30539584_0002/page/n248/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la putréfaction est le dernier degré de la fermentation",
+    "from_image": true,
+    "tr": "putrefaction is the last degree of fermentation"
+   }
+  },
+  {
+   "id": "1775-body-114",
+   "question": "contagion",
+   "text": "P",
+   "answer": "animal-fluid",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The animal fluid, like the electric, seems often to pass from one body to another. From this come contagious diseases such as the plague, which pass by touch or nearness.",
+   "confidence": {
+    "level": "possible",
+    "printed": "ne paroît-il pas",
+    "translation": "does it not appear"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "503",
+     "url": "https://archive.org/details/b30539584_0004/page/n508/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Delà les maladies contagieuses, telles que la peste, qui se communiquent par le contact ou par le voisinage.",
+    "from_image": true,
+    "tr": "Hence contagious diseases, such as the plague, which are communicated by contact or by nearness."
+   }
+  },
+  {
+   "id": "1775-body-115",
+   "question": "void",
+   "text": "P",
+   "answer": "collected",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Bodies could not move without leaving countless voids between them, for two elements that touched cannot part without an empty space at the first instant. And the planets and comets could not keep their motion in any fluid, so the spaces of the heavens are almost perfectly empty. The fullness of the Cartesians is a mere chimera.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "457",
+     "url": "https://archive.org/details/b30539584_0003/page/n462/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "459-460",
+     "url": "https://archive.org/details/b30539584_0003/page/n464/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "468",
+     "url": "https://archive.org/details/b30539584_0003/page/n473/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "471",
+     "url": "https://archive.org/details/b30539584_0003/page/n476/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le plein des Carthésiens est une vraie chimere, que détruisent les phénomenes de mouvement qui se montrent de toute part à nos yeux",
+    "from_image": true,
+    "tr": "the plenum of the Cartesians is a true chimera, which is destroyed by the phenomena of motion that show themselves on every side to our eyes"
+   }
+  },
+  {
+   "id": "1775-body-116",
+   "question": "pores-filled",
+   "text": "P",
+   "answer": "nothing",
+   "stance": "holds",
+   "part": "open",
+   "statement": "If the gaps between larger elements were filled by smaller, and theirs by smaller still, until all touched at every point, nothing could part without leaving a void. There is therefore at least an infinity of small voids in nature.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "4",
+     "page": "457",
+     "url": "https://archive.org/details/b30539584_0003/page/n462/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "459-460",
+     "url": "https://archive.org/details/b30539584_0003/page/n464/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il est certain qu’il y a dans la nature du moins une infinité de petits vuides",
+    "from_image": true,
+    "tr": "it is certain that there is in nature at least an infinity of small voids"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-115",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-117",
+   "question": "nothing-from-nothing",
+   "text": "P",
+   "answer": "by-creation-only",
+   "stance": "holds",
+   "part": "open",
+   "statement": "God alone brought things out of nothing: where nothing existed but he, his voice made the globes come forth. Matter exists by itself only once it has received its being from the creating act of the Almighty.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "4",
+     "page": "496",
+     "url": "https://archive.org/details/b30539584_0003/page/n501/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "15",
+     "url": "https://archive.org/details/b30539584_0001/page/n100/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la voix féconde du Tout-Puissant fit sortir du néant",
+    "from_image": true,
+    "tr": "the fertile voice of the Almighty brought out of nothing"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-world-079",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-118",
+   "question": "error-sources",
+   "text": "N",
+   "answer": "prejudice",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing is more needful than to give up all prejudice, for a mind given over to it follows its secret bent. People miss the truth out of love or hate of a nation, out of a respect for religion ill understood, and from a bad upbringing. To be at every turn a Cartesian, a Newtonian or a Leibnizian is to shut oneself off. Love of the marvellous makes as many bad physicists as study makes good ones. Above all distrust authors with a system to uphold, and ourselves if we have taken it up.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "lviii-lxiii",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n65/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "rien n’est plus nécessaire que de renoncer à tout préjugé",
+    "from_image": true,
+    "tr": "nothing is more necessary than to renounce all prejudice"
+   }
+  },
+  {
+   "id": "1775-body-119",
+   "question": "reason-experience",
+   "text": "N",
+   "answer": "experience-decides",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Observation and experiment are the surest means, he would say almost the only ones, to push physics forward. By the one we spy on nature to catch her secret, by the other we do her violence to make her tell it. Trials need to be led by views, but the facts must bear them out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "lxvii",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n74/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "lxxvii",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n84/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "L’observation & l’expérience sont les moyens les plus sûrs, je dirois presque les seuls",
+    "from_image": true,
+    "tr": "Observation and experiment are the surest means, I would say almost the only ones"
+   }
+  },
+  {
+   "id": "1775-body-120",
+   "question": "hypothesis-use",
+   "text": "N",
+   "answer": "to-be-tested",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Systems have fallen into great discredit, and hypotheses are now blamed too harshly. One may and should make them, if one is content to conceive possibilities so as to put them to the trial of experiment, and holds to none. Had Franklin not said that fire might be drawn from a cloud by an iron rod, we should still only suspect what we now know. But he condemns those that a bold imagination builds into a body of doctrine before knowing how they fit the facts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Benjamin Franklin",
+     "dates": "1706-1790",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "lxxvii",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n84/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "lxxix",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n86/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "j’ose dire qu’on peut & que l’on doit s’en permettre, si l’on se contente de concevoir des possibilités, pour les soumettre à l’expérience",
+    "from_image": true,
+    "tr": "I dare to say that one may and that one should allow oneself them, if one is content to conceive possibilities, to submit them to experiment"
+   }
+  },
+  {
+   "id": "1775-body-121",
+   "question": "new-observations",
+   "text": "N",
+   "answer": "observations",
+   "stance": "holds",
+   "part": "open",
+   "statement": "None of the great men whose authority weighs so much was infallible. We may honour their memory and use their discoveries, and yet examine their opinions and depart from them when new light shows where they fail.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "reported"
+    },
+    {
+     "name": "Gottfried Wilhelm Leibniz",
+     "dates": "1646-1716",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "lxi",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n68/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "de s’en écarter même, lorsque de nouvelles lumieres viennent nous éclairer sur ce qu’elles ont de défectueux",
+    "from_image": true,
+    "tr": "to depart from them even, when new lights come to show us what is defective in them"
+   }
+  },
+  {
+   "id": "1775-body-122",
+   "question": "matter-conserved",
+   "text": "N",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Nothing in the universe is annihilated. The particles worn off metals and tools mix with other matter, where they are found again when least expected, as iron is in clay, in the ashes of plants and in the black mud of great towns.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "244",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n381/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "rien ne s’anéantit dans l’univers",
+    "from_image": true,
+    "tr": "nothing is annihilated in the universe"
+   }
+  },
+  {
+   "id": "1775-body-123",
+   "question": "void-why",
+   "text": "N",
+   "answer": "continuity-of-world",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "That nature shuns a void is one of the bad reasons, little worthy of respect and yet too much respected when reason gave way to a famous name, which long held back physics. A man set on it might still have limited nature's love of the full to 32 feet, but no such shift is left when water and mercury are compared.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "water rises only 32 feet and mercury only 27½ inches"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galileo Galilei",
+     "dates": "1564-1642",
+     "role": "credited",
+     "note": "he rose at last against this way of philosophizing"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "297",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n334/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "301",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n338/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Ces mauvaises raisons si peu respectables, mais pourtant trop respectées dans des tems où la raison cédoit à l’autorité d’un nom célébre",
+    "from_image": true,
+    "tr": "These bad reasons, so little worthy of respect, and yet too much respected in times when reason gave way to the authority of a famous name"
+   },
+   "note": "He rejects the old reason only. He himself leans to the view that no place is wholly empty (1775-body-038, and t. 1, p. 256), and gives no reason in nature for it."
+  },
+  {
+   "id": "1775-body-124",
+   "question": "time-standard",
+   "text": "N",
+   "answer": "heavenly-bodies",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The sun being the largest, the brightest and the easiest to watch of all the bodies in the sky, it was natural to choose its motions to measure time. From the first ages all peoples have counted by its turns how long beings and actions last. The moon has been used for the same.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "6",
+     "page": "109",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_06/page/n128/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il étoit naturel de choisir de préférence ses mouvements pour mesurer le temps",
+    "from_image": true,
+    "tr": "it was natural to choose its motions by preference to measure time"
+   }
+  },
+  {
+   "id": "1775-body-125",
+   "question": "effects-to-causes",
+   "text": "P",
+   "answer": "both",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The true physicist is shown by going up from known effects to causes that are distant and hidden, or by coming down from known causes to the different effects that must flow from them as the circumstances and combinations vary. It takes uncommon keenness and depth to sort these out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "x",
+     "url": "https://archive.org/details/b30539584_0001/page/n19/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "remonter des effets connus aux causes éloignées & cachées, ou pour descendre des causes connues aux différents effets qui doivent en découler",
+    "from_image": true,
+    "tr": "to go up from known effects to distant and hidden causes, or to come down from known causes to the different effects that must flow from them"
+   }
+  },
+  {
+   "id": "1775-body-126",
+   "question": "violent-motion",
+   "text": "P",
+   "answer": "yes",
+   "stance": "rejects",
+   "part": "open",
+   "statement": "If every body in motion tends of its nature to go in a straight line, is the curved motion of the earth, the planets and the comets not against nature? No. It is against what the first motion would ask for if left to itself. But the nature of a motion once begun does not ask that it never be broken, only that it not be broken without the influence of some cause that calls for it.",
+   "confidence": {
+    "level": "probable"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "351-352",
+     "url": "https://archive.org/details/b30539584_0001/page/n436/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "s’ensuit-il delà que l’interruption ou l’inflexion de ce mouvement soit contre nature ? Non",
+    "from_image": true,
+    "tr": "does it follow from this that the interruption or bending of this motion is against nature? No"
+   },
+   "note": "Said of curved motion. He does not take up the old case, a stone thrown upward, as violent."
+  },
+  {
+   "id": "1775-body-127",
+   "question": "mixture-nature",
+   "text": "P",
+   "answer": "chemical-combination",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Combination is the union of two bodies of different nature, which join and hold together by their affinity. A new body results, of a mixed nature, that has not really the proper nature of either. An acid and an alkali make a neutral salt that is neither. Salts and oils of the earth make plants and fruits with a nature of their own: new beings, with properties not found in their separated principles.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "an acid and an alkali joined make a neutral salt"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "378",
+     "url": "https://archive.org/details/b30539584_0004/page/n383/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’union de deux corps de différente nature, qui se joignent & adherent ensemble par leur affinité ; & de l’union desquels il résulte un nouveau corps d’une nature mixte",
+    "from_image": true,
+    "tr": "the union of two bodies of different nature, which join and adhere together by their affinity; and from whose union results a new body of a mixed nature"
+   }
+  },
+  {
+   "id": "1775-body-128",
+   "question": "forms-origin",
+   "text": "P",
+   "answer": "rearrangement",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The form of bodies, that by which one kind differs from another, is nothing but the differences of accident that mark their elements: in mass, shape, motion or affinity. So a bit of wood is made wood and not marble by the meeting and sorting of its unlike parts.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30539584_0001/page/n304/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "177",
+     "url": "https://archive.org/details/b30539584_0001/page/n262/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La forme des corps, ou ce par quoi une espece differe d’une autre espece, n’est autre chose que la diversité d’accidents qui caractérise leurs éléments",
+    "from_image": true,
+    "tr": "The form of bodies, or that by which one kind differs from another kind, is nothing but the diversity of accidents that characterizes their elements"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-103",
+     "kind": "premise",
+     "detail": "a single matter made into elements of different mass and shape is enough to explain all the kinds of bodies",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-129",
+   "question": "first-qualities",
+   "text": "P",
+   "answer": "bulk-figure-motion",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Smell, colour, taste, bitterness, sweetness, heat, cold and the like come of no occult qualities dwelling in matter and distinct from it, but simply of one uniform matter made different by its accidents. Round parts must occasion another sensation than angular ones, still parts another than moving ones, joined parts another than loose ones.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "219",
+     "url": "https://archive.org/details/b30539584_0001/page/n304/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ont pour cause, non des qualités occultes, inhérentes à la matiere, & distinguées de la matiere & de ses accidents, mais simplement une matiere homogene différenciée par ses divers accidents",
+    "from_image": true,
+    "tr": "have for cause, not occult qualities inherent in matter and distinct from matter and its accidents, but simply a homogeneous matter made different by its various accidents"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-128",
+     "kind": "same-agent",
+     "detail": "the same accidents of the elements make the kinds and their felt qualities",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-130",
+   "question": "resolution-first-matter",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Burning and rotting alter and destroy the compound without altering the primitive parts that form it. What does burning do to an atom of wood? It divides and parts the unlike particles whose meeting made it wood rather than marble, but it does not cut into the primitive elements. Earth, fire, water, air and salts are set free, and go off to be put together again in other bodies.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "177",
+     "url": "https://archive.org/details/b30539584_0001/page/n262/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La combustion, ou la putréfaction, altere & détruit le composé, sans altérer les parties primitives qui forment le composé",
+    "from_image": true,
+    "tr": "Combustion, or putrefaction, alters and destroys the compound, without altering the primitive parts that form the compound"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-134",
+     "kind": "premise",
+     "detail": "the primitive elements cannot be cut by any created agent",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-131",
+   "question": "time-standard",
+   "text": "P",
+   "answer": "heavenly-bodies",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The true day is the time from one passage of the sun over the meridian to the next, and is some seconds longer or shorter. The mean day is what it would be if the sun's motion along the equator were always even. The turning of the earth on its axis is always perfectly even, because it is done in the void, where nothing quickens or slows it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "4",
+     "page": "326-327",
+     "url": "https://archive.org/details/b30539584_0003/page/n331/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "309",
+     "url": "https://archive.org/details/b30539584_0001/page/n394/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La révolution de la terre sur son axe, est toujours & doit toujours être parfaitement uniforme & de même durée",
+    "from_image": true,
+    "tr": "The revolution of the earth on its axis is always, and must always be, perfectly uniform and of the same duration"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-115",
+     "kind": "premise",
+     "detail": "the earth turns in the void or in a medium without action or resistance, so nothing can change its turning",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-132",
+   "question": "art-nature",
+   "text": "N",
+   "answer": "weak-imitation",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The steadiness with which nature remakes herself should warn us not to promise ourselves so lightly to change one matter into another at will. All the means of art, its digestions, fermentations and burnings, would be only feeble imitations of nature, who has kept herself without change through all such motions in her own bosom. Are we to flatter ourselves that we shall work miracles in our laboratories? But in the making of mirrors art has copied the surface of still water and far outdone it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "analogy",
+     "detail": "nature herself has kept the kinds of matter unchanged"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "13",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_01/page/n130/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "5",
+     "page": "178",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n197/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "tous les moyens que l’art pourroit nous fournir pour de semblables opérations, ne seroient que de foibles imitations de la nature",
+    "from_image": true,
+    "tr": "all the means that art could furnish us for such operations would be only feeble imitations of nature"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-068",
+     "kind": "same-agent",
+     "detail": "one matter is not to be turned into another",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-body-133",
+   "question": "pores",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Pores are the empty places left between the elements that make up one body, solid or fluid. Think of a basket of balls or uneven pebbles heaped at random: they do not touch at every point. Every body open to our trials, solid or liquid, has pores like these, through which the finer fluids slip in and out.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "8-9",
+     "url": "https://archive.org/details/b30539584_0001/page/n93/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "tous ont une plus ou moins grande somme de pores",
+    "from_image": true,
+    "tr": "all have a greater or less sum of pores"
+   }
+  },
+  {
+   "id": "1775-body-134",
+   "question": "division-reach",
+   "text": "P",
+   "answer": "to-atoms",
+   "stance": "holds",
+   "part": "common",
+   "statement": "All our efforts to divide bodies can only part elements that lie side by side. They never cut into the corners or the mass of the primitive elements, which are divisible in themselves and indivisible by the law and will of the creator.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "nature keeps her kinds and her harmony unchanged, which she could not if her elements wore down"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "166",
+     "url": "https://archive.org/details/b30539584_0001/page/n251/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "9",
+     "url": "https://archive.org/details/b30539584_0001/page/n94/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "tous nos efforts dans la division des corps, ne peuvent aboutir qu’à écarter & à séparer des éléments contigus",
+    "from_image": true,
+    "tr": "all our efforts in the division of bodies can end only in parting and separating contiguous elements"
+   }
+  },
+  {
+   "id": "1775-body-135",
+   "question": "body-nature",
+   "text": "P",
+   "answer": "extended-impenetrable",
+   "stance": "holds",
+   "part": "common",
+   "statement": "What sets matter apart from all that is not matter is solid, impenetrable extension. Matter in its natural state is a substance, extended and impenetrable. But extension, though never parted from it, is not its essence. For the essence of a thing cannot change, and by the principles of religion God can by miracle make the same portion of matter greater or less in extent.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "matter may by miracle grow or shrink in extent and keep its essence"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "13-15",
+     "url": "https://archive.org/details/b30539584_0001/page/n98/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La matiere, dans son état naturel, est une substance étendue & impénétrable.",
+    "from_image": true,
+    "tr": "Matter, in its natural state, is an extended and impenetrable substance."
+   }
+  },
+  {
+   "id": "1775-body-136",
+   "question": "penetration",
+   "text": "P",
+   "answer": "not-naturally",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Every element of matter fills its own space and shuts others out of it, and it is never in our power to make it lose the least part of its extent. Only by miracle can matter shrink, by one part passing into another.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "14-15",
+     "url": "https://archive.org/details/b30539584_0001/page/n99/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "sans qu’il soit jamais en notre pouvoir de lui faire perdre la moindre partie de son étendue intrinseque & absolue",
+    "from_image": true,
+    "tr": "without its ever being in our power to make it lose the least part of its intrinsic and absolute extension"
+   }
+  },
+  {
+   "id": "1775-body-137",
+   "question": "spirits-place",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "How a spirit is in a place is not asked.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for esprits, anges, ame, with lieu, espace, étendue. \"Esprits\" are the chemists' spirits, the animal spirits, or minds in general."
+  },
+  {
+   "id": "1775-body-138",
+   "question": "multilocation",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Whether one body can be in two places is not asked.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for lieu, lieux, endroits, with deux, plusieurs, à la fois, en même temps. Para 1:351 and 2:7 on place and space do not come to it."
+  },
+  {
+   "id": "1775-body-139",
+   "question": "element-chief-quality",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "The elements are not given first qualities, nor one of them in the highest degree.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for premières qualités, qualités premières, chaud, froid, sec, humide, with élément. Para rejects occult qualities in matter and explains the sensible ones by its accidents (1:219)."
+  },
+  {
+   "id": "1775-body-140",
+   "question": "qualities-active",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Heat, cold, moisture and dryness are not divided into qualities that act and qualities that suffer.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for qualités, actives, passives, chaud, froid, sec, humide. Para 1:219 reduces them to the accidents of one matter."
+  },
+  {
+   "id": "1775-body-141",
+   "question": "temperament-origin",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Mixed bodies are explained by affinity and the meeting of elements, and no blend of the four qualities is spoken of.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for tempérament, mixte, mélange, with chaud, froid, sec, humide, qualités."
+  },
+  {
+   "id": "1775-body-142",
+   "question": "forms-plurality",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Whether one body can have several forms is not asked; substantial forms are thrown out.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for forme, formes, forme substantielle, with plusieurs, subordonnées. Para 1:182-184 and 1:219."
+  },
+  {
+   "id": "1775-body-143",
+   "question": "generation-vs-alteration",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "The school's distinction between coming to be and alteration is not drawn.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for génération, corruption, altération, altérer, dénaturer. Para 1:177 says that burning destroys the compound and leaves its primitive parts as they were; this is coded under resolution-first-matter. \"Génération\" is said of animals and plants."
+  },
+  {
+   "id": "1775-body-144",
+   "question": "privation-principle",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Privation is not named among the principles of bodies.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for privation, principes, matière première, forme substantielle. Para 1:182-184 tells the Peripatetic view by first matter and substantial form, and leaves privation out. \"Privation\" is said in both books of fire, light, air and extension."
+  },
+  {
+   "id": "1775-body-145",
+   "question": "fortune-chance",
+   "text": "P",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Chance is spoken of in passing, and what it is is not asked.",
+   "searched": "book",
+   "note": "2027-01-02, core questions, France. Searched: Nollet, Leçons, t. 1-6, and Para du Phanjas, Théorie, t. 1-4, entire: contents and tables of matters, then the text, by machine text, for hasard, hazard, fortune, fortuit. Said of discoveries, and of stones heaped at random. Para 1:185 sets blind chance against the maker of the world."
   }
  ]
 }

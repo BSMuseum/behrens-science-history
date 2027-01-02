@@ -28,7 +28,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: pendulum, inclined plane, projectiles, centre of gravity; the planets are in 1775-world. Not yet read: Biwald's proofs for the moon and his answers after p. 320; Erxleben on the pendulum and his twelfth section; most of Nollet's Lesson VI; the Britannica's Astronomy and Pneumatics; Ferguson's lectures on the globes and eclipses. read_from is 'image' for every Ferguson claim; for the others, 'image' only where the entry quotes the page. Biwald's printed p. 319 is misnumbered 819 in the Munich copy.",
+  "coverage": "One text per region, with the Britannica as a supplementary text. Not covered: pendulum, inclined plane, projectiles, centre of gravity; the planets are in 1775-world. Not yet read: Biwald's proofs for the moon and his answers after p. 320; Erxleben on the pendulum and his twelfth section; most of Nollet's Lesson VI; the Britannica's Astronomy and Pneumatics; Ferguson's lectures on the globes and eclipses. read_from is 'image' for every Ferguson claim; for the others, 'image' only where the entry quotes the page. Biwald's printed p. 319 is misnumbered 819 in the Munich copy. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-18",
    "by": "Claude Opus 5.5",
@@ -46,7 +46,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 2, Lesson VI from p. 99; Lesson V pp. 75-78"
+   "parts": "t. 2, Lesson VI from p. 99; Lesson V pp. 75-78. Added 2027-01-02 (core questions): t. 2 pp. 139, 156"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -57,6 +57,10 @@
    "parts": "Mechanics, vol. 3 pp. 33-34, 40-41; entry Æther, vol. 1 pp. 31-32",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its treatise Mechanics reprints Ferguson's Lectures I-III nearly word for word (see texts.json), so claims from Mechanics are Ferguson's words; where it differs from Ferguson the claim's note says so. The entry Æther is its own, and is the only place in either British text where the cause of gravity is discussed."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 1 pp. 232, 279, 282-283, 287, 289-291, 291, 424-425, 425-426, 442, 482-484; t. 4 pp. 229, 471, 541-545, 554, 567, 580-581"
   }
  },
  "placement": [
@@ -295,9 +299,34 @@
    "id": "1775-gravity-008",
    "question": "weight-matter",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not located in the parts of Nollet's Lesson VI read."
+   "statement": "A body's weight does not vary so long as its quantity of matter is the same. A pound of lead always weighs a pound in itself, melted or solid, hot or cold, moving or still, and time by itself makes no difference.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "2",
+     "page": "139",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n158/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "156",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_02/page/n177/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le poids ou la pesanteur absolue d’un corps ne varie point, tant que sa quantité de matiére est la même",
+    "from_image": true,
+    "tr": "the weight or absolute heaviness of a body does not vary, so long as its quantity of matter is the same"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-gravity-009",
@@ -1873,9 +1902,14 @@
    "id": "1775-gravity-059",
    "question": "fall-cause",
    "text": "EB",
+   "answer": "unknown",
    "stance": "holds",
    "part": "open",
    "statement": "The cause of gravity is among the things that must and ever will elude our researches.",
+   "confidence": {
+    "level": "certain",
+    "printed": "must, and ever will, elude our researches"
+   },
    "cites": [
     {
      "vol": "i",
@@ -1894,7 +1928,6 @@
     "orig": "must, and ever will, elude our researches",
     "from_image": true
    },
-   "note": "The Britannica's own entry",
    "rests_on": [
     {
      "claim": "1775-gravity-053",
@@ -1903,11 +1936,7 @@
      "basis": "entry"
     }
    ],
-   "answer": "unknown",
-   "confidence": {
-    "level": "certain",
-    "printed": "must, and ever will, elude our researches"
-   }
+   "note": "The Britannica's own entry"
   },
   {
    "id": "1775-gravity-060",
@@ -2482,6 +2511,469 @@
    "stance": "not_taken_up",
    "part": "open",
    "statement": "Ferguson does not ask what causes gravitation."
+  },
+  {
+   "id": "1775-gravity-080",
+   "question": "weight-matter",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Heaviness and weight are not the same. Heaviness, the force that draws a body toward the centre of the earth, is equal in all bodies at the same distance, whatever their density. Weight is the sum of the parts so drawn, and is as the mass. A pound of wool holds as much matter as a pound of lead.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "lead, cork and down fall together in a tube emptied of air"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Galileo Galilei",
+     "dates": "1564-1642",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "232",
+     "url": "https://archive.org/details/b30539584_0001/page/n317/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "282-283",
+     "url": "https://archive.org/details/b30539584_0001/page/n367/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la pesanteur est la même dans tous les corps également éloignés du centre de la terre; le poids de ces corps est proportionnel à leurs masses",
+    "from_image": true,
+    "tr": "heaviness is the same in all bodies equally distant from the centre of the earth; the weight of these bodies is proportional to their masses"
+   }
+  },
+  {
+   "id": "1775-gravity-081",
+   "question": "fall-acceleration-cause",
+   "text": "P",
+   "answer": "continued-push",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Whatever its nature and cause, heaviness must be taken as a force always present in the moving body, which presses it with impulses ever new and ever equal. Each adds to the speed already got. If it gave one impulse and stopped, the body would move evenly.",
+   "confidence": {
+    "level": "certain",
+    "printed": "C. Q. F. D.",
+    "translation": "which was to be demonstrated"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "424-425",
+     "url": "https://archive.org/details/b30539584_0001/page/n509/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "par des impulsions toujours nouvelles & toujours égales, le sollicite persévéramment à s’approcher du centre de son mouvement avec une vîtesse incessamment croissante",
+    "from_image": true,
+    "tr": "by impulses always new and always equal, urges it without stop to approach the centre of its motion with a speed that grows unceasingly"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-motion-063",
+     "kind": "premise",
+     "detail": "the speed already received is kept",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-gravity-082",
+   "question": "pendulum-period",
+   "text": "P",
+   "answer": "length-and-gravity",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The time of a swing hangs on the length of the pendulum and the force of gravity. The same pendulum that beats seconds in France takes less than a second at the polar circle and more near the equator. It has to be shortened at Cayenne by a line and a quarter or two lines, and lengthened in Lapland, because heaviness is weaker at the equator and stronger toward the poles.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the academicians' pendulums at Cayenne, in Lapland and in Peru"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Jean Richer",
+     "dates": "1630-1696",
+     "role": "credited"
+    },
+    {
+     "name": "Pierre-Louis Moreau de Maupertuis",
+     "dates": "1698-1759",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "289-291",
+     "url": "https://archive.org/details/b30539584_0001/page/n374/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "note": "He does not give the rule of the square roots here."
+  },
+  {
+   "id": "1775-gravity-083",
+   "question": "gravity-centre",
+   "text": "P",
+   "answer": "divides-weight-equally",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The centre of gravity is a point through which any plane would divide the body into two parts of equal weight. All the heaviness of a body acts as if gathered there. The body rests when that point is held or hung, and falls when nothing stops it from coming nearer the centre of the earth.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "mathematics",
+     "detail": "equal and opposite forces around the point destroy one another"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "482-484",
+     "url": "https://archive.org/details/b30539584_0001/page/n567/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "un point dans lequel ce corps seroit divisé en tout sens par un plan, en deux parties d’égale pesanteur",
+    "from_image": true,
+    "tr": "a point in which this body would be divided in every direction by a plane into two parts of equal weight"
+   }
+  },
+  {
+   "id": "1775-gravity-084",
+   "question": "attraction-observed",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Two globes set side by side do not run together. This proves nothing, for the pull of a globe a foot across is some forty million times weaker than the earth's. But it shows where the mass bears some proportion to that of the earth. Bouguer and La Condamine found in Peru, by sighting stars north and south of it, that Chimborazo drew their plumb lines more than eight seconds aside.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the plumb line at Chimborazo"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Pierre Bouguer",
+     "dates": "1698-1758",
+     "role": "credited"
+    },
+    {
+     "name": "Charles-Marie de La Condamine",
+     "dates": "1701-1774",
+     "role": "credited"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "541-545",
+     "url": "https://archive.org/details/b30539584_0003/page/n546/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "une nouvelle démonstration sensible de l’attraction mutuelle & réciproque qui regne entre toutes les parties de la nature",
+    "from_image": true,
+    "tr": "a new sensible demonstration of the mutual and reciprocal attraction that reigns between all the parts of nature"
+   }
+  },
+  {
+   "id": "1775-gravity-085",
+   "question": "fall-cause",
+   "text": "P",
+   "answer": "attraction",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "The heaviness of bodies is an effect of the general law of attraction, as the masses and inversely as the squares of the distances, and not of any impulse. It acts in planets and comets that stand in empty spaces, where nothing could push them. The problem was solved only by the immortal Newton.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "4",
+     "page": "567",
+     "url": "https://archive.org/details/b30539584_0003/page/n572/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "580-581",
+     "url": "https://archive.org/details/b30539584_0003/page/n585/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La pesanteur des corps est un effet, non de l’impulsion, mais de l’attraction.",
+    "from_image": true,
+    "tr": "The heaviness of bodies is an effect, not of impulsion, but of attraction."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-115",
+     "kind": "premise",
+     "detail": "no matter there to push",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-gravity-086",
+   "question": "levity",
+   "text": "P",
+   "answer": "all-heavy",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Aristotle divided bodies into light and heavy, the heavy tending of their nature to the centre of the earth and the light away from it. He was wrong: experiment has shown that no bodies are light by nature, and that all have a real weight. Smoke, vapours and flame, which the crowd takes for light bodies, have it too.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the air pump"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Aristotle",
+     "dates": "384-322 BC",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "279",
+     "url": "https://archive.org/details/b30539584_0001/page/n364/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Aristote se trompa ; & l’expérience a démontré qu’il n’y a point de corps légers par leur nature",
+    "from_image": true,
+    "tr": "Aristotle was mistaken; and experiment has shown that there are no bodies light by their nature"
+   }
+  },
+  {
+   "id": "1775-gravity-087",
+   "question": "fall-acceleration",
+   "text": "P",
+   "answer": "uniformly-with-time",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Gravity is a constant cause within the body, and presses on it as much in each second as in the first, however fast it is going. So in free fall the spaces gone through in equal times grow as the odd numbers 1, 3, 5, 7. In the air the speed at last becomes even, as Desaguliers's lead balls showed when they were dropped from the dome of St Paul's.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a small pulley running down a slanting wire beside a pendulum"
+    },
+    {
+     "kind": "mathematics",
+     "detail": "equal pushes in equal times"
+    }
+   ],
+   "persons": [
+    {
+     "name": "John Theophilus Desaguliers",
+     "dates": "1683-1744",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "425-426",
+     "url": "https://archive.org/details/b30539584_0001/page/n510/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "442",
+     "url": "https://archive.org/details/b30539584_0001/page/n527/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Les graves, dans leur chûte libre, accélerent leur mouvement selon la progression croissante des nombres impairs.",
+    "from_image": true,
+    "tr": "Heavy bodies, in their free fall, accelerate their motion according to the increasing progression of the odd numbers."
+   }
+  },
+  {
+   "id": "1775-gravity-088",
+   "question": "fall-speed-weight",
+   "text": "P",
+   "answer": "not-in-vacuum",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In a tube emptied of air a bit of down falls as fast as a plate of gold or lead. Water shut in such a tube falls in one piece and strikes the bottom like a hammer of marble. In air the more finely a body is divided, the more surface it has, the more air it must move and the more of its speed it loses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the emptied tube, and the water hammer"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "287",
+     "url": "https://archive.org/details/b30539584_0001/page/n372/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "471",
+     "url": "https://archive.org/details/b30539584_0003/page/n476/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "une plume légere, un petit brin de duvet, livrés à leur pesanteur, tombent au sein de ce tube, avec la même vîtesse qu’une petite plaque d’or ou de plomb",
+    "from_image": true,
+    "tr": "a light feather, a little bit of down, left to their weight, fall within this tube with the same speed as a small plate of gold or lead"
+   }
+  },
+  {
+   "id": "1775-gravity-089",
+   "question": "gravity-reach",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Gravity is the force that makes bodies tend to certain centres. As bodies on the earth tend to its centre, all the planets and comets tend to the centre of the sun. The sun's pull grows weaker as the square of the distance grows, so that it can be only infinitely small on Sirius.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "279",
+     "url": "https://archive.org/details/b30539584_0001/page/n364/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "554",
+     "url": "https://archive.org/details/b30539584_0003/page/n559/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "toutes les planetes, toutes les cometes tendent vers le centre du soleil, avec une force qui est leur pesanteur",
+    "from_image": true,
+    "tr": "all the planets, all the comets tend toward the centre of the sun, with a force that is their heaviness"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-gravity-085",
+     "kind": "same-agent",
+     "detail": "one attraction makes the stone fall and keeps the planets in their paths",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-gravity-090",
+   "question": "weight-latitude",
+   "text": "P",
+   "answer": "less-at-equator",
+   "stance": "holds",
+   "part": "common",
+   "statement": "The weight that makes bodies fall is not the same in all lands. It is greater at the poles than in France, and greater in France than at the equator. A pendulum that beats seconds in France must be shortened at the equator and lengthened at the polar circle. This was found in 1672.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "the seconds pendulum carried to Cayenne and to Lapland"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "287",
+     "url": "https://archive.org/details/b30539584_0001/page/n372/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "291",
+     "url": "https://archive.org/details/b30539584_0001/page/n376/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "4",
+     "page": "229",
+     "url": "https://archive.org/details/b30539584_0003/page/n234/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "plus grande sous les poles qu’en France, elle est plus grande en France que sous l’équateur",
+    "from_image": true,
+    "tr": "greater under the poles than in France, it is greater in France than under the equator"
+   }
   }
  ]
 }

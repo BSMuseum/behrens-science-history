@@ -25,7 +25,7 @@
    "date": "2026-11-25",
    "by": "Claude Opus 5.5"
   },
-  "coverage": "One text per region, with the Britannica as a supplementary text, on the nature of light; colours touched on. Not covered: vision, instruments, the chapters on colours beyond the prism, Biwald's replies to objections and his account of emission, refraction and reflection. read_from is 'image' for the Ferguson citations marked so and 'ocr' where only the machine-read text was used; for the other texts, 'image' only where the entry quotes the page, otherwise 'unknown'. The references to the Britannica's entry 'Light' and to Biwald's conspectus carry no page. Ferguson's lecture on optics is headed 'LECT. VIII.' on p. 201 (image); where his Lecture VII begins was not checked.",
+  "coverage": "One text per region, with the Britannica as a supplementary text, on the nature of light; colours touched on. Not covered: vision, instruments, the chapters on colours beyond the prism, Biwald's replies to objections and his account of emission, refraction and reflection. read_from is 'image' for the Ferguson citations marked so and 'ocr' where only the machine-read text was used; for the other texts, 'image' only where the entry quotes the page, otherwise 'unknown'. The references to the Britannica's entry 'Light' and to Biwald's conspectus carry no page. Ferguson's lecture on optics is headed 'LECT. VIII.' on p. 201 (image); where his Lecture VII begins was not checked. Added 2027-01-02, core questions, France: Para du Phanjas's Théorie is read beside the first French text, and its claims stand with the others here; the entry's prose does not yet use them.",
   "revised": {
    "date": "2026-11-21",
    "by": "Claude Opus 5.5",
@@ -43,7 +43,7 @@
   },
   "N": {
    "text": "nollet-lecons-1759",
-   "parts": "t. 5 (1765), Lesson XV, pp. 9-15"
+   "parts": "t. 5 (1765), Lesson XV, pp. 9-15. Added 2027-01-02 (core questions): t. 5 pp. 7-8, 48, 57, 352, 359, 383-384, 388, 467, 490-491"
   },
   "F": {
    "text": "ferguson-lectures-1776",
@@ -54,6 +54,10 @@
    "parts": "Optics, vol. 3 pp. 416-427 and from p. 427 'Different refrangibility of light'; entry Light",
    "role": "supplementary",
    "note": "Fails R1 clause 2. Its Optics reprints Ferguson's lecture on optics as far as the magic lantern (vol. 3 pp. 416-427); its section on the different refrangibility of light and the colours that follows is not Ferguson's."
+  },
+  "P": {
+   "text": "para-theorie-1772",
+   "parts": "Added 2027-01-02 (core questions): t. 1 pp. 220, 223, 478; t. 2 pp. 509-510; t. 3 pp. 102-103, 106, 109, 109-112, 119, 119-120, 121, 126-128, 127, 130-131, 131, 150, 159-160, 163-164, 164-165, 173-174, 174, 179, 180, 227-228, 289-291, 350-353, 357-358, 357"
   }
  },
  "placement": [
@@ -182,9 +186,28 @@
    "id": "1775-light-004",
    "question": "light-straight",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson XV read."
+   "statement": "The action of light is like the motion of other bodies. It follows as far as it can the first course given it, so its rays go out in straight lines so long as they meet no obstacle and no new medium that changes their direction.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "5",
+     "page": "57",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n68/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "ses rayons s’étendent en lignes droites, tant qu’il ne se rencontre aucun obstacle, ni aucun nouveau milieu qui en change la direction",
+    "from_image": true,
+    "tr": "its rays extend in straight lines, so long as it meets no obstacle nor any new medium that changes their direction"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-light-005",
@@ -228,9 +251,50 @@
    "id": "1775-light-007",
    "question": "light-time",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson XV read."
+   "statement": "Supposing it beyond dispute that the action of light is delayed 7 or 8 minutes in coming to us, as the learned have put it, there is no need to make the sun throw out its substance. The new discovery can be made to agree with the view of today's Cartesians, that light is a pressure passed on through a fluid present everywhere.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "reported",
+     "note": "he went from 7 minutes to 8"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported",
+     "note": "light passes in an indivisible instant (p. 8)"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "5",
+     "page": "48",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n59/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "il me semble qu’on peut concilier la nouvelle découverte avec le sentiment des Cartésiens d’aujourd’hui",
+    "from_image": true,
+    "tr": "it seems to me that one can reconcile the new discovery with the opinion of the Cartesians of today"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-light-023",
+     "kind": "same-agent",
+     "detail": "the delay is laid to the medium, not to matter thrown out",
+     "basis": "page"
+    }
+   ],
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-light-008",
@@ -288,9 +352,59 @@
    "id": "1775-light-011",
    "question": "colours",
    "text": "N",
-   "stance": "not_found",
+   "answer": "parts-of-light",
+   "stance": "holds",
    "part": "common",
-   "statement": "Nollet's chapters on colours were not read for this entry."
+   "statement": "Light holds seven kinds of rays, and white light is all of them in perfect mixture. Each keeps its own degree of bending and its own colour through any number of prisms, mirrors and coloured glasses, for its colour belongs to its nature. Clear coloured bodies do not colour the light, but are a kind of sieve. Orange, green and indigo are as simple as the rest, since they will not come apart.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Newton’s second, third and fourth prisms, and his own repetition"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "5",
+     "page": "352",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n391/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "5",
+     "page": "359",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n398/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "5",
+     "page": "383-384",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n426/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "5",
+     "page": "388",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n431/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "sa couleur tient à sa nature, & non pas à sa densité accidentelle plus ou moins grande",
+    "from_image": true,
+    "tr": "its colour belongs to its nature, and not to its accidental density, greater or less"
+   },
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here."
   },
   {
    "id": "1775-light-012",
@@ -380,9 +494,42 @@
    "id": "1775-light-015",
    "question": "light-sound",
    "text": "N",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "common",
-   "statement": "Not in the part of Lesson XV read."
+   "statement": "After Descartes, the sun and every burning body stir the fluid of light by a kind of quivering, somewhat like that which makes sound in the air, without carrying it from place to place. So a star becomes the centre of a sphere of light, much as a bell set going makes the air around it ring.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "5",
+     "page": "7-8",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n18/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "une espéce de trémoussement en quelque façon semblable à celui qui fait le son dans l’air",
+    "from_image": true,
+    "tr": "a kind of quivering in some way like that which makes sound in the air"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-light-023",
+     "kind": "instance",
+     "basis": "page"
+    }
+   ],
+   "note": "2027-01-02: read for the core questions; until then \"not found\" here. Given here as the view of Descartes and of those who follow him exactly. He takes the same medium and its stirring for his own (1775-light-023)."
   },
   {
    "id": "1775-light-016",
@@ -1275,6 +1422,768 @@
     "lang": "en",
     "orig": "LIGHT consists of an inconceivably great number of particles flowing from a luminous body in all manner of directions; and these particles are so small, as to surpass all human comprehension.",
     "from_image": true
+   }
+  },
+  {
+   "id": "1775-light-042",
+   "question": "qualities-resemble",
+   "text": "P",
+   "answer": "unlike",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Sugar is not sweet in itself, nor wormwood bitter, scarlet red, ice cold or fire hot by anything besides the matter and its accidents. It is from prejudice, not reason, that we imagine in bodies something like the sensations they cause. A sensation is a spiritual modification of the soul, and is the image of nothing in the body. The sensation of colour in the soul is a spiritual modification that in no way resembles what is outside. To place colours in the rays is not to give them some occult quality like the coloured images in our soul. It is only to say that by their mass and speed they can occasion certain impressions in the fibres of the eye.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "1",
+     "page": "220",
+     "url": "https://archive.org/details/b30539584_0001/page/n305/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "1",
+     "page": "223",
+     "url": "https://archive.org/details/b30539584_0001/page/n308/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "119-120",
+     "url": "https://archive.org/details/b30539584_0004/page/n124/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "131",
+     "url": "https://archive.org/details/b30539584_0004/page/n136/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le sucre en soi n’est point doux, l’absinthe en soi n’est point amere, l’écarlate en soi n’est point rouge, la glace en soi n’est point froide",
+    "from_image": true,
+    "tr": "sugar in itself is not sweet, wormwood in itself is not bitter, scarlet in itself is not red, ice in itself is not cold"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-body-108",
+     "kind": "premise",
+     "basis": "page"
+    },
+    {
+     "claim": "1775-light-046",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-043",
+   "question": "refraction-cause",
+   "text": "P",
+   "answer": "unequal-resistance",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A body passing obliquely from one medium to another turns away from the perpendicular if the second resists it more and toward it if it resists less. A ball going from air into water turns away from it. Light turns toward it, because water, for whatever reason, resists light less than air does.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a ball and a ray of light passing from air into water"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "1",
+     "page": "478",
+     "url": "https://archive.org/details/b30539584_0001/page/n563/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "parce que l’eau est pour le ballon de lumiere en M, un milieu plus facile & moins résistant que l’air; quelle que soit la cause de cette moindre résistance",
+    "from_image": true,
+    "tr": "because water is for the ball of light at M an easier and less resisting medium than air, whatever may be the cause of this lesser resistance"
+   }
+  },
+  {
+   "id": "1775-light-044",
+   "question": "light-nature",
+   "text": "P",
+   "answer": "emission",
+   "stance": "holds",
+   "part": "dispute",
+   "statement": "Light is a true matter, a torrent of inconceivably small particles that the luminous body darts without stop and that go in straight lines through void spaces. It must be either a fluid outside the luminous body and shaken by it, or one thrown from it, and the first is refuted: if all space were full, the sun would be seen at midnight. The sun loses little, because matter is divided beyond all imagining.",
+   "confidence": {
+    "level": "certain",
+    "printed": "est indubitablement le systême de la nature. C. Q. F. D.",
+    "translation": "is indubitably the system of nature. Which was to be demonstrated."
+   },
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "102-103",
+     "url": "https://archive.org/details/b30539584_0004/page/n107/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "109-112",
+     "url": "https://archive.org/details/b30539584_0004/page/n114/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La lumiere est fluide qui émane du sein du corps lumineux.",
+    "from_image": true,
+    "tr": "Light is a fluid that emanates from the bosom of the luminous body."
+   }
+  },
+  {
+   "id": "1775-light-045",
+   "question": "light-nature",
+   "text": "P",
+   "answer": "medium-pressure",
+   "stance": "rejects",
+   "part": "dispute",
+   "statement": "Descartes makes light a fluid spread through all nature, whose hard globules carry the sun's push in an instant to immense distances. Even with springy globules, as his followers mend it, an eye turned away at midnight ought to see the sun as at noon. The whole theory of light, of motion and of physical astronomy stands against it.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    },
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "106",
+     "url": "https://archive.org/details/b30539584_0004/page/n111/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "109",
+     "url": "https://archive.org/details/b30539584_0004/page/n114/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "119",
+     "url": "https://archive.org/details/b30539584_0004/page/n124/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "cette hypothese n’a rien de commun avec la nature de la lumiere",
+    "from_image": true,
+    "tr": "this hypothesis has nothing in common with the nature of light"
+   }
+  },
+  {
+   "id": "1775-light-046",
+   "question": "colours",
+   "text": "P",
+   "answer": "parts-of-light",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Rays come out of the luminous body already coloured. Light is made of seven kinds of particles, differing most likely in mass alone, and each gives always one and the same colour however it is bent or thrown back. Scarlet cloth soaks up every kind but the red. White is the mixture of all the colours, black the want of them. Newton's theory of colours is the only one that can be admitted.",
+   "confidence": {
+    "level": "certain",
+    "printed": "Donc il est certain & démontré",
+    "translation": "Therefore it is certain and demonstrated"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a red ray through lenses and prisms stays red"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "followed"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    },
+    {
+     "name": "Nicolas Malebranche",
+     "dates": "1638-1715",
+     "role": "opposed"
+    },
+    {
+     "name": "Jean-Antoine Nollet",
+     "dates": "1700-1770",
+     "role": "credited",
+     "note": "for repeating the prism trials in Paris"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "121",
+     "url": "https://archive.org/details/b30539584_0004/page/n126/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "126-128",
+     "url": "https://archive.org/details/b30539584_0004/page/n131/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "130-131",
+     "url": "https://archive.org/details/b30539584_0004/page/n135/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La théorie de Newton sur les couleurs, est donc la seule admissible",
+    "from_image": true,
+    "tr": "Newton's theory of colours is therefore the only admissible one"
+   }
+  },
+  {
+   "id": "1775-light-047",
+   "question": "colours-apparent",
+   "text": "P",
+   "answer": "all-true",
+   "stance": "holds",
+   "part": "open",
+   "statement": "All colours lie in the rays, and a body shows the colour of those it sends back. The changing colours of a pigeon's neck or of shot silk come, without any change in the thing, from little plates and threads that send now one kind of ray and now another to the eye, by reflection or refraction. He does not mark off any colours as only apparent.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "127",
+     "url": "https://archive.org/details/b30539584_0004/page/n132/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "150",
+     "url": "https://archive.org/details/b30539584_0004/page/n155/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "se montrent sous des couleurs changeantes, sans aucun changement intrinseque dans ces corps",
+    "from_image": true,
+    "tr": "show themselves under changing colours, without any intrinsic change in these bodies"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-light-046",
+     "kind": "premise",
+     "detail": "the colours of all things are those of the rays",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-048",
+   "question": "light-time",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Light takes seven or eight minutes to come from the sun, and travels at least 62,222 leagues in a second. The first moon of Jupiter comes out of the shadow later and later as the earth draws away, up to fourteen or fifteen minutes. The light of the nearest star left it more than sixteen or seventeen months ago.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the delays of the eclipses of Jupiter's first satellite"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Giovanni Domenico Cassini",
+     "dates": "1625-1712",
+     "role": "credited"
+    },
+    {
+     "name": "Ole Roemer",
+     "dates": "1644-1710",
+     "role": "credited"
+    },
+    {
+     "name": "Edmond Halley",
+     "dates": "1656-1742",
+     "role": "credited"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "159-160",
+     "url": "https://archive.org/details/b30539584_0004/page/n164/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "163-164",
+     "url": "https://archive.org/details/b30539584_0004/page/n168/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La propagation de la lumiere est successive.",
+    "from_image": true,
+    "tr": "The propagation of light is successive."
+   }
+  },
+  {
+   "id": "1775-light-049",
+   "question": "light-straight",
+   "text": "P",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "In one medium light moves in a straight line, whether darted by a luminous body or thrown back by a lit one. Through a hole in a card a candle is seen only when flame, hole and eye stand in one line.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a candle behind a pierced card"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "164-165",
+     "url": "https://archive.org/details/b30539584_0004/page/n169/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Dans un même milieu, la lumiere, dardée par un corps lumineux, ou réfléchie par un corps éclairé, en rayons divergents, se meut en ligne droite.",
+    "from_image": true,
+    "tr": "In one and the same medium, light, darted by a luminous body or reflected by an illuminated body in divergent rays, moves in a straight line."
+   }
+  },
+  {
+   "id": "1775-light-050",
+   "question": "light-sound",
+   "text": "P",
+   "answer": "no",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Light goes only in a straight line. Sound goes in straight, bent and curved lines, every way, round the bodies in its path. If light were a shaking of a springy fluid that filled all space, it would spread like sound and an opaque body would not stop it, and that is the opposite of what we see.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "109",
+     "url": "https://archive.org/details/b30539584_0004/page/n114/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "2",
+     "page": "509-510",
+     "url": "https://archive.org/details/b30539584_0002/page/n518/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "La propagation du son differe essentiellement de la propagation de la lumiere.",
+    "from_image": true,
+    "tr": "The propagation of sound differs essentially from the propagation of light."
+   },
+   "rests_on": [
+    {
+     "claim": "1775-light-049",
+     "kind": "premise",
+     "basis": "page"
+    },
+    {
+     "claim": "1775-light-044",
+     "kind": "same-agent",
+     "detail": "sound is a shaking of the air, light a fluid thrown out",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-051",
+   "question": "vision-reception",
+   "text": "P",
+   "answer": "reception",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Vision is the act of the soul by which it has present to it the shape and place of a thing, on the occasion of an impression made in the eye by the light that the thing darts or throws back.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "173-174",
+     "url": "https://archive.org/details/b30539584_0004/page/n178/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "à l’occasion d’une impression faite dans l’œil par la lumiere que darde ou que réfléchit cet objet",
+    "from_image": true,
+    "tr": "on the occasion of an impression made in the eye by the light which that object darts or reflects"
+   }
+  },
+  {
+   "id": "1775-light-052",
+   "question": "retina-image",
+   "text": "P",
+   "answer": "retina",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Things trace their image in the eye, and sight is clear when the image is clearly formed on the retina. Each point of it is made by a little tuft of rays that spread from the object and are brought together by the humours of the eye. A box with a lens and oiled paper shows the same.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "an artificial eye, and a room with a hole in the shutter"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "174",
+     "url": "https://archive.org/details/b30539584_0004/page/n179/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "179",
+     "url": "https://archive.org/details/b30539584_0004/page/n184/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "la vision nette & distincte des objets, est attachée à la formation nette & distincte de leur image dans la rétine",
+    "from_image": true,
+    "tr": "the clear and distinct vision of objects is attached to the clear and distinct formation of their image in the retina"
+   }
+  },
+  {
+   "id": "1775-light-053",
+   "question": "sensible-species",
+   "text": "P",
+   "answer": "motion-only",
+   "stance": "holds",
+   "part": "open",
+   "statement": "The images on the back of the eye are nothing but more or less light, more or less shadow, and more or less of one kind of ray on this or that point of the retina. By what mechanism the rays take on and print the image of the body they come from, he says we may be wholly ignorant.",
+   "confidence": {
+    "level": "probable",
+    "printed": "semblent n’être autre chose",
+    "translation": "seem to be nothing else"
+   },
+   "cites": [
+    {
+     "vol": "3",
+     "page": "106",
+     "url": "https://archive.org/details/b30539584_0004/page/n111/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "3",
+     "page": "180",
+     "url": "https://archive.org/details/b30539584_0004/page/n185/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "semblent n’être autre chose qu’un plus ou moins de lumiere, qu’un plus ou moins d’ombre",
+    "from_image": true,
+    "tr": "seem to be nothing but a more or less of light, a more or less of shadow"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-light-044",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-054",
+   "question": "reflection-angle",
+   "text": "P",
+   "answer": "equal",
+   "stance": "holds",
+   "part": "open",
+   "statement": "However light falls on a body it cannot get through, the angle at which it is thrown back is always equal to the angle at which it came. Trial shows it on a mirror to the degree, minute and second. Reason shows it too: the motion along the surface is not hindered, and the motion toward it is destroyed and given back whole the other way.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "a sunbeam on a plane mirror"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "227-228",
+     "url": "https://archive.org/details/b30539584_0004/page/n232/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "l’angle de réflexion est toujours égal à l’angle d’incidence",
+    "from_image": true,
+    "tr": "the angle of reflection is always equal to the angle of incidence"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-motion-069",
+     "kind": "premise",
+     "detail": "the oblique motion is taken as two",
+     "basis": "page"
+    },
+    {
+     "claim": "1775-motion-068",
+     "kind": "premise",
+     "detail": "the reaction is equal and opposed",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-055",
+   "question": "refraction-cause",
+   "text": "P",
+   "stance": "declines",
+   "part": "open",
+   "statement": "Some media that other bodies enter less easily than air, such as water and glass, are easier for light to enter, whatever the cause. The greatest physicists have looked for it in vain. Descartes's wider pores suppose what is to be explained; Newton's attraction does not say why the ray should be drawn to one side when as much pulls it to the other; and straighter pores explain no better. The refracting power is even less known than the reflecting one.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    },
+    {
+     "name": "Isaac Newton",
+     "dates": "1642-1727",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "289-291",
+     "url": "https://archive.org/details/b30539584_0004/page/n294/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Bornons-nous donc à connoître les phénomenes & à développer les conséquences de la réfraction, sans nous tourmenter inutilement à en chercher la cause.",
+    "from_image": true,
+    "tr": "Let us then keep to knowing the phenomena and developing the consequences of refraction, without tormenting ourselves uselessly in seeking its cause."
+   }
+  },
+  {
+   "id": "1775-light-056",
+   "question": "sight-seat",
+   "text": "P",
+   "answer": "retina",
+   "stance": "leans",
+   "part": "open",
+   "statement": "The optic nerve leaves the brain and spreads at the back of the eye in countless small cords like the pile of velvet. This lies in the retina by the more general opinion, and in the choroid according to Le Cat, whom Haller and other anatomists oppose. There the soul sees the image, on the occasion of the shaking that the rays make in the fibres of the nerve. Those who have lost the crystalline to the surgeon still see very well.",
+   "confidence": {
+    "level": "probable"
+   },
+   "persons": [
+    {
+     "name": "Claude-Nicolas Le Cat",
+     "dates": "1700-1768",
+     "role": "reported"
+    },
+    {
+     "name": "Albrecht von Haller",
+     "dates": "1708-1777",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "350-353",
+     "url": "https://archive.org/details/b30539584_0004/page/n355/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "le nerf optique, où s’opere la vision",
+    "from_image": true,
+    "tr": "the optic nerve, where vision is performed"
+   },
+   "rests_on": [
+    {
+     "claim": "1775-light-052",
+     "kind": "premise",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-057",
+   "question": "two-eyes-one",
+   "text": "P",
+   "answer": "habit-of-judging",
+   "stance": "leans",
+   "part": "open",
+   "statement": "Most opticians think that like fibres from the two eyes meet at one point of the optic nerve and give one sensation. Le Cat and some anatomists hold that the soul joins the images by a judgment got from habit and experience: it knows that a single thing fills a single place, and both images are referred to one place outside the eye. He owns that this last is more to his taste.",
+   "confidence": {
+    "level": "probable",
+    "printed": "seroit plus de notre goût",
+    "translation": "would be more to our taste"
+   },
+   "persons": [
+    {
+     "name": "Claude-Nicolas Le Cat",
+     "dates": "1700-1768",
+     "role": "followed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "357-358",
+     "url": "https://archive.org/details/b30539584_0004/page/n362/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "Nous ne craindrons point d’avouer que cette derniere explication seroit plus de notre goût que la précédente.",
+    "from_image": true,
+    "tr": "We shall not fear to confess that this last explanation would be more to our taste than the preceding."
+   }
+  },
+  {
+   "id": "1775-light-058",
+   "question": "two-eyes-one",
+   "text": "P",
+   "answer": "nerves-join",
+   "stance": "reports",
+   "part": "open",
+   "statement": "Most opticians think that the fibres on which a thing is painted in each eye have a common meeting point on the optic nerve, so that one sensation and one idea come of it. Press one eye with the finger and the thing is seen double, because its images then fall on fibres that do not answer to one another.",
+   "confidence": {
+    "level": "none"
+   },
+   "persons": [
+    {
+     "name": "most opticians",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "3",
+     "page": "357",
+     "url": "https://archive.org/details/b30539584_0004/page/n362/mode/1up",
+     "read_from": "image"
+    }
+   ]
+  },
+  {
+   "id": "1775-light-059",
+   "question": "sight-seat",
+   "text": "N",
+   "stance": "undecided",
+   "between": [
+    "retina",
+    "retina-and-choroid"
+   ],
+   "part": "open",
+   "statement": "The marrow of the optic nerve spreads under the choroid as a very fine membrane that lines the eye, the retina. Mariotte found that a small paper disappears when its image falls on the nerve itself, which proves beyond dispute that images there are not felt. He concluded that the retina, being a spreading of that marrow, feels no more than it does, and that we see by the choroid behind it. Nollet goes on to speak of the image \"on the retina, or on the choroid\".",
+   "confidence": {
+    "level": "none"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "Mariotte’s, with two papers on a wall"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Edme Mariotte",
+     "dates": "c. 1620-1684",
+     "role": "reported"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "5",
+     "page": "467",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n514/mode/1up",
+     "read_from": "image"
+    },
+    {
+     "vol": "5",
+     "page": "490-491",
+     "url": "https://archive.org/details/CHEPFL_LIPR_AXA5_05/page/n539/mode/1up",
+     "read_from": "image"
+    }
+   ],
+   "quote": {
+    "lang": "fr",
+    "orig": "cela prouve incontestablement, que les images qui tombent précisément sur la partie médullaire du nerf optique, ne sont point sensibles",
+    "from_image": true,
+    "tr": "that proves beyond dispute that the images that fall precisely on the medullary part of the optic nerve are not felt"
    }
   }
  ]
