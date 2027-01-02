@@ -48,6 +48,10 @@
   "L": {
    "text": "legrand-institutio-1675",
    "parts": "Part VI, a. VIII 'De Metallis, & Mineralibus', pp. 344-349, and a. IX 'De Lapidum, & Gemmarum productione atque distinctione', pp. 349-353 (IA bub_gb_hXF3IYaUJc4C, /page/n = page + 60; read from the images at pp. 344-347, 349 and 351-353, the rest in the IA hOCR; the running head of p. 347 reads '247')"
+  },
+  "N": {
+   "text": "sennert-epitome-1664",
+   "parts": "Book V, ch. I, 'De Terris', pp. 304-305; ch. IV, 'De Lapidibus & Gemmis', pp. 334-335 (IA /page/n = page + 11 to p. 200, + 12 after the plate at n212, + 14 from p. 376; read from the images). Read for the region's open core questions after Le Grand, 2027-01-01"
   }
  },
  "placement": [
@@ -1011,17 +1015,42 @@
    "id": "1675-minerals-026",
    "question": "minerals-grow",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "no",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Le Grand's articles on metals and stones do not speak of seeds.",
+   "statement": "No. Living things beget their like and keep their kind by one single thing after another; but what is dug from the earth has no seed at all and no power of producing offspring. New stones are still made from sand and clay.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
-     "page": "345",
-     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n405/mode/1up",
-     "read_from": "ocr",
-     "section": "VI a. VIII"
+     "page": "349",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n409/mode/1up",
+     "read_from": "image",
+     "section": "VI a. IX § 1"
+    },
+    {
+     "page": "393",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n453/mode/1up",
+     "read_from": "image",
+     "section": "VII a. 1"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "non autem fossilia, quæ omni semine carent, nullamque vim habent sobolem producendi",
+    "translation": "but not the things dug from the earth, which are without any seed and have no power of producing offspring",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-008",
+     "kind": "same-agent",
+     "detail": "stones are still being formed",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand's articles on metals and stones do not speak of seeds.\"). The passage is in Part VII, where he sets living things apart from the rest."
   },
   {
    "id": "1675-minerals-027",
@@ -1543,9 +1572,13 @@
    "id": "1675-minerals-044",
    "question": "metals-fire",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "gold-alone",
+   "stance": "leans",
    "part": "dispute",
-   "statement": "Le Grand says that gold's parts are so firm that no fire changes them, but does not divide the metals by the fire.",
+   "statement": "Gold is the metal whose parts are so firm and hold so fast that no fire can change them and no strong water eat them away. The other metals are made of other parts, and he names none of them as unharmed by fire.",
+   "confidence": {
+    "level": "asserted"
+   },
    "cites": [
     {
      "page": "346",
@@ -1553,7 +1586,22 @@
      "read_from": "image",
      "section": "VI a. VIII § 6"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quæ ita firmæ sunt, & tantæ consistentiæ, ut nullis ignibus mutari, aut aquis fortibus absumi possint, Aurum consistunt",
+    "translation": "those which are so firm, and of such consistency, that they can be changed by no fires nor consumed by strong waters, make up gold",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-040",
+     "kind": "premise",
+     "detail": "metals differ by the size and figure of their parts",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Le Grand says that gold's parts are so firm that no fire changes them, but does not divide the metals by the fire.\"). He says it of gold where he tells how the metals differ; of silver he is silent."
   },
   {
    "id": "1675-minerals-045",
@@ -4178,6 +4226,280 @@
    "statement": "Not taken up. Gypsum, ochre and white lead stand in a list of fossils (p. 287) with nothing on what they are; lime is named only for its hidden fire (pp. 293, 295).",
    "searched": "book",
    "note": "Added 2026-12-31: core questions, Catholic German lands. Searched: Goudin, Philosophia, t. 3 (Cologne 1681, physics parts 2-4) and t. 2 (Bologna 1686, physics part 1), entire: table of contents, then the text, by machine text, for gypsum, creta, argilla, marga, calx, ochra, cerussa, terra pinguis."
+  },
+  {
+   "id": "1675-minerals-129",
+   "question": "crystal-figures",
+   "text": "L",
+   "answer": "settling-parts",
+   "stance": "holds",
+   "part": "open",
+   "statement": "From the way their parts are pressed together as they set. He asks it of crystal: each of its parts has six others about it and is pressed by them, and so has to take a six-sided form.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "352",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n412/mode/1up",
+     "read_from": "image",
+     "section": "VI a. IX § 8"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quia cum quælibet Chrystalli particula, à sex aliis circumcingatur, & prematur, necessum est, ut exagonam formam adipiscatur",
+    "translation": "because, since each particle of crystal is ringed about and pressed by six others, it must take on a six-sided form",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-minerals-011",
+     "kind": "same-agent",
+     "detail": "crystal is pressed by six",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-minerals-130",
+   "question": "acid-alkali",
+   "text": "L",
+   "answer": "acid-pointed",
+   "stance": "leans",
+   "part": "open",
+   "statement": "An acid is what has many long and rather stiff parts, something like needles in shape; they go easily into the organ of taste and prick it like so many thorns. Citrons and sorrel taste so, and all fruits before they are ripe. Acid water cuts the nerves as its parts run in aslant. An alkali is not named.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "explanatory-scope",
+     "detail": "the prick of sour things on the tongue"
+    }
+   ],
+   "cites": [
+    {
+     "page": "433",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n493/mode/1up",
+     "read_from": "image",
+     "section": "VII a. XIV §7"
+    },
+    {
+     "page": "434",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n494/mode/1up",
+     "read_from": "image",
+     "section": "VII a. XIV §7"
+    },
+    {
+     "page": "499",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n559/mode/1up",
+     "read_from": "image",
+     "section": "VIII a. XIII"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quamplurimis particulis constare oblongis, & parum flexilibus, & ad acuum figuram aliquo modo accedentibus",
+    "translation": "to be made up of very many parts that are long and little flexible, and come somewhat near the shape of needles",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-senses-092",
+     "kind": "premise",
+     "detail": "tastes come from the size and shape of the parts",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles. He speaks of the sour taste, not of acids as a class of bodies."
+  },
+  {
+   "id": "1675-minerals-131",
+   "question": "earths-nature",
+   "text": "N",
+   "answer": "created-minerals",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Not the element but dug bodies that share in the nature of minerals, which water poured on them loosens and turns to mud. God put their forms into things at the first making of the world.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "304",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664/page/n316/mode/1up",
+     "read_from": "image",
+     "section": "V.1"
+    },
+    {
+     "page": "305",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664/page/n317/mode/1up",
+     "read_from": "image",
+     "section": "V.1"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Sed per terram hic accipimus corpus fossile, naturæ mineralis particeps, quod injecta aqua solvitur, & lutum fit",
+    "translation": "But by earth we here mean a dug-up body, sharing in mineral nature, which is loosened when water is put on it and becomes mud",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-minerals-132",
+   "question": "calx-reduction",
+   "text": "N",
+   "answer": "form-unharmed",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Easily, because its inner form was never harmed. Minerals may change in outward form and be brought to liquors, powders or glass, but they go back into a metallic body, as is seen in mercury, antimony and lead.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "experiment",
+     "detail": "mercury, antimony, lead and others come back"
+    }
+   ],
+   "cites": [
+    {
+     "page": "304",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664/page/n316/mode/1up",
+     "read_from": "image",
+     "section": "V.1"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "nihilominus in metallicum corpus facilè redeant; quia forma interna salva manet, ut in Mercurio, Antimonio, Plumbo, & aliis videre est",
+    "translation": "none the less they easily return into a metallic body, because the inner form stays safe, as can be seen in mercury, antimony, lead and others",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, British Isles. He speaks of powders, liquors and glasses together and does not single out the calx, nor say what is added to bring the metal back.",
+   "rests_on": [
+    {
+     "claim": "1675-minerals-134",
+     "kind": "same-agent",
+     "detail": "the inner form of the mineral",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-minerals-133",
+   "question": "figured-stones",
+   "text": "N",
+   "answer": "grown-in-earth",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Many wonderful things are certainly shaped in the earth. The slates of Eisleben show plants, frogs, salamanders, snakes, eels, carp and even princes. What causes such figures nobody will easily say. The dug-up unicorn horn and bones are of the same sort: minerals, and not the remains of beasts that the Flood covered.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "the figured slates of Eisleben"
+    },
+    {
+     "kind": "refutation",
+     "detail": "so many unicorns could not have lived in Thuringia, the Harz, Silesia and Moravia, where the horns are dug up, and stones like the bones of other beasts are found too"
+    }
+   ],
+   "cites": [
+    {
+     "page": "334",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664/page/n346/mode/1up",
+     "read_from": "image",
+     "section": "V.4"
+    },
+    {
+     "page": "335",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664/page/n347/mode/1up",
+     "read_from": "image",
+     "section": "V.4"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Quæ vero istarum figurarum causa sit, nemo facile dixerit",
+    "translation": "But what the cause of those figures is, nobody will easily say",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-minerals-134",
+   "question": "minerals-forming",
+   "text": "N",
+   "answer": "yes",
+   "stance": "holds",
+   "part": "common",
+   "statement": "Yes. The form of metals and minerals multiplies itself in fit matter and a fit place, by a power put into it at the creation. Nitre shows it: boil the salt out of nitrous earth, and new nitre is born again from what they call the mother of nitre, and not once but very often.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "nitre comes again in the earth it was boiled out of, as its boilers know"
+    }
+   ],
+   "cites": [
+    {
+     "page": "304",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_danielis-sennerti-ultras_sennert-daniel_1664/page/n316/mode/1up",
+     "read_from": "image",
+     "section": "V.1"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Est enim metallorum ac mineralium forma sui multiplicativa, habentq; ista vim in Creatione inditam in materia disposita locoque apto sese multiplicandi",
+    "translation": "For the form of metals and minerals multiplies itself, and they have a power, put into them at the Creation, of multiplying in matter that is disposed and in a fit place",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, British Isles.",
+   "rests_on": [
+    {
+     "claim": "1675-minerals-131",
+     "kind": "premise",
+     "detail": "God put the forms of minerals into things at the creation",
+     "basis": "page"
+    }
+   ]
+  },
+  {
+   "id": "1675-minerals-135",
+   "question": "metal-definition",
+   "text": "N",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Le Grand is the main British text.",
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-minerals-136",
+   "question": "crystal-shape",
+   "text": "N",
+   "stance": "not_found",
+   "part": "common",
+   "statement": "Not raised in the passages read for this topic, for which Le Grand is the main British text.",
+   "note": "Added 2027-01-01: core questions, British Isles."
+  },
+  {
+   "id": "1675-minerals-137",
+   "question": "shells-on-mountains",
+   "text": "L",
+   "stance": "not_taken_up",
+   "part": "open",
+   "statement": "Not taken up. Sennert mentions the Flood only for the unicorn bones dug up in Germany, which he takes for minerals.",
+   "searched": "book",
+   "note": "Added 2027-01-01: core questions, British Isles. Searched: Le Grand, Institutio philosophiae (London 1680), entire, and Sennert, Epitome naturalis scientiae (Oxford 1664), Books I-VIII: the lists of contents, then the text, by machine text, for concha, conchylium, ostrea, cochlea, diluvium, mons. See 1675-minerals-133."
   }
  ]
 }

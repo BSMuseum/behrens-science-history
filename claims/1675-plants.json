@@ -2178,9 +2178,36 @@
    "id": "1675-plants-047",
    "question": "plants-feel",
    "text": "L",
-   "stance": "not_taken_up",
+   "answer": "no",
+   "stance": "holds",
    "part": "open",
-   "statement": "Not in the articles read."
+   "statement": "No. Plants have life and no more; animals have sense and motion besides the life they share with plants, and an animal may be described as a living thing that senses.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "cites": [
+    {
+     "page": "441",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n501/mode/1up",
+     "read_from": "image",
+     "section": "VII a. XVII §1"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "quæ ultra Vitam, quam cum Plantis communem habent, Sensum, & Motum complectuntur",
+    "translation": "which, beyond the life that they have in common with plants, take in sense and motion",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-plants-012",
+     "kind": "same-agent",
+     "detail": "plants have no soul",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, British Isles): it had been not taken up (\"Not in the articles read.\"). He says it in passing, where he turns from plants to animals."
   },
   {
    "id": "1675-plants-048",
@@ -2594,6 +2621,53 @@
      "section": "VII a. XI §7"
     }
    ]
+  },
+  {
+   "id": "1675-plants-061",
+   "question": "plant-food",
+   "text": "L",
+   "answer": "mixed-moisture",
+   "stance": "holds",
+   "part": "open",
+   "statement": "A moisture out of the earth, mixed with much fat. It has to be liquid, or it could not rise and be strained; but it cannot be bare water, because a plant's food must set and harden, and that needs parts of several kinds tangled together. Water with a little salt or fat in it makes plants flourish, and so farmers mend thin soil with dung and marl. Each plant needs a juice of its own, whose parts fit it in size and shape.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "plants thrive on salted or fat water, and dung and marl make poor land fertile"
+    }
+   ],
+   "cites": [
+    {
+     "page": "418",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n478/mode/1up",
+     "read_from": "image",
+     "section": "VII a. X §4"
+    },
+    {
+     "page": "419",
+     "url": "https://archive.org/details/bub_gb_hXF3IYaUJc4C/page/n479/mode/1up",
+     "read_from": "image",
+     "section": "VII a. X §§5-6"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "necessum est, ut hujusmodi humor multa uligine, pinguique materia conditus sit",
+    "translation": "this moisture must be seasoned with much sap and fat matter",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-plants-018",
+     "kind": "premise",
+     "detail": "heat drives the sap up through the pores",
+     "basis": "page"
+    }
+   ],
+   "note": "Added 2027-01-01: core questions, British Isles."
   }
  ]
 }
