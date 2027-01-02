@@ -39,7 +39,7 @@
   },
   "G": {
    "text": "goudin-philosophia-1681",
-   "parts": "t. 2, Bologna 1686 (in place of the Cologne 1681 t. 2, not found; R1 clause 6), physics part 1, disputation II, 'De Natura, & causis Entis mobilis', pp. 133-259, in seven questions: q. I nature, violence and art, pp. 134-157; q. II causes in common, pp. 158-170; q. III the material and formal causes, pp. 171-179; q. IV the efficient cause, pp. 180-217; q. V the final cause, pp. 218-241; q. VI the comparison of causes, pp. 242-251; q. VII fortune, chance and fate, pp. 252-259 (IA bub_gb_D2e2JGtx1rwC, /page/n = page + 17 throughout, read from the images)"
+   "parts": "t. 2, Bologna 1686 (in place of the Cologne 1681 t. 2, not found; R1 clause 6), physics part 1, disputation II, 'De Natura, & causis Entis mobilis', pp. 133-259, in seven questions: q. I nature, violence and art, pp. 134-157; q. II causes in common, pp. 158-170; q. III the material and formal causes, pp. 171-179; q. IV the efficient cause, pp. 180-217; q. V the final cause, pp. 218-241; q. VI the comparison of causes, pp. 242-251; q. VII fortune, chance and fate, pp. 252-259 ; with, for the core questions, disp. I, pp. 28-29 and 77, and disp. III, pp. 295 and 349 (IA bub_gb_D2e2JGtx1rwC, /page/n = page + 17 throughout, read from the images); t. 3 (Cologne 1681), for the core questions, pp. 12, 15, 54 and 245 (MDZ bsb11110404, canvases 24, 27, 68 and 269, read from the images)"
   },
   "L": {
    "text": "legrand-institutio-1675",
@@ -1867,10 +1867,39 @@
    "id": "1675-causes-046",
    "question": "world-for-man",
    "text": "G",
-   "stance": "not_found",
+   "answer": "yes",
+   "stance": "holds",
    "part": "dispute",
-   "statement": "Not found in the articles read. Goudin says only, after Aquinas, that we are the end of all artificial things (p. 151, read in the OCR).",
+   "statement": "Yes. The human race is the part of the world for whose sake the rest seem to have been made and furnished. The heavens serve the bringing forth of men and the change of the seasons by their light, their course and their power, until the number of the elect is full, and then they will stop. In his physics of causes he says only, after Aquinas, that we are the end of all things made by art.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "scripture",
+     "detail": "Genesis 1 and Deuteronomy 4"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    }
+   ],
    "cites": [
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=24",
+     "read_from": "image",
+     "section": "II q. I a. II"
+    },
+    {
+     "page": "54",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=68",
+     "read_from": "image",
+     "section": "II q. II"
+    },
     {
      "vol": "2",
      "page": "151",
@@ -1878,7 +1907,22 @@
      "read_from": "ocr",
      "section": "disp. II q. I a. III"
     }
-   ]
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "propter quam cæteræ factæ instructæque videntur",
+    "translation": "for whose sake the rest seem to have been made and furnished",
+    "from_image": true
+   },
+   "rests_on": [
+    {
+     "claim": "1675-world-084",
+     "kind": "premise",
+     "detail": "the end of the whole is to show God's perfections, and within it the rest serves man",
+     "basis": "page"
+    }
+   ],
+   "note": "Corrected 2027-01-01 (core questions, Catholic German lands): it had been not found (\"Not found in the articles read. Goudin says only, after Aquinas, that we are the end of all artificial things (p. 151, read in the OCR).\"). The answer is in t. 3."
   },
   {
    "id": "1675-causes-047",
@@ -2757,6 +2801,162 @@
     "from_image": true
    },
    "note": "Added 2026-12-31: core questions, Protestant German lands."
+  },
+  {
+   "id": "1675-causes-070",
+   "question": "god-free",
+   "text": "G",
+   "answer": "free",
+   "stance": "holds",
+   "part": "open",
+   "statement": "Freely. That God should act by necessity is put as an impossible supposition, from which another impossibility may follow. His power is not lessened by his freedom. He can do more than he has done, he is not bound by the laws that he has laid down, and he could make a void, or destroy everything and keep a single man. Nor does his being unchangeable tie him, as Descartes thinks, for he can increase, vary and lessen the motions that he once gave to things. The world was fittingly made in time, so that God might not seem to have brought forth creatures by necessity. He is a free agent, who works when it pleases him.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "authority",
+     "detail": "Thomas Aquinas, that God can do more than he has made"
+    },
+    {
+     "kind": "scripture",
+     "detail": "God shows strength with his arm"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "28",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n27/mode/1up",
+     "read_from": "image",
+     "section": "disp. I q. I a. III §II"
+    },
+    {
+     "vol": "2",
+     "page": "77",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "disp. I q. II a. IV"
+    },
+    {
+     "vol": "2",
+     "page": "295",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n321/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. II a. II"
+    },
+    {
+     "vol": "2",
+     "page": "349",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n374/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. IV a. III"
+    },
+    {
+     "page": "12",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=24",
+     "read_from": "image",
+     "section": "II q. I a. II"
+    },
+    {
+     "page": "15",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=27",
+     "read_from": "image",
+     "section": "II q. I a. II"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "Deus enim potest quidquid non implicat, neque tenetur legibus à se impositis",
+    "translation": "For God can do whatever implies no contradiction, and he is not bound by the laws that he has laid down",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, Catholic German lands."
+  },
+  {
+   "id": "1675-causes-071",
+   "question": "law-of-nature",
+   "text": "G",
+   "answer": "god-set-rule",
+   "stance": "holds",
+   "part": "open",
+   "statement": "He gives no definition, but the sense is plain. There are ordinary laws that God's wisdom has prescribed for the government of things. By them a tree comes from a seed, fruits return, the seasons change and the stars run their courses, always in the same way, which shows that nature does not work by chance. That there be no void is such a law, set by providence for the good of the whole. God is not bound by them. By his absolute power he acts above the accustomed order, as in miracles. The laws of motion that Descartes gives are made up, and are not among them. By the laws of nature alone, he says of comets, there is no reason why their noxious vapour should strike kings and princes rather than other men.",
+   "confidence": {
+    "level": "asserted"
+   },
+   "reasons": [
+    {
+     "kind": "observation",
+     "detail": "nature works always in the same way, as a blind shot does not"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Thomas Aquinas",
+     "dates": "1225–1274",
+     "role": "followed"
+    },
+    {
+     "name": "René Descartes",
+     "dates": "1596-1650",
+     "role": "opposed"
+    }
+   ],
+   "cites": [
+    {
+     "vol": "2",
+     "page": "29",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n28/mode/1up",
+     "read_from": "image",
+     "section": "disp. I q. I a. III §II"
+    },
+    {
+     "vol": "2",
+     "page": "77",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n88/mode/1up",
+     "read_from": "image",
+     "section": "disp. I q. II a. IV"
+    },
+    {
+     "vol": "2",
+     "page": "236",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n253/mode/1up",
+     "read_from": "image",
+     "section": "disp. II q. V a. IV"
+    },
+    {
+     "vol": "2",
+     "page": "349",
+     "url": "https://archive.org/details/bub_gb_D2e2JGtx1rwC/page/n374/mode/1up",
+     "read_from": "image",
+     "section": "disp. III q. IV a. III"
+    },
+    {
+     "page": "245",
+     "url": "https://www.digitale-sammlungen.de/en/view/bsb11110404?page=269",
+     "read_from": "image",
+     "section": "III q. III a. III"
+    }
+   ],
+   "quote": {
+    "lang": "la",
+    "orig": "qua operatur iuxta naturam rerum, & leges ordinarias, quas Dei præscripsit sapientia in gubernatione rerum",
+    "translation": "by which he works according to the nature of things and the ordinary laws that God's wisdom has prescribed in the government of things",
+    "from_image": true
+   },
+   "note": "Added 2027-01-01: core questions, Catholic German lands."
   }
  ]
 }
